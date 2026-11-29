@@ -161,7 +161,7 @@
       "last_seen": "2026-11-29",
       "doc_date": "2026-11-29",
       "doc_date_label": "publicatiedatum",
-      "published_at": "2026-11-29T16:12+01:00",
+      "published_at": "2026-11-29T17:06+01:00",
       "published_at_source": "Google Nieuws",
       "kw_sig": "4f53cda18c2b||Overval op cafetaria in Grootebroek, verdachte aangehouden|"
     },
@@ -6455,7 +6455,7 @@
       "kw_sig": "4f53cda18c2b|7ddd5b543e7ee455cf5460a0ba7ed5e7021af744ac7504f6a918a951b4fd4040|Gratis woningcheck van de brandweer voor een veiliger thuis|Heeft u voldoende werkende rookmelders in huis? Weet u wat u moet doen bij een vlam in de pan? En bent u zich bewust van de risico’s van een cv-ketel of houtkachel? Tijdens een gratis woningcheck helpt de brandweer u om uw woning brandveiliger te maken. Brandpreventieweken: extra aandacht voor…",
       "missing_count": 0,
       "text_hash": "7ddd5b543e7ee455cf5460a0ba7ed5e7021af744ac7504f6a918a951b4fd4040",
-      "content_checked": "2026-11-28T19:31:12+00:00",
+      "content_checked": "2026-11-29T19:31:21+00:00",
       "changes": [
         {
           "at": "2026-11-20T02:59:42+00:00",
@@ -6534,7 +6534,7 @@
       "kw_sig": "4f53cda18c2b|93957b9f1c2f66a345d713a848ed24a8ac307aa3fcd1f6ccadf5a00644627fc6|Gratis kennismakingsclinic Frame Schaatsen in Hoorn|Op zondag 15 november organiseert Stichting het Gehandicapte Kind, samen met DuoSport Hoorn, een gratis kennismakingsclinic Frame Schaatsen op schaatsbaan De Westfries in Hoorn. Met een schaatsframe kunnen ook kinderen voor wie schaatsen op gewone schaatsen moeilijk of niet mogelijk is, het ijs op. Zo kunnen kinderen met en zonder…",
       "missing_count": 0,
       "text_hash": "93957b9f1c2f66a345d713a848ed24a8ac307aa3fcd1f6ccadf5a00644627fc6",
-      "content_checked": "2026-11-28T19:31:11+00:00",
+      "content_checked": "2026-11-29T19:31:19+00:00",
       "changes": [
         {
           "at": "2026-11-20T11:15:16+00:00",
@@ -6627,7 +6627,7 @@
       "kw_sig": "4f53cda18c2b|dcfc3ea65693603bff9f0aec5ac3563e17d43cc6501c2fdabf24377ba5eccf62|Gratis kennismakingsclinic Frame Schaatsen in Hoorn|Op zondag 15 november organiseert Stichting het Gehandicapte Kind, samen met DuoSport Hoorn, een gratis kennismakingsclinic Frame Schaatsen op schaatsbaan De Westfries in Hoorn. Met een schaatsframe kunnen ook kinderen voor wie schaatsen op gewone schaatsen moeilijk of niet mogelijk is, het ijs op. Zo kunnen kinderen met en zonder…",
       "missing_count": 0,
       "text_hash": "dcfc3ea65693603bff9f0aec5ac3563e17d43cc6501c2fdabf24377ba5eccf62",
-      "content_checked": "2026-11-28T19:31:09+00:00",
+      "content_checked": "2026-11-29T19:31:18+00:00",
       "changes": [
         {
           "at": "2026-11-20T11:15:14+00:00",
@@ -84613,14 +84613,14 @@
   "status": {
     "stedebroec": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-11-29T19:15:35+00:00",
+        "checked": "2026-11-29T19:30:45+00:00",
         "ok": true,
         "count": 32,
         "new": 0,
         "note": "Laatste 30 dagen: 32 van 32 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Nieuws": {
-        "checked": "2026-11-29T19:15:37+00:00",
+        "checked": "2026-11-29T19:30:47+00:00",
         "ok": true,
         "count": 62,
         "new": 0,
@@ -84628,7 +84628,7 @@
         "error": null
       },
       "In de media": {
-        "checked": "2026-11-29T19:15:38+00:00",
+        "checked": "2026-11-29T19:30:48+00:00",
         "ok": true,
         "count": 20,
         "new": 0,
@@ -84637,22 +84637,22 @@
     },
     "enkhuizen": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-11-29T19:15:39+00:00",
+        "checked": "2026-11-29T19:30:49+00:00",
         "ok": true,
         "count": 107,
         "new": 0,
         "note": "Laatste 30 dagen: 107 van 107 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Raadsstukken": {
-        "checked": "2026-11-29T19:15:54+00:00",
+        "checked": "2026-11-29T19:30:50+00:00",
         "ok": true,
-        "count": 2,
+        "count": 1,
         "new": 0,
         "error": null,
-        "note": "gemeenteraad.enkhuizen.nl (GO. vergaderen). 2 vergaderpagina's bijgewerkt, 9 vergaderingen tussen 2026-09-30 en 2027-01-13, 95 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
+        "note": "gemeenteraad.enkhuizen.nl (GO. vergaderen). 1 vergaderpagina's bijgewerkt, 9 vergaderingen tussen 2026-09-30 en 2027-01-13, 95 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
       },
       "Nieuws": {
-        "checked": "2026-11-29T19:16:02+00:00",
+        "checked": "2026-11-29T19:30:57+00:00",
         "ok": true,
         "count": 64,
         "new": 0,
@@ -84660,14 +84660,14 @@
         "error": null
       },
       "In de media": {
-        "checked": "2026-11-29T19:16:04+00:00",
+        "checked": "2026-11-29T19:30:58+00:00",
         "ok": true,
         "count": 12,
         "new": 0,
         "note": "Google Nieuws, artikelen van de laatste 3 dagen over Enkhuizen. Telt mee als de plaats in de kop staat, of als een regionaal medium hem in de tekst noemt."
       },
       "Raadsinstrumenten": {
-        "checked": "2026-11-29T19:15:59+00:00",
+        "checked": "2026-11-29T19:30:55+00:00",
         "ok": true,
         "count": 54,
         "new": 0,
@@ -84677,22 +84677,22 @@
     },
     "drechterland": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-11-29T19:16:05+00:00",
+        "checked": "2026-11-29T19:30:59+00:00",
         "ok": true,
         "count": 48,
         "new": 0,
         "note": "Laatste 30 dagen: 48 van 48 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Raadsstukken": {
-        "checked": "2026-11-29T19:16:26+00:00",
+        "checked": "2026-11-29T19:30:59+00:00",
         "ok": true,
-        "count": 4,
+        "count": 0,
         "new": 0,
         "error": null,
-        "note": "gemeenteraad.drechterland.nl (GO. vergaderen). 4 vergaderpagina's bijgewerkt, 17 vergaderingen tussen 2026-09-30 en 2027-01-13, 144 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
+        "note": "gemeenteraad.drechterland.nl (GO. vergaderen). 0 vergaderpagina's bijgewerkt, 17 vergaderingen tussen 2026-09-30 en 2027-01-13, 144 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
       },
       "Nieuws": {
-        "checked": "2026-11-29T19:16:34+00:00",
+        "checked": "2026-11-29T19:31:07+00:00",
         "ok": true,
         "count": 64,
         "new": 0,
@@ -84700,14 +84700,14 @@
         "error": null
       },
       "In de media": {
-        "checked": "2026-11-29T19:16:36+00:00",
+        "checked": "2026-11-29T19:31:10+00:00",
         "ok": true,
         "count": 9,
         "new": 0,
         "note": "Google Nieuws, artikelen van de laatste 3 dagen over Drechterland, Hem, Hoogkarspel, Oosterblokker, Oosterleek, Schellinkhout, Venhuizen, Westwoud, Wijdenes. Telt mee als de plaats in de kop staat, of als een regionaal medium hem in de tekst noemt."
       },
       "Raadsinstrumenten": {
-        "checked": "2026-11-29T19:16:32+00:00",
+        "checked": "2026-11-29T19:31:05+00:00",
         "ok": true,
         "count": 54,
         "new": 0,
@@ -84717,7 +84717,7 @@
     },
     "algemeen": {
       "Woo-publicaties": {
-        "checked": "2026-11-29T18:16:49+00:00",
+        "checked": "2026-11-29T19:31:17+00:00",
         "ok": true,
         "count": 0,
         "new": 0,
@@ -84725,25 +84725,25 @@
         "note": "open.overheid.nl (Woo-publicaties, laatste 45 dagen): alles wat de drie gemeenten openbaar maken, plus documenten van andere overheden met een van de plaatsen in titel of omschrijving. Eén keer per uur."
       },
       "Termijn raadsvragen": {
-        "checked": "2026-11-29T19:16:37+00:00",
+        "checked": "2026-11-29T19:31:17+00:00",
         "ok": true,
         "count": 0,
         "note": "0 raadsvragen staan langer open dan de termijn uit het reglement van orde (Medemblik en Opmeer: 30 dagen). Een uitstelbericht aan de vragensteller is in het portaal niet te zien."
       },
       "Documentcontrole": {
-        "checked": "2026-11-29T19:17:02+00:00",
+        "checked": "2026-11-29T19:31:21+00:00",
         "ok": true,
-        "count": 18,
+        "count": 3,
         "errors": 0,
-        "note": "18 documenten gecontroleerd (13 pdf), 601 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer. 1 pdf zonder tekst deze run."
+        "note": "3 documenten gecontroleerd (0 pdf), 601 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
       },
       "Trefwoorden": {
-        "checked": "2026-11-29T19:17:02+00:00",
+        "checked": "2026-11-29T19:31:21+00:00",
         "ok": true,
         "note": "Nog geen trefwoorden ingesteld (trefwoorden.txt). Deze run 0 stukken doorzocht, 0 nieuwe treffer(s). Gezocht wordt in titel, omschrijving en de volledige tekst van pdf’s, pagina’s en bijlagen."
       },
       "Meldingen": {
-        "checked": "2026-11-29T19:17:02+00:00",
+        "checked": "2026-11-29T19:31:21+00:00",
         "ok": true,
         "note": "Pushmeldingen niet ingesteld (geheim NTFY_TOPIC ontbreekt). Dagelijkse e-mail niet ingesteld (geheimen MAIL_USER en MAIL_APP_PASSWORD ontbreken).",
         "error": null
@@ -84778,7 +84778,7 @@
         "tijd": "20:00"
       },
       "/Vergaderingen/Raadsvergadering/2026/15-december/20:00": {
-        "checked": "2026-11-29T19:02:59+00:00",
+        "checked": "2026-11-29T19:30:50+00:00",
         "gemeente": "enkhuizen",
         "type": "Raadsvergadering",
         "date": "2026-12-15",
@@ -85407,7 +85407,7 @@
       "drechterland": "2026-11-29T19:16:19+00:00"
     },
     "elders": {
-      "woo": "2026-11-29T18:16:40+00:00"
+      "woo": "2026-11-29T19:31:10+00:00"
     },
     "termijn_v1": true,
     "keywords": {
