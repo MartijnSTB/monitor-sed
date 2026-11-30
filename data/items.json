@@ -5,6 +5,120 @@
     "stedebroec"
   ],
   "items": {
+    "09fc5b245282edad110279c839d446aed9ddd7fc17e40f7bdca7dc353b03ab22": {
+      "title": "Onderhoud kanon achterzijde stadhuis",
+      "url": "https://www.enkhuizen.nl/actueel/onderhoud-kanon-achterzijde-stadhuis",
+      "source": "Nieuws",
+      "gemeente": "enkhuizen",
+      "first_seen": "2026-11-17T17:53:30+00:00",
+      "updated": "2026-11-30T21:32:09+00:00",
+      "last_change": "2026-11-30T21:32:09+00:00",
+      "hash": "",
+      "revisions": 6,
+      "excerpt": "Het kanon dat achter het stadhuis staat, voor de stadsgevangenis, wordt vrijdag 13 november opgehaald voor onderhoud. De verwachting is dat het kanon begin januari weer kan worden teruggeplaatst.",
+      "doc_date": "2026-11-12",
+      "doc_date_label": "publicatiedatum",
+      "published_at": "2026-11-12T11:26:14+00:00",
+      "last_seen": "2026-11-30",
+      "kw_sig": "4f53cda18c2b|e4065a4ca603c9e6d09b3428f166485c195e22076a6afd324e69b5bcfca5eeee|Onderhoud kanon achterzijde stadhuis|Het kanon dat achter het stadhuis staat, voor de stadsgevangenis, wordt vrijdag 13 november opgehaald voor onderhoud. De verwachting is dat het kanon begin januari weer kan worden teruggeplaatst.",
+      "missing_count": 0,
+      "text_hash": "e4065a4ca603c9e6d09b3428f166485c195e22076a6afd324e69b5bcfca5eeee",
+      "content_checked": "2026-11-30T21:32:09+00:00",
+      "changes": [
+        {
+          "at": "2026-11-20T02:59:40+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "4 zin(nen) toegevoegd of aangepast, 4 verwijderd of vervangen",
+          "added": [
+            "Onderhoud systeem burgerzaken op 25 en 26 november",
+            "18 november 2026",
+            "Anonieme tips cruciaal bij aanpak illegale vuurwerkhandel"
+          ],
+          "removed": [
+            "Meer kennis, minder risico: senioren leren online oplichting herkennen",
+            "3 november 2026",
+            "Topprestaties gezocht!"
+          ]
+        },
+        {
+          "at": "2026-11-22T02:03:52+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "4 zin(nen) toegevoegd of aangepast, 4 verwijderd of vervangen",
+          "added": [
+            "Parkeergebieden voor betaald parkeren vastgesteld",
+            "20 november 2026",
+            "Werkzaamheden Zuider Kadijk: weg tijdelijk afgesloten"
+          ],
+          "removed": [
+            "Groot feest tijdens de Sinterklaasintocht in Enkhuizen",
+            "4 november 2026",
+            "Leer kijken door de ogen van het kind"
+          ]
+        },
+        {
+          "at": "2026-11-26T14:31:18+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "2 zin(nen) toegevoegd of aangepast, 2 verwijderd of vervangen",
+          "added": [
+            "Vaste aanbiedplaatsen oud papier en karton",
+            "26 november 2026"
+          ],
+          "removed": [
+            "Gezocht: stembureauleden en stemmentellers",
+            "5 november 2026"
+          ]
+        },
+        {
+          "at": "2026-11-27T21:01:21+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "2 zin(nen) toegevoegd of aangepast, 2 verwijderd of vervangen",
+          "added": [
+            "Vier Little Local regelingen van start",
+            "27 november 2026"
+          ],
+          "removed": [
+            "Gratis kennismakingsclinic Frame Schaatsen in Hoorn",
+            "9 november 2026"
+          ]
+        },
+        {
+          "at": "2026-11-30T21:32:09+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "2 zin(nen) toegevoegd of aangepast, 2 verwijderd of vervangen",
+          "added": [
+            "Inloopmoment De Gouwe Vaart",
+            "30 november 2026"
+          ],
+          "removed": [
+            "Enkhuizen verlicht tijdens Lichtjesloop",
+            "9 november 2026"
+          ]
+        }
+      ],
+      "change_type": "Tekst gewijzigd"
+    },
+    "817d17a0610c462510e4c9f6fcba05415b21ab60031c34115ed36b944b5290a8": {
+      "title": "Schriftelijke vragen PDL over rooien bomen, vervangen en communicatie richting inwoners",
+      "url": "https://gemeenteraad.drechterland.nl/Documenten/raadsinstrumenten/Schriftelijke-vragen-PDL-over-rooien-bomen-vervangen-en-communicatie-richting-inwoners/",
+      "source": "Raadsstukken",
+      "gemeente": "drechterland",
+      "first_seen": "2026-11-30T21:31:56+00:00",
+      "updated": "2026-11-30T21:31:56+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "excerpt": "Schriftelijke vragen · portefeuillehouder Sjon Wagenaar",
+      "kind": "raadsinstrument",
+      "rapport": "Schriftelijke vragen",
+      "doc_date": "2026-11-30",
+      "doc_date_label": "bijgewerkt",
+      "last_seen": "2026-11-30",
+      "go_seen": true,
+      "missing_count": 0,
+      "text_hash": "f562722c241133dbed7fe4591d3fe7e0ac4abdd7e9f3f7aada5fcde6c2dfa802",
+      "content_checked": "2026-11-30T21:32:04+00:00",
+      "kw_sig": "4f53cda18c2b|f562722c241133dbed7fe4591d3fe7e0ac4abdd7e9f3f7aada5fcde6c2dfa802|Schriftelijke vragen PDL over rooien bomen, vervangen en communicatie richting inwoners|Schriftelijke vragen · portefeuillehouder Sjon Wagenaar"
+    },
     "60656aef3c20a2694b8187a70fd5b7b7cfeb58dfc4db92f6d52faf4c03eec36a": {
       "title": "Gratis woningcheck van de brandweer voor een veiliger thuis",
       "url": "https://www.enkhuizen.nl/actueel/gratis-woningcheck-van-de-brandweer-voor-een-veiliger-thuis",
@@ -2103,7 +2217,7 @@
       "excerpt": "Commissie Sociaal Domein Financien Bedrijfsvoering SFB 1 december 2026 20:00 · agendapunt 7 Belastingverordeningen 2027 · Raadsstukken",
       "missing_count": 0,
       "text_hash": "63908f07da1c232cd2318d6238732448902ac3c10150c555e7d591f61d7d9ea5",
-      "content_checked": "2026-11-30T15:31:56+00:00",
+      "content_checked": "2026-11-30T21:32:11+00:00",
       "kw_sig": "4f53cda18c2b|63908f07da1c232cd2318d6238732448902ac3c10150c555e7d591f61d7d9ea5|8.1 Tarieventabel behorende bijde Verordening op heffing en invordering van haven- en liggelden Enkhui|Commissie Sociaal Domein Financien Bedrijfsvoering SFB 1 december 2026 20:00 · agendapunt 7 Belastingverordeningen 2027 · Raadsstukken"
     },
     "b8d3a11819c7e05d52e84c8fa5748733de84f7cca4561066194e732514622f4d": {
@@ -8723,85 +8837,6 @@
       ],
       "change_type": "Tekst gewijzigd"
     },
-    "09fc5b245282edad110279c839d446aed9ddd7fc17e40f7bdca7dc353b03ab22": {
-      "title": "Onderhoud kanon achterzijde stadhuis",
-      "url": "https://www.enkhuizen.nl/actueel/onderhoud-kanon-achterzijde-stadhuis",
-      "source": "Nieuws",
-      "gemeente": "enkhuizen",
-      "first_seen": "2026-11-17T17:53:30+00:00",
-      "updated": "2026-11-27T21:01:21+00:00",
-      "last_change": "2026-11-27T21:01:21+00:00",
-      "hash": "",
-      "revisions": 5,
-      "excerpt": "Het kanon dat achter het stadhuis staat, voor de stadsgevangenis, wordt vrijdag 13 november opgehaald voor onderhoud. De verwachting is dat het kanon begin januari weer kan worden teruggeplaatst.",
-      "doc_date": "2026-11-12",
-      "doc_date_label": "publicatiedatum",
-      "published_at": "2026-11-12T11:26:14+00:00",
-      "last_seen": "2026-11-30",
-      "kw_sig": "4f53cda18c2b|e14855bae6ab7e8d94dc6bce330ae0a999c89b5caf1e06e82d70bd410fb8a8b3|Onderhoud kanon achterzijde stadhuis|Het kanon dat achter het stadhuis staat, voor de stadsgevangenis, wordt vrijdag 13 november opgehaald voor onderhoud. De verwachting is dat het kanon begin januari weer kan worden teruggeplaatst.",
-      "missing_count": 0,
-      "text_hash": "e14855bae6ab7e8d94dc6bce330ae0a999c89b5caf1e06e82d70bd410fb8a8b3",
-      "content_checked": "2026-11-29T21:31:09+00:00",
-      "changes": [
-        {
-          "at": "2026-11-20T02:59:40+00:00",
-          "type": "Tekst gewijzigd",
-          "summary": "4 zin(nen) toegevoegd of aangepast, 4 verwijderd of vervangen",
-          "added": [
-            "Onderhoud systeem burgerzaken op 25 en 26 november",
-            "18 november 2026",
-            "Anonieme tips cruciaal bij aanpak illegale vuurwerkhandel"
-          ],
-          "removed": [
-            "Meer kennis, minder risico: senioren leren online oplichting herkennen",
-            "3 november 2026",
-            "Topprestaties gezocht!"
-          ]
-        },
-        {
-          "at": "2026-11-22T02:03:52+00:00",
-          "type": "Tekst gewijzigd",
-          "summary": "4 zin(nen) toegevoegd of aangepast, 4 verwijderd of vervangen",
-          "added": [
-            "Parkeergebieden voor betaald parkeren vastgesteld",
-            "20 november 2026",
-            "Werkzaamheden Zuider Kadijk: weg tijdelijk afgesloten"
-          ],
-          "removed": [
-            "Groot feest tijdens de Sinterklaasintocht in Enkhuizen",
-            "4 november 2026",
-            "Leer kijken door de ogen van het kind"
-          ]
-        },
-        {
-          "at": "2026-11-26T14:31:18+00:00",
-          "type": "Tekst gewijzigd",
-          "summary": "2 zin(nen) toegevoegd of aangepast, 2 verwijderd of vervangen",
-          "added": [
-            "Vaste aanbiedplaatsen oud papier en karton",
-            "26 november 2026"
-          ],
-          "removed": [
-            "Gezocht: stembureauleden en stemmentellers",
-            "5 november 2026"
-          ]
-        },
-        {
-          "at": "2026-11-27T21:01:21+00:00",
-          "type": "Tekst gewijzigd",
-          "summary": "2 zin(nen) toegevoegd of aangepast, 2 verwijderd of vervangen",
-          "added": [
-            "Vier Little Local regelingen van start",
-            "27 november 2026"
-          ],
-          "removed": [
-            "Gratis kennismakingsclinic Frame Schaatsen in Hoorn",
-            "9 november 2026"
-          ]
-        }
-      ],
-      "change_type": "Tekst gewijzigd"
-    },
     "afbe85c1d9515b0e18c8eddb138048d5f96df1cbc1595f68d387b48fd706ba6e": {
       "title": "COA vraagt vergunning aan voor asielopvanglocatie",
       "url": "https://www.drechterland.nl/actueel/coa-vraagt-vergunning-aan-voor-asielopvanglocatie-2",
@@ -8820,7 +8855,7 @@
       "kw_sig": "4f53cda18c2b|aa181fc45256c56e1cf096ac5ca028b664a70548c589ad5ea1f223cfa7707dfd|COA vraagt vergunning aan voor asielopvanglocatie|Het Centraal Orgaan opvang asielzoekers (COA) heeft een omgevingsvergunning aangevraagd voor de realisatie van asielopvanglocatie achter bedrijventerrein De Wijzend in Hoogkarspel. Met de aanvraag is een volgende stap gezet in het plan- en besluitvormingsproces. De gemeente beoordeelt de aanvraag volgens de wettelijke procedures. Er is nog geen besluit genomen over…",
       "missing_count": 0,
       "text_hash": "aa181fc45256c56e1cf096ac5ca028b664a70548c589ad5ea1f223cfa7707dfd",
-      "content_checked": "2026-11-29T21:31:07+00:00",
+      "content_checked": "2026-11-30T21:32:07+00:00",
       "changes": [
         {
           "at": "2026-11-20T02:59:39+00:00",
@@ -8898,7 +8933,7 @@
       "last_seen": "2026-11-30",
       "missing_count": 0,
       "text_hash": "154bdaa091a4317038d9dbc3d08be93622d8b98f0767cdefa71e25e7a708e965",
-      "content_checked": "2026-11-29T21:31:06+00:00",
+      "content_checked": "2026-11-30T21:32:05+00:00",
       "kw_sig": "4f53cda18c2b|154bdaa091a4317038d9dbc3d08be93622d8b98f0767cdefa71e25e7a708e965|COA vraagt vergunning aan voor asielopvanglocatie|Het Centraal Orgaan opvang asielzoekers (COA) heeft een omgevingsvergunning aangevraagd voor de realisatie van asielopvanglocatie aan de Veilingweg in Bovenkarspel. Met de aanvraag is een volgende stap gezet in het plan- en besluitvormingsproces. De gemeente beoordeelt de aanvraag volgens de wettelijke procedures. Er is nog geen besluit genomen over de…",
       "changes": [
         {
@@ -85928,14 +85963,14 @@
   "status": {
     "stedebroec": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-11-30T21:15:41+00:00",
+        "checked": "2026-11-30T21:30:55+00:00",
         "ok": true,
         "count": 32,
         "new": 0,
         "note": "Laatste 30 dagen: 32 van 32 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Nieuws": {
-        "checked": "2026-11-30T21:15:43+00:00",
+        "checked": "2026-11-30T21:30:58+00:00",
         "ok": true,
         "count": 62,
         "new": 0,
@@ -85943,29 +85978,29 @@
         "error": null
       },
       "In de media": {
-        "checked": "2026-11-30T21:15:43+00:00",
+        "checked": "2026-11-30T21:30:58+00:00",
         "ok": true,
         "note": "Google Nieuws even overgeslagen (te veel verzoeken); straks weer."
       }
     },
     "enkhuizen": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-11-30T21:15:44+00:00",
+        "checked": "2026-11-30T21:30:59+00:00",
         "ok": true,
         "count": 107,
         "new": 0,
         "note": "Laatste 30 dagen: 107 van 107 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Raadsstukken": {
-        "checked": "2026-11-30T21:15:44+00:00",
+        "checked": "2026-11-30T21:31:21+00:00",
         "ok": true,
-        "count": 0,
+        "count": 3,
         "new": 0,
         "error": null,
-        "note": "gemeenteraad.enkhuizen.nl (GO. vergaderen). 0 vergaderpagina's bijgewerkt, 9 vergaderingen tussen 2026-10-01 en 2027-01-14, 96 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
+        "note": "gemeenteraad.enkhuizen.nl (GO. vergaderen). 3 vergaderpagina's bijgewerkt, 9 vergaderingen tussen 2026-10-01 en 2027-01-14, 96 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
       },
       "Nieuws": {
-        "checked": "2026-11-30T21:15:53+00:00",
+        "checked": "2026-11-30T21:31:31+00:00",
         "ok": true,
         "count": 65,
         "new": 0,
@@ -85973,12 +86008,12 @@
         "error": null
       },
       "In de media": {
-        "checked": "2026-11-30T21:15:53+00:00",
+        "checked": "2026-11-30T21:31:31+00:00",
         "ok": true,
         "note": "Google Nieuws even overgeslagen (te veel verzoeken); straks weer."
       },
       "Raadsinstrumenten": {
-        "checked": "2026-11-30T21:15:51+00:00",
+        "checked": "2026-11-30T21:31:29+00:00",
         "ok": true,
         "count": 54,
         "new": 0,
@@ -85988,22 +86023,22 @@
     },
     "drechterland": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-11-30T21:15:53+00:00",
+        "checked": "2026-11-30T21:31:33+00:00",
         "ok": true,
         "count": 49,
         "new": 0,
         "note": "Laatste 30 dagen: 49 van 49 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Raadsstukken": {
-        "checked": "2026-11-30T21:15:53+00:00",
+        "checked": "2026-11-30T21:31:54+00:00",
         "ok": true,
-        "count": 0,
+        "count": 4,
         "new": 0,
         "error": null,
-        "note": "gemeenteraad.drechterland.nl (GO. vergaderen). 0 vergaderpagina's bijgewerkt, 17 vergaderingen tussen 2026-10-01 en 2027-01-14, 144 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
+        "note": "gemeenteraad.drechterland.nl (GO. vergaderen). 4 vergaderpagina's bijgewerkt, 17 vergaderingen tussen 2026-10-01 en 2027-01-14, 144 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
       },
       "Nieuws": {
-        "checked": "2026-11-30T21:16:01+00:00",
+        "checked": "2026-11-30T21:32:03+00:00",
         "ok": true,
         "count": 64,
         "new": 0,
@@ -86011,15 +86046,15 @@
         "error": null
       },
       "In de media": {
-        "checked": "2026-11-30T21:16:01+00:00",
+        "checked": "2026-11-30T21:32:03+00:00",
         "ok": true,
         "note": "Google Nieuws even overgeslagen (te veel verzoeken); straks weer."
       },
       "Raadsinstrumenten": {
-        "checked": "2026-11-30T21:15:59+00:00",
+        "checked": "2026-11-30T21:32:00+00:00",
         "ok": true,
         "count": 54,
-        "new": 0,
+        "new": 1,
         "error": null,
         "note": "Overzichten op gemeenteraad.drechterland.nl: raadsbrieven (in de kolom College), schriftelijke en technische vragen, moties, amendementen, toezeggingen en ingekomen stukken. Steeds de 10 laatst bijgewerkte per overzicht."
       }
@@ -86034,25 +86069,25 @@
         "note": "open.overheid.nl (Woo-publicaties, laatste 45 dagen): alles wat de drie gemeenten openbaar maken, plus documenten van andere overheden met een van de plaatsen in titel of omschrijving. Eén keer per uur."
       },
       "Termijn raadsvragen": {
-        "checked": "2026-11-30T21:16:07+00:00",
+        "checked": "2026-11-30T21:32:03+00:00",
         "ok": true,
         "count": 0,
         "note": "0 raadsvragen staan langer open dan de termijn uit het reglement van orde (Medemblik en Opmeer: 30 dagen). Een uitstelbericht aan de vragensteller is in het portaal niet te zien."
       },
       "Documentcontrole": {
-        "checked": "2026-11-30T21:16:07+00:00",
+        "checked": "2026-11-30T21:32:11+00:00",
         "ok": true,
-        "count": 0,
+        "count": 5,
         "errors": 0,
-        "note": "0 documenten gecontroleerd (0 pdf), 614 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
+        "note": "5 documenten gecontroleerd (1 pdf), 615 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
       },
       "Trefwoorden": {
-        "checked": "2026-11-30T21:16:07+00:00",
+        "checked": "2026-11-30T21:32:11+00:00",
         "ok": true,
         "note": "Nog geen trefwoorden ingesteld (trefwoorden.txt). Deze run 0 stukken doorzocht, 0 nieuwe treffer(s). Gezocht wordt in titel, omschrijving en de volledige tekst van pdf’s, pagina’s en bijlagen."
       },
       "Meldingen": {
-        "checked": "2026-11-30T21:16:07+00:00",
+        "checked": "2026-11-30T21:32:11+00:00",
         "ok": true,
         "note": "Pushmeldingen niet ingesteld (geheim NTFY_TOPIC ontbreekt). Dagelijkse e-mail niet ingesteld (geheimen MAIL_USER en MAIL_APP_PASSWORD ontbreken).",
         "error": null
@@ -86087,7 +86122,7 @@
         "tijd": "20:00"
       },
       "/Vergaderingen/Raadsvergadering/2026/15-december/20:00": {
-        "checked": "2026-11-30T21:01:24+00:00",
+        "checked": "2026-11-30T21:31:21+00:00",
         "gemeente": "enkhuizen",
         "type": "Raadsvergadering",
         "date": "2026-12-15",
@@ -86227,7 +86262,7 @@
         ]
       },
       "/Vergaderingen/Commissie-Bestuur-Openbare-Orde-en-Veiligheid-Erfgoed-Grondgebied-BOEG/2026/30-november/20:00": {
-        "checked": "2026-11-30T21:01:21+00:00",
+        "checked": "2026-11-30T21:31:18+00:00",
         "gemeente": "enkhuizen",
         "type": "Commissie Bestuur Openbare Orde en Veiligheid Erfgoed Grondgebied BOEG",
         "date": "2026-11-30",
@@ -86298,7 +86333,7 @@
         "tijd": "20:00"
       },
       "/Vergaderingen/Commissie-Sociaal-Domein-Financien-Bedrijfsvoering-SFB/2026/01-december/20:00": {
-        "checked": "2026-11-30T21:01:23+00:00",
+        "checked": "2026-11-30T21:31:20+00:00",
         "gemeente": "enkhuizen",
         "type": "Commissie Sociaal Domein Financien Bedrijfsvoering SFB",
         "date": "2026-12-01",
@@ -86563,7 +86598,7 @@
         "tijd": "20:00"
       },
       "/Vergaderingen/Rondetafelgesprekken/2026/30-november/20:00": {
-        "checked": "2026-11-30T21:01:54+00:00",
+        "checked": "2026-11-30T21:31:51+00:00",
         "gemeente": "drechterland",
         "type": "Rondetafelgesprekken",
         "date": "2026-11-30",
@@ -86603,7 +86638,7 @@
         "tijd": "20:00"
       },
       "/Vergaderingen/Raadsvergadering/2026/14-december/20:00": {
-        "checked": "2026-11-30T21:01:52+00:00",
+        "checked": "2026-11-30T21:31:49+00:00",
         "gemeente": "drechterland",
         "type": "Raadsvergadering",
         "date": "2026-12-14",
@@ -86612,7 +86647,7 @@
         "agenda": []
       },
       "/Vergaderingen/Themabijeenkomst/2026/03-december/20:00": {
-        "checked": "2026-11-30T21:01:58+00:00",
+        "checked": "2026-11-30T21:31:54+00:00",
         "gemeente": "drechterland",
         "type": "Themabijeenkomst",
         "date": "2026-12-03",
@@ -86684,7 +86719,7 @@
         ]
       },
       "/Vergaderingen/Verdiepende-sessie/2026/03-december/20:00": {
-        "checked": "2026-11-30T21:01:53+00:00",
+        "checked": "2026-11-30T21:31:49+00:00",
         "gemeente": "drechterland",
         "type": "Verdiepende sessie",
         "date": "2026-12-03",
@@ -86712,8 +86747,8 @@
       }
     },
     "go_listed": {
-      "enkhuizen": "2026-11-30T21:01:20+00:00",
-      "drechterland": "2026-11-30T21:01:51+00:00"
+      "enkhuizen": "2026-11-30T21:31:17+00:00",
+      "drechterland": "2026-11-30T21:31:48+00:00"
     },
     "elders": {
       "woo": "2026-11-30T21:16:01+00:00"
