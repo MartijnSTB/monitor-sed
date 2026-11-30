@@ -5,6 +5,29 @@
     "stedebroec"
   ],
   "items": {
+    "76187760298b68f141f5b9f286fe5ae1f89ad97eea4986d5c601cea879f2b338": {
+      "title": "Brief inwoner gemeente Hoorn - Bezwaar tegen woningbouw op het agrarische perceel achter de Zuiderdracht 21 en 23 in Oosterblokker",
+      "url": "https://gemeenteraad.drechterland.nl/Documenten/raadsinstrumenten/Brief-inwoner-gemeente-Hoorn-Bezwaar-tegen-woningbouw-op-het-agrarische-perceel-achter-de-Zuiderdracht-21-en-23-in-Oosterblokker/",
+      "source": "Raadsstukken",
+      "gemeente": "drechterland",
+      "first_seen": "2026-11-30T07:45:53+00:00",
+      "updated": "2026-11-30T07:45:53+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "excerpt": "Ingekomen stukken · afgedaan 2026-11-30",
+      "kind": "raadsinstrument",
+      "afgedaan": true,
+      "rapport": "Ingekomen stukken",
+      "doc_date": "2026-11-30",
+      "doc_date_label": "bijgewerkt",
+      "last_seen": "2026-11-30",
+      "go_seen": true,
+      "missing_count": 0,
+      "text_hash": "c31481a89dfe473ed0696ab27044b722f3014a5e02c9fe09fb66d8bc1f13f8ec",
+      "content_checked": "2026-11-30T07:46:06+00:00",
+      "kw_sig": "4f53cda18c2b|c31481a89dfe473ed0696ab27044b722f3014a5e02c9fe09fb66d8bc1f13f8ec|Brief inwoner gemeente Hoorn - Bezwaar tegen woningbouw op het agrarische perceel achter de Zuiderdracht 21 en 23 in Oosterblokker|Ingekomen stukken · afgedaan 2026-11-30"
+    },
     "114f0ff6d468a92e61bfd825abd945c112ef8d1e214320cfdf6bb90666c7db08": {
       "title": "Nieuwsbrief Tussen Links & Rechts - november 2026",
       "url": "https://gemeenteraad.drechterland.nl/Documenten/raadsinstrumenten/Nieuwsbrief-Tussen-Links-Rechts-november-2026/",
@@ -5038,12 +5061,12 @@
       "last_change": "2026-11-27T23:47:03+00:00",
       "hash": "",
       "revisions": 5,
-      "excerpt": "In de hal van het gemeentehuis is een nieuwe expositie te bewonderen met werk van kunstenaar Yvonne Lub. Wethouder Thijs Visser was gisteren aanwezig bij de opening van de tentoonstelling. Yvonne houdt zich al zo’n twintig jaar bezig met beeldende kunst. Ze begon met beeldhouwen. Later richtte ze zich vooral…",
+      "excerpt": "Wegens succes is de expositie van Yvonne Lub verlengd tot 8 januari 2027. In de hal van het gemeentehuis is een nieuwe expositie te bewonderen met werk van kunstenaar Yvonne Lub. Wethouder Thijs Visser was gisteren aanwezig bij de opening van de tentoonstelling. Yvonne houdt zich al zo’n twintig jaar…",
       "doc_date": "2026-10-09",
       "doc_date_label": "publicatiedatum",
       "published_at": "2026-10-09T13:02:32+00:00",
       "last_seen": "2026-11-30",
-      "kw_sig": "4f53cda18c2b|3dff76cc2f9649cb0c3093a8fa73772788aa8b05c7db7d010115b9ae9b90839b|Nieuwe expositie: Yvonne Lub|In de hal van het gemeentehuis is een nieuwe expositie te bewonderen met werk van kunstenaar Yvonne Lub. Wethouder Thijs Visser was gisteren aanwezig bij de opening van de tentoonstelling. Yvonne houdt zich al zo’n twintig jaar bezig met beeldende kunst. Ze begon met beeldhouwen. Later richtte ze zich vooral…",
+      "kw_sig": "4f53cda18c2b|3dff76cc2f9649cb0c3093a8fa73772788aa8b05c7db7d010115b9ae9b90839b|Nieuwe expositie: Yvonne Lub|Wegens succes is de expositie van Yvonne Lub verlengd tot 8 januari 2027. In de hal van het gemeentehuis is een nieuwe expositie te bewonderen met werk van kunstenaar Yvonne Lub. Wethouder Thijs Visser was gisteren aanwezig bij de opening van de tentoonstelling. Yvonne houdt zich al zo’n twintig jaar…",
       "missing_count": 0,
       "text_hash": "3dff76cc2f9649cb0c3093a8fa73772788aa8b05c7db7d010115b9ae9b90839b",
       "content_checked": "2026-11-30T00:17:00+00:00",
@@ -84865,14 +84888,14 @@
   "status": {
     "stedebroec": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-11-30T07:30:48+00:00",
+        "checked": "2026-11-30T07:45:35+00:00",
         "ok": true,
         "count": 31,
         "new": 0,
         "note": "Laatste 30 dagen: 31 van 31 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Nieuws": {
-        "checked": "2026-11-30T07:30:51+00:00",
+        "checked": "2026-11-30T07:45:37+00:00",
         "ok": true,
         "count": 62,
         "new": 0,
@@ -84880,29 +84903,29 @@
         "error": null
       },
       "In de media": {
-        "checked": "2026-11-30T07:30:59+00:00",
-        "ok": false,
-        "error": "Google Nieuws gaf HTTP 503; 2 uur pauze"
+        "checked": "2026-11-30T07:45:37+00:00",
+        "ok": true,
+        "note": "Google Nieuws even overgeslagen (te veel verzoeken); straks weer."
       }
     },
     "enkhuizen": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-11-30T07:31:00+00:00",
+        "checked": "2026-11-30T07:45:38+00:00",
         "ok": true,
         "count": 104,
         "new": 0,
         "note": "Laatste 30 dagen: 104 van 104 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Raadsstukken": {
-        "checked": "2026-11-30T07:31:19+00:00",
+        "checked": "2026-11-30T07:45:38+00:00",
         "ok": true,
-        "count": 3,
+        "count": 0,
         "new": 0,
         "error": null,
-        "note": "gemeenteraad.enkhuizen.nl (GO. vergaderen). 3 vergaderpagina's bijgewerkt, 9 vergaderingen tussen 2026-10-01 en 2027-01-14, 95 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
+        "note": "gemeenteraad.enkhuizen.nl (GO. vergaderen). 0 vergaderpagina's bijgewerkt, 9 vergaderingen tussen 2026-10-01 en 2027-01-14, 95 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
       },
       "Nieuws": {
-        "checked": "2026-11-30T07:31:28+00:00",
+        "checked": "2026-11-30T07:45:47+00:00",
         "ok": true,
         "count": 64,
         "new": 0,
@@ -84910,12 +84933,12 @@
         "error": null
       },
       "In de media": {
-        "checked": "2026-11-30T07:31:28+00:00",
+        "checked": "2026-11-30T07:45:47+00:00",
         "ok": true,
         "note": "Google Nieuws even overgeslagen (te veel verzoeken); straks weer."
       },
       "Raadsinstrumenten": {
-        "checked": "2026-11-30T07:31:26+00:00",
+        "checked": "2026-11-30T07:45:45+00:00",
         "ok": true,
         "count": 54,
         "new": 0,
@@ -84925,22 +84948,22 @@
     },
     "drechterland": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-11-30T07:31:29+00:00",
+        "checked": "2026-11-30T07:45:48+00:00",
         "ok": true,
         "count": 48,
         "new": 0,
         "note": "Laatste 30 dagen: 48 van 48 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Raadsstukken": {
-        "checked": "2026-11-30T07:31:47+00:00",
+        "checked": "2026-11-30T07:45:48+00:00",
         "ok": true,
-        "count": 4,
+        "count": 0,
         "new": 0,
         "error": null,
-        "note": "gemeenteraad.drechterland.nl (GO. vergaderen). 4 vergaderpagina's bijgewerkt, 17 vergaderingen tussen 2026-10-01 en 2027-01-14, 144 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
+        "note": "gemeenteraad.drechterland.nl (GO. vergaderen). 0 vergaderpagina's bijgewerkt, 17 vergaderingen tussen 2026-10-01 en 2027-01-14, 144 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
       },
       "Nieuws": {
-        "checked": "2026-11-30T07:31:54+00:00",
+        "checked": "2026-11-30T07:45:56+00:00",
         "ok": true,
         "count": 64,
         "new": 0,
@@ -84948,22 +84971,22 @@
         "error": null
       },
       "In de media": {
-        "checked": "2026-11-30T07:31:54+00:00",
+        "checked": "2026-11-30T07:45:56+00:00",
         "ok": true,
         "note": "Google Nieuws even overgeslagen (te veel verzoeken); straks weer."
       },
       "Raadsinstrumenten": {
-        "checked": "2026-11-30T07:31:52+00:00",
+        "checked": "2026-11-30T07:45:53+00:00",
         "ok": true,
         "count": 54,
-        "new": 4,
+        "new": 1,
         "error": null,
         "note": "Overzichten op gemeenteraad.drechterland.nl: raadsbrieven (in de kolom College), schriftelijke en technische vragen, moties, amendementen, toezeggingen en ingekomen stukken. Steeds de 10 laatst bijgewerkte per overzicht."
       }
     },
     "algemeen": {
       "Woo-publicaties": {
-        "checked": "2026-11-30T06:32:21+00:00",
+        "checked": "2026-11-30T07:46:05+00:00",
         "ok": true,
         "count": 0,
         "new": 0,
@@ -84971,25 +84994,25 @@
         "note": "open.overheid.nl (Woo-publicaties, laatste 45 dagen): alles wat de drie gemeenten openbaar maken, plus documenten van andere overheden met een van de plaatsen in titel of omschrijving. Eén keer per uur."
       },
       "Termijn raadsvragen": {
-        "checked": "2026-11-30T07:31:54+00:00",
+        "checked": "2026-11-30T07:46:05+00:00",
         "ok": true,
         "count": 0,
         "note": "0 raadsvragen staan langer open dan de termijn uit het reglement van orde (Medemblik en Opmeer: 30 dagen). Een uitstelbericht aan de vragensteller is in het portaal niet te zien."
       },
       "Documentcontrole": {
-        "checked": "2026-11-30T07:31:57+00:00",
+        "checked": "2026-11-30T07:46:06+00:00",
         "ok": true,
-        "count": 4,
+        "count": 1,
         "errors": 0,
-        "note": "4 documenten gecontroleerd (0 pdf), 605 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
+        "note": "1 documenten gecontroleerd (0 pdf), 606 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
       },
       "Trefwoorden": {
-        "checked": "2026-11-30T07:31:57+00:00",
+        "checked": "2026-11-30T07:46:06+00:00",
         "ok": true,
         "note": "Nog geen trefwoorden ingesteld (trefwoorden.txt). Deze run 0 stukken doorzocht, 0 nieuwe treffer(s). Gezocht wordt in titel, omschrijving en de volledige tekst van pdf’s, pagina’s en bijlagen."
       },
       "Meldingen": {
-        "checked": "2026-11-30T07:31:57+00:00",
+        "checked": "2026-11-30T07:46:06+00:00",
         "ok": true,
         "note": "Pushmeldingen niet ingesteld (geheim NTFY_TOPIC ontbreekt). Dagelijkse e-mail niet ingesteld (geheimen MAIL_USER en MAIL_APP_PASSWORD ontbreken).",
         "error": null
@@ -85653,7 +85676,7 @@
       "drechterland": "2026-11-30T07:31:41+00:00"
     },
     "elders": {
-      "woo": "2026-11-30T06:32:10+00:00"
+      "woo": "2026-11-30T07:45:56+00:00"
     },
     "termijn_v1": true,
     "keywords": {
