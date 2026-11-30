@@ -5,6 +5,42 @@
     "stedebroec"
   ],
   "items": {
+    "5b1b5dddab91edac55cfda21d5dd73aeafea1e332b56cfa414da6cbf57a0cf4e": {
+      "title": "Vier Little Local regelingen van start",
+      "url": "https://www.enkhuizen.nl/actueel/vier-little-local-regelingen-van-start",
+      "source": "Nieuws",
+      "gemeente": "enkhuizen",
+      "first_seen": "2026-11-27T13:46:09+00:00",
+      "updated": "2026-11-30T22:16:14+00:00",
+      "last_change": "2026-11-30T22:16:14+00:00",
+      "hash": "",
+      "revisions": 2,
+      "excerpt": "De Little Local-regeling Regio Deal Noord-Holland Noord zorgt ervoor dat kleinschalige, lokale initiatieven kunnen uitgroeien tot projecten met zichtbare impact voor de regio. Het project ging eerder dit jaar van start, en tot 30 september konden de aanvragen worden ingediend. Inmiddels zijn de aanvragen beoordeeld en kunnen tientallen lokale initiatieven…",
+      "doc_date": "2026-11-27",
+      "doc_date_label": "publicatiedatum",
+      "published_at": "2026-11-27T14:45:05+00:00",
+      "last_seen": "2026-11-30",
+      "missing_count": 0,
+      "text_hash": "39738db716d52e41280805a88c762a09d398c383d7fc6f5bd45d33cbae51c447",
+      "content_checked": "2026-11-30T22:16:14+00:00",
+      "kw_sig": "4f53cda18c2b|39738db716d52e41280805a88c762a09d398c383d7fc6f5bd45d33cbae51c447|Vier Little Local regelingen van start|De Little Local-regeling Regio Deal Noord-Holland Noord zorgt ervoor dat kleinschalige, lokale initiatieven kunnen uitgroeien tot projecten met zichtbare impact voor de regio. Het project ging eerder dit jaar van start, en tot 30 september konden de aanvragen worden ingediend. Inmiddels zijn de aanvragen beoordeeld en kunnen tientallen lokale initiatieven…",
+      "changes": [
+        {
+          "at": "2026-11-30T22:16:14+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "2 zin(nen) toegevoegd of aangepast, 2 verwijderd of vervangen",
+          "added": [
+            "Inloopmoment De Gouwe Vaart",
+            "30 november 2026"
+          ],
+          "removed": [
+            "Enkhuizen verlicht tijdens Lichtjesloop",
+            "9 november 2026"
+          ]
+        }
+      ],
+      "change_type": "Tekst gewijzigd"
+    },
     "bff65022a1ea65afd161d857c50ca23debd98911cd52e360d53d2c883a1e4d74": {
       "title": "Voorkom een woninginbraak: maak het inbrekers niet te makkelijk",
       "url": "https://www.enkhuizen.nl/actueel/voorkom-een-woninginbraak-maak-het-inbrekers-niet-te-makkelijk",
@@ -2350,7 +2386,7 @@
       "go_seen": true,
       "missing_count": 0,
       "text_hash": "da3174e907230e84065423b2887589052427a99eb57d6a589e965886d162ebc8",
-      "content_checked": "2026-11-30T16:02:16+00:00",
+      "content_checked": "2026-11-30T22:16:23+00:00",
       "kw_sig": "4f53cda18c2b|da3174e907230e84065423b2887589052427a99eb57d6a589e965886d162ebc8|Uitnodiging webinar Salta - verzilting van drinkwater in de veehouderij, 17 december 19.30-20.30 uur|Ingekomen stukken · afgedaan 2026-11-30"
     },
     "d501574018f684ecae0e5b8f963e800c4fdcd3d6ddbd35db3f4e60d87653cb81": {
@@ -9301,7 +9337,7 @@
       "last_seen": "2026-11-30",
       "missing_count": 0,
       "text_hash": "3c45b43f691154dbe33668ba9898083ad02125bf5aad92196362f75b3a9397fa",
-      "content_checked": "2026-11-30T16:02:09+00:00",
+      "content_checked": "2026-11-30T22:16:16+00:00",
       "kw_sig": "4f53cda18c2b|3c45b43f691154dbe33668ba9898083ad02125bf5aad92196362f75b3a9397fa|Vier Little Local regelingen van start|De Little Local-regeling Regio Deal Noord-Holland Noord zorgt ervoor dat kleinschalige, lokale initiatieven kunnen uitgroeien tot projecten met zichtbare impact voor de regio. Het project ging eerder dit jaar van start, en tot 30 september konden de aanvragen worden ingediend. Inmiddels zijn de aanvragen beoordeeld en kunnen tientallen lokale initiatieven…",
       "changes": [
         {
@@ -12016,26 +12052,6 @@
       "published_at_source": "Google Nieuws",
       "kw_sig": "4f53cda18c2b||Aanvraag ontvangen voor legalisatie van zonnepanelen aan Semeinszstraat 16 in Enkhuizen|"
     },
-    "5b1b5dddab91edac55cfda21d5dd73aeafea1e332b56cfa414da6cbf57a0cf4e": {
-      "title": "Vier Little Local regelingen van start",
-      "url": "https://www.enkhuizen.nl/actueel/vier-little-local-regelingen-van-start",
-      "source": "Nieuws",
-      "gemeente": "enkhuizen",
-      "first_seen": "2026-11-27T13:46:09+00:00",
-      "updated": "2026-11-27T13:46:09+00:00",
-      "last_change": null,
-      "hash": "",
-      "revisions": 1,
-      "excerpt": "De Little Local-regeling Regio Deal Noord-Holland Noord zorgt ervoor dat kleinschalige, lokale initiatieven kunnen uitgroeien tot projecten met zichtbare impact voor de regio. Het project ging eerder dit jaar van start, en tot 30 september konden de aanvragen worden ingediend. Inmiddels zijn de aanvragen beoordeeld en kunnen tientallen lokale initiatieven…",
-      "doc_date": "2026-11-27",
-      "doc_date_label": "publicatiedatum",
-      "published_at": "2026-11-27T14:45:05+00:00",
-      "last_seen": "2026-11-30",
-      "missing_count": 0,
-      "text_hash": "63868bcecd475ce72b73b705912aba73437361cadd6ccdb2460270b8af6c393f",
-      "content_checked": "2026-11-30T16:02:08+00:00",
-      "kw_sig": "4f53cda18c2b|63868bcecd475ce72b73b705912aba73437361cadd6ccdb2460270b8af6c393f|Vier Little Local regelingen van start|De Little Local-regeling Regio Deal Noord-Holland Noord zorgt ervoor dat kleinschalige, lokale initiatieven kunnen uitgroeien tot projecten met zichtbare impact voor de regio. Het project ging eerder dit jaar van start, en tot 30 september konden de aanvragen worden ingediend. Inmiddels zijn de aanvragen beoordeeld en kunnen tientallen lokale initiatieven…"
-    },
     "af9b07519257ca6dd64f362a3bb27f7e1d854128bc0c757f73891961cf89789c": {
       "title": "Vier Little Local regelingen van start",
       "url": "https://www.stedebroec.nl/actueel/vier-little-local-regelingen-van-start",
@@ -12053,7 +12069,7 @@
       "last_seen": "2026-11-30",
       "missing_count": 0,
       "text_hash": "f593b1d4bce6e28c367d491b425b471855d6defbdce24afb9423d6a6efeb69bb",
-      "content_checked": "2026-11-30T16:02:06+00:00",
+      "content_checked": "2026-11-30T22:16:12+00:00",
       "kw_sig": "4f53cda18c2b|f593b1d4bce6e28c367d491b425b471855d6defbdce24afb9423d6a6efeb69bb|Vier Little Local regelingen van start|De Little Local-regeling Regio Deal Noord-Holland Noord zorgt ervoor dat kleinschalige, lokale initiatieven kunnen uitgroeien tot projecten met zichtbare impact voor de regio. Het project ging eerder dit jaar van start, en tot 30 september konden de aanvragen worden ingediend. Inmiddels zijn de aanvragen beoordeeld en kunnen tientallen lokale initiatieven…"
     },
     "51c1099e07a0362d56d3d9f88605050062d03e9ad28db70153cedf7848a75f17": {
@@ -19347,7 +19363,7 @@
       "go_seen": true,
       "missing_count": 0,
       "text_hash": "e47e65bea45d799df2994966d2ab99041e3273fd8e18231dd03c662960c77d31",
-      "content_checked": "2026-11-30T16:02:11+00:00",
+      "content_checked": "2026-11-30T22:16:17+00:00",
       "kw_sig": "4f53cda18c2b|e47e65bea45d799df2994966d2ab99041e3273fd8e18231dd03c662960c77d31|14. Raadsbrief Aanbieden onderzoeksrapport Synarchis met betrekking tot exploitatie Hertenkamp|Raadsbrief · afgedaan 2026-12-15"
     },
     "4494f209b1af9308d558b1831d4ebef523fb6da88c1e4eacda2fdb02332472bf": {
@@ -19370,7 +19386,7 @@
       "go_seen": true,
       "missing_count": 0,
       "text_hash": "8947f8bc52cf5789db6c4b5745ded5419f9675ede089a8e50887e1fd76377340",
-      "content_checked": "2026-11-30T16:02:12+00:00",
+      "content_checked": "2026-11-30T22:16:18+00:00",
       "kw_sig": "4f53cda18c2b|8947f8bc52cf5789db6c4b5745ded5419f9675ede089a8e50887e1fd76377340|11. Raadsbrief voortgang project Gommerwijk West|Raadsbrief · afgedaan 2026-12-15"
     },
     "f99039ce890d3cf081bb27821f5b1d3a40e46e8af6b7c10dc7353b4037f2e7ba": {
@@ -19393,7 +19409,7 @@
       "go_seen": true,
       "missing_count": 0,
       "text_hash": "d7e0db834d1780b95ba14767bdc5e7c070cb10762aa7cc7372c1d1589411e34d",
-      "content_checked": "2026-11-30T16:02:13+00:00",
+      "content_checked": "2026-11-30T22:16:19+00:00",
       "kw_sig": "4f53cda18c2b|d7e0db834d1780b95ba14767bdc5e7c070cb10762aa7cc7372c1d1589411e34d|10. Raadsbrief Spreekuur WerkSaam Enkhuizen|Raadsbrief · afgedaan 2026-12-15"
     },
     "92f3593033db08f5d50b3d7c6fe74cdad18453c9417ac06ca37a0ccb9c2fabe6": {
@@ -19416,7 +19432,7 @@
       "go_seen": true,
       "missing_count": 0,
       "text_hash": "01a9cb60d5136de36c285fabe24c46cab6fbeb2ec936193bdf4d56cbf4d69c83",
-      "content_checked": "2026-11-30T16:02:14+00:00",
+      "content_checked": "2026-11-30T22:16:20+00:00",
       "kw_sig": "4f53cda18c2b|01a9cb60d5136de36c285fabe24c46cab6fbeb2ec936193bdf4d56cbf4d69c83|9. Raadsbrief Energiebesparingsakkoord|Raadsbrief · afgedaan 2026-12-15"
     },
     "37d5a4f634a9d99c7cda5cfde049ad548e7357022afc7a66f1b0242ab6c89ccb": {
@@ -19439,7 +19455,7 @@
       "go_seen": true,
       "missing_count": 0,
       "text_hash": "d7b2c6437fb29df45b1a0d64c9c76bdcca349a4f6ada4287559f4a8d24c18786",
-      "content_checked": "2026-11-30T16:02:15+00:00",
+      "content_checked": "2026-11-30T22:16:22+00:00",
       "kw_sig": "4f53cda18c2b|d7b2c6437fb29df45b1a0d64c9c76bdcca349a4f6ada4287559f4a8d24c18786|8. Raadsbrief Energiebesparing Schepenwijk en Krabbersplaat|Raadsbrief · afgedaan 2026-12-15"
     },
     "e291de25c40dc6f93dbd012e4cafe4651ac38444a657448604ac3a0238e8d14a": {
@@ -85989,14 +86005,14 @@
   "status": {
     "stedebroec": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-11-30T22:00:57+00:00",
+        "checked": "2026-11-30T22:15:38+00:00",
         "ok": true,
         "count": 32,
         "new": 0,
         "note": "Laatste 30 dagen: 32 van 32 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Nieuws": {
-        "checked": "2026-11-30T22:01:00+00:00",
+        "checked": "2026-11-30T22:15:41+00:00",
         "ok": true,
         "count": 62,
         "new": 0,
@@ -86004,29 +86020,29 @@
         "error": null
       },
       "In de media": {
-        "checked": "2026-11-30T22:01:00+00:00",
+        "checked": "2026-11-30T22:15:41+00:00",
         "ok": true,
         "note": "Google Nieuws even overgeslagen (te veel verzoeken); straks weer."
       }
     },
     "enkhuizen": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-11-30T22:01:01+00:00",
+        "checked": "2026-11-30T22:15:42+00:00",
         "ok": true,
         "count": 107,
         "new": 0,
         "note": "Laatste 30 dagen: 107 van 107 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Raadsstukken": {
-        "checked": "2026-11-30T22:01:23+00:00",
+        "checked": "2026-11-30T22:15:42+00:00",
         "ok": true,
-        "count": 3,
+        "count": 0,
         "new": 0,
         "error": null,
-        "note": "gemeenteraad.enkhuizen.nl (GO. vergaderen). 3 vergaderpagina's bijgewerkt, 9 vergaderingen tussen 2026-10-01 en 2027-01-14, 96 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
+        "note": "gemeenteraad.enkhuizen.nl (GO. vergaderen). 0 vergaderpagina's bijgewerkt, 9 vergaderingen tussen 2026-10-01 en 2027-01-14, 96 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
       },
       "Nieuws": {
-        "checked": "2026-11-30T22:01:33+00:00",
+        "checked": "2026-11-30T22:15:52+00:00",
         "ok": true,
         "count": 65,
         "new": 0,
@@ -86034,12 +86050,12 @@
         "error": null
       },
       "In de media": {
-        "checked": "2026-11-30T22:01:33+00:00",
+        "checked": "2026-11-30T22:15:52+00:00",
         "ok": true,
         "note": "Google Nieuws even overgeslagen (te veel verzoeken); straks weer."
       },
       "Raadsinstrumenten": {
-        "checked": "2026-11-30T22:01:31+00:00",
+        "checked": "2026-11-30T22:15:50+00:00",
         "ok": true,
         "count": 54,
         "new": 0,
@@ -86049,22 +86065,22 @@
     },
     "drechterland": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-11-30T22:01:35+00:00",
+        "checked": "2026-11-30T22:15:53+00:00",
         "ok": true,
         "count": 49,
         "new": 0,
         "note": "Laatste 30 dagen: 49 van 49 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Raadsstukken": {
-        "checked": "2026-11-30T22:01:56+00:00",
+        "checked": "2026-11-30T22:15:53+00:00",
         "ok": true,
-        "count": 4,
+        "count": 0,
         "new": 0,
         "error": null,
-        "note": "gemeenteraad.drechterland.nl (GO. vergaderen). 4 vergaderpagina's bijgewerkt, 17 vergaderingen tussen 2026-10-01 en 2027-01-14, 144 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
+        "note": "gemeenteraad.drechterland.nl (GO. vergaderen). 0 vergaderpagina's bijgewerkt, 17 vergaderingen tussen 2026-10-01 en 2027-01-14, 144 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
       },
       "Nieuws": {
-        "checked": "2026-11-30T22:02:05+00:00",
+        "checked": "2026-11-30T22:16:01+00:00",
         "ok": true,
         "count": 64,
         "new": 0,
@@ -86072,12 +86088,12 @@
         "error": null
       },
       "In de media": {
-        "checked": "2026-11-30T22:02:05+00:00",
+        "checked": "2026-11-30T22:16:01+00:00",
         "ok": true,
         "note": "Google Nieuws even overgeslagen (te veel verzoeken); straks weer."
       },
       "Raadsinstrumenten": {
-        "checked": "2026-11-30T22:02:02+00:00",
+        "checked": "2026-11-30T22:15:59+00:00",
         "ok": true,
         "count": 54,
         "new": 0,
@@ -86087,7 +86103,7 @@
     },
     "algemeen": {
       "Woo-publicaties": {
-        "checked": "2026-11-30T21:16:07+00:00",
+        "checked": "2026-11-30T22:16:10+00:00",
         "ok": true,
         "count": 0,
         "new": 0,
@@ -86095,25 +86111,25 @@
         "note": "open.overheid.nl (Woo-publicaties, laatste 45 dagen): alles wat de drie gemeenten openbaar maken, plus documenten van andere overheden met een van de plaatsen in titel of omschrijving. Eén keer per uur."
       },
       "Termijn raadsvragen": {
-        "checked": "2026-11-30T22:02:05+00:00",
+        "checked": "2026-11-30T22:16:10+00:00",
         "ok": true,
         "count": 0,
         "note": "0 raadsvragen staan langer open dan de termijn uit het reglement van orde (Medemblik en Opmeer: 30 dagen). Een uitstelbericht aan de vragensteller is in het portaal niet te zien."
       },
       "Documentcontrole": {
-        "checked": "2026-11-30T22:02:30+00:00",
+        "checked": "2026-11-30T22:16:23+00:00",
         "ok": true,
-        "count": 20,
+        "count": 9,
         "errors": 0,
-        "note": "20 documenten gecontroleerd (0 pdf), 615 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
+        "note": "9 documenten gecontroleerd (0 pdf), 615 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
       },
       "Trefwoorden": {
-        "checked": "2026-11-30T22:02:30+00:00",
+        "checked": "2026-11-30T22:16:23+00:00",
         "ok": true,
         "note": "Nog geen trefwoorden ingesteld (trefwoorden.txt). Deze run 0 stukken doorzocht, 0 nieuwe treffer(s). Gezocht wordt in titel, omschrijving en de volledige tekst van pdf’s, pagina’s en bijlagen."
       },
       "Meldingen": {
-        "checked": "2026-11-30T22:02:31+00:00",
+        "checked": "2026-11-30T22:16:23+00:00",
         "ok": true,
         "note": "Pushmeldingen niet ingesteld (geheim NTFY_TOPIC ontbreekt). Dagelijkse e-mail niet ingesteld (geheimen MAIL_USER en MAIL_APP_PASSWORD ontbreken).",
         "error": null
@@ -86777,7 +86793,7 @@
       "drechterland": "2026-11-30T22:01:50+00:00"
     },
     "elders": {
-      "woo": "2026-11-30T21:16:01+00:00"
+      "woo": "2026-11-30T22:16:01+00:00"
     },
     "termijn_v1": true,
     "keywords": {
