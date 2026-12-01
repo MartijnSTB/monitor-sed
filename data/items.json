@@ -5,6 +5,210 @@
     "stedebroec"
   ],
   "items": {
+    "cae03c5def3dabab26a0fd548604fb6238d654743c87be45004d3a2fc55f6010": {
+      "title": "Groot feest tijdens de Sinterklaasintocht in Enkhuizen",
+      "url": "https://www.enkhuizen.nl/actueel/groot-feest-tijdens-de-sinterklaasintocht-in-enkhuizen",
+      "source": "Nieuws",
+      "gemeente": "enkhuizen",
+      "first_seen": "2026-11-17T17:53:30+00:00",
+      "updated": "2026-12-01T13:32:02+00:00",
+      "last_change": "2026-12-01T13:32:02+00:00",
+      "hash": "",
+      "revisions": 6,
+      "excerpt": "De dagen worden korter, de wind blaast door de bomen en de spanning begint langzaam op te lopen. Dat kan maar één ding betekenen: Sinterklaas en zijn Pieten komen weer naar Nederland! Ook dit jaar komen Sint en zijn Pieten naar Enkhuizen voor een feestelijke intocht vol muziek, dans en…",
+      "doc_date": "2026-11-04",
+      "doc_date_label": "publicatiedatum",
+      "published_at": "2026-11-04T11:15:27+00:00",
+      "last_seen": "2026-12-01",
+      "kw_sig": "4f53cda18c2b|72b414ca6af8fb762238182dd28466cb3447cae7496ff24401de9a1e3639331c|Groot feest tijdens de Sinterklaasintocht in Enkhuizen|De dagen worden korter, de wind blaast door de bomen en de spanning begint langzaam op te lopen. Dat kan maar één ding betekenen: Sinterklaas en zijn Pieten komen weer naar Nederland! Ook dit jaar komen Sint en zijn Pieten naar Enkhuizen voor een feestelijke intocht vol muziek, dans en…",
+      "missing_count": 0,
+      "text_hash": "72b414ca6af8fb762238182dd28466cb3447cae7496ff24401de9a1e3639331c",
+      "content_checked": "2026-12-01T13:32:02+00:00",
+      "changes": [
+        {
+          "at": "2026-11-20T11:15:31+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "4 zin(nen) toegevoegd of aangepast, 4 verwijderd of vervangen",
+          "added": [
+            "Onderhoud systeem burgerzaken op 25 en 26 november",
+            "18 november 2026",
+            "Anonieme tips cruciaal bij aanpak illegale vuurwerkhandel"
+          ],
+          "removed": [
+            "Meer kennis, minder risico: senioren leren online oplichting herkennen",
+            "3 november 2026",
+            "Topprestaties gezocht!"
+          ]
+        },
+        {
+          "at": "2026-11-22T09:36:52+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "4 zin(nen) toegevoegd of aangepast, 4 verwijderd of vervangen",
+          "added": [
+            "Parkeergebieden voor betaald parkeren vastgesteld",
+            "20 november 2026",
+            "Werkzaamheden Zuider Kadijk: weg tijdelijk afgesloten"
+          ],
+          "removed": [
+            "Gezocht: stembureauleden en stemmentellers",
+            "5 november 2026",
+            "Leer kijken door de ogen van het kind"
+          ]
+        },
+        {
+          "at": "2026-11-26T12:46:47+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "2 zin(nen) toegevoegd of aangepast, 2 verwijderd of vervangen",
+          "added": [
+            "Vaste aanbiedplaatsen oud papier en karton",
+            "26 november 2026"
+          ],
+          "removed": [
+            "Gratis kennismakingsclinic Frame Schaatsen in Hoorn",
+            "9 november 2026"
+          ]
+        },
+        {
+          "at": "2026-11-28T13:16:50+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "2 zin(nen) toegevoegd of aangepast, 2 verwijderd of vervangen",
+          "added": [
+            "Vier Little Local regelingen van start",
+            "27 november 2026"
+          ],
+          "removed": [
+            "Enkhuizen verlicht tijdens Lichtjesloop",
+            "9 november 2026"
+          ]
+        },
+        {
+          "at": "2026-12-01T13:32:02+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "2 zin(nen) toegevoegd of aangepast, 2 verwijderd of vervangen",
+          "added": [
+            "Inloopmoment De Gouwe Vaart",
+            "30 november 2026"
+          ],
+          "removed": [
+            "Gratis woningcheck van de brandweer voor een veiliger thuis",
+            "10 november 2026"
+          ]
+        }
+      ],
+      "change_type": "Tekst gewijzigd"
+    },
+    "e005d4255f2c82827ce422770c4228a70780ab59341badb072aee256ed4d1e85": {
+      "title": "Gezocht: stembureauleden en stemmentellers",
+      "url": "https://www.enkhuizen.nl/actueel/gezocht-stembureauleden-en-stemmentellers-2",
+      "source": "Nieuws",
+      "gemeente": "enkhuizen",
+      "first_seen": "2026-11-17T17:53:30+00:00",
+      "updated": "2026-12-01T13:31:56+00:00",
+      "last_change": "2026-12-01T13:31:56+00:00",
+      "hash": "",
+      "revisions": 6,
+      "excerpt": "Voor de gecombineerde verkiezingen van Provinciale Staten en het Waterschap op woensdag 17 maart 2027 zoeken wij mensen die het leuk vinden om te helpen op de stembureaus en de centrale teldag. Wij zoeken vooral stemmentellers. Maar ook stembureauleden, plaatsvervangend voorzitters en voorzitters zijn van harte welkom. U kunt helpen…",
+      "doc_date": "2026-11-05",
+      "doc_date_label": "publicatiedatum",
+      "published_at": "2026-11-05T12:11:14+00:00",
+      "last_seen": "2026-12-01",
+      "kw_sig": "4f53cda18c2b|a94b3b8e3c2695282b00f2e783057299979d4e774844e3815c763a5bf637ab24|Gezocht: stembureauleden en stemmentellers|Voor de gecombineerde verkiezingen van Provinciale Staten en het Waterschap op woensdag 17 maart 2027 zoeken wij mensen die het leuk vinden om te helpen op de stembureaus en de centrale teldag. Wij zoeken vooral stemmentellers. Maar ook stembureauleden, plaatsvervangend voorzitters en voorzitters zijn van harte welkom. U kunt helpen…",
+      "missing_count": 0,
+      "text_hash": "a94b3b8e3c2695282b00f2e783057299979d4e774844e3815c763a5bf637ab24",
+      "content_checked": "2026-12-01T13:31:56+00:00",
+      "changes": [
+        {
+          "at": "2026-11-20T11:15:26+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "4 zin(nen) toegevoegd of aangepast, 4 verwijderd of vervangen",
+          "added": [
+            "Onderhoud systeem burgerzaken op 25 en 26 november",
+            "18 november 2026",
+            "Anonieme tips cruciaal bij aanpak illegale vuurwerkhandel"
+          ],
+          "removed": [
+            "Meer kennis, minder risico: senioren leren online oplichting herkennen",
+            "3 november 2026",
+            "Topprestaties gezocht!"
+          ]
+        },
+        {
+          "at": "2026-11-22T09:36:47+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "4 zin(nen) toegevoegd of aangepast, 4 verwijderd of vervangen",
+          "added": [
+            "Parkeergebieden voor betaald parkeren vastgesteld",
+            "20 november 2026",
+            "Werkzaamheden Zuider Kadijk: weg tijdelijk afgesloten"
+          ],
+          "removed": [
+            "Groot feest tijdens de Sinterklaasintocht in Enkhuizen",
+            "4 november 2026",
+            "Leer kijken door de ogen van het kind"
+          ]
+        },
+        {
+          "at": "2026-11-26T12:31:50+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "2 zin(nen) toegevoegd of aangepast, 2 verwijderd of vervangen",
+          "added": [
+            "Vaste aanbiedplaatsen oud papier en karton",
+            "26 november 2026"
+          ],
+          "removed": [
+            "Gratis kennismakingsclinic Frame Schaatsen in Hoorn",
+            "9 november 2026"
+          ]
+        },
+        {
+          "at": "2026-11-28T13:01:17+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "2 zin(nen) toegevoegd of aangepast, 2 verwijderd of vervangen",
+          "added": [
+            "Vier Little Local regelingen van start",
+            "27 november 2026"
+          ],
+          "removed": [
+            "Enkhuizen verlicht tijdens Lichtjesloop",
+            "9 november 2026"
+          ]
+        },
+        {
+          "at": "2026-12-01T13:31:56+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "2 zin(nen) toegevoegd of aangepast, 2 verwijderd of vervangen",
+          "added": [
+            "Inloopmoment De Gouwe Vaart",
+            "30 november 2026"
+          ],
+          "removed": [
+            "Gratis woningcheck van de brandweer voor een veiliger thuis",
+            "10 november 2026"
+          ]
+        }
+      ],
+      "change_type": "Tekst gewijzigd"
+    },
+    "a3cb0891d361ac0fb9da49c58fc76ea4505ce714d8a486dcefbe9321a2e928b9": {
+      "title": "Tweede editie van Hardkarspel: gabberfeest voor jongeren en hun ouders",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQaldTbUJTNms2OFJSUXZ1VmdjcHlNOHo1dlhiSHpCSzFLdkYxTmdIZ3ZPTmZtMl9YRk0wTVVjdFJ6Z1lDWjcwVFBUYVA4aExJOGdkOGhhOWcxNFBKZDQ0UnJNY3VVYTZGLUp5UWg2SVVVWXZUdkEzcVUtQ3JBRFV4czEyUGpRclQ5NDRkbUg1Zkt2QllQcGZscF9jalluaTFjLWdLTkUyZjRpRERlQ0hMaWo2QQ?oc=5",
+      "source": "In de media",
+      "gemeente": "drechterland",
+      "first_seen": "2026-12-01T13:31:49+00:00",
+      "updated": "2026-12-01T13:31:49+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "kind": "media",
+      "media_bron": "Rodi.nl",
+      "media_match": "tekst",
+      "last_seen": "2026-12-01",
+      "doc_date": "2026-12-01",
+      "doc_date_label": "publicatiedatum",
+      "published_at": "2026-12-01T12:33+01:00",
+      "published_at_source": "Google Nieuws",
+      "kw_sig": "4f53cda18c2b||Tweede editie van Hardkarspel: gabberfeest voor jongeren en hun ouders|"
+    },
     "2ad37bf491d75e3508fd42c036970c62a353465af65c1c33f22a415f3d62cb3c": {
       "title": "VNG Lbr. 26/052 - VNG Model Verordening nadeelcompensatie",
       "url": "https://gemeenteraad.drechterland.nl/Documenten/raadsinstrumenten/VNG-Lbr-26-052-VNG-Model-Verordening-nadeelcompensatie/",
@@ -3220,7 +3424,7 @@
       "last_seen": "2026-12-01",
       "missing_count": 0,
       "text_hash": "cc5e6ced48dd934677d664ffd3f01650b4603b16ec0722883858162b9f5457b1",
-      "content_checked": "2026-12-01T07:16:04+00:00",
+      "content_checked": "2026-12-01T13:32:41+00:00",
       "kw_sig": "4f53cda18c2b|cc5e6ced48dd934677d664ffd3f01650b4603b16ec0722883858162b9f5457b1|Werkzaamheden Zuider Kadijk: weg tijdelijk afgesloten|Van maandag 23 november tot en met woensdag 2 december 2026 voert aannemer KWS Infra werkzaamheden uit aan de Zuider Kadijk. Het gaat om het gedeelte op de brug tussen de kruising met de Barkas en de kruising met Onder Zeil. De klinkervakken op de brug worden opgebroken en opnieuw…",
       "changes": [
         {
@@ -3282,7 +3486,7 @@
       "last_seen": "2026-12-01",
       "missing_count": 0,
       "text_hash": "c8a9db238cd682e19e13f61f2e58723ce0014f9272e3bbeb90c58adb44d1bbd6",
-      "content_checked": "2026-12-01T07:03:12+00:00",
+      "content_checked": "2026-12-01T13:32:39+00:00",
       "kw_sig": "4f53cda18c2b|c8a9db238cd682e19e13f61f2e58723ce0014f9272e3bbeb90c58adb44d1bbd6|Parkeergebieden voor betaald parkeren vastgesteld|De volgende stap om de binnenstad aantrekkelijk, bereikbaar en leefbaar te houden is gezet. Het college van burgemeester en wethouders heeft de gebieden vastgesteld waar binnenkort betaald parkeren gaat gelden. Ook heeft het college besloten waar extra plaatsen voor vergunninghouders komen. De verwachting is dat betaald parkeren in het eerste…",
       "changes": [
         {
@@ -3950,7 +4154,7 @@
       "go_seen": true,
       "missing_count": 0,
       "text_hash": "6123bd66543127af80b2193b9e52df5a07a446cafc897b521340434df0842d55",
-      "content_checked": "2026-12-01T07:16:16+00:00",
+      "content_checked": "2026-12-01T13:32:54+00:00",
       "kw_sig": "4f53cda18c2b|6123bd66543127af80b2193b9e52df5a07a446cafc897b521340434df0842d55|Save the date voor RecreActief Westfriesland, op vrijdagmiddag 9 april 2027|Ingekomen stukken · afgedaan 2026-11-30"
     },
     "f42a3e5bdfe7a8d386c03b1cc51a147b1859f69a8a43bfdae7acf6ae1aeb7939": {
@@ -6976,85 +7180,6 @@
       ],
       "change_type": "Tekst gewijzigd"
     },
-    "cae03c5def3dabab26a0fd548604fb6238d654743c87be45004d3a2fc55f6010": {
-      "title": "Groot feest tijdens de Sinterklaasintocht in Enkhuizen",
-      "url": "https://www.enkhuizen.nl/actueel/groot-feest-tijdens-de-sinterklaasintocht-in-enkhuizen",
-      "source": "Nieuws",
-      "gemeente": "enkhuizen",
-      "first_seen": "2026-11-17T17:53:30+00:00",
-      "updated": "2026-11-28T13:16:50+00:00",
-      "last_change": "2026-11-28T13:16:50+00:00",
-      "hash": "",
-      "revisions": 5,
-      "excerpt": "De dagen worden korter, de wind blaast door de bomen en de spanning begint langzaam op te lopen. Dat kan maar één ding betekenen: Sinterklaas en zijn Pieten komen weer naar Nederland! Ook dit jaar komen Sint en zijn Pieten naar Enkhuizen voor een feestelijke intocht vol muziek, dans en…",
-      "doc_date": "2026-11-04",
-      "doc_date_label": "publicatiedatum",
-      "published_at": "2026-11-04T11:15:27+00:00",
-      "last_seen": "2026-12-01",
-      "kw_sig": "4f53cda18c2b|6e5f5b026194fc113bfeb93df031db296e7876d9b741df2a4ff7903e2c070264|Groot feest tijdens de Sinterklaasintocht in Enkhuizen|De dagen worden korter, de wind blaast door de bomen en de spanning begint langzaam op te lopen. Dat kan maar één ding betekenen: Sinterklaas en zijn Pieten komen weer naar Nederland! Ook dit jaar komen Sint en zijn Pieten naar Enkhuizen voor een feestelijke intocht vol muziek, dans en…",
-      "missing_count": 0,
-      "text_hash": "6e5f5b026194fc113bfeb93df031db296e7876d9b741df2a4ff7903e2c070264",
-      "content_checked": "2026-11-30T13:31:50+00:00",
-      "changes": [
-        {
-          "at": "2026-11-20T11:15:31+00:00",
-          "type": "Tekst gewijzigd",
-          "summary": "4 zin(nen) toegevoegd of aangepast, 4 verwijderd of vervangen",
-          "added": [
-            "Onderhoud systeem burgerzaken op 25 en 26 november",
-            "18 november 2026",
-            "Anonieme tips cruciaal bij aanpak illegale vuurwerkhandel"
-          ],
-          "removed": [
-            "Meer kennis, minder risico: senioren leren online oplichting herkennen",
-            "3 november 2026",
-            "Topprestaties gezocht!"
-          ]
-        },
-        {
-          "at": "2026-11-22T09:36:52+00:00",
-          "type": "Tekst gewijzigd",
-          "summary": "4 zin(nen) toegevoegd of aangepast, 4 verwijderd of vervangen",
-          "added": [
-            "Parkeergebieden voor betaald parkeren vastgesteld",
-            "20 november 2026",
-            "Werkzaamheden Zuider Kadijk: weg tijdelijk afgesloten"
-          ],
-          "removed": [
-            "Gezocht: stembureauleden en stemmentellers",
-            "5 november 2026",
-            "Leer kijken door de ogen van het kind"
-          ]
-        },
-        {
-          "at": "2026-11-26T12:46:47+00:00",
-          "type": "Tekst gewijzigd",
-          "summary": "2 zin(nen) toegevoegd of aangepast, 2 verwijderd of vervangen",
-          "added": [
-            "Vaste aanbiedplaatsen oud papier en karton",
-            "26 november 2026"
-          ],
-          "removed": [
-            "Gratis kennismakingsclinic Frame Schaatsen in Hoorn",
-            "9 november 2026"
-          ]
-        },
-        {
-          "at": "2026-11-28T13:16:50+00:00",
-          "type": "Tekst gewijzigd",
-          "summary": "2 zin(nen) toegevoegd of aangepast, 2 verwijderd of vervangen",
-          "added": [
-            "Vier Little Local regelingen van start",
-            "27 november 2026"
-          ],
-          "removed": [
-            "Enkhuizen verlicht tijdens Lichtjesloop",
-            "9 november 2026"
-          ]
-        }
-      ],
-      "change_type": "Tekst gewijzigd"
-    },
     "3ceb9f22b929d6440822effd072bef033f84a4117b600cfdc62bb2a61827ad6d": {
       "title": "Gezocht: stembureauleden en stemmentellers",
       "url": "https://www.stedebroec.nl/actueel/gezocht-stembureauleden-en-stemmentellers",
@@ -7073,7 +7198,7 @@
       "kw_sig": "4f53cda18c2b|9b8732878192c7e4a24e468fbc1732c77785bca73fdfc72831abb3f06cd9970f|Gezocht: stembureauleden en stemmentellers|Voor de gecombineerde verkiezingen van Provinciale Staten en het Waterschap op woensdag 17 maart 2027 zoeken wij mensen die het leuk vinden om te helpen op de stembureaus en de centrale teldag. Wij zoeken vooral stemmentellers. Maar ook stembureauleden, plaatsvervangend voorzitters en voorzitters zijn van harte welkom. U kunt helpen…",
       "missing_count": 0,
       "text_hash": "9b8732878192c7e4a24e468fbc1732c77785bca73fdfc72831abb3f06cd9970f",
-      "content_checked": "2026-11-30T13:31:49+00:00",
+      "content_checked": "2026-12-01T13:32:00+00:00",
       "changes": [
         {
           "at": "2026-11-20T11:15:29+00:00",
@@ -7166,7 +7291,7 @@
       "kw_sig": "4f53cda18c2b|14de02f5ed767e5645bbdcdfbd51db0ca257b270ae86c5f53c34faeb60574458|Sinterklaasintocht Bovenkarspel en Lutjebroek|Sinterklaas en zijn Pieten brengen ook dit jaar weer een bezoek aan Stede Broec. Hieronder vindt u een overzicht van de aankomsttijden en activiteiten. Bovenkarspel Zondag 15 november 2026 zal Bovenkarspel weer in het teken staan van de intocht van Sinterklaas. Om 13.00 uur begint het programma bij het gezellige…",
       "missing_count": 0,
       "text_hash": "14de02f5ed767e5645bbdcdfbd51db0ca257b270ae86c5f53c34faeb60574458",
-      "content_checked": "2026-11-30T13:31:47+00:00",
+      "content_checked": "2026-12-01T13:31:58+00:00",
       "changes": [
         {
           "at": "2026-11-20T11:15:28+00:00",
@@ -7241,85 +7366,6 @@
       ],
       "change_type": "Tekst gewijzigd"
     },
-    "e005d4255f2c82827ce422770c4228a70780ab59341badb072aee256ed4d1e85": {
-      "title": "Gezocht: stembureauleden en stemmentellers",
-      "url": "https://www.enkhuizen.nl/actueel/gezocht-stembureauleden-en-stemmentellers-2",
-      "source": "Nieuws",
-      "gemeente": "enkhuizen",
-      "first_seen": "2026-11-17T17:53:30+00:00",
-      "updated": "2026-11-28T13:01:17+00:00",
-      "last_change": "2026-11-28T13:01:17+00:00",
-      "hash": "",
-      "revisions": 5,
-      "excerpt": "Voor de gecombineerde verkiezingen van Provinciale Staten en het Waterschap op woensdag 17 maart 2027 zoeken wij mensen die het leuk vinden om te helpen op de stembureaus en de centrale teldag. Wij zoeken vooral stemmentellers. Maar ook stembureauleden, plaatsvervangend voorzitters en voorzitters zijn van harte welkom. U kunt helpen…",
-      "doc_date": "2026-11-05",
-      "doc_date_label": "publicatiedatum",
-      "published_at": "2026-11-05T12:11:14+00:00",
-      "last_seen": "2026-12-01",
-      "kw_sig": "4f53cda18c2b|70eb816c7ce8043d2074ab231f3f5efae2bf611cf76f074072b690be9a2a28f1|Gezocht: stembureauleden en stemmentellers|Voor de gecombineerde verkiezingen van Provinciale Staten en het Waterschap op woensdag 17 maart 2027 zoeken wij mensen die het leuk vinden om te helpen op de stembureaus en de centrale teldag. Wij zoeken vooral stemmentellers. Maar ook stembureauleden, plaatsvervangend voorzitters en voorzitters zijn van harte welkom. U kunt helpen…",
-      "missing_count": 0,
-      "text_hash": "70eb816c7ce8043d2074ab231f3f5efae2bf611cf76f074072b690be9a2a28f1",
-      "content_checked": "2026-11-30T13:31:45+00:00",
-      "changes": [
-        {
-          "at": "2026-11-20T11:15:26+00:00",
-          "type": "Tekst gewijzigd",
-          "summary": "4 zin(nen) toegevoegd of aangepast, 4 verwijderd of vervangen",
-          "added": [
-            "Onderhoud systeem burgerzaken op 25 en 26 november",
-            "18 november 2026",
-            "Anonieme tips cruciaal bij aanpak illegale vuurwerkhandel"
-          ],
-          "removed": [
-            "Meer kennis, minder risico: senioren leren online oplichting herkennen",
-            "3 november 2026",
-            "Topprestaties gezocht!"
-          ]
-        },
-        {
-          "at": "2026-11-22T09:36:47+00:00",
-          "type": "Tekst gewijzigd",
-          "summary": "4 zin(nen) toegevoegd of aangepast, 4 verwijderd of vervangen",
-          "added": [
-            "Parkeergebieden voor betaald parkeren vastgesteld",
-            "20 november 2026",
-            "Werkzaamheden Zuider Kadijk: weg tijdelijk afgesloten"
-          ],
-          "removed": [
-            "Groot feest tijdens de Sinterklaasintocht in Enkhuizen",
-            "4 november 2026",
-            "Leer kijken door de ogen van het kind"
-          ]
-        },
-        {
-          "at": "2026-11-26T12:31:50+00:00",
-          "type": "Tekst gewijzigd",
-          "summary": "2 zin(nen) toegevoegd of aangepast, 2 verwijderd of vervangen",
-          "added": [
-            "Vaste aanbiedplaatsen oud papier en karton",
-            "26 november 2026"
-          ],
-          "removed": [
-            "Gratis kennismakingsclinic Frame Schaatsen in Hoorn",
-            "9 november 2026"
-          ]
-        },
-        {
-          "at": "2026-11-28T13:01:17+00:00",
-          "type": "Tekst gewijzigd",
-          "summary": "2 zin(nen) toegevoegd of aangepast, 2 verwijderd of vervangen",
-          "added": [
-            "Vier Little Local regelingen van start",
-            "27 november 2026"
-          ],
-          "removed": [
-            "Enkhuizen verlicht tijdens Lichtjesloop",
-            "9 november 2026"
-          ]
-        }
-      ],
-      "change_type": "Tekst gewijzigd"
-    },
     "cf25eb2bc50cdd9d9f8f7e9ed61a420327ccaf9a394fed8b2a3f5a6f643b95dc": {
       "title": "Gezocht: stembureauleden en stemmentellers",
       "url": "https://www.drechterland.nl/actueel/gezocht-stembureauleden-en-stemmentellers-3",
@@ -7338,7 +7384,7 @@
       "kw_sig": "4f53cda18c2b|7ba89aae03ad1a0d0b27c891e333db376449c8c52e9c6a21aebf11172ab81a21|Gezocht: stembureauleden en stemmentellers|Voor de gecombineerde verkiezingen van Provinciale Staten en het Waterschap op woensdag 17 maart 2027 zoeken wij mensen die het leuk vinden om te helpen op de stembureaus en de centrale teldag. Wij zoeken vooral stemmentellers. Maar ook stembureauleden, plaatsvervangend voorzitters en voorzitters zijn van harte welkom. U kunt helpen…",
       "missing_count": 0,
       "text_hash": "7ba89aae03ad1a0d0b27c891e333db376449c8c52e9c6a21aebf11172ab81a21",
-      "content_checked": "2026-11-30T13:31:44+00:00",
+      "content_checked": "2026-12-01T13:31:54+00:00",
       "changes": [
         {
           "at": "2026-11-20T11:15:24+00:00",
@@ -7417,7 +7463,7 @@
       "kw_sig": "4f53cda18c2b|4a241a48ad38225a627eeb21f2bfef8c6d4c8b2314fd143a03cb3917385d896d|Sinterklaas en zijn Pieten komen naar Drechterland|Sinterklaas en zijn Pieten brengen ook dit jaar weer een bezoek aan Drechterland. In verschillende dorpen worden feestelijke intochten georganiseerd. Hieronder vindt u een overzicht van de aankomsttijden en activiteiten. Wijdenes, Oosterleek en Venhuizen Zondag 15 november 2026 Sinterklaas en zijn Pieten arriveren om 10.30 uur per boot in het…",
       "missing_count": 0,
       "text_hash": "4a241a48ad38225a627eeb21f2bfef8c6d4c8b2314fd143a03cb3917385d896d",
-      "content_checked": "2026-11-30T13:31:42+00:00",
+      "content_checked": "2026-12-01T13:31:53+00:00",
       "changes": [
         {
           "at": "2026-11-20T11:15:22+00:00",
@@ -12039,7 +12085,7 @@
       "last_seen": "2026-12-01",
       "missing_count": 0,
       "text_hash": "dcfde009f91d317d8fe7d2ae6bac4a8e820fea5ad0975bee4961ae4dec49354e",
-      "content_checked": "2026-12-01T07:16:18+00:00",
+      "content_checked": "2026-12-01T13:32:56+00:00",
       "kw_sig": "4f53cda18c2b|dcfde009f91d317d8fe7d2ae6bac4a8e820fea5ad0975bee4961ae4dec49354e|Veilig fietsen met de Doorfietsroute|Er komt een regionale doorfietsroute. In onze dorpen willen we daar een veilige en prettige route van maken. Daarom gaan we van de P.J. Jongstraat en een deel van de Zesstedenweg inrichten als een fietsstraat. Zaterdag 14 november konden bewoners hierover hun mening geven. We stonden deze dag met een…",
       "changes": [
         {
@@ -12116,7 +12162,7 @@
       "last_seen": "2026-12-01",
       "missing_count": 0,
       "text_hash": "b04a4f13233d49f332927eb45a26c55adfa1b4a4ca2d7f492a648f3308eb0911",
-      "content_checked": "2026-12-01T07:16:13+00:00",
+      "content_checked": "2026-12-01T13:32:52+00:00",
       "kw_sig": "4f53cda18c2b|b04a4f13233d49f332927eb45a26c55adfa1b4a4ca2d7f492a648f3308eb0911|Onderhoud systeem burgerzaken op 1 en 2 december|Op dinsdag 1 december en woensdag 2 december voeren we onderhoud uit aan ons systeem voor burgerzaken. Daardoor kunt u tijdelijk een aantal zaken online niet regelen. Aanvragen doen niet mogelijk Van dinsdag 1 december 12.00 uur tot woensdag 2 december 13.00 uur kunt u sommige aanvragen van burgerzaken niet…",
       "changes": [
         {
@@ -12193,7 +12239,7 @@
       "last_seen": "2026-12-01",
       "missing_count": 0,
       "text_hash": "59a2fb1ccb3cb689e015d73f125231c71922435afef7187ccbefb292402992e3",
-      "content_checked": "2026-12-01T07:16:07+00:00",
+      "content_checked": "2026-12-01T13:32:45+00:00",
       "kw_sig": "4f53cda18c2b|59a2fb1ccb3cb689e015d73f125231c71922435afef7187ccbefb292402992e3|Beheer voormalige vuilstort Westwoud overgedragen|Jeroen Schilder, voorzitter van Afvalbeheer Westfriesland (ABWF), heeft op 19 november het beheer en de nazorg van de voormalige vuilstortplaats Westwoud symbolisch overgedragen aan Bodemzorg. Overdracht beheer en nazorg De symbolische overdracht vond plaats tijdens een bijeenkomst in de brasserie op de voormalige vuilstort, dat tegenwoordig in gebruik is als…",
       "changes": [
         {
@@ -12244,7 +12290,7 @@
       "last_seen": "2026-12-01",
       "missing_count": 0,
       "text_hash": "0a4373c821374cf16c440f519221b49f778e4707a7560b835834e871592ecff4",
-      "content_checked": "2026-12-01T07:16:06+00:00",
+      "content_checked": "2026-12-01T13:32:43+00:00",
       "kw_sig": "4f53cda18c2b|0a4373c821374cf16c440f519221b49f778e4707a7560b835834e871592ecff4|Wegafsluiting Dorpsweg Schellinkhout|Er vinden werkzaamheden plaats aan de Dorpsweg in Schellinkhout. Op 1, 2 en 3 december is de weg afgesloten voor al het verkeer. Op de dagen na 3 december is er een halve wegafsluiting. Het verkeer wordt omgeleid met borden. We verwachten dat de werkzaamheden half december worden afgerond."
     },
     "4fa5e9475284b75c2d2524467aac3e3f60944bedcc3b4f4fb749ee6eb342c193": {
@@ -12264,7 +12310,7 @@
       "last_seen": "2026-12-01",
       "missing_count": 0,
       "text_hash": "86ee0eafe54a9b180b10b042bdf0e060856b309c9cf491ad0fc2ee7221f5233d",
-      "content_checked": "2026-12-01T07:03:10+00:00",
+      "content_checked": "2026-12-01T13:32:37+00:00",
       "kw_sig": "4f53cda18c2b|86ee0eafe54a9b180b10b042bdf0e060856b309c9cf491ad0fc2ee7221f5233d|Werkzaamheden Broekerhavenweg in Bovenkarspel|Van 23 november tot en met 1 december 2026 voert aannemer KWS herstelwerkzaamheden uit aan verschillende klinkervakken in het asfalt van de Broekerhavenweg in Bovenkarspel. Het gaat om de klinkervakken op de Broekerhavenweg tussen huisnummer 163 t/m huisnummer 241. Weg afgesloten voor doorgaand verkeer Tijdens de werkzaamheden is de Broekerhavenweg…",
       "changes": [
         {
@@ -12986,7 +13032,7 @@
       "excerpt": "Raadsvergadering 23 november 2026 20:00 · agendapunt 9 Wensen en bedenkingen ontwikkelperspectief NHN (2026-52) · Amendement",
       "missing_count": 0,
       "text_hash": "64cc44ca6596599e58bb0b85b65e5e81c85d5aa3a485fd68eb12fe4dc19346b9",
-      "content_checked": "2026-12-01T07:16:15+00:00",
+      "content_checked": "2026-12-01T13:32:53+00:00",
       "kw_sig": "4f53cda18c2b|64cc44ca6596599e58bb0b85b65e5e81c85d5aa3a485fd68eb12fe4dc19346b9|Amendement Ontwikkelperspectief NHN GBD, VVD,PDL (aangenomen)|Raadsvergadering 23 november 2026 20:00 · agendapunt 9 Wensen en bedenkingen ontwikkelperspectief NHN (2026-52) · Amendement",
       "changes": [
         {
@@ -13052,7 +13098,7 @@
       "excerpt": "Raadsvergadering 23 november 2026 20:00 · agendapunt 7 Rekenkameronderzoek arbeidsmigranten (2026-49) · Amendement",
       "missing_count": 0,
       "text_hash": "64cc44ca6596599e58bb0b85b65e5e81c85d5aa3a485fd68eb12fe4dc19346b9",
-      "content_checked": "2026-12-01T07:16:09+00:00",
+      "content_checked": "2026-12-01T13:32:47+00:00",
       "kw_sig": "4f53cda18c2b|64cc44ca6596599e58bb0b85b65e5e81c85d5aa3a485fd68eb12fe4dc19346b9|Amendement rekenkameronderzoek huisvesting van arbeidsmigranten PDL en CDA (aangenomen)|Raadsvergadering 23 november 2026 20:00 · agendapunt 7 Rekenkameronderzoek arbeidsmigranten (2026-49) · Amendement",
       "changes": [
         {
@@ -18746,9 +18792,9 @@
       "doc_date_label": "bijgewerkt",
       "last_seen": "2026-11-24",
       "go_seen": true,
-      "missing_count": 27,
+      "missing_count": 28,
       "text_hash": "abbec47f58f3152e23862594ca475954a76b1dc1fab9001c28f10f74a8149acd",
-      "content_checked": "2026-12-01T07:02:46+00:00",
+      "content_checked": "2026-12-01T13:32:11+00:00",
       "kw_sig": "4f53cda18c2b|abbec47f58f3152e23862594ca475954a76b1dc1fab9001c28f10f74a8149acd|6. Informerende brief aan gemeenteraadsleden Westfriesland namens DeSom en WerkSaam|Ingekomen stukken · afgedaan 2026-12-15",
       "removed": "2026-11-24T19:16:49+00:00",
       "changes": [
@@ -18780,9 +18826,9 @@
       "doc_date_label": "bijgewerkt",
       "last_seen": "2026-11-24",
       "go_seen": true,
-      "missing_count": 27,
+      "missing_count": 28,
       "text_hash": "14a8db07fcc9b6f62879d8ab8aec79fe20dee968141416fa1069b91e76d9fa26",
-      "content_checked": "2026-12-01T07:02:48+00:00",
+      "content_checked": "2026-12-01T13:32:13+00:00",
       "kw_sig": "4f53cda18c2b|14a8db07fcc9b6f62879d8ab8aec79fe20dee968141416fa1069b91e76d9fa26|5. WPM notitie - Wanneer krijgt de burger duidelijkheid?|Ingekomen stukken · afgedaan 2026-11-24",
       "removed": "2026-11-24T19:16:49+00:00",
       "changes": [
@@ -18814,9 +18860,9 @@
       "doc_date_label": "bijgewerkt",
       "last_seen": "2026-11-24",
       "go_seen": true,
-      "missing_count": 27,
+      "missing_count": 28,
       "text_hash": "36cbb1cce1f026a3aa5e5826685db5351b451ccc6ef776bb41ee47419c462e70",
-      "content_checked": "2026-12-01T07:02:44+00:00",
+      "content_checked": "2026-12-01T13:32:09+00:00",
       "kw_sig": "4f53cda18c2b|36cbb1cce1f026a3aa5e5826685db5351b451ccc6ef776bb41ee47419c462e70|13. Brief Stichting Arbeidsmigratie werkt - Publicatie Arbeidsmigratie Werkt|Ingekomen stukken · afgedaan 2026-12-15",
       "removed": "2026-11-24T19:16:48+00:00",
       "changes": [
@@ -18848,9 +18894,9 @@
       "doc_date_label": "bijgewerkt",
       "last_seen": "2026-11-24",
       "go_seen": true,
-      "missing_count": 27,
+      "missing_count": 28,
       "text_hash": "a72a9cff117efca0c16e8b003b637ec588cdba0b0f54e8a85cd7b5f614262816",
-      "content_checked": "2026-12-01T07:02:45+00:00",
+      "content_checked": "2026-12-01T13:32:10+00:00",
       "kw_sig": "4f53cda18c2b|a72a9cff117efca0c16e8b003b637ec588cdba0b0f54e8a85cd7b5f614262816|14. Ledenbrief VNG - Lbr. 26/048 - Controleer begrenzing stedelijke ecosystemen en ondersteuning gemeenten|Ingekomen stukken · afgedaan 2026-12-15",
       "removed": "2026-11-24T19:16:47+00:00",
       "changes": [
@@ -18882,9 +18928,9 @@
       "doc_date_label": "bijgewerkt",
       "last_seen": "2026-11-24",
       "go_seen": true,
-      "missing_count": 27,
+      "missing_count": 28,
       "text_hash": "582b8f1ec251d0a76424a2f74d9ec0c708fc8bc3993b31178425b78cfcb69e4e",
-      "content_checked": "2026-12-01T07:02:42+00:00",
+      "content_checked": "2026-12-01T13:32:07+00:00",
       "kw_sig": "4f53cda18c2b|582b8f1ec251d0a76424a2f74d9ec0c708fc8bc3993b31178425b78cfcb69e4e|5. WPM-notitie_ wanneer krijgt de burger duidelijkheid|Ingekomen stukken · afgedaan 2026-12-15",
       "removed": "2026-11-24T19:16:44+00:00",
       "changes": [
@@ -18916,9 +18962,9 @@
       "doc_date_label": "bijgewerkt",
       "last_seen": "2026-11-24",
       "go_seen": true,
-      "missing_count": 27,
+      "missing_count": 28,
       "text_hash": "413536b6b73c6411daf2c9535a89ac8b9bf7b84d78fd69556807a66ac0102dd7",
-      "content_checked": "2026-12-01T07:02:40+00:00",
+      "content_checked": "2026-12-01T13:32:04+00:00",
       "kw_sig": "4f53cda18c2b|413536b6b73c6411daf2c9535a89ac8b9bf7b84d78fd69556807a66ac0102dd7|10. Raadsbrief Energiebesparingsakkoord|Raadsbrief · afgedaan 2026-12-15",
       "removed": "2026-11-24T19:16:43+00:00",
       "changes": [
@@ -18950,9 +18996,9 @@
       "doc_date_label": "bijgewerkt",
       "last_seen": "2026-11-24",
       "go_seen": true,
-      "missing_count": 27,
+      "missing_count": 28,
       "text_hash": "3e29cb7b3d4879547b26b85e2ff6e2d05ca045922e80a7a47fd1b34bace98451",
-      "content_checked": "2026-12-01T07:02:43+00:00",
+      "content_checked": "2026-12-01T13:32:08+00:00",
       "kw_sig": "4f53cda18c2b|3e29cb7b3d4879547b26b85e2ff6e2d05ca045922e80a7a47fd1b34bace98451|9. Raadsbrief Energiebesparing Schepenwijk en Krabbersplaat|Raadsbrief · afgedaan 2026-12-15",
       "removed": "2026-11-24T19:16:43+00:00",
       "changes": [
@@ -18984,9 +19030,9 @@
       "doc_date_label": "bijgewerkt",
       "last_seen": "2026-11-24",
       "go_seen": true,
-      "missing_count": 27,
+      "missing_count": 28,
       "text_hash": "db1fa58735a9e9453fc5463e688bd72426b1f52822b5141c74017e7923e95963",
-      "content_checked": "2026-12-01T07:02:39+00:00",
+      "content_checked": "2026-12-01T13:32:04+00:00",
       "kw_sig": "4f53cda18c2b|db1fa58735a9e9453fc5463e688bd72426b1f52822b5141c74017e7923e95963|11. Raadsbrief Spreekuur WerkSaam Enkhuizen|Raadsbrief · afgedaan 2026-12-15",
       "removed": "2026-11-24T19:16:42+00:00",
       "changes": [
@@ -19018,9 +19064,9 @@
       "doc_date_label": "bijgewerkt",
       "last_seen": "2026-11-24",
       "go_seen": true,
-      "missing_count": 27,
+      "missing_count": 28,
       "text_hash": "8efe707849645fcc9b84a3f340f782c59175f7cba8af656d7d415b39604c1ea3",
-      "content_checked": "2026-12-01T07:02:41+00:00",
+      "content_checked": "2026-12-01T13:32:05+00:00",
       "kw_sig": "4f53cda18c2b|8efe707849645fcc9b84a3f340f782c59175f7cba8af656d7d415b39604c1ea3|12. Raadsbrief voortgang project Gommerwijk West|Raadsbrief · afgedaan 2026-12-15",
       "removed": "2026-11-24T19:16:41+00:00",
       "changes": [
@@ -19086,9 +19132,9 @@
       "doc_date_label": "bijgewerkt",
       "last_seen": "2026-11-24",
       "go_seen": true,
-      "missing_count": 27,
+      "missing_count": 28,
       "text_hash": "db007d531eef084261b8bad69d305c05bfa03865c2b58e61d29afeef5f57094e",
-      "content_checked": "2026-12-01T07:02:41+00:00",
+      "content_checked": "2026-12-01T13:32:06+00:00",
       "kw_sig": "4f53cda18c2b|db007d531eef084261b8bad69d305c05bfa03865c2b58e61d29afeef5f57094e|8. Raadsbrief bepaling betaald parkeergebieden|Raadsbrief · afgedaan 2026-12-15",
       "removed": "2026-11-24T19:16:40+00:00",
       "changes": [
@@ -19120,9 +19166,9 @@
       "doc_date_label": "bijgewerkt",
       "last_seen": "2026-11-24",
       "go_seen": true,
-      "missing_count": 27,
+      "missing_count": 28,
       "text_hash": "0e09161d2aa1c164178941ccc83448d582cd34ee8da35c03f9d2fcce5b214004",
-      "content_checked": "2026-12-01T07:02:38+00:00",
+      "content_checked": "2026-12-01T13:32:03+00:00",
       "kw_sig": "4f53cda18c2b|0e09161d2aa1c164178941ccc83448d582cd34ee8da35c03f9d2fcce5b214004|15. Raadsbrief Aanbieden onderzoeksrapport Synarchis met betrekking tot exploitatie Hertenkamp|Raadsbrief · afgedaan 2026-12-15",
       "removed": "2026-11-24T19:16:39+00:00",
       "changes": [
@@ -21485,7 +21531,7 @@
       "go_seen": true,
       "missing_count": 0,
       "text_hash": "39db2bab7aae45e47a13b8695bd8fa4914cc888b619505bafc74efc76a827f1f",
-      "content_checked": "2026-12-01T07:02:58+00:00",
+      "content_checked": "2026-12-01T13:32:25+00:00",
       "kw_sig": "4f53cda18c2b|39db2bab7aae45e47a13b8695bd8fa4914cc888b619505bafc74efc76a827f1f|Motie \"een aanval op één is een aanval op allen\"|Ingekomen stukken"
     },
     "d69f90faa1f18fc0d196806ca93eab243e789be576fe1ce39eefd30aeec88ea7": {
@@ -21508,7 +21554,7 @@
       "go_seen": true,
       "missing_count": 0,
       "text_hash": "fbe2df48e21f25938c7de360ed22a11642a82c0934283c65d285c4a2cdedbfc0",
-      "content_checked": "2026-12-01T07:03:01+00:00",
+      "content_checked": "2026-12-01T13:32:28+00:00",
       "kw_sig": "4f53cda18c2b|fbe2df48e21f25938c7de360ed22a11642a82c0934283c65d285c4a2cdedbfc0|Mail inzake nieuwbouwplan Zuidereiland Zuiderdracht|Ingekomen stukken"
     },
     "ec119fe4789aee6a505fb6dcf95da874b88f94e370227d8f9e1ef5cd3784d173": {
@@ -21531,7 +21577,7 @@
       "go_seen": true,
       "missing_count": 0,
       "text_hash": "1c85512bb02a7164a1627ea9f2a24b2df5a6782dcad222fec4e7bb640d42fa6d",
-      "content_checked": "2026-12-01T07:03:02+00:00",
+      "content_checked": "2026-12-01T13:32:30+00:00",
       "kw_sig": "4f53cda18c2b|1c85512bb02a7164a1627ea9f2a24b2df5a6782dcad222fec4e7bb640d42fa6d|Slimme Logistiek - Sterke Gemeente Transport en Logistiek Nederland|Ingekomen stukken"
     },
     "5fe6c51bf0394071188a28b1732d66737b78ea2680c854ac0c9d07f59f9d12c9": {
@@ -21695,7 +21741,7 @@
       "go_seen": true,
       "missing_count": 0,
       "text_hash": "65094a5020c33384822747141bef1243868d0677010d855d1560766d4e3a709e",
-      "content_checked": "2026-12-01T07:03:03+00:00",
+      "content_checked": "2026-12-01T13:32:31+00:00",
       "kw_sig": "4f53cda18c2b|65094a5020c33384822747141bef1243868d0677010d855d1560766d4e3a709e|Raadsbrief Beantwoording raadsvragen CDA over de Nieuweweg|Raadsbrief"
     },
     "fc8d0ef85e2caab320d9c99722940b27925791b0cde03963656605657955e155": {
@@ -21971,7 +22017,7 @@
       "go_seen": true,
       "missing_count": 0,
       "text_hash": "2a562cab24559e06a0155bdd5334dadb49ae6b370f0ef52c5cb98b832a1d21c8",
-      "content_checked": "2026-12-01T07:02:50+00:00",
+      "content_checked": "2026-12-01T13:32:15+00:00",
       "kw_sig": "4f53cda18c2b|2a562cab24559e06a0155bdd5334dadb49ae6b370f0ef52c5cb98b832a1d21c8|Beantwoording toezeggingen inzake status, planning en het budget van de herinrichting van de Nieuweweg.|Ingekomen stukken · portefeuillehouder Idso Brouwer · afgedaan 2026-11-19"
     },
     "4ff8061308435a8dcfad0f3d15fe69ef05ca4fa81d8ecf5bc1b78680cedbbd95": {
@@ -21994,7 +22040,7 @@
       "go_seen": true,
       "missing_count": 0,
       "text_hash": "b2bc6f0b91e14ba627f87da40eabb4f65587e787a6b0f5fccc8a57af381c4ca6",
-      "content_checked": "2026-12-01T07:02:52+00:00",
+      "content_checked": "2026-12-01T13:32:19+00:00",
       "kw_sig": "4f53cda18c2b|b2bc6f0b91e14ba627f87da40eabb4f65587e787a6b0f5fccc8a57af381c4ca6|Voorgenomen verkeersmaatregelen Dorpsweg Schellinkhout|Ingekomen stukken"
     },
     "685eada83fe0a6b0c84dce1b85c59c417d5ee0b895221f1c387b8bf2a2724dcb": {
@@ -22339,7 +22385,7 @@
       "go_seen": true,
       "missing_count": 0,
       "text_hash": "6feea50283b63cf9816b5e488db74509720e3987f816b11ed7e26120a9808eba",
-      "content_checked": "2026-12-01T07:02:55+00:00",
+      "content_checked": "2026-12-01T13:32:22+00:00",
       "kw_sig": "4f53cda18c2b|6feea50283b63cf9816b5e488db74509720e3987f816b11ed7e26120a9808eba|Schriftelijke vragen GBD - Aanvullende vragen (her)inrichtingSchoolzones|Schriftelijke vragen · portefeuillehouder M.H. Have · planning 2026-12-16"
     },
     "af853011d0374e6b1f1d8c753aa49a32457792ad8871c267e9c7e3169d46f204": {
@@ -22362,7 +22408,7 @@
       "go_seen": true,
       "missing_count": 0,
       "text_hash": "11bf4d135d2ae969656ca48ec38e531a0b12b7fa992e40d579a0a3132121b20f",
-      "content_checked": "2026-12-01T07:02:59+00:00",
+      "content_checked": "2026-12-01T13:32:26+00:00",
       "kw_sig": "4f53cda18c2b|11bf4d135d2ae969656ca48ec38e531a0b12b7fa992e40d579a0a3132121b20f|Schriftelijke vragen CDA Drechterland Nieuweweg|Schriftelijke vragen · portefeuillehouder Idso Brouwer · afgedaan 2026-11-17"
     },
     "767d4ce6076180c4149bc5c53195595c55fb53e2f3211572216f44a6fac2ec37": {
@@ -22522,7 +22568,7 @@
       "go_seen": true,
       "missing_count": 0,
       "text_hash": "e264eb577067eec9add12425b0071adf3314e2b9553178a8ded0854ee8fc3d82",
-      "content_checked": "2026-12-01T07:02:53+00:00",
+      "content_checked": "2026-12-01T13:32:20+00:00",
       "kw_sig": "4f53cda18c2b|e264eb577067eec9add12425b0071adf3314e2b9553178a8ded0854ee8fc3d82|Raadsbrief Cliëntgebonden Kosten|Raadsbrief · afgedaan 2026-11-18"
     },
     "f95d6e711205ad6b0518aa125bf7a970f7e79fb1d1a4eb84684721e6aee63d64": {
@@ -22545,7 +22591,7 @@
       "go_seen": true,
       "missing_count": 0,
       "text_hash": "806fc9933e61cf6dc30aaad9e21eb2af35aac4b225aa8cf5402f6a6938d8b9ad",
-      "content_checked": "2026-12-01T07:02:54+00:00",
+      "content_checked": "2026-12-01T13:32:21+00:00",
       "kw_sig": "4f53cda18c2b|806fc9933e61cf6dc30aaad9e21eb2af35aac4b225aa8cf5402f6a6938d8b9ad|Raadsbrief toewijzing nieuwbouwwoningen Molenhof en Laloe|Raadsbrief · afgedaan 2026-11-18"
     },
     "ca3189e86e6c70b4353515e016f823897227d38d8061670a642d455dd3597c47": {
@@ -22568,7 +22614,7 @@
       "go_seen": true,
       "missing_count": 0,
       "text_hash": "ccfea0d6ad8e691eaa4ba0387ff5313cff44aa9cf7a2197c1e7439733af2af82",
-      "content_checked": "2026-12-01T07:02:57+00:00",
+      "content_checked": "2026-12-01T13:32:23+00:00",
       "kw_sig": "4f53cda18c2b|ccfea0d6ad8e691eaa4ba0387ff5313cff44aa9cf7a2197c1e7439733af2af82|Raadsbrief stand van zaken Multifunctionele Accommodaties Westwoud en Schellinkhout|Raadsbrief · afgedaan 2026-11-18"
     },
     "119736999d6e489c316d53d176ae55603157646508f6ed7e06a0d26df84c322b": {
@@ -22611,7 +22657,7 @@
       "go_seen": true,
       "missing_count": 0,
       "text_hash": "beb92bacbb4db01a53e0d40b5caf372fe7af51868f19ac6be4ed13a99bb01473",
-      "content_checked": "2026-12-01T07:02:50+00:00",
+      "content_checked": "2026-12-01T13:32:16+00:00",
       "kw_sig": "4f53cda18c2b|beb92bacbb4db01a53e0d40b5caf372fe7af51868f19ac6be4ed13a99bb01473|4. Ledenbrief VNG - Lbr. 26/047 - Uitnodiging Najaars ALV 11 december 2026|Ingekomen stukken · afgedaan 2026-12-15"
     },
     "07e2b7b0f4ad9ce3d9c2b2df309c6d1075827e527ff64a4a849b3b0193b00310": {
@@ -22634,7 +22680,7 @@
       "go_seen": true,
       "missing_count": 0,
       "text_hash": "f6fa3d5908c09e9bff2c3629da75cfc5dee109a32446f4e39f801b484c8d12df",
-      "content_checked": "2026-12-01T07:02:51+00:00",
+      "content_checked": "2026-12-01T13:32:17+00:00",
       "kw_sig": "4f53cda18c2b|f6fa3d5908c09e9bff2c3629da75cfc5dee109a32446f4e39f801b484c8d12df|2 . Ledenbrief VNG - Lbr. 26/046 - Model beleidsregels schuldhulpverlening|Ingekomen stukken · afgedaan 2026-12-15"
     },
     "24b2a7a3c79c177fe76492c905de4154a9d377c251927adbfab20e7b79317274": {
@@ -22657,7 +22703,7 @@
       "go_seen": true,
       "missing_count": 0,
       "text_hash": "049f6ac7e806ddee08391b4d27e1a42f5db498e06f9f54a685594f38b14a60cc",
-      "content_checked": "2026-12-01T07:02:57+00:00",
+      "content_checked": "2026-12-01T13:32:24+00:00",
       "kw_sig": "4f53cda18c2b|049f6ac7e806ddee08391b4d27e1a42f5db498e06f9f54a685594f38b14a60cc|1. Brief Westfriesland - Agrarische sector stikstofmaatregelen Westfriesland|Ingekomen stukken · afgedaan 2026-12-15"
     },
     "321fc9eeaff3653ea27bf94c1094205123c96c7982f79aff1492ab69ce14fa0b": {
@@ -23255,7 +23301,7 @@
       "go_seen": true,
       "missing_count": 0,
       "text_hash": "9e4d965e8046d661ae94a787cb2480aa2e716b3a32cd1e095b50bb871f5a7957",
-      "content_checked": "2026-12-01T07:02:47+00:00",
+      "content_checked": "2026-12-01T13:32:12+00:00",
       "kw_sig": "4f53cda18c2b|9e4d965e8046d661ae94a787cb2480aa2e716b3a32cd1e095b50bb871f5a7957|Schriftelijke vragen SGP - Parkeerbeleid|Schriftelijke vragen · afgedaan 2026-11-19"
     },
     "c05e4e831cbae78568645295220c6d0b839cca3d14297863a4363ddd04267654": {
@@ -23277,7 +23323,7 @@
       "go_seen": true,
       "missing_count": 0,
       "text_hash": "2911c34d4fc3def494617eb1b5c96e1b4be4ab16faa4fa68d46e35f86d05c125",
-      "content_checked": "2026-12-01T07:02:48+00:00",
+      "content_checked": "2026-12-01T13:32:14+00:00",
       "kw_sig": "4f53cda18c2b|2911c34d4fc3def494617eb1b5c96e1b4be4ab16faa4fa68d46e35f86d05c125|Schriftelijke vragen HEA - WMO afspraken en evaluatie|Schriftelijke vragen · portefeuillehouder M. Ven · planning 2026-12-17"
     },
     "e995e96c6d73f1f85123d732b0e15f1d7b88f0a88c20bffebc6af02b6458aed7": {
@@ -23300,7 +23346,7 @@
       "go_seen": true,
       "missing_count": 0,
       "text_hash": "c954fcd65081e49c846953d249b5344bdcf628669968b7d1f50356ce5bf4eeb0",
-      "content_checked": "2026-12-01T07:03:00+00:00",
+      "content_checked": "2026-12-01T13:32:27+00:00",
       "kw_sig": "4f53cda18c2b|c954fcd65081e49c846953d249b5344bdcf628669968b7d1f50356ce5bf4eeb0|Schriftelijke vragen CDA Hitteplan en beschikbaar maken koelteplekken in Enkhuizen bij extreme hitte (code rood)|Schriftelijke vragen · afgedaan 2026-11-13"
     },
     "3e332e8881b6619e0ff46315bb7da5ec3d0c1180cf5560ea87b8e17951c8d936": {
@@ -23457,7 +23503,7 @@
       "go_seen": true,
       "missing_count": 0,
       "text_hash": "aa41717c0652cd8b4a04ee6c503ca3a2b823e9f82f16217c2d761e3d8b3c18ff",
-      "content_checked": "2026-12-01T07:02:44+00:00",
+      "content_checked": "2026-12-01T13:32:10+00:00",
       "kw_sig": "4f53cda18c2b|aa41717c0652cd8b4a04ee6c503ca3a2b823e9f82f16217c2d761e3d8b3c18ff|3. Raadsbrief - vervolg CUP-proces|Raadsbrief · afgedaan 2026-12-15"
     },
     "60a8fa2827a558ddc410f1fc986b6736f53ce01c8dbb0bac2fcd251b4a994b6b": {
@@ -25762,7 +25808,7 @@
       "excerpt": "Rondetafelgesprekken 30 november 2026 20:00 · agendapunt 2 Vaststellen belastingverordeningen 2026 (2026-55) · Verordening",
       "missing_count": 0,
       "text_hash": "6506ce3bad8318c2bc950292a4e98c0841146d4b039ae3758430ae7efe3313b2",
-      "content_checked": "2026-12-01T07:03:04+00:00",
+      "content_checked": "2026-12-01T13:32:32+00:00",
       "kw_sig": "4f53cda18c2b|6506ce3bad8318c2bc950292a4e98c0841146d4b039ae3758430ae7efe3313b2|8. Legesverordening Drechterland 2027|Rondetafelgesprekken 30 november 2026 20:00 · agendapunt 2 Vaststellen belastingverordeningen 2026 (2026-55) · Verordening"
     },
     "9478e7265880b4e1442aa4a3e6370199b4169e92d9c22ce93a442891ff41ff07": {
@@ -25793,7 +25839,7 @@
       "excerpt": "Rondetafelgesprekken 30 november 2026 20:00 · agendapunt 2 Vaststellen belastingverordeningen 2026 (2026-55) · Verordening",
       "missing_count": 0,
       "text_hash": "df95287c61e70f8f814d4a5bd533d16d358d6b270c2187faf88fa3a9f4fdcc83",
-      "content_checked": "2026-12-01T07:03:06+00:00",
+      "content_checked": "2026-12-01T13:32:34+00:00",
       "kw_sig": "4f53cda18c2b|df95287c61e70f8f814d4a5bd533d16d358d6b270c2187faf88fa3a9f4fdcc83|8.1 Tarieventabel behorende bij de legesverordening Drechterland 2027|Rondetafelgesprekken 30 november 2026 20:00 · agendapunt 2 Vaststellen belastingverordeningen 2026 (2026-55) · Verordening"
     },
     "9f8c2eba3c8fe8812102df864707c5985dd8f979989c1c6816faf003b6542a7b": {
@@ -25824,7 +25870,7 @@
       "excerpt": "Rondetafelgesprekken 30 november 2026 20:00 · agendapunt 2 Vaststellen belastingverordeningen 2026 (2026-55) · Verordening",
       "missing_count": 0,
       "text_hash": "816d5a05f57bb8b4a1f7458e050d40a10c2a7f0cc68c3ac1ec7805cf706f9267",
-      "content_checked": "2026-12-01T07:03:07+00:00",
+      "content_checked": "2026-12-01T13:32:35+00:00",
       "kw_sig": "4f53cda18c2b|816d5a05f57bb8b4a1f7458e050d40a10c2a7f0cc68c3ac1ec7805cf706f9267|8.2 Overzicht wijzigingen Legestabel 2027|Rondetafelgesprekken 30 november 2026 20:00 · agendapunt 2 Vaststellen belastingverordeningen 2026 (2026-55) · Verordening"
     },
     "03d46c44058917b0dbfbb7b768333f6fe0d3f117b15be67e7a978b95bbe1c095": {
@@ -55271,7 +55317,7 @@
       "excerpt": "Raadsvergadering 23 november 2026 20:00 · agendapunt 5 Verzoek tot inlichting (art. 34 RvO) van alle gerelateerde stukken inzake het 15 jarig onderhoud Dr. Singelenbergpark · Overige bijlagen · ook in 1 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "f9beb26fc513a68c3e1a6727ae7017a23ffce88a64ca40752536d47cedcb93fc",
-      "content_checked": "2026-12-01T07:16:10+00:00",
+      "content_checked": "2026-12-01T13:32:48+00:00",
       "kw_sig": "4f53cda18c2b|f9beb26fc513a68c3e1a6727ae7017a23ffce88a64ca40752536d47cedcb93fc|28042026-Email Politieel Milieuspecialist (Geanonimiseerd)|Raadsvergadering 23 november 2026 20:00 · agendapunt 5 Verzoek tot inlichting (art. 34 RvO) van alle gerelateerde stukken inzake het 15 jarig onderhoud Dr. Singelenbergpark · Overige bijlagen · ook in 1 andere vergadering(en)"
     },
     "22e7237dd1c472e4a5e44d161806f69395b624303798e5577edfb7b4d7cce048": {
@@ -55307,7 +55353,7 @@
       "excerpt": "Raadsvergadering 23 november 2026 20:00 · agendapunt 5 Verzoek tot inlichting (art. 34 RvO) van alle gerelateerde stukken inzake het 15 jarig onderhoud Dr. Singelenbergpark · Overige bijlagen · ook in 1 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "df9ba9233d7dacf07b6bca3c67c67b5515dd6ed911a227daec5ba9960ef4f375",
-      "content_checked": "2026-12-01T07:16:12+00:00",
+      "content_checked": "2026-12-01T13:32:50+00:00",
       "kw_sig": "4f53cda18c2b|df9ba9233d7dacf07b6bca3c67c67b5515dd6ed911a227daec5ba9960ef4f375|Mail aan griffie m.b.t. verzoek tot inlichtingen (Geanonimiseerd)|Raadsvergadering 23 november 2026 20:00 · agendapunt 5 Verzoek tot inlichting (art. 34 RvO) van alle gerelateerde stukken inzake het 15 jarig onderhoud Dr. Singelenbergpark · Overige bijlagen · ook in 1 andere vergadering(en)"
     },
     "d264f115bf04d02f8201bc68774d038a4b15ef6296455d1b78a476545d75f30b": {
@@ -86770,14 +86816,14 @@
   "status": {
     "stedebroec": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-01T13:15:34+00:00",
+        "checked": "2026-12-01T13:30:44+00:00",
         "ok": true,
         "count": 34,
         "new": 0,
         "note": "Laatste 30 dagen: 34 van 34 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Nieuws": {
-        "checked": "2026-12-01T13:15:37+00:00",
+        "checked": "2026-12-01T13:30:47+00:00",
         "ok": true,
         "count": 62,
         "new": 0,
@@ -86785,29 +86831,29 @@
         "error": null
       },
       "In de media": {
-        "checked": "2026-12-01T13:15:37+00:00",
+        "checked": "2026-12-01T13:30:47+00:00",
         "ok": true,
         "note": "Google Nieuws even overgeslagen (te veel verzoeken); straks weer."
       }
     },
     "enkhuizen": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-01T13:15:38+00:00",
+        "checked": "2026-12-01T13:30:48+00:00",
         "ok": true,
         "count": 111,
         "new": 0,
         "note": "Laatste 30 dagen: 111 van 111 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Raadsstukken": {
-        "checked": "2026-12-01T13:15:38+00:00",
+        "checked": "2026-12-01T13:31:05+00:00",
         "ok": true,
-        "count": 0,
+        "count": 2,
         "new": 0,
         "error": null,
-        "note": "gemeenteraad.enkhuizen.nl (GO. vergaderen). 0 vergaderpagina's bijgewerkt, 9 vergaderingen tussen 2026-10-02 en 2027-01-15, 96 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
+        "note": "gemeenteraad.enkhuizen.nl (GO. vergaderen). 2 vergaderpagina's bijgewerkt, 9 vergaderingen tussen 2026-10-02 en 2027-01-15, 96 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
       },
       "Nieuws": {
-        "checked": "2026-12-01T13:15:46+00:00",
+        "checked": "2026-12-01T13:31:14+00:00",
         "ok": true,
         "count": 65,
         "new": 0,
@@ -86815,12 +86861,12 @@
         "error": null
       },
       "In de media": {
-        "checked": "2026-12-01T13:15:46+00:00",
+        "checked": "2026-12-01T13:31:14+00:00",
         "ok": true,
         "note": "Google Nieuws even overgeslagen (te veel verzoeken); straks weer."
       },
       "Raadsinstrumenten": {
-        "checked": "2026-12-01T13:15:44+00:00",
+        "checked": "2026-12-01T13:31:12+00:00",
         "ok": true,
         "count": 54,
         "new": 0,
@@ -86830,22 +86876,22 @@
     },
     "drechterland": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-01T13:15:47+00:00",
+        "checked": "2026-12-01T13:31:16+00:00",
         "ok": true,
         "count": 49,
         "new": 0,
         "note": "Laatste 30 dagen: 49 van 49 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Raadsstukken": {
-        "checked": "2026-12-01T13:15:48+00:00",
+        "checked": "2026-12-01T13:31:39+00:00",
         "ok": true,
-        "count": 1,
+        "count": 3,
         "new": 0,
         "error": null,
-        "note": "gemeenteraad.drechterland.nl (GO. vergaderen). 1 vergaderpagina's bijgewerkt, 15 vergaderingen tussen 2026-10-02 en 2027-01-15, 144 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
+        "note": "gemeenteraad.drechterland.nl (GO. vergaderen). 3 vergaderpagina's bijgewerkt, 15 vergaderingen tussen 2026-10-02 en 2027-01-15, 144 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
       },
       "Nieuws": {
-        "checked": "2026-12-01T13:15:57+00:00",
+        "checked": "2026-12-01T13:31:48+00:00",
         "ok": true,
         "count": 64,
         "new": 0,
@@ -86853,12 +86899,14 @@
         "error": null
       },
       "In de media": {
-        "checked": "2026-12-01T13:15:57+00:00",
+        "checked": "2026-12-01T13:31:51+00:00",
         "ok": true,
-        "note": "Google Nieuws even overgeslagen (te veel verzoeken); straks weer."
+        "count": 10,
+        "new": 1,
+        "note": "Google Nieuws, artikelen van de laatste 3 dagen over Drechterland, Hem, Hoogkarspel, Oosterblokker, Oosterleek, Schellinkhout, Venhuizen, Westwoud, Wijdenes. Telt mee als de plaats in de kop staat, of als een regionaal medium hem in de tekst noemt."
       },
       "Raadsinstrumenten": {
-        "checked": "2026-12-01T13:15:55+00:00",
+        "checked": "2026-12-01T13:31:46+00:00",
         "ok": true,
         "count": 54,
         "new": 0,
@@ -86876,25 +86924,25 @@
         "note": "open.overheid.nl (Woo-publicaties, laatste 45 dagen): alles wat de drie gemeenten openbaar maken, plus documenten van andere overheden met een van de plaatsen in titel of omschrijving. Eén keer per uur."
       },
       "Termijn raadsvragen": {
-        "checked": "2026-12-01T13:16:05+00:00",
+        "checked": "2026-12-01T13:31:51+00:00",
         "ok": true,
         "count": 0,
         "note": "0 raadsvragen staan langer open dan de termijn uit het reglement van orde (Medemblik en Opmeer: 30 dagen). Een uitstelbericht aan de vragensteller is in het portaal niet te zien."
       },
       "Documentcontrole": {
-        "checked": "2026-12-01T13:16:56+00:00",
+        "checked": "2026-12-01T13:32:56+00:00",
         "ok": true,
         "count": 50,
         "errors": 0,
-        "note": "50 documenten gecontroleerd (2 pdf), 627 gevolgd (alle gemeenten), 35 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
+        "note": "50 documenten gecontroleerd (7 pdf), 627 gevolgd (alle gemeenten), 21 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer. 2 pdf zonder tekst deze run."
       },
       "Trefwoorden": {
-        "checked": "2026-12-01T13:16:56+00:00",
+        "checked": "2026-12-01T13:32:56+00:00",
         "ok": true,
         "note": "Nog geen trefwoorden ingesteld (trefwoorden.txt). Deze run 0 stukken doorzocht, 0 nieuwe treffer(s). Gezocht wordt in titel, omschrijving en de volledige tekst van pdf’s, pagina’s en bijlagen."
       },
       "Meldingen": {
-        "checked": "2026-12-01T13:16:56+00:00",
+        "checked": "2026-12-01T13:32:56+00:00",
         "ok": true,
         "note": "Pushmeldingen niet ingesteld (geheim NTFY_TOPIC ontbreekt). Dagelijkse e-mail niet ingesteld (geheimen MAIL_USER en MAIL_APP_PASSWORD ontbreken).",
         "error": null
@@ -86929,7 +86977,7 @@
         "tijd": "20:00"
       },
       "/Vergaderingen/Raadsvergadering/2026/15-december/20:00": {
-        "checked": "2026-12-01T13:01:12+00:00",
+        "checked": "2026-12-01T13:31:04+00:00",
         "gemeente": "enkhuizen",
         "type": "Raadsvergadering",
         "date": "2026-12-15",
@@ -87140,7 +87188,7 @@
         "tijd": "20:00"
       },
       "/Vergaderingen/Commissie-Sociaal-Domein-Financien-Bedrijfsvoering-SFB/2026/01-december/20:00": {
-        "checked": "2026-12-01T13:01:13+00:00",
+        "checked": "2026-12-01T13:31:05+00:00",
         "gemeente": "enkhuizen",
         "type": "Commissie Sociaal Domein Financien Bedrijfsvoering SFB",
         "date": "2026-12-01",
@@ -87445,7 +87493,7 @@
         "tijd": "20:00"
       },
       "/Vergaderingen/Raadsvergadering/2026/14-december/20:00": {
-        "checked": "2026-12-01T13:01:37+00:00",
+        "checked": "2026-12-01T13:31:34+00:00",
         "gemeente": "drechterland",
         "type": "Raadsvergadering",
         "date": "2026-12-14",
@@ -87454,7 +87502,7 @@
         "agenda": []
       },
       "/Vergaderingen/Themabijeenkomst/2026/03-december/20:00": {
-        "checked": "2026-12-01T13:01:42+00:00",
+        "checked": "2026-12-01T13:31:39+00:00",
         "gemeente": "drechterland",
         "type": "Themabijeenkomst",
         "date": "2026-12-03",
@@ -87526,7 +87574,7 @@
         ]
       },
       "/Vergaderingen/Verdiepende-sessie/2026/03-december/20:00": {
-        "checked": "2026-12-01T13:01:38+00:00",
+        "checked": "2026-12-01T13:31:35+00:00",
         "gemeente": "drechterland",
         "type": "Verdiepende sessie",
         "date": "2026-12-03",
@@ -87561,8 +87609,8 @@
       }
     },
     "go_listed": {
-      "enkhuizen": "2026-12-01T13:01:11+00:00",
-      "drechterland": "2026-12-01T13:01:36+00:00"
+      "enkhuizen": "2026-12-01T13:31:03+00:00",
+      "drechterland": "2026-12-01T13:31:33+00:00"
     },
     "elders": {
       "woo": "2026-12-01T13:15:57+00:00"
