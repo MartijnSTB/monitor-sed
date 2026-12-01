@@ -5,6 +5,138 @@
     "stedebroec"
   ],
   "items": {
+    "04161bac0a71b2fc1cbda7e2e77b637ef9480b7ebd2bb8b628a8c7358dff04d2": {
+      "title": "Kennisgeving besluit op aanvraag, Karseboomstraat 2, 1601KP Enkhuizen",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-557955.html",
+      "source": "Officiele bekendmakingen (KOOP)",
+      "gemeente": "enkhuizen",
+      "first_seen": "2026-12-01T08:15:44+00:00",
+      "updated": "2026-12-01T08:15:44+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "koop_version": "1|2026-12-01",
+      "koop_dates": {
+        "available": "2026-12-01",
+        "issued": null,
+        "date": "2026-12-01"
+      },
+      "doc_date": "2026-12-01",
+      "doc_date_label": "publicatiedatum (KOOP)",
+      "publication_date": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "koop_type": "omgevingsvergunning",
+      "locatie": "Karseboomstraat 2, 1601KP Enkhuizen",
+      "publicatie": "Gemeenteblad",
+      "excerpt": "Betreft: Beschikking verlenging beslistermijn op locatie Karseboomstraat 2, 1601KP Enkhuizen",
+      "published_at_tried": true,
+      "published_at": "2026-12-01T09:00+01:00",
+      "published_at_source": "officielebekendmakingen.nl",
+      "geo_tried": true,
+      "geo": [
+        52.702012,
+        5.295109
+      ],
+      "geo_src": "PDOK",
+      "plaats": "Enkhuizen",
+      "kw_sig": "4f53cda18c2b||Kennisgeving besluit op aanvraag, Karseboomstraat 2, 1601KP Enkhuizen|Betreft: Beschikking verlenging beslistermijn op locatie Karseboomstraat 2, 1601KP Enkhuizen"
+    },
+    "cfd969fc4098925f0880e3a924f34cde975ae397f535c0dde5dc502c87f7d41d": {
+      "title": "Kennisgeving besluit op aanvraag, Boendersveld 1 in Enkhuizen",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-558106.html",
+      "source": "Officiele bekendmakingen (KOOP)",
+      "gemeente": "enkhuizen",
+      "first_seen": "2026-12-01T08:15:44+00:00",
+      "updated": "2026-12-01T08:15:44+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "koop_version": "1|2026-12-01",
+      "koop_dates": {
+        "available": "2026-12-01",
+        "issued": null,
+        "date": "2026-12-01"
+      },
+      "doc_date": "2026-12-01",
+      "doc_date_label": "publicatiedatum (KOOP)",
+      "publication_date": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "koop_type": "omgevingsvergunning",
+      "locatie": "Boendersveld 1 in Enkhuizen",
+      "publicatie": "Gemeenteblad",
+      "excerpt": "Betreft: Beschikking op aanvraag op locatie Boendersveld 1 in Enkhuizen",
+      "published_at_tried": true,
+      "published_at": "2026-12-01T09:00+01:00",
+      "published_at_source": "officielebekendmakingen.nl",
+      "geo_tried": true,
+      "kw_sig": "4f53cda18c2b||Kennisgeving besluit op aanvraag, Boendersveld 1 in Enkhuizen|Betreft: Beschikking op aanvraag op locatie Boendersveld 1 in Enkhuizen"
+    },
+    "915b5a68a48c856461a1c54e2fec355cac16be67c18301f760c028b26ac64182": {
+      "title": "Beleidsregel Wet veilige jaarwisseling gemeente Enkhuizen 2026/2027",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-558563.html",
+      "source": "Officiele bekendmakingen (KOOP)",
+      "gemeente": "enkhuizen",
+      "first_seen": "2026-12-01T08:15:44+00:00",
+      "updated": "2026-12-01T08:15:44+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "koop_version": "1|2026-12-01",
+      "koop_dates": {
+        "available": "2026-12-01",
+        "issued": null,
+        "date": "2026-12-01"
+      },
+      "doc_date": "2026-12-01",
+      "doc_date_label": "publicatiedatum (KOOP)",
+      "publication_date": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "koop_type": "beleidsregel",
+      "locatie": null,
+      "publicatie": "Gemeenteblad",
+      "excerpt": "Officiele bekendmaking; publicatiedatum (KOOP): 2026-12-01",
+      "published_at_tried": true,
+      "published_at": "2026-12-01T09:00+01:00",
+      "published_at_source": "officielebekendmakingen.nl",
+      "geo_tried": true,
+      "kw_sig": "4f53cda18c2b||Beleidsregel Wet veilige jaarwisseling gemeente Enkhuizen 2026/2027|Officiele bekendmaking; publicatiedatum (KOOP): 2026-12-01"
+    },
+    "9bdf5ab6de3240a0917001ef90f3431aca027dad680fe681ae5b2ccf7f4fb14f": {
+      "title": "Kennisgeving besluit op aanvraag, Horn 56, 1614LW Lutjebroek",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-558225.html",
+      "source": "Officiele bekendmakingen (KOOP)",
+      "gemeente": "stedebroec",
+      "first_seen": "2026-12-01T08:15:40+00:00",
+      "updated": "2026-12-01T08:15:40+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "koop_version": "1|2026-12-01",
+      "koop_dates": {
+        "available": "2026-12-01",
+        "issued": null,
+        "date": "2026-12-01"
+      },
+      "doc_date": "2026-12-01",
+      "doc_date_label": "publicatiedatum (KOOP)",
+      "publication_date": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "koop_type": "omgevingsvergunning",
+      "locatie": "Horn 56, 1614LW Lutjebroek",
+      "publicatie": "Gemeenteblad",
+      "excerpt": "Betreft: Beschikking op aanvraag op locatie Horn 56, 1614LW Lutjebroek",
+      "published_at_tried": true,
+      "published_at": "2026-12-01T09:00+01:00",
+      "published_at_source": "officielebekendmakingen.nl",
+      "geo_tried": true,
+      "geo": [
+        52.700669,
+        5.204488
+      ],
+      "geo_src": "PDOK",
+      "plaats": "Lutjebroek",
+      "kw_sig": "4f53cda18c2b||Kennisgeving besluit op aanvraag, Horn 56, 1614LW Lutjebroek|Betreft: Beschikking op aanvraag op locatie Horn 56, 1614LW Lutjebroek"
+    },
     "ef5a353ded3e74565d693d5288410305ea605a2469ab45da201c2448c656a851": {
       "title": "19. Brief Alliantie Vrijwillige Schuldhulp - Vrijwillige schuldhulp: een warm hart met impact",
       "url": "https://gemeenteraad.enkhuizen.nl/Overzichten/stukken/19-Brief-Alliantie-Vrijwillige-Schuldhulp-Vrijwillige-schuldhulp-een-warm-hart-met-impact/",
@@ -3754,7 +3886,7 @@
       "go_seen": true,
       "missing_count": 0,
       "text_hash": "b0e1ea8d80848b5f98de03d5e8d1429c9c483758cb707c005b1ea77596bef60a",
-      "content_checked": "2026-12-01T02:03:43+00:00",
+      "content_checked": "2026-12-01T08:16:22+00:00",
       "kw_sig": "4f53cda18c2b|b0e1ea8d80848b5f98de03d5e8d1429c9c483758cb707c005b1ea77596bef60a|Nieuwsbrief Tussen Links & Rechts - november 2026|Ingekomen stukken · afgedaan 2026-11-30"
     },
     "34bd54c5a6c075671bd89935ebc59ed31b54829c23f9a15c34bcd0c4b8a41d54": {
@@ -3777,7 +3909,7 @@
       "go_seen": true,
       "missing_count": 0,
       "text_hash": "d53f84a4f811049463a7c5fc9dc04b54f4b7153284df7be47e081fb66de55a00",
-      "content_checked": "2026-12-01T02:03:45+00:00",
+      "content_checked": "2026-12-01T08:16:23+00:00",
       "kw_sig": "4f53cda18c2b|d53f84a4f811049463a7c5fc9dc04b54f4b7153284df7be47e081fb66de55a00|Nieuwsbrief Westfriese Bibliotheken - december 2026|Ingekomen stukken · afgedaan 2026-11-30"
     },
     "9b83534a63d9c5efb01591f8299fb4f6d072c8c6293c96525d251e7b4565a3e2": {
@@ -3800,7 +3932,7 @@
       "go_seen": true,
       "missing_count": 0,
       "text_hash": "220e4c7bceb29f7fa070988afba46d3a89965e33253034ab31e4eb96dc8a0177",
-      "content_checked": "2026-12-01T02:03:46+00:00",
+      "content_checked": "2026-12-01T08:16:24+00:00",
       "kw_sig": "4f53cda18c2b|220e4c7bceb29f7fa070988afba46d3a89965e33253034ab31e4eb96dc8a0177|Brief Stichting Alliantie Vrijwillige Schuldhulp - impact vrijwillige schuldhulp|Ingekomen stukken · afgedaan 2026-11-30"
     },
     "7db8d6d0e773f13a58d03428413540bff06b9e50bfbcb8848b15aeb28013741f": {
@@ -3823,7 +3955,7 @@
       "go_seen": true,
       "missing_count": 0,
       "text_hash": "b8b172a43c51a4da2619991c3c16bc60e14f560b69f0af8d9f53e7a8ece17cc3",
-      "content_checked": "2026-12-01T02:03:48+00:00",
+      "content_checked": "2026-12-01T08:16:25+00:00",
       "kw_sig": "4f53cda18c2b|b8b172a43c51a4da2619991c3c16bc60e14f560b69f0af8d9f53e7a8ece17cc3|Brief de Bruggenbouwers - informatiehandreiking over participatie|Ingekomen stukken · afgedaan 2026-11-30"
     },
     "117de4808fec82cb304bfd8a09a90efcf79feaa7f6437a52b34bf93b4d9bbaaa": {
@@ -86251,14 +86383,14 @@
   "status": {
     "stedebroec": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-01T08:00:53+00:00",
+        "checked": "2026-12-01T08:15:40+00:00",
         "ok": true,
-        "count": 32,
-        "new": 0,
-        "note": "Laatste 30 dagen: 32 van 32 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
+        "count": 33,
+        "new": 1,
+        "note": "Laatste 30 dagen: 33 van 33 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Nieuws": {
-        "checked": "2026-12-01T08:00:56+00:00",
+        "checked": "2026-12-01T08:15:43+00:00",
         "ok": true,
         "count": 62,
         "new": 0,
@@ -86266,29 +86398,29 @@
         "error": null
       },
       "In de media": {
-        "checked": "2026-12-01T08:00:56+00:00",
+        "checked": "2026-12-01T08:15:43+00:00",
         "ok": true,
         "note": "Google Nieuws even overgeslagen (te veel verzoeken); straks weer."
       }
     },
     "enkhuizen": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-01T08:00:57+00:00",
+        "checked": "2026-12-01T08:15:44+00:00",
         "ok": true,
-        "count": 107,
-        "new": 0,
-        "note": "Laatste 30 dagen: 107 van 107 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
+        "count": 110,
+        "new": 3,
+        "note": "Laatste 30 dagen: 110 van 110 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Raadsstukken": {
-        "checked": "2026-12-01T08:01:14+00:00",
+        "checked": "2026-12-01T08:15:44+00:00",
         "ok": true,
-        "count": 2,
+        "count": 0,
         "new": 0,
         "error": null,
-        "note": "gemeenteraad.enkhuizen.nl (GO. vergaderen). 2 vergaderpagina's bijgewerkt, 9 vergaderingen tussen 2026-10-02 en 2027-01-15, 96 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
+        "note": "gemeenteraad.enkhuizen.nl (GO. vergaderen). 0 vergaderpagina's bijgewerkt, 9 vergaderingen tussen 2026-10-02 en 2027-01-15, 96 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
       },
       "Nieuws": {
-        "checked": "2026-12-01T08:01:23+00:00",
+        "checked": "2026-12-01T08:15:53+00:00",
         "ok": true,
         "count": 65,
         "new": 0,
@@ -86296,12 +86428,12 @@
         "error": null
       },
       "In de media": {
-        "checked": "2026-12-01T08:01:23+00:00",
+        "checked": "2026-12-01T08:15:53+00:00",
         "ok": true,
         "note": "Google Nieuws even overgeslagen (te veel verzoeken); straks weer."
       },
       "Raadsinstrumenten": {
-        "checked": "2026-12-01T08:01:21+00:00",
+        "checked": "2026-12-01T08:15:51+00:00",
         "ok": true,
         "count": 54,
         "new": 0,
@@ -86311,22 +86443,22 @@
     },
     "drechterland": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-01T08:01:25+00:00",
+        "checked": "2026-12-01T08:15:54+00:00",
         "ok": true,
         "count": 49,
         "new": 0,
         "note": "Laatste 30 dagen: 49 van 49 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Raadsstukken": {
-        "checked": "2026-12-01T08:01:49+00:00",
+        "checked": "2026-12-01T08:15:54+00:00",
         "ok": true,
-        "count": 3,
+        "count": 0,
         "new": 0,
         "error": null,
-        "note": "gemeenteraad.drechterland.nl (GO. vergaderen). 3 vergaderpagina's bijgewerkt, 15 vergaderingen tussen 2026-10-02 en 2027-01-15, 144 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
+        "note": "gemeenteraad.drechterland.nl (GO. vergaderen). 0 vergaderpagina's bijgewerkt, 15 vergaderingen tussen 2026-10-02 en 2027-01-15, 144 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
       },
       "Nieuws": {
-        "checked": "2026-12-01T08:01:58+00:00",
+        "checked": "2026-12-01T08:16:04+00:00",
         "ok": true,
         "count": 64,
         "new": 0,
@@ -86334,12 +86466,12 @@
         "error": null
       },
       "In de media": {
-        "checked": "2026-12-01T08:01:58+00:00",
+        "checked": "2026-12-01T08:16:04+00:00",
         "ok": true,
         "note": "Google Nieuws even overgeslagen (te veel verzoeken); straks weer."
       },
       "Raadsinstrumenten": {
-        "checked": "2026-12-01T08:01:56+00:00",
+        "checked": "2026-12-01T08:16:01+00:00",
         "ok": true,
         "count": 54,
         "new": 0,
@@ -86349,7 +86481,7 @@
     },
     "algemeen": {
       "Woo-publicaties": {
-        "checked": "2026-12-01T07:16:02+00:00",
+        "checked": "2026-12-01T08:16:16+00:00",
         "ok": true,
         "count": 0,
         "new": 0,
@@ -86357,25 +86489,25 @@
         "note": "open.overheid.nl (Woo-publicaties, laatste 45 dagen): alles wat de drie gemeenten openbaar maken, plus documenten van andere overheden met een van de plaatsen in titel of omschrijving. Eén keer per uur."
       },
       "Termijn raadsvragen": {
-        "checked": "2026-12-01T08:01:58+00:00",
+        "checked": "2026-12-01T08:16:16+00:00",
         "ok": true,
         "count": 0,
         "note": "0 raadsvragen staan langer open dan de termijn uit het reglement van orde (Medemblik en Opmeer: 30 dagen). Een uitstelbericht aan de vragensteller is in het portaal niet te zien."
       },
       "Documentcontrole": {
-        "checked": "2026-12-01T08:02:13+00:00",
+        "checked": "2026-12-01T08:16:25+00:00",
         "ok": true,
-        "count": 7,
+        "count": 4,
         "errors": 0,
-        "note": "7 documenten gecontroleerd (0 pdf), 618 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
+        "note": "4 documenten gecontroleerd (0 pdf), 618 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
       },
       "Trefwoorden": {
-        "checked": "2026-12-01T08:02:13+00:00",
+        "checked": "2026-12-01T08:16:25+00:00",
         "ok": true,
         "note": "Nog geen trefwoorden ingesteld (trefwoorden.txt). Deze run 0 stukken doorzocht, 0 nieuwe treffer(s). Gezocht wordt in titel, omschrijving en de volledige tekst van pdf’s, pagina’s en bijlagen."
       },
       "Meldingen": {
-        "checked": "2026-12-01T08:02:13+00:00",
+        "checked": "2026-12-01T08:16:25+00:00",
         "ok": true,
         "note": "Pushmeldingen niet ingesteld (geheim NTFY_TOPIC ontbreekt). Dagelijkse e-mail niet ingesteld (geheimen MAIL_USER en MAIL_APP_PASSWORD ontbreken).",
         "error": null
@@ -87046,7 +87178,7 @@
       "drechterland": "2026-12-01T08:01:42+00:00"
     },
     "elders": {
-      "woo": "2026-12-01T07:15:54+00:00"
+      "woo": "2026-12-01T08:16:04+00:00"
     },
     "termijn_v1": true,
     "keywords": {
