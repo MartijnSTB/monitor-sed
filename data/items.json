@@ -5,6 +5,62 @@
     "stedebroec"
   ],
   "items": {
+    "d1ba4cc53a7a2f083f686bf0d51079a4ddc26c7840836ad81357a5a5ad39cfab": {
+      "title": "Persbericht Integrale controle in Westwoud leidt tot aantreffen goederen voor drugsproductie",
+      "url": "https://gemeenteraad.drechterland.nl/Documenten/raadsinstrumenten/Persbericht-Integrale-controle-in-Westwoud-leidt-tot-aantreffen-goederen-voor-drugsproductie/",
+      "source": "Raadsstukken",
+      "gemeente": "drechterland",
+      "first_seen": "2026-12-02T15:45:50+00:00",
+      "updated": "2026-12-02T15:45:50+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "excerpt": "Ingekomen stukken",
+      "kind": "raadsinstrument",
+      "afgedaan": false,
+      "rapport": "Ingekomen stukken",
+      "doc_date": "2026-12-02",
+      "doc_date_label": "bijgewerkt",
+      "last_seen": "2026-12-02",
+      "go_seen": true,
+      "missing_count": 0,
+      "text_hash": "eb484ac5d71e47f44cecd1fa1e0ada1e12b2f4d9969661f446797ecf00d20ddc",
+      "content_checked": "2026-12-02T15:45:53+00:00",
+      "kw_sig": "4f53cda18c2b|eb484ac5d71e47f44cecd1fa1e0ada1e12b2f4d9969661f446797ecf00d20ddc|Persbericht Integrale controle in Westwoud leidt tot aantreffen goederen voor drugsproductie|Ingekomen stukken"
+    },
+    "767d4ce6076180c4149bc5c53195595c55fb53e2f3211572216f44a6fac2ec37": {
+      "title": "Schriftelijke vragen CDA – Overlast en vernielingen Hoogkarspel",
+      "url": "https://gemeenteraad.drechterland.nl/Documenten/raadsinstrumenten/Schriftelijke-vragen-CDA-Overlast-en-vernielingen-Hoogkarspel/",
+      "source": "Raadsstukken",
+      "gemeente": "drechterland",
+      "first_seen": "2026-11-23T11:55:24+00:00",
+      "updated": "2026-12-02T15:45:47+00:00",
+      "last_change": "2026-12-02T15:45:47+00:00",
+      "hash": "",
+      "revisions": 2,
+      "excerpt": "Schriftelijke vragen · portefeuillehouder Bram Diepstraten · afgedaan 2026-12-02",
+      "kind": "raadsinstrument",
+      "rapport": "Schriftelijke vragen",
+      "doc_date": "2026-12-02",
+      "doc_date_label": "bijgewerkt",
+      "last_seen": "2026-12-02",
+      "go_seen": true,
+      "kw_sig": "4f53cda18c2b|b45ddcf6d2a02ece9fa348a698d7c24145c63dfd1e2e0aad93f90f33ab237c8b|Schriftelijke vragen CDA – Overlast en vernielingen Hoogkarspel|Schriftelijke vragen · portefeuillehouder Bram Diepstraten · afgedaan 2026-12-02",
+      "missing_count": 0,
+      "text_hash": "b45ddcf6d2a02ece9fa348a698d7c24145c63dfd1e2e0aad93f90f33ab237c8b",
+      "content_checked": "2026-12-02T13:18:07+00:00",
+      "changes": [
+        {
+          "at": "2026-12-02T15:45:47+00:00",
+          "type": "Beantwoord",
+          "summary": "afgedaan 2026-12-02",
+          "added": [],
+          "removed": []
+        }
+      ],
+      "change_type": "Beantwoord",
+      "antwoord_datum": "2026-12-02"
+    },
     "4fb60ad1a0efb078ec8c4f545c8bfb13ed47ed0d8f9bfa33b1b4eea4fb7f4b4b": {
       "title": "Raadsbrief provinciaal verdeelbesluit",
       "url": "https://gemeenteraad.drechterland.nl/Documenten/raadsinstrumenten/Raadsbrief-provinciaal-verdeelbesluit/",
@@ -3258,7 +3314,7 @@
       "last_change": "2026-12-01T20:02:26+00:00",
       "hash": "",
       "revisions": 2,
-      "excerpt": "Er vinden werkzaamheden plaats aan de Dorpsweg in Schellinkhout. Op 1, 2 en 3 december is de weg afgesloten voor al het verkeer. Op de dagen na 3 december is er een halve wegafsluiting. Het verkeer wordt omgeleid met borden. We verwachten dat de werkzaamheden half december worden afgerond.",
+      "excerpt": "Er vinden werkzaamheden plaats aan de Dorpsweg in Schellinkhout. Op 1, 2 en 3 december is de weg afgesloten voor al het verkeer. Op de dagen na 3 december is er een halve wegafsluiting. Het verkeer wordt omgeleid met borden. Fietsers en voetgangers kunnen langs de werkzaamheden lopen. We verwachten…",
       "doc_date": "2026-11-27",
       "doc_date_label": "publicatiedatum",
       "published_at": "2026-11-27T17:11:39+00:00",
@@ -3266,7 +3322,7 @@
       "missing_count": 0,
       "text_hash": "63e5c4c595e0b98380ff2c6b3528635979ff5c8dbd60a5cdaa30f7af4e2866ad",
       "content_checked": "2026-12-02T14:32:06+00:00",
-      "kw_sig": "4f53cda18c2b|63e5c4c595e0b98380ff2c6b3528635979ff5c8dbd60a5cdaa30f7af4e2866ad|Wegafsluiting Dorpsweg Schellinkhout|Er vinden werkzaamheden plaats aan de Dorpsweg in Schellinkhout. Op 1, 2 en 3 december is de weg afgesloten voor al het verkeer. Op de dagen na 3 december is er een halve wegafsluiting. Het verkeer wordt omgeleid met borden. We verwachten dat de werkzaamheden half december worden afgerond.",
+      "kw_sig": "4f53cda18c2b|63e5c4c595e0b98380ff2c6b3528635979ff5c8dbd60a5cdaa30f7af4e2866ad|Wegafsluiting Dorpsweg Schellinkhout|Er vinden werkzaamheden plaats aan de Dorpsweg in Schellinkhout. Op 1, 2 en 3 december is de weg afgesloten voor al het verkeer. Op de dagen na 3 december is er een halve wegafsluiting. Het verkeer wordt omgeleid met borden. Fietsers en voetgangers kunnen langs de werkzaamheden lopen. We verwachten…",
       "changes": [
         {
           "at": "2026-12-01T20:02:26+00:00",
@@ -24029,28 +24085,6 @@
       "text_hash": "11bf4d135d2ae969656ca48ec38e531a0b12b7fa992e40d579a0a3132121b20f",
       "content_checked": "2026-12-01T20:02:09+00:00",
       "kw_sig": "4f53cda18c2b|11bf4d135d2ae969656ca48ec38e531a0b12b7fa992e40d579a0a3132121b20f|Schriftelijke vragen CDA Drechterland Nieuweweg|Schriftelijke vragen · portefeuillehouder Idso Brouwer · afgedaan 2026-11-17"
-    },
-    "767d4ce6076180c4149bc5c53195595c55fb53e2f3211572216f44a6fac2ec37": {
-      "title": "Schriftelijke vragen CDA – Overlast en vernielingen Hoogkarspel",
-      "url": "https://gemeenteraad.drechterland.nl/Documenten/raadsinstrumenten/Schriftelijke-vragen-CDA-Overlast-en-vernielingen-Hoogkarspel/",
-      "source": "Raadsstukken",
-      "gemeente": "drechterland",
-      "first_seen": "2026-11-23T11:55:24+00:00",
-      "updated": "2026-11-23T11:55:24+00:00",
-      "last_change": null,
-      "hash": "",
-      "revisions": 1,
-      "excerpt": "Schriftelijke vragen · portefeuillehouder Bram Diepstraten",
-      "kind": "raadsinstrument",
-      "rapport": "Schriftelijke vragen",
-      "doc_date": "2026-11-06",
-      "doc_date_label": "bijgewerkt",
-      "last_seen": "2026-12-02",
-      "go_seen": true,
-      "kw_sig": "4f53cda18c2b|b45ddcf6d2a02ece9fa348a698d7c24145c63dfd1e2e0aad93f90f33ab237c8b|Schriftelijke vragen CDA – Overlast en vernielingen Hoogkarspel|Schriftelijke vragen · portefeuillehouder Bram Diepstraten",
-      "missing_count": 0,
-      "text_hash": "b45ddcf6d2a02ece9fa348a698d7c24145c63dfd1e2e0aad93f90f33ab237c8b",
-      "content_checked": "2026-12-02T13:18:07+00:00"
     },
     "d5f594db4c9ad443d162137095be5f6f12e1d9f484dbd2c524f0417d14010ac8": {
       "title": "PDL Schriftelijke vragen betreffende het rooien van het Voedselbos in Schellinkhout.",
@@ -88540,14 +88574,14 @@
   "status": {
     "stedebroec": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-02T15:30:47+00:00",
+        "checked": "2026-12-02T15:45:32+00:00",
         "ok": true,
         "count": 34,
         "new": 0,
         "note": "Laatste 30 dagen: 34 van 34 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Nieuws": {
-        "checked": "2026-12-02T15:30:49+00:00",
+        "checked": "2026-12-02T15:45:34+00:00",
         "ok": true,
         "count": 62,
         "new": 0,
@@ -88555,29 +88589,29 @@
         "error": null
       },
       "In de media": {
-        "checked": "2026-12-02T15:30:49+00:00",
+        "checked": "2026-12-02T15:45:34+00:00",
         "ok": true,
         "note": "Google Nieuws even overgeslagen (te veel verzoeken); straks weer."
       }
     },
     "enkhuizen": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-02T15:30:51+00:00",
+        "checked": "2026-12-02T15:45:35+00:00",
         "ok": true,
         "count": 114,
         "new": 0,
         "note": "Laatste 30 dagen: 114 van 114 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Raadsstukken": {
-        "checked": "2026-12-02T15:31:12+00:00",
+        "checked": "2026-12-02T15:45:35+00:00",
         "ok": true,
-        "count": 3,
+        "count": 0,
         "new": 0,
         "error": null,
-        "note": "gemeenteraad.enkhuizen.nl (GO. vergaderen). 3 vergaderpagina's bijgewerkt, 11 vergaderingen tussen 2026-10-03 en 2027-01-16, 96 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
+        "note": "gemeenteraad.enkhuizen.nl (GO. vergaderen). 0 vergaderpagina's bijgewerkt, 11 vergaderingen tussen 2026-10-03 en 2027-01-16, 96 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
       },
       "Nieuws": {
-        "checked": "2026-12-02T15:31:22+00:00",
+        "checked": "2026-12-02T15:45:44+00:00",
         "ok": true,
         "count": 65,
         "new": 0,
@@ -88585,12 +88619,12 @@
         "error": null
       },
       "In de media": {
-        "checked": "2026-12-02T15:31:22+00:00",
+        "checked": "2026-12-02T15:45:44+00:00",
         "ok": true,
         "note": "Google Nieuws even overgeslagen (te veel verzoeken); straks weer."
       },
       "Raadsinstrumenten": {
-        "checked": "2026-12-02T15:31:20+00:00",
+        "checked": "2026-12-02T15:45:42+00:00",
         "ok": true,
         "count": 54,
         "new": 0,
@@ -88600,22 +88634,22 @@
     },
     "drechterland": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-02T15:31:23+00:00",
+        "checked": "2026-12-02T15:45:45+00:00",
         "ok": true,
         "count": 54,
         "new": 0,
         "note": "Laatste 30 dagen: 54 van 54 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Raadsstukken": {
-        "checked": "2026-12-02T15:31:43+00:00",
+        "checked": "2026-12-02T15:45:45+00:00",
         "ok": true,
-        "count": 3,
+        "count": 0,
         "new": 0,
         "error": null,
-        "note": "gemeenteraad.drechterland.nl (GO. vergaderen). 3 vergaderpagina's bijgewerkt, 15 vergaderingen tussen 2026-10-03 en 2027-01-16, 144 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
+        "note": "gemeenteraad.drechterland.nl (GO. vergaderen). 0 vergaderpagina's bijgewerkt, 15 vergaderingen tussen 2026-10-03 en 2027-01-16, 144 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
       },
       "Nieuws": {
-        "checked": "2026-12-02T15:31:51+00:00",
+        "checked": "2026-12-02T15:45:53+00:00",
         "ok": true,
         "count": 65,
         "new": 0,
@@ -88623,15 +88657,15 @@
         "error": null
       },
       "In de media": {
-        "checked": "2026-12-02T15:31:51+00:00",
+        "checked": "2026-12-02T15:45:53+00:00",
         "ok": true,
         "note": "Google Nieuws even overgeslagen (te veel verzoeken); straks weer."
       },
       "Raadsinstrumenten": {
-        "checked": "2026-12-02T15:31:48+00:00",
+        "checked": "2026-12-02T15:45:50+00:00",
         "ok": true,
         "count": 54,
-        "new": 0,
+        "new": 1,
         "error": null,
         "note": "Overzichten op gemeenteraad.drechterland.nl: raadsbrieven (in de kolom College), schriftelijke en technische vragen, moties, amendementen, toezeggingen en ingekomen stukken. Steeds de 10 laatst bijgewerkte per overzicht."
       }
@@ -88646,25 +88680,25 @@
         "note": "open.overheid.nl (Woo-publicaties, laatste 45 dagen): alles wat de drie gemeenten openbaar maken, plus documenten van andere overheden met een van de plaatsen in titel of omschrijving. Eén keer per uur."
       },
       "Termijn raadsvragen": {
-        "checked": "2026-12-02T15:31:51+00:00",
+        "checked": "2026-12-02T15:45:53+00:00",
         "ok": true,
         "count": 0,
         "note": "0 raadsvragen staan langer open dan de termijn uit het reglement van orde (Medemblik en Opmeer: 30 dagen). Een uitstelbericht aan de vragensteller is in het portaal niet te zien."
       },
       "Documentcontrole": {
-        "checked": "2026-12-02T15:31:51+00:00",
+        "checked": "2026-12-02T15:45:53+00:00",
         "ok": true,
-        "count": 0,
+        "count": 1,
         "errors": 0,
-        "note": "0 documenten gecontroleerd (0 pdf), 632 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
+        "note": "1 documenten gecontroleerd (0 pdf), 633 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
       },
       "Trefwoorden": {
-        "checked": "2026-12-02T15:31:51+00:00",
+        "checked": "2026-12-02T15:45:53+00:00",
         "ok": true,
         "note": "Nog geen trefwoorden ingesteld (trefwoorden.txt). Deze run 0 stukken doorzocht, 0 nieuwe treffer(s). Gezocht wordt in titel, omschrijving en de volledige tekst van pdf’s, pagina’s en bijlagen."
       },
       "Meldingen": {
-        "checked": "2026-12-02T15:31:51+00:00",
+        "checked": "2026-12-02T15:45:53+00:00",
         "ok": true,
         "note": "Pushmeldingen niet ingesteld (geheim NTFY_TOPIC ontbreekt). Dagelijkse e-mail niet ingesteld (geheimen MAIL_USER en MAIL_APP_PASSWORD ontbreken).",
         "error": null
