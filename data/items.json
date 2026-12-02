@@ -5,6 +5,36 @@
     "stedebroec"
   ],
   "items": {
+    "734a715877d12178ee9a6c124f16d1e9d80e164cb9d2d1d844944bb9aa77556a": {
+      "title": "Commissie Sociaal Domein Financien Bedrijfsvoering SFB 9 december 2026 20:00",
+      "url": "https://gemeenteraad.enkhuizen.nl/Vergaderingen/Commissie-Sociaal-Domein-Financien-Bedrijfsvoering-SFB/2026/09-december/20:00",
+      "source": "Raadsportaal",
+      "gemeente": "enkhuizen",
+      "first_seen": "2026-12-02T09:01:17+00:00",
+      "updated": "2026-12-02T13:03:16+00:00",
+      "last_change": "2026-12-02T13:03:16+00:00",
+      "hash": "",
+      "revisions": 2,
+      "excerpt": "",
+      "kind": "vergadering",
+      "doc_date": "2026-12-09",
+      "doc_date_label": "vergaderdatum",
+      "last_seen": "2026-12-02",
+      "kw_sig": "4f53cda18c2b||Commissie Sociaal Domein Financien Bedrijfsvoering SFB 9 december 2026 20:00|",
+      "changes": [
+        {
+          "at": "2026-12-02T13:03:16+00:00",
+          "type": "Agenda gewijzigd",
+          "summary": "2 punt(en) erbij",
+          "added": [
+            "6 Najaarsnota 2026",
+            "7 Belastingverordeningen 2027"
+          ],
+          "removed": []
+        }
+      ],
+      "change_type": "Agenda gewijzigd"
+    },
     "88cda50dc43cf510a5b6da3efd3eb6670424efcb5002db67012b6affb057b4c1": {
       "title": "Uitnodiging VNG Bestuurdersdag en Najaars ALV | 11 december 2026",
       "url": "https://gemeenteraad.drechterland.nl/Documenten/raadsinstrumenten/Uitnodiging-VNG-Bestuurdersdag-en-Najaars-ALV-11-december-2026-1/",
@@ -240,23 +270,6 @@
       "text_hash": "920eab93108dcea2efc91ef888c0637fa74cd1f5a4e6a90632fd4ce8728683b9",
       "content_checked": "2026-12-02T11:02:08+00:00",
       "kw_sig": "4f53cda18c2b|920eab93108dcea2efc91ef888c0637fa74cd1f5a4e6a90632fd4ce8728683b9|Agenda en stukken Algemeen Bestuur Recreatieschap WestFriesland - 9 december 2026|Ingekomen stukken · afgedaan 2026-12-02"
-    },
-    "734a715877d12178ee9a6c124f16d1e9d80e164cb9d2d1d844944bb9aa77556a": {
-      "title": "Commissie Sociaal Domein Financien Bedrijfsvoering SFB 9 december 2026 20:00",
-      "url": "https://gemeenteraad.enkhuizen.nl/Vergaderingen/Commissie-Sociaal-Domein-Financien-Bedrijfsvoering-SFB/2026/09-december/20:00",
-      "source": "Raadsportaal",
-      "gemeente": "enkhuizen",
-      "first_seen": "2026-12-02T09:01:17+00:00",
-      "updated": "2026-12-02T09:01:17+00:00",
-      "last_change": null,
-      "hash": "",
-      "revisions": 1,
-      "excerpt": "",
-      "kind": "vergadering",
-      "doc_date": "2026-12-09",
-      "doc_date_label": "vergaderdatum",
-      "last_seen": "2026-12-02",
-      "kw_sig": "4f53cda18c2b||Commissie Sociaal Domein Financien Bedrijfsvoering SFB 9 december 2026 20:00|"
     },
     "250fde62a9603188ebe93b233f83a9af28b91334ddf247b712567b258875dea9": {
       "title": "Melding ontvangen voor Dr. Wijtemalaan 31 M te Westwoud (Gesloten bodemenergiesysteem)",
@@ -8155,6 +8168,11 @@
           "date": "2026-12-01",
           "meeting": "Commissie Sociaal Domein Financien Bedrijfsvoering SFB 1 december 2026 20:00",
           "agendapunt": "7 Belastingverordeningen 2027"
+        },
+        {
+          "date": "2026-12-09",
+          "meeting": "Commissie Sociaal Domein Financien Bedrijfsvoering SFB 9 december 2026 20:00",
+          "agendapunt": "7 Belastingverordeningen 2027"
         }
       ],
       "file_url": "https://gemeenteraad.enkhuizen.nl/Vergaderingen/Commissie-Sociaal-Domein-Financien-Bedrijfsvoering-SFB/2026/01-december/20:00/Belastingverordeningen-2027/8-1-Tarieventabel-behorende-bijde-Verordening-op-heffing-en-invordering-van-haven-en-liggelden-Enkhui.pdf",
@@ -8164,11 +8182,11 @@
       "meeting_title": "Commissie Sociaal Domein Financien Bedrijfsvoering SFB 1 december 2026 20:00",
       "agendapunt": "7 Belastingverordeningen 2027",
       "last_seen": "2026-12-02",
-      "excerpt": "Commissie Sociaal Domein Financien Bedrijfsvoering SFB 1 december 2026 20:00 · agendapunt 7 Belastingverordeningen 2027 · Raadsstukken",
+      "excerpt": "Commissie Sociaal Domein Financien Bedrijfsvoering SFB 1 december 2026 20:00 · agendapunt 7 Belastingverordeningen 2027 · Raadsstukken · ook in 1 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "63908f07da1c232cd2318d6238732448902ac3c10150c555e7d591f61d7d9ea5",
       "content_checked": "2026-12-02T10:31:55+00:00",
-      "kw_sig": "4f53cda18c2b|63908f07da1c232cd2318d6238732448902ac3c10150c555e7d591f61d7d9ea5|8.1 Tarieventabel behorende bijde Verordening op heffing en invordering van haven- en liggelden Enkhui|Commissie Sociaal Domein Financien Bedrijfsvoering SFB 1 december 2026 20:00 · agendapunt 7 Belastingverordeningen 2027 · Raadsstukken"
+      "kw_sig": "4f53cda18c2b|63908f07da1c232cd2318d6238732448902ac3c10150c555e7d591f61d7d9ea5|8.1 Tarieventabel behorende bijde Verordening op heffing en invordering van haven- en liggelden Enkhui|Commissie Sociaal Domein Financien Bedrijfsvoering SFB 1 december 2026 20:00 · agendapunt 7 Belastingverordeningen 2027 · Raadsstukken · ook in 1 andere vergadering(en)"
     },
     "b7c7101f4034b4bafc95f2783b69cb1b5e659e97f84ec363e581c73c6136c21e": {
       "title": "Kennisgeving besluit op aanvraag, Kerkbuurt 62, 1608EN Wijdenes",
@@ -14587,7 +14605,7 @@
       "go_seen": true,
       "missing_count": 0,
       "text_hash": "8f501690f6c1a2a444ca7f006f0b91b0c93a4f0002ca57159c9a56bf54566a09",
-      "content_checked": "2026-12-02T07:01:56+00:00",
+      "content_checked": "2026-12-02T13:05:00+00:00",
       "kw_sig": "4f53cda18c2b|8f501690f6c1a2a444ca7f006f0b91b0c93a4f0002ca57159c9a56bf54566a09|Brief inwoner Hoorn - Verkeersveiligheid Zuiderdijk, oproep tot effectieve maatregelen|Ingekomen stukken · afgedaan 2026-11-27"
     },
     "696a75dfda2cbed90398c9d9c37b8f38e309e94f22d308f66fb4ea1753b86f4a": {
@@ -15755,7 +15773,7 @@
       "go_seen": true,
       "missing_count": 0,
       "text_hash": "11fb7fda94ce0ad1ed5401a0f3a77b93b14ecd2346d10c46dfa3cc744a8db6fe",
-      "content_checked": "2026-12-02T07:01:58+00:00",
+      "content_checked": "2026-12-02T13:05:02+00:00",
       "kw_sig": "4f53cda18c2b|11fb7fda94ce0ad1ed5401a0f3a77b93b14ecd2346d10c46dfa3cc744a8db6fe|Platform31 Nieuwsbrief | 26 november 2026|Ingekomen stukken"
     },
     "0ecf1d38bd06501ba88c963e13957f02bc7e0b0279bde985e66603857ac72fa4": {
@@ -15778,7 +15796,7 @@
       "go_seen": true,
       "missing_count": 0,
       "text_hash": "2181c2869437e59c92545dd6c9d4afbca54ec729111ad1974d283005356bcc1b",
-      "content_checked": "2026-12-02T07:01:59+00:00",
+      "content_checked": "2026-12-02T13:05:03+00:00",
       "kw_sig": "4f53cda18c2b|2181c2869437e59c92545dd6c9d4afbca54ec729111ad1974d283005356bcc1b|Lbr. 26/049 - Eerste nazending Najaars ALV: ‘Samenwerkingsagenda’|Ingekomen stukken"
     },
     "d7f31b1ee478886e5959427b238217c920b6fca85c2002f2dfbde0b0529e1b9b": {
@@ -15800,7 +15818,7 @@
       "go_seen": true,
       "missing_count": 0,
       "text_hash": "4cb34060bd0e29776c142c8dfa250c7abbfe95c5c5baab168d2f06657e43ee2a",
-      "content_checked": "2026-12-02T07:02:00+00:00",
+      "content_checked": "2026-12-02T13:05:03+00:00",
       "kw_sig": "4f53cda18c2b|4cb34060bd0e29776c142c8dfa250c7abbfe95c5c5baab168d2f06657e43ee2a|Schriftelijke vragen VVD lekkage Westwijzer|Schriftelijke vragen · portefeuillehouder Idso Brouwer, Sjon Wagenaar"
     },
     "5f1fffa616b5c21dc8f7df62ed3f60cdaa475b8d91e2ea8ef5a019b12c5e5369": {
@@ -17685,7 +17703,7 @@
       "go_seen": true,
       "missing_count": 0,
       "text_hash": "8121fc19e4f791472f84edc004e455c3eeca977511b48190b9b09070a623a673",
-      "content_checked": "2026-12-02T07:01:57+00:00",
+      "content_checked": "2026-12-02T13:05:01+00:00",
       "kw_sig": "4f53cda18c2b|8121fc19e4f791472f84edc004e455c3eeca977511b48190b9b09070a623a673|17. Ledenbrief VNG - Lbr. 26/049 - Eerste nazending Najaars ALV: 'Samenwerkingsagenda'|Ingekomen stukken · afgedaan 2026-12-15"
     },
     "130f065ce44aaffa97c3fb958c10956c969d1d78ffd2479b84dcf833d1026e80": {
@@ -36003,6 +36021,11 @@
           "date": "2026-12-01",
           "meeting": "Commissie Sociaal Domein Financien Bedrijfsvoering SFB 1 december 2026 20:00",
           "agendapunt": "6 Najaarsnota 2026"
+        },
+        {
+          "date": "2026-12-09",
+          "meeting": "Commissie Sociaal Domein Financien Bedrijfsvoering SFB 9 december 2026 20:00",
+          "agendapunt": "6 Najaarsnota 2026"
         }
       ],
       "file_url": "https://gemeenteraad.enkhuizen.nl/Vergaderingen/Commissie-Sociaal-Domein-Financien-Bedrijfsvoering-SFB/2026/01-december/20:00/Najaarsnota-2026/Najaarsnota-2026-raadsVOORSTEL-1.pdf",
@@ -36012,11 +36035,11 @@
       "meeting_title": "Commissie Sociaal Domein Financien Bedrijfsvoering SFB 1 december 2026 20:00",
       "agendapunt": "6 Najaarsnota 2026",
       "last_seen": "2026-12-02",
-      "excerpt": "Commissie Sociaal Domein Financien Bedrijfsvoering SFB 1 december 2026 20:00 · agendapunt 6 Najaarsnota 2026 · Raadsvoorstel",
+      "excerpt": "Commissie Sociaal Domein Financien Bedrijfsvoering SFB 1 december 2026 20:00 · agendapunt 6 Najaarsnota 2026 · Raadsvoorstel · ook in 1 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "8c89707e49a520955ab0274fe7c2a3ff91f51688bafe4920caa74dc6e8649ad0",
       "content_checked": "2026-12-02T08:17:01+00:00",
-      "kw_sig": "4f53cda18c2b|8c89707e49a520955ab0274fe7c2a3ff91f51688bafe4920caa74dc6e8649ad0|Najaarsnota 2026 - raadsVOORSTEL|Commissie Sociaal Domein Financien Bedrijfsvoering SFB 1 december 2026 20:00 · agendapunt 6 Najaarsnota 2026 · Raadsvoorstel"
+      "kw_sig": "4f53cda18c2b|8c89707e49a520955ab0274fe7c2a3ff91f51688bafe4920caa74dc6e8649ad0|Najaarsnota 2026 - raadsVOORSTEL|Commissie Sociaal Domein Financien Bedrijfsvoering SFB 1 december 2026 20:00 · agendapunt 6 Najaarsnota 2026 · Raadsvoorstel · ook in 1 andere vergadering(en)"
     },
     "d4c33d8ea0d9f9a1afbee81cce2ba84b8ef2276221b02931c94265acc89caf47": {
       "title": "Najaarsnota 2026 - raadsBESLUIT",
@@ -36034,6 +36057,11 @@
           "date": "2026-12-01",
           "meeting": "Commissie Sociaal Domein Financien Bedrijfsvoering SFB 1 december 2026 20:00",
           "agendapunt": "6 Najaarsnota 2026"
+        },
+        {
+          "date": "2026-12-09",
+          "meeting": "Commissie Sociaal Domein Financien Bedrijfsvoering SFB 9 december 2026 20:00",
+          "agendapunt": "6 Najaarsnota 2026"
         }
       ],
       "file_url": "https://gemeenteraad.enkhuizen.nl/Vergaderingen/Commissie-Sociaal-Domein-Financien-Bedrijfsvoering-SFB/2026/01-december/20:00/Najaarsnota-2026/Najaarsnota-2026-raadsBESLUIT.pdf",
@@ -36043,11 +36071,11 @@
       "meeting_title": "Commissie Sociaal Domein Financien Bedrijfsvoering SFB 1 december 2026 20:00",
       "agendapunt": "6 Najaarsnota 2026",
       "last_seen": "2026-12-02",
-      "excerpt": "Commissie Sociaal Domein Financien Bedrijfsvoering SFB 1 december 2026 20:00 · agendapunt 6 Najaarsnota 2026 · Raadsbesluit",
+      "excerpt": "Commissie Sociaal Domein Financien Bedrijfsvoering SFB 1 december 2026 20:00 · agendapunt 6 Najaarsnota 2026 · Raadsbesluit · ook in 1 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "a08d149c70dd147455699ea433f84fcd99bbfcde5afceb7d3afbc052dd17d7c7",
       "content_checked": "2026-12-02T08:17:02+00:00",
-      "kw_sig": "4f53cda18c2b|a08d149c70dd147455699ea433f84fcd99bbfcde5afceb7d3afbc052dd17d7c7|Najaarsnota 2026 - raadsBESLUIT|Commissie Sociaal Domein Financien Bedrijfsvoering SFB 1 december 2026 20:00 · agendapunt 6 Najaarsnota 2026 · Raadsbesluit"
+      "kw_sig": "4f53cda18c2b|a08d149c70dd147455699ea433f84fcd99bbfcde5afceb7d3afbc052dd17d7c7|Najaarsnota 2026 - raadsBESLUIT|Commissie Sociaal Domein Financien Bedrijfsvoering SFB 1 december 2026 20:00 · agendapunt 6 Najaarsnota 2026 · Raadsbesluit · ook in 1 andere vergadering(en)"
     },
     "1829eabd25d07bdb9a8952264d4fcc409ec75a6509e86ca88a854d56c3b74f5e": {
       "title": "Bijlage 1. Najaarsnota 2026 Enkhuizen",
@@ -36065,6 +36093,11 @@
           "date": "2026-12-01",
           "meeting": "Commissie Sociaal Domein Financien Bedrijfsvoering SFB 1 december 2026 20:00",
           "agendapunt": "6 Najaarsnota 2026"
+        },
+        {
+          "date": "2026-12-09",
+          "meeting": "Commissie Sociaal Domein Financien Bedrijfsvoering SFB 9 december 2026 20:00",
+          "agendapunt": "6 Najaarsnota 2026"
         }
       ],
       "file_url": "https://gemeenteraad.enkhuizen.nl/Vergaderingen/Commissie-Sociaal-Domein-Financien-Bedrijfsvoering-SFB/2026/01-december/20:00/Najaarsnota-2026/Bijlage-1-Najaarsnota-2026-Enkhuizen.pdf",
@@ -36074,11 +36107,11 @@
       "meeting_title": "Commissie Sociaal Domein Financien Bedrijfsvoering SFB 1 december 2026 20:00",
       "agendapunt": "6 Najaarsnota 2026",
       "last_seen": "2026-12-02",
-      "excerpt": "Commissie Sociaal Domein Financien Bedrijfsvoering SFB 1 december 2026 20:00 · agendapunt 6 Najaarsnota 2026 · Raadsstukken",
+      "excerpt": "Commissie Sociaal Domein Financien Bedrijfsvoering SFB 1 december 2026 20:00 · agendapunt 6 Najaarsnota 2026 · Raadsstukken · ook in 1 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "40475ac49a3f60ae990395e4c5c0fafc81985e92b72ba998fef866ec41e373c8",
       "content_checked": "2026-12-02T08:17:06+00:00",
-      "kw_sig": "4f53cda18c2b|40475ac49a3f60ae990395e4c5c0fafc81985e92b72ba998fef866ec41e373c8|Bijlage 1. Najaarsnota 2026 Enkhuizen|Commissie Sociaal Domein Financien Bedrijfsvoering SFB 1 december 2026 20:00 · agendapunt 6 Najaarsnota 2026 · Raadsstukken"
+      "kw_sig": "4f53cda18c2b|40475ac49a3f60ae990395e4c5c0fafc81985e92b72ba998fef866ec41e373c8|Bijlage 1. Najaarsnota 2026 Enkhuizen|Commissie Sociaal Domein Financien Bedrijfsvoering SFB 1 december 2026 20:00 · agendapunt 6 Najaarsnota 2026 · Raadsstukken · ook in 1 andere vergadering(en)"
     },
     "a4d2a6eb4d0cbffe5c14f42f80108beb450eb3cf0447d6fb18cbc8651cd15287": {
       "title": "Belastingmaatregelen Enkhuizen 2027 - raadsVOORSTEL",
@@ -36096,6 +36129,11 @@
           "date": "2026-12-01",
           "meeting": "Commissie Sociaal Domein Financien Bedrijfsvoering SFB 1 december 2026 20:00",
           "agendapunt": "7 Belastingverordeningen 2027"
+        },
+        {
+          "date": "2026-12-09",
+          "meeting": "Commissie Sociaal Domein Financien Bedrijfsvoering SFB 9 december 2026 20:00",
+          "agendapunt": "7 Belastingverordeningen 2027"
         }
       ],
       "file_url": "https://gemeenteraad.enkhuizen.nl/Vergaderingen/Commissie-Sociaal-Domein-Financien-Bedrijfsvoering-SFB/2026/01-december/20:00/Belastingverordeningen-2027/01-Raadsvoorstel-Belastingmaatregelen-Enkhuizen-2027.pdf",
@@ -36105,11 +36143,11 @@
       "meeting_title": "Commissie Sociaal Domein Financien Bedrijfsvoering SFB 1 december 2026 20:00",
       "agendapunt": "7 Belastingverordeningen 2027",
       "last_seen": "2026-12-02",
-      "excerpt": "Commissie Sociaal Domein Financien Bedrijfsvoering SFB 1 december 2026 20:00 · agendapunt 7 Belastingverordeningen 2027 · Raadsvoorstel",
+      "excerpt": "Commissie Sociaal Domein Financien Bedrijfsvoering SFB 1 december 2026 20:00 · agendapunt 7 Belastingverordeningen 2027 · Raadsvoorstel · ook in 1 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "97aeadfe632895d61e5e5e82e04dd1832415e47094f96c1fb3ff15e928c38105",
       "content_checked": "2026-12-02T08:17:07+00:00",
-      "kw_sig": "4f53cda18c2b|97aeadfe632895d61e5e5e82e04dd1832415e47094f96c1fb3ff15e928c38105|Belastingmaatregelen Enkhuizen 2027 - raadsVOORSTEL|Commissie Sociaal Domein Financien Bedrijfsvoering SFB 1 december 2026 20:00 · agendapunt 7 Belastingverordeningen 2027 · Raadsvoorstel"
+      "kw_sig": "4f53cda18c2b|97aeadfe632895d61e5e5e82e04dd1832415e47094f96c1fb3ff15e928c38105|Belastingmaatregelen Enkhuizen 2027 - raadsVOORSTEL|Commissie Sociaal Domein Financien Bedrijfsvoering SFB 1 december 2026 20:00 · agendapunt 7 Belastingverordeningen 2027 · Raadsvoorstel · ook in 1 andere vergadering(en)"
     },
     "b3de4157ff42b01c379cbe52989077bb61863eb6e65dbf7a66ef5a812974f16f": {
       "title": "1. Verordening onroerendezaakbelastingen Enkhuizen 2027",
@@ -36127,6 +36165,11 @@
           "date": "2026-12-01",
           "meeting": "Commissie Sociaal Domein Financien Bedrijfsvoering SFB 1 december 2026 20:00",
           "agendapunt": "7 Belastingverordeningen 2027"
+        },
+        {
+          "date": "2026-12-09",
+          "meeting": "Commissie Sociaal Domein Financien Bedrijfsvoering SFB 9 december 2026 20:00",
+          "agendapunt": "7 Belastingverordeningen 2027"
         }
       ],
       "file_url": "https://gemeenteraad.enkhuizen.nl/Vergaderingen/Commissie-Sociaal-Domein-Financien-Bedrijfsvoering-SFB/2026/01-december/20:00/Belastingverordeningen-2027/1-Verordening-onroerendezaakbelastingen-Enkhuizen-2027.pdf",
@@ -36136,11 +36179,11 @@
       "meeting_title": "Commissie Sociaal Domein Financien Bedrijfsvoering SFB 1 december 2026 20:00",
       "agendapunt": "7 Belastingverordeningen 2027",
       "last_seen": "2026-12-02",
-      "excerpt": "Commissie Sociaal Domein Financien Bedrijfsvoering SFB 1 december 2026 20:00 · agendapunt 7 Belastingverordeningen 2027 · Raadsbesluit",
+      "excerpt": "Commissie Sociaal Domein Financien Bedrijfsvoering SFB 1 december 2026 20:00 · agendapunt 7 Belastingverordeningen 2027 · Raadsbesluit · ook in 1 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "4e3c5d43c5d50839db81ac232b6239e0ccf3f95b14b27a46672b5b1b6d3b8981",
       "content_checked": "2026-12-02T08:17:08+00:00",
-      "kw_sig": "4f53cda18c2b|4e3c5d43c5d50839db81ac232b6239e0ccf3f95b14b27a46672b5b1b6d3b8981|1. Verordening onroerendezaakbelastingen Enkhuizen 2027|Commissie Sociaal Domein Financien Bedrijfsvoering SFB 1 december 2026 20:00 · agendapunt 7 Belastingverordeningen 2027 · Raadsbesluit"
+      "kw_sig": "4f53cda18c2b|4e3c5d43c5d50839db81ac232b6239e0ccf3f95b14b27a46672b5b1b6d3b8981|1. Verordening onroerendezaakbelastingen Enkhuizen 2027|Commissie Sociaal Domein Financien Bedrijfsvoering SFB 1 december 2026 20:00 · agendapunt 7 Belastingverordeningen 2027 · Raadsbesluit · ook in 1 andere vergadering(en)"
     },
     "bf0cad0473974967fc8aee49c2b13de86bf56f7bc5d9bfe3c29796b6f7e539cb": {
       "title": "2. Verordening belasting op roerende woon-en bedrijfsruimten Enkhuizen 2027",
@@ -36158,6 +36201,11 @@
           "date": "2026-12-01",
           "meeting": "Commissie Sociaal Domein Financien Bedrijfsvoering SFB 1 december 2026 20:00",
           "agendapunt": "7 Belastingverordeningen 2027"
+        },
+        {
+          "date": "2026-12-09",
+          "meeting": "Commissie Sociaal Domein Financien Bedrijfsvoering SFB 9 december 2026 20:00",
+          "agendapunt": "7 Belastingverordeningen 2027"
         }
       ],
       "file_url": "https://gemeenteraad.enkhuizen.nl/Vergaderingen/Commissie-Sociaal-Domein-Financien-Bedrijfsvoering-SFB/2026/01-december/20:00/Belastingverordeningen-2027/2-Verordening-belasting-op-roerende-woon-en-bedrijfsruimten-Enkhuizen-2027.pdf",
@@ -36167,14 +36215,14 @@
       "meeting_title": "Commissie Sociaal Domein Financien Bedrijfsvoering SFB 1 december 2026 20:00",
       "agendapunt": "7 Belastingverordeningen 2027",
       "last_seen": "2026-12-02",
-      "excerpt": "Commissie Sociaal Domein Financien Bedrijfsvoering SFB 1 december 2026 20:00 · agendapunt 7 Belastingverordeningen 2027 · Raadsbesluit",
+      "excerpt": "Commissie Sociaal Domein Financien Bedrijfsvoering SFB 1 december 2026 20:00 · agendapunt 7 Belastingverordeningen 2027 · Raadsbesluit · ook in 1 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "1b786849f18f877d41200d214e968b25170818e14709072eae63f272e76d51f6",
       "content_checked": "2026-12-02T08:17:09+00:00",
-      "kw_sig": "4f53cda18c2b|1b786849f18f877d41200d214e968b25170818e14709072eae63f272e76d51f6|2. Verordening belasting op roerende woon-en bedrijfsruimten Enkhuizen 2027|Commissie Sociaal Domein Financien Bedrijfsvoering SFB 1 december 2026 20:00 · agendapunt 7 Belastingverordeningen 2027 · Raadsbesluit"
+      "kw_sig": "4f53cda18c2b|1b786849f18f877d41200d214e968b25170818e14709072eae63f272e76d51f6|2. Verordening belasting op roerende woon-en bedrijfsruimten Enkhuizen 2027|Commissie Sociaal Domein Financien Bedrijfsvoering SFB 1 december 2026 20:00 · agendapunt 7 Belastingverordeningen 2027 · Raadsbesluit · ook in 1 andere vergadering(en)"
     },
     "828ad557f936ae60cb2d41b7c5ac874e17bf49c42a1eb5ded6e6e2588705b643": {
-      "title": "3. Verordening afvalstoffenheffing Enkhuizen 2027",
+      "title": "3. Verordening afvalstoffenheffing Enkhuizen 2027 *",
       "url": "https://gemeenteraad.enkhuizen.nl/Vergaderingen/Commissie-Sociaal-Domein-Financien-Bedrijfsvoering-SFB/2026/01-december/20:00/Belastingverordeningen-2027/3-Verordening-afvalstoffenheffing-Enkhuizen-2027.pdf",
       "source": "Raadsstukken",
       "gemeente": "enkhuizen",
@@ -36189,6 +36237,11 @@
           "date": "2026-12-01",
           "meeting": "Commissie Sociaal Domein Financien Bedrijfsvoering SFB 1 december 2026 20:00",
           "agendapunt": "7 Belastingverordeningen 2027"
+        },
+        {
+          "date": "2026-12-09",
+          "meeting": "Commissie Sociaal Domein Financien Bedrijfsvoering SFB 9 december 2026 20:00",
+          "agendapunt": "7 Belastingverordeningen 2027"
         }
       ],
       "file_url": "https://gemeenteraad.enkhuizen.nl/Vergaderingen/Commissie-Sociaal-Domein-Financien-Bedrijfsvoering-SFB/2026/01-december/20:00/Belastingverordeningen-2027/3-Verordening-afvalstoffenheffing-Enkhuizen-2027.pdf",
@@ -36198,11 +36251,11 @@
       "meeting_title": "Commissie Sociaal Domein Financien Bedrijfsvoering SFB 1 december 2026 20:00",
       "agendapunt": "7 Belastingverordeningen 2027",
       "last_seen": "2026-12-02",
-      "excerpt": "Commissie Sociaal Domein Financien Bedrijfsvoering SFB 1 december 2026 20:00 · agendapunt 7 Belastingverordeningen 2027 · Raadsbesluit",
+      "excerpt": "Commissie Sociaal Domein Financien Bedrijfsvoering SFB 1 december 2026 20:00 · agendapunt 7 Belastingverordeningen 2027 · Raadsbesluit · ook in 1 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "0419f3360fda6de36b028b98111f9d226d87c5ab9f6712a47ea67441c15eb86b",
       "content_checked": "2026-12-02T08:17:11+00:00",
-      "kw_sig": "4f53cda18c2b|0419f3360fda6de36b028b98111f9d226d87c5ab9f6712a47ea67441c15eb86b|3. Verordening afvalstoffenheffing Enkhuizen 2027|Commissie Sociaal Domein Financien Bedrijfsvoering SFB 1 december 2026 20:00 · agendapunt 7 Belastingverordeningen 2027 · Raadsbesluit"
+      "kw_sig": "4f53cda18c2b|0419f3360fda6de36b028b98111f9d226d87c5ab9f6712a47ea67441c15eb86b|3. Verordening afvalstoffenheffing Enkhuizen 2027 *|Commissie Sociaal Domein Financien Bedrijfsvoering SFB 1 december 2026 20:00 · agendapunt 7 Belastingverordeningen 2027 · Raadsbesluit · ook in 1 andere vergadering(en)"
     },
     "520192e387d029ad82f5be4ad87112355e664f69837e83bd137ac44836bb4e67": {
       "title": "4. Verordening reinigingsrechten Enkhuizen 2027",
@@ -36220,6 +36273,11 @@
           "date": "2026-12-01",
           "meeting": "Commissie Sociaal Domein Financien Bedrijfsvoering SFB 1 december 2026 20:00",
           "agendapunt": "7 Belastingverordeningen 2027"
+        },
+        {
+          "date": "2026-12-09",
+          "meeting": "Commissie Sociaal Domein Financien Bedrijfsvoering SFB 9 december 2026 20:00",
+          "agendapunt": "7 Belastingverordeningen 2027"
         }
       ],
       "file_url": "https://gemeenteraad.enkhuizen.nl/Vergaderingen/Commissie-Sociaal-Domein-Financien-Bedrijfsvoering-SFB/2026/01-december/20:00/Belastingverordeningen-2027/4-Verordening-reinigingsrechten-Enkhuizen-2027.pdf",
@@ -36229,11 +36287,11 @@
       "meeting_title": "Commissie Sociaal Domein Financien Bedrijfsvoering SFB 1 december 2026 20:00",
       "agendapunt": "7 Belastingverordeningen 2027",
       "last_seen": "2026-12-02",
-      "excerpt": "Commissie Sociaal Domein Financien Bedrijfsvoering SFB 1 december 2026 20:00 · agendapunt 7 Belastingverordeningen 2027 · Raadsbesluit",
+      "excerpt": "Commissie Sociaal Domein Financien Bedrijfsvoering SFB 1 december 2026 20:00 · agendapunt 7 Belastingverordeningen 2027 · Raadsbesluit · ook in 1 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "30fd1162e2e104135d90aa9d7842951723bf11783f8ad5f718975f185e6cae4b",
       "content_checked": "2026-12-02T08:17:12+00:00",
-      "kw_sig": "4f53cda18c2b|30fd1162e2e104135d90aa9d7842951723bf11783f8ad5f718975f185e6cae4b|4. Verordening reinigingsrechten Enkhuizen 2027|Commissie Sociaal Domein Financien Bedrijfsvoering SFB 1 december 2026 20:00 · agendapunt 7 Belastingverordeningen 2027 · Raadsbesluit"
+      "kw_sig": "4f53cda18c2b|30fd1162e2e104135d90aa9d7842951723bf11783f8ad5f718975f185e6cae4b|4. Verordening reinigingsrechten Enkhuizen 2027|Commissie Sociaal Domein Financien Bedrijfsvoering SFB 1 december 2026 20:00 · agendapunt 7 Belastingverordeningen 2027 · Raadsbesluit · ook in 1 andere vergadering(en)"
     },
     "cd2bf538fb74d0afe0b8653bb8e822773388e240423e02b9fb0492c8a7b3aa7f": {
       "title": "5. Verordening rioolheffing Enkhuizen 2027",
@@ -36251,6 +36309,11 @@
           "date": "2026-12-01",
           "meeting": "Commissie Sociaal Domein Financien Bedrijfsvoering SFB 1 december 2026 20:00",
           "agendapunt": "7 Belastingverordeningen 2027"
+        },
+        {
+          "date": "2026-12-09",
+          "meeting": "Commissie Sociaal Domein Financien Bedrijfsvoering SFB 9 december 2026 20:00",
+          "agendapunt": "7 Belastingverordeningen 2027"
         }
       ],
       "file_url": "https://gemeenteraad.enkhuizen.nl/Vergaderingen/Commissie-Sociaal-Domein-Financien-Bedrijfsvoering-SFB/2026/01-december/20:00/Belastingverordeningen-2027/5-Verordening-rioolheffing-Enkhuizen-2027.pdf",
@@ -36260,11 +36323,11 @@
       "meeting_title": "Commissie Sociaal Domein Financien Bedrijfsvoering SFB 1 december 2026 20:00",
       "agendapunt": "7 Belastingverordeningen 2027",
       "last_seen": "2026-12-02",
-      "excerpt": "Commissie Sociaal Domein Financien Bedrijfsvoering SFB 1 december 2026 20:00 · agendapunt 7 Belastingverordeningen 2027 · Raadsbesluit",
+      "excerpt": "Commissie Sociaal Domein Financien Bedrijfsvoering SFB 1 december 2026 20:00 · agendapunt 7 Belastingverordeningen 2027 · Raadsbesluit · ook in 1 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "57fc78b29564662e7061d9901adeb16a7f2d3ea1e09c90bc26e96560d1fd154f",
       "content_checked": "2026-12-02T08:17:13+00:00",
-      "kw_sig": "4f53cda18c2b|57fc78b29564662e7061d9901adeb16a7f2d3ea1e09c90bc26e96560d1fd154f|5. Verordening rioolheffing Enkhuizen 2027|Commissie Sociaal Domein Financien Bedrijfsvoering SFB 1 december 2026 20:00 · agendapunt 7 Belastingverordeningen 2027 · Raadsbesluit"
+      "kw_sig": "4f53cda18c2b|57fc78b29564662e7061d9901adeb16a7f2d3ea1e09c90bc26e96560d1fd154f|5. Verordening rioolheffing Enkhuizen 2027|Commissie Sociaal Domein Financien Bedrijfsvoering SFB 1 december 2026 20:00 · agendapunt 7 Belastingverordeningen 2027 · Raadsbesluit · ook in 1 andere vergadering(en)"
     },
     "450f34424b2311fd329dfe02d0a30182df2f220b5217e83650b199a84749e581": {
       "title": "6. Verordening begraaf- en grafrechten Enkhuizen 2027",
@@ -36282,6 +36345,11 @@
           "date": "2026-12-01",
           "meeting": "Commissie Sociaal Domein Financien Bedrijfsvoering SFB 1 december 2026 20:00",
           "agendapunt": "7 Belastingverordeningen 2027"
+        },
+        {
+          "date": "2026-12-09",
+          "meeting": "Commissie Sociaal Domein Financien Bedrijfsvoering SFB 9 december 2026 20:00",
+          "agendapunt": "7 Belastingverordeningen 2027"
         }
       ],
       "file_url": "https://gemeenteraad.enkhuizen.nl/Vergaderingen/Commissie-Sociaal-Domein-Financien-Bedrijfsvoering-SFB/2026/01-december/20:00/Belastingverordeningen-2027/6-Verordening-begraaf-en-grafrechten-Enkhuizen-2027.pdf",
@@ -36291,11 +36359,11 @@
       "meeting_title": "Commissie Sociaal Domein Financien Bedrijfsvoering SFB 1 december 2026 20:00",
       "agendapunt": "7 Belastingverordeningen 2027",
       "last_seen": "2026-12-02",
-      "excerpt": "Commissie Sociaal Domein Financien Bedrijfsvoering SFB 1 december 2026 20:00 · agendapunt 7 Belastingverordeningen 2027 · Raadsbesluit",
+      "excerpt": "Commissie Sociaal Domein Financien Bedrijfsvoering SFB 1 december 2026 20:00 · agendapunt 7 Belastingverordeningen 2027 · Raadsbesluit · ook in 1 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "ace9117e7267759e07786f6c34e10ac00a7799a94bd2704f85b5690d78124c50",
       "content_checked": "2026-12-02T08:17:15+00:00",
-      "kw_sig": "4f53cda18c2b|ace9117e7267759e07786f6c34e10ac00a7799a94bd2704f85b5690d78124c50|6. Verordening begraaf- en grafrechten Enkhuizen 2027|Commissie Sociaal Domein Financien Bedrijfsvoering SFB 1 december 2026 20:00 · agendapunt 7 Belastingverordeningen 2027 · Raadsbesluit"
+      "kw_sig": "4f53cda18c2b|ace9117e7267759e07786f6c34e10ac00a7799a94bd2704f85b5690d78124c50|6. Verordening begraaf- en grafrechten Enkhuizen 2027|Commissie Sociaal Domein Financien Bedrijfsvoering SFB 1 december 2026 20:00 · agendapunt 7 Belastingverordeningen 2027 · Raadsbesluit · ook in 1 andere vergadering(en)"
     },
     "2be307e5ae1b4631810dc5cc6de9ff076c393d46a9800cf0e9ca018b23e950a7": {
       "title": "6.1 Tarieventabel behorende bij de Verordening begraaf- en grafrechten Enkhuizen 2027",
@@ -36313,6 +36381,11 @@
           "date": "2026-12-01",
           "meeting": "Commissie Sociaal Domein Financien Bedrijfsvoering SFB 1 december 2026 20:00",
           "agendapunt": "7 Belastingverordeningen 2027"
+        },
+        {
+          "date": "2026-12-09",
+          "meeting": "Commissie Sociaal Domein Financien Bedrijfsvoering SFB 9 december 2026 20:00",
+          "agendapunt": "7 Belastingverordeningen 2027"
         }
       ],
       "file_url": "https://gemeenteraad.enkhuizen.nl/Vergaderingen/Commissie-Sociaal-Domein-Financien-Bedrijfsvoering-SFB/2026/01-december/20:00/Belastingverordeningen-2027/6-1-Tarieventabel-behorende-bij-de-Verordening-begraaf-en-grafrechten-Enkhuizen-2027.pdf",
@@ -36322,11 +36395,11 @@
       "meeting_title": "Commissie Sociaal Domein Financien Bedrijfsvoering SFB 1 december 2026 20:00",
       "agendapunt": "7 Belastingverordeningen 2027",
       "last_seen": "2026-12-02",
-      "excerpt": "Commissie Sociaal Domein Financien Bedrijfsvoering SFB 1 december 2026 20:00 · agendapunt 7 Belastingverordeningen 2027 · Raadsstukken",
+      "excerpt": "Commissie Sociaal Domein Financien Bedrijfsvoering SFB 1 december 2026 20:00 · agendapunt 7 Belastingverordeningen 2027 · Raadsstukken · ook in 1 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "bb8a4bcdf341bf6eaa9c7fc9b8d63ac3d453601966dda68dce9ca2b77382abda",
       "content_checked": "2026-12-02T08:17:16+00:00",
-      "kw_sig": "4f53cda18c2b|bb8a4bcdf341bf6eaa9c7fc9b8d63ac3d453601966dda68dce9ca2b77382abda|6.1 Tarieventabel behorende bij de Verordening begraaf- en grafrechten Enkhuizen 2027|Commissie Sociaal Domein Financien Bedrijfsvoering SFB 1 december 2026 20:00 · agendapunt 7 Belastingverordeningen 2027 · Raadsstukken"
+      "kw_sig": "4f53cda18c2b|bb8a4bcdf341bf6eaa9c7fc9b8d63ac3d453601966dda68dce9ca2b77382abda|6.1 Tarieventabel behorende bij de Verordening begraaf- en grafrechten Enkhuizen 2027|Commissie Sociaal Domein Financien Bedrijfsvoering SFB 1 december 2026 20:00 · agendapunt 7 Belastingverordeningen 2027 · Raadsstukken · ook in 1 andere vergadering(en)"
     },
     "32dda3256fa964e29b1e4b453e4fd89b04cc20251ccad7ed4f1b68319bc68e66": {
       "title": "7. Verordening forensenbelasting Enkhuizen 2027",
@@ -36344,6 +36417,11 @@
           "date": "2026-12-01",
           "meeting": "Commissie Sociaal Domein Financien Bedrijfsvoering SFB 1 december 2026 20:00",
           "agendapunt": "7 Belastingverordeningen 2027"
+        },
+        {
+          "date": "2026-12-09",
+          "meeting": "Commissie Sociaal Domein Financien Bedrijfsvoering SFB 9 december 2026 20:00",
+          "agendapunt": "7 Belastingverordeningen 2027"
         }
       ],
       "file_url": "https://gemeenteraad.enkhuizen.nl/Vergaderingen/Commissie-Sociaal-Domein-Financien-Bedrijfsvoering-SFB/2026/01-december/20:00/Belastingverordeningen-2027/7-Verordening-forensenbelasting-Enkhuizen-2027.pdf",
@@ -36353,14 +36431,14 @@
       "meeting_title": "Commissie Sociaal Domein Financien Bedrijfsvoering SFB 1 december 2026 20:00",
       "agendapunt": "7 Belastingverordeningen 2027",
       "last_seen": "2026-12-02",
-      "excerpt": "Commissie Sociaal Domein Financien Bedrijfsvoering SFB 1 december 2026 20:00 · agendapunt 7 Belastingverordeningen 2027 · Raadsbesluit",
+      "excerpt": "Commissie Sociaal Domein Financien Bedrijfsvoering SFB 1 december 2026 20:00 · agendapunt 7 Belastingverordeningen 2027 · Raadsbesluit · ook in 1 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "fa235ebd75b49f35fa2913c07a19986f9a4739bc104f607e3bf6695856d35336",
       "content_checked": "2026-12-02T08:17:17+00:00",
-      "kw_sig": "4f53cda18c2b|fa235ebd75b49f35fa2913c07a19986f9a4739bc104f607e3bf6695856d35336|7. Verordening forensenbelasting Enkhuizen 2027|Commissie Sociaal Domein Financien Bedrijfsvoering SFB 1 december 2026 20:00 · agendapunt 7 Belastingverordeningen 2027 · Raadsbesluit"
+      "kw_sig": "4f53cda18c2b|fa235ebd75b49f35fa2913c07a19986f9a4739bc104f607e3bf6695856d35336|7. Verordening forensenbelasting Enkhuizen 2027|Commissie Sociaal Domein Financien Bedrijfsvoering SFB 1 december 2026 20:00 · agendapunt 7 Belastingverordeningen 2027 · Raadsbesluit · ook in 1 andere vergadering(en)"
     },
     "1ec62d063e769ea0bdf211ab048f3db02debdaa4996d97a9a68f747c9175b5cd": {
-      "title": "8. Verordening haven- en liggelden Enkhuizen 2027",
+      "title": "8. Verordening haven- en liggelden Enkhuizen 2027 *",
       "url": "https://gemeenteraad.enkhuizen.nl/Vergaderingen/Commissie-Sociaal-Domein-Financien-Bedrijfsvoering-SFB/2026/01-december/20:00/Belastingverordeningen-2027/8-Verordening-haven-en-liggelden-Enkhuizen-2027.pdf",
       "source": "Raadsstukken",
       "gemeente": "enkhuizen",
@@ -36375,6 +36453,11 @@
           "date": "2026-12-01",
           "meeting": "Commissie Sociaal Domein Financien Bedrijfsvoering SFB 1 december 2026 20:00",
           "agendapunt": "7 Belastingverordeningen 2027"
+        },
+        {
+          "date": "2026-12-09",
+          "meeting": "Commissie Sociaal Domein Financien Bedrijfsvoering SFB 9 december 2026 20:00",
+          "agendapunt": "7 Belastingverordeningen 2027"
         }
       ],
       "file_url": "https://gemeenteraad.enkhuizen.nl/Vergaderingen/Commissie-Sociaal-Domein-Financien-Bedrijfsvoering-SFB/2026/01-december/20:00/Belastingverordeningen-2027/8-Verordening-haven-en-liggelden-Enkhuizen-2027.pdf",
@@ -36384,11 +36467,11 @@
       "meeting_title": "Commissie Sociaal Domein Financien Bedrijfsvoering SFB 1 december 2026 20:00",
       "agendapunt": "7 Belastingverordeningen 2027",
       "last_seen": "2026-12-02",
-      "excerpt": "Commissie Sociaal Domein Financien Bedrijfsvoering SFB 1 december 2026 20:00 · agendapunt 7 Belastingverordeningen 2027 · Raadsbesluit",
+      "excerpt": "Commissie Sociaal Domein Financien Bedrijfsvoering SFB 1 december 2026 20:00 · agendapunt 7 Belastingverordeningen 2027 · Raadsbesluit · ook in 1 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "0657f1697815cf0cd1678866ecab1b964601ca1e1de1f4d0fb9e780c4249945e",
       "content_checked": "2026-12-02T08:17:18+00:00",
-      "kw_sig": "4f53cda18c2b|0657f1697815cf0cd1678866ecab1b964601ca1e1de1f4d0fb9e780c4249945e|8. Verordening haven- en liggelden Enkhuizen 2027|Commissie Sociaal Domein Financien Bedrijfsvoering SFB 1 december 2026 20:00 · agendapunt 7 Belastingverordeningen 2027 · Raadsbesluit"
+      "kw_sig": "4f53cda18c2b|0657f1697815cf0cd1678866ecab1b964601ca1e1de1f4d0fb9e780c4249945e|8. Verordening haven- en liggelden Enkhuizen 2027 *|Commissie Sociaal Domein Financien Bedrijfsvoering SFB 1 december 2026 20:00 · agendapunt 7 Belastingverordeningen 2027 · Raadsbesluit · ook in 1 andere vergadering(en)"
     },
     "ad82a9f102974b43dfc4067dc2d5b59b82bd2e35eb89f9afd3ddfdcd1cda4f13": {
       "title": "9. Legesverordening Enkhuizen 2027",
@@ -36406,6 +36489,11 @@
           "date": "2026-12-01",
           "meeting": "Commissie Sociaal Domein Financien Bedrijfsvoering SFB 1 december 2026 20:00",
           "agendapunt": "7 Belastingverordeningen 2027"
+        },
+        {
+          "date": "2026-12-09",
+          "meeting": "Commissie Sociaal Domein Financien Bedrijfsvoering SFB 9 december 2026 20:00",
+          "agendapunt": "7 Belastingverordeningen 2027"
         }
       ],
       "file_url": "https://gemeenteraad.enkhuizen.nl/Vergaderingen/Commissie-Sociaal-Domein-Financien-Bedrijfsvoering-SFB/2026/01-december/20:00/Belastingverordeningen-2027/9-Legesverordening-Enkhuizen-2027.pdf",
@@ -36415,11 +36503,11 @@
       "meeting_title": "Commissie Sociaal Domein Financien Bedrijfsvoering SFB 1 december 2026 20:00",
       "agendapunt": "7 Belastingverordeningen 2027",
       "last_seen": "2026-12-02",
-      "excerpt": "Commissie Sociaal Domein Financien Bedrijfsvoering SFB 1 december 2026 20:00 · agendapunt 7 Belastingverordeningen 2027 · Raadsbesluit",
+      "excerpt": "Commissie Sociaal Domein Financien Bedrijfsvoering SFB 1 december 2026 20:00 · agendapunt 7 Belastingverordeningen 2027 · Raadsbesluit · ook in 1 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "9b7fbfb6dd42c4901215368f2cb92f0329bcef6dee2c5983b561efc8149e24ff",
       "content_checked": "2026-12-02T11:46:29+00:00",
-      "kw_sig": "4f53cda18c2b|9b7fbfb6dd42c4901215368f2cb92f0329bcef6dee2c5983b561efc8149e24ff|9. Legesverordening Enkhuizen 2027|Commissie Sociaal Domein Financien Bedrijfsvoering SFB 1 december 2026 20:00 · agendapunt 7 Belastingverordeningen 2027 · Raadsbesluit"
+      "kw_sig": "4f53cda18c2b|9b7fbfb6dd42c4901215368f2cb92f0329bcef6dee2c5983b561efc8149e24ff|9. Legesverordening Enkhuizen 2027|Commissie Sociaal Domein Financien Bedrijfsvoering SFB 1 december 2026 20:00 · agendapunt 7 Belastingverordeningen 2027 · Raadsbesluit · ook in 1 andere vergadering(en)"
     },
     "0e1180a5f5498ddc64b9e0949beda5822b2348ccaa71e02d668ca3150a2db512": {
       "title": "9.1 Tarieventabel behorende bij de Legesverordening Enkhuizen 2027",
@@ -36437,6 +36525,11 @@
           "date": "2026-12-01",
           "meeting": "Commissie Sociaal Domein Financien Bedrijfsvoering SFB 1 december 2026 20:00",
           "agendapunt": "7 Belastingverordeningen 2027"
+        },
+        {
+          "date": "2026-12-09",
+          "meeting": "Commissie Sociaal Domein Financien Bedrijfsvoering SFB 9 december 2026 20:00",
+          "agendapunt": "7 Belastingverordeningen 2027"
         }
       ],
       "file_url": "https://gemeenteraad.enkhuizen.nl/Vergaderingen/Commissie-Sociaal-Domein-Financien-Bedrijfsvoering-SFB/2026/01-december/20:00/Belastingverordeningen-2027/9-1-Tarieventabel-behorende-bij-de-Legesverordening-Enkhuizen-2027.pdf",
@@ -36446,11 +36539,11 @@
       "meeting_title": "Commissie Sociaal Domein Financien Bedrijfsvoering SFB 1 december 2026 20:00",
       "agendapunt": "7 Belastingverordeningen 2027",
       "last_seen": "2026-12-02",
-      "excerpt": "Commissie Sociaal Domein Financien Bedrijfsvoering SFB 1 december 2026 20:00 · agendapunt 7 Belastingverordeningen 2027 · Raadsstukken",
+      "excerpt": "Commissie Sociaal Domein Financien Bedrijfsvoering SFB 1 december 2026 20:00 · agendapunt 7 Belastingverordeningen 2027 · Raadsstukken · ook in 1 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "f3e48ef5cf6d90c5df70b8893bc42123bdc29429acab089ffbf3c9645f963f72",
-      "content_checked": "2026-12-02T07:02:02+00:00",
-      "kw_sig": "4f53cda18c2b|f3e48ef5cf6d90c5df70b8893bc42123bdc29429acab089ffbf3c9645f963f72|9.1 Tarieventabel behorende bij de Legesverordening Enkhuizen 2027|Commissie Sociaal Domein Financien Bedrijfsvoering SFB 1 december 2026 20:00 · agendapunt 7 Belastingverordeningen 2027 · Raadsstukken"
+      "content_checked": "2026-12-02T13:05:06+00:00",
+      "kw_sig": "4f53cda18c2b|f3e48ef5cf6d90c5df70b8893bc42123bdc29429acab089ffbf3c9645f963f72|9.1 Tarieventabel behorende bij de Legesverordening Enkhuizen 2027|Commissie Sociaal Domein Financien Bedrijfsvoering SFB 1 december 2026 20:00 · agendapunt 7 Belastingverordeningen 2027 · Raadsstukken · ook in 1 andere vergadering(en)"
     },
     "f0102029567b9798643bb2bdea0423a5e27ff3f0cbd24db7d32238fb590f5452": {
       "title": "10. Verordening marktgeld Enkhuizen 2027",
@@ -36468,6 +36561,11 @@
           "date": "2026-12-01",
           "meeting": "Commissie Sociaal Domein Financien Bedrijfsvoering SFB 1 december 2026 20:00",
           "agendapunt": "7 Belastingverordeningen 2027"
+        },
+        {
+          "date": "2026-12-09",
+          "meeting": "Commissie Sociaal Domein Financien Bedrijfsvoering SFB 9 december 2026 20:00",
+          "agendapunt": "7 Belastingverordeningen 2027"
         }
       ],
       "file_url": "https://gemeenteraad.enkhuizen.nl/Vergaderingen/Commissie-Sociaal-Domein-Financien-Bedrijfsvoering-SFB/2026/01-december/20:00/Belastingverordeningen-2027/10-Verordening-marktgeld-Enkhuizen-2027.pdf",
@@ -36477,11 +36575,11 @@
       "meeting_title": "Commissie Sociaal Domein Financien Bedrijfsvoering SFB 1 december 2026 20:00",
       "agendapunt": "7 Belastingverordeningen 2027",
       "last_seen": "2026-12-02",
-      "excerpt": "Commissie Sociaal Domein Financien Bedrijfsvoering SFB 1 december 2026 20:00 · agendapunt 7 Belastingverordeningen 2027 · Raadsbesluit",
+      "excerpt": "Commissie Sociaal Domein Financien Bedrijfsvoering SFB 1 december 2026 20:00 · agendapunt 7 Belastingverordeningen 2027 · Raadsbesluit · ook in 1 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "cf539d516fdcbffe3711991485b28814654f7e7a42b9ab27a1ddd90ee04e01ca",
-      "content_checked": "2026-12-02T07:02:03+00:00",
-      "kw_sig": "4f53cda18c2b|cf539d516fdcbffe3711991485b28814654f7e7a42b9ab27a1ddd90ee04e01ca|10. Verordening marktgeld Enkhuizen 2027|Commissie Sociaal Domein Financien Bedrijfsvoering SFB 1 december 2026 20:00 · agendapunt 7 Belastingverordeningen 2027 · Raadsbesluit"
+      "content_checked": "2026-12-02T13:05:07+00:00",
+      "kw_sig": "4f53cda18c2b|cf539d516fdcbffe3711991485b28814654f7e7a42b9ab27a1ddd90ee04e01ca|10. Verordening marktgeld Enkhuizen 2027|Commissie Sociaal Domein Financien Bedrijfsvoering SFB 1 december 2026 20:00 · agendapunt 7 Belastingverordeningen 2027 · Raadsbesluit · ook in 1 andere vergadering(en)"
     },
     "05796792449aacf3b669b473a6126cce619ad7a60ea37e31cb3f2ace88d931dd": {
       "title": "11. Verordening precariobelasting Enkhuizen 2027",
@@ -36499,6 +36597,11 @@
           "date": "2026-12-01",
           "meeting": "Commissie Sociaal Domein Financien Bedrijfsvoering SFB 1 december 2026 20:00",
           "agendapunt": "7 Belastingverordeningen 2027"
+        },
+        {
+          "date": "2026-12-09",
+          "meeting": "Commissie Sociaal Domein Financien Bedrijfsvoering SFB 9 december 2026 20:00",
+          "agendapunt": "7 Belastingverordeningen 2027"
         }
       ],
       "file_url": "https://gemeenteraad.enkhuizen.nl/Vergaderingen/Commissie-Sociaal-Domein-Financien-Bedrijfsvoering-SFB/2026/01-december/20:00/Belastingverordeningen-2027/11-Verordening-precariobelasting-Enkhuizen-2027.pdf",
@@ -36508,14 +36611,14 @@
       "meeting_title": "Commissie Sociaal Domein Financien Bedrijfsvoering SFB 1 december 2026 20:00",
       "agendapunt": "7 Belastingverordeningen 2027",
       "last_seen": "2026-12-02",
-      "excerpt": "Commissie Sociaal Domein Financien Bedrijfsvoering SFB 1 december 2026 20:00 · agendapunt 7 Belastingverordeningen 2027 · Raadsbesluit",
+      "excerpt": "Commissie Sociaal Domein Financien Bedrijfsvoering SFB 1 december 2026 20:00 · agendapunt 7 Belastingverordeningen 2027 · Raadsbesluit · ook in 1 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "778b4406dc2ab03062bda648abcc831eb6771c7ab8e86a8781845ca83bdaabba",
-      "content_checked": "2026-12-02T07:02:04+00:00",
-      "kw_sig": "4f53cda18c2b|778b4406dc2ab03062bda648abcc831eb6771c7ab8e86a8781845ca83bdaabba|11. Verordening precariobelasting Enkhuizen 2027|Commissie Sociaal Domein Financien Bedrijfsvoering SFB 1 december 2026 20:00 · agendapunt 7 Belastingverordeningen 2027 · Raadsbesluit"
+      "content_checked": "2026-12-02T13:05:08+00:00",
+      "kw_sig": "4f53cda18c2b|778b4406dc2ab03062bda648abcc831eb6771c7ab8e86a8781845ca83bdaabba|11. Verordening precariobelasting Enkhuizen 2027|Commissie Sociaal Domein Financien Bedrijfsvoering SFB 1 december 2026 20:00 · agendapunt 7 Belastingverordeningen 2027 · Raadsbesluit · ook in 1 andere vergadering(en)"
     },
     "e003e88e79b07bd9159d0e50ba3149aec6af3d1e3d0becd94fe653f4036a6fba": {
-      "title": "12. Verordening toeristenbelasting Enkhuizen 2027",
+      "title": "12. Verordening toeristenbelasting Enkhuizen 2027 *",
       "url": "https://gemeenteraad.enkhuizen.nl/Vergaderingen/Commissie-Sociaal-Domein-Financien-Bedrijfsvoering-SFB/2026/01-december/20:00/Belastingverordeningen-2027/12-Verordening-toeristenbelasting-Enkhuizen-2027.pdf",
       "source": "Raadsstukken",
       "gemeente": "enkhuizen",
@@ -36530,6 +36633,11 @@
           "date": "2026-12-01",
           "meeting": "Commissie Sociaal Domein Financien Bedrijfsvoering SFB 1 december 2026 20:00",
           "agendapunt": "7 Belastingverordeningen 2027"
+        },
+        {
+          "date": "2026-12-09",
+          "meeting": "Commissie Sociaal Domein Financien Bedrijfsvoering SFB 9 december 2026 20:00",
+          "agendapunt": "7 Belastingverordeningen 2027"
         }
       ],
       "file_url": "https://gemeenteraad.enkhuizen.nl/Vergaderingen/Commissie-Sociaal-Domein-Financien-Bedrijfsvoering-SFB/2026/01-december/20:00/Belastingverordeningen-2027/12-Verordening-toeristenbelasting-Enkhuizen-2027.pdf",
@@ -36539,11 +36647,11 @@
       "meeting_title": "Commissie Sociaal Domein Financien Bedrijfsvoering SFB 1 december 2026 20:00",
       "agendapunt": "7 Belastingverordeningen 2027",
       "last_seen": "2026-12-02",
-      "excerpt": "Commissie Sociaal Domein Financien Bedrijfsvoering SFB 1 december 2026 20:00 · agendapunt 7 Belastingverordeningen 2027 · Raadsbesluit",
+      "excerpt": "Commissie Sociaal Domein Financien Bedrijfsvoering SFB 1 december 2026 20:00 · agendapunt 7 Belastingverordeningen 2027 · Raadsbesluit · ook in 1 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "b51a8199bc8f893e473fc1d110075cde7bb37b086636ce18d5a6b7e2f02183a1",
       "content_checked": "2026-12-02T07:16:28+00:00",
-      "kw_sig": "4f53cda18c2b|b51a8199bc8f893e473fc1d110075cde7bb37b086636ce18d5a6b7e2f02183a1|12. Verordening toeristenbelasting Enkhuizen 2027|Commissie Sociaal Domein Financien Bedrijfsvoering SFB 1 december 2026 20:00 · agendapunt 7 Belastingverordeningen 2027 · Raadsbesluit"
+      "kw_sig": "4f53cda18c2b|b51a8199bc8f893e473fc1d110075cde7bb37b086636ce18d5a6b7e2f02183a1|12. Verordening toeristenbelasting Enkhuizen 2027 *|Commissie Sociaal Domein Financien Bedrijfsvoering SFB 1 december 2026 20:00 · agendapunt 7 Belastingverordeningen 2027 · Raadsbesluit · ook in 1 andere vergadering(en)"
     },
     "94d72232dc1de04fc94979b0ed9c6702da05a74e4d416ce091d1b82132937734": {
       "title": "13. Verordening vermakelijkhedenretributie Enkhuizen 2027",
@@ -36561,6 +36669,11 @@
           "date": "2026-12-01",
           "meeting": "Commissie Sociaal Domein Financien Bedrijfsvoering SFB 1 december 2026 20:00",
           "agendapunt": "7 Belastingverordeningen 2027"
+        },
+        {
+          "date": "2026-12-09",
+          "meeting": "Commissie Sociaal Domein Financien Bedrijfsvoering SFB 9 december 2026 20:00",
+          "agendapunt": "7 Belastingverordeningen 2027"
         }
       ],
       "file_url": "https://gemeenteraad.enkhuizen.nl/Vergaderingen/Commissie-Sociaal-Domein-Financien-Bedrijfsvoering-SFB/2026/01-december/20:00/Belastingverordeningen-2027/13-Verordening-vermakelijkhedenretributie-Enkhuizen-2027.pdf",
@@ -36570,11 +36683,11 @@
       "meeting_title": "Commissie Sociaal Domein Financien Bedrijfsvoering SFB 1 december 2026 20:00",
       "agendapunt": "7 Belastingverordeningen 2027",
       "last_seen": "2026-12-02",
-      "excerpt": "Commissie Sociaal Domein Financien Bedrijfsvoering SFB 1 december 2026 20:00 · agendapunt 7 Belastingverordeningen 2027 · Raadsbesluit",
+      "excerpt": "Commissie Sociaal Domein Financien Bedrijfsvoering SFB 1 december 2026 20:00 · agendapunt 7 Belastingverordeningen 2027 · Raadsbesluit · ook in 1 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "7dd8b15d049c7694110e0a73e817025ba9c084d0b6c9d58e792ebd2e60487f67",
       "content_checked": "2026-12-02T07:16:29+00:00",
-      "kw_sig": "4f53cda18c2b|7dd8b15d049c7694110e0a73e817025ba9c084d0b6c9d58e792ebd2e60487f67|13. Verordening vermakelijkhedenretributie Enkhuizen 2027|Commissie Sociaal Domein Financien Bedrijfsvoering SFB 1 december 2026 20:00 · agendapunt 7 Belastingverordeningen 2027 · Raadsbesluit"
+      "kw_sig": "4f53cda18c2b|7dd8b15d049c7694110e0a73e817025ba9c084d0b6c9d58e792ebd2e60487f67|13. Verordening vermakelijkhedenretributie Enkhuizen 2027|Commissie Sociaal Domein Financien Bedrijfsvoering SFB 1 december 2026 20:00 · agendapunt 7 Belastingverordeningen 2027 · Raadsbesluit · ook in 1 andere vergadering(en)"
     },
     "82e001f618c7c35ff950fd34bebfe388029660f92516abee59f47efb7ab97ecf": {
       "title": "14. Verordening Parkeerbelasting 2027",
@@ -36592,6 +36705,11 @@
           "date": "2026-12-01",
           "meeting": "Commissie Sociaal Domein Financien Bedrijfsvoering SFB 1 december 2026 20:00",
           "agendapunt": "7 Belastingverordeningen 2027"
+        },
+        {
+          "date": "2026-12-09",
+          "meeting": "Commissie Sociaal Domein Financien Bedrijfsvoering SFB 9 december 2026 20:00",
+          "agendapunt": "7 Belastingverordeningen 2027"
         }
       ],
       "file_url": "https://gemeenteraad.enkhuizen.nl/Vergaderingen/Commissie-Sociaal-Domein-Financien-Bedrijfsvoering-SFB/2026/01-december/20:00/Belastingverordeningen-2027/14-Verordening-Parkeerbelasting-2027.pdf",
@@ -36601,11 +36719,11 @@
       "meeting_title": "Commissie Sociaal Domein Financien Bedrijfsvoering SFB 1 december 2026 20:00",
       "agendapunt": "7 Belastingverordeningen 2027",
       "last_seen": "2026-12-02",
-      "excerpt": "Commissie Sociaal Domein Financien Bedrijfsvoering SFB 1 december 2026 20:00 · agendapunt 7 Belastingverordeningen 2027 · Raadsbesluit",
+      "excerpt": "Commissie Sociaal Domein Financien Bedrijfsvoering SFB 1 december 2026 20:00 · agendapunt 7 Belastingverordeningen 2027 · Raadsbesluit · ook in 1 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "9e4a67674e6033c03a83439b1e2eff40f78033bfb444bdac6b3326aeecf9a22d",
       "content_checked": "2026-12-02T07:16:30+00:00",
-      "kw_sig": "4f53cda18c2b|9e4a67674e6033c03a83439b1e2eff40f78033bfb444bdac6b3326aeecf9a22d|14. Verordening Parkeerbelasting 2027|Commissie Sociaal Domein Financien Bedrijfsvoering SFB 1 december 2026 20:00 · agendapunt 7 Belastingverordeningen 2027 · Raadsbesluit"
+      "kw_sig": "4f53cda18c2b|9e4a67674e6033c03a83439b1e2eff40f78033bfb444bdac6b3326aeecf9a22d|14. Verordening Parkeerbelasting 2027|Commissie Sociaal Domein Financien Bedrijfsvoering SFB 1 december 2026 20:00 · agendapunt 7 Belastingverordeningen 2027 · Raadsbesluit · ook in 1 andere vergadering(en)"
     },
     "3d088d22ef8e75d37f038497d7f038098ae37c3f3389904d370ce5256650d258": {
       "title": "was-wordt-tabel wijzigingen belastingverordeningen",
@@ -36623,6 +36741,11 @@
           "date": "2026-12-01",
           "meeting": "Commissie Sociaal Domein Financien Bedrijfsvoering SFB 1 december 2026 20:00",
           "agendapunt": "7 Belastingverordeningen 2027"
+        },
+        {
+          "date": "2026-12-09",
+          "meeting": "Commissie Sociaal Domein Financien Bedrijfsvoering SFB 9 december 2026 20:00",
+          "agendapunt": "7 Belastingverordeningen 2027"
         }
       ],
       "file_url": "https://gemeenteraad.enkhuizen.nl/Vergaderingen/Commissie-Sociaal-Domein-Financien-Bedrijfsvoering-SFB/2026/01-december/20:00/Belastingverordeningen-2027/was-wordt-tabel-wijzigingen-belastingverordeningen.pdf",
@@ -36632,11 +36755,11 @@
       "meeting_title": "Commissie Sociaal Domein Financien Bedrijfsvoering SFB 1 december 2026 20:00",
       "agendapunt": "7 Belastingverordeningen 2027",
       "last_seen": "2026-12-02",
-      "excerpt": "Commissie Sociaal Domein Financien Bedrijfsvoering SFB 1 december 2026 20:00 · agendapunt 7 Belastingverordeningen 2027 · Raadsstukken",
+      "excerpt": "Commissie Sociaal Domein Financien Bedrijfsvoering SFB 1 december 2026 20:00 · agendapunt 7 Belastingverordeningen 2027 · Raadsstukken · ook in 1 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "39ce7eecbf4eab98d10cf74f91d003252c8d6d17f02218d919a750d60dce1460",
       "content_checked": "2026-12-02T07:16:31+00:00",
-      "kw_sig": "4f53cda18c2b|39ce7eecbf4eab98d10cf74f91d003252c8d6d17f02218d919a750d60dce1460|was-wordt-tabel wijzigingen belastingverordeningen|Commissie Sociaal Domein Financien Bedrijfsvoering SFB 1 december 2026 20:00 · agendapunt 7 Belastingverordeningen 2027 · Raadsstukken"
+      "kw_sig": "4f53cda18c2b|39ce7eecbf4eab98d10cf74f91d003252c8d6d17f02218d919a750d60dce1460|was-wordt-tabel wijzigingen belastingverordeningen|Commissie Sociaal Domein Financien Bedrijfsvoering SFB 1 december 2026 20:00 · agendapunt 7 Belastingverordeningen 2027 · Raadsstukken · ook in 1 andere vergadering(en)"
     },
     "c4ea57160f29cdc858000b006e7a182a17652a3e52d99d56b0f489c735b8ac40": {
       "title": "Commissie Bestuur Openbare Orde en Veiligheid Erfgoed Grondgebied BOEG 30 november 2026 20:00",
@@ -88240,14 +88363,12 @@
   "status": {
     "stedebroec": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-02T12:45:44+00:00",
-        "ok": true,
-        "count": 34,
-        "new": 0,
-        "note": "Laatste 30 dagen: 34 van 34 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
+        "checked": "2026-12-02T13:01:54+00:00",
+        "ok": false,
+        "error": "504 Server Error: Gateway Time-out for url: https://repository.overheid.nl/sru?operation=searchRetrieve&version=2.0&query=c.product-area%3D%3D%22officielepublicaties%22+AND+dt.creator%3D%3D%22Stede+Broec%22+AND+dt.available%3E%3D2026-11-02&maximumRec"
       },
       "Nieuws": {
-        "checked": "2026-12-02T12:45:47+00:00",
+        "checked": "2026-12-02T13:01:56+00:00",
         "ok": true,
         "count": 62,
         "new": 0,
@@ -88255,29 +88376,27 @@
         "error": null
       },
       "In de media": {
-        "checked": "2026-12-02T12:45:47+00:00",
+        "checked": "2026-12-02T13:01:56+00:00",
         "ok": true,
         "note": "Google Nieuws even overgeslagen (te veel verzoeken); straks weer."
       }
     },
     "enkhuizen": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-02T12:45:48+00:00",
-        "ok": true,
-        "count": 114,
-        "new": 0,
-        "note": "Laatste 30 dagen: 114 van 114 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
+        "checked": "2026-12-02T13:02:57+00:00",
+        "ok": false,
+        "error": "504 Server Error: Gateway Time-out for url: https://repository.overheid.nl/sru?operation=searchRetrieve&version=2.0&query=c.product-area%3D%3D%22officielepublicaties%22+AND+dt.creator%3D%3D%22Enkhuizen%22+AND+dt.available%3E%3D2026-11-02&maximumRecor"
       },
       "Raadsstukken": {
-        "checked": "2026-12-02T12:45:55+00:00",
+        "checked": "2026-12-02T13:03:19+00:00",
         "ok": true,
-        "count": 4,
+        "count": 5,
         "new": 0,
         "error": null,
-        "note": "gemeenteraad.enkhuizen.nl (GO. vergaderen). 4 vergaderpagina's bijgewerkt, 11 vergaderingen tussen 2026-10-03 en 2027-01-16, 96 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
+        "note": "gemeenteraad.enkhuizen.nl (GO. vergaderen). 5 vergaderpagina's bijgewerkt, 11 vergaderingen tussen 2026-10-03 en 2027-01-16, 96 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
       },
       "Nieuws": {
-        "checked": "2026-12-02T12:46:06+00:00",
+        "checked": "2026-12-02T13:03:29+00:00",
         "ok": true,
         "count": 65,
         "new": 0,
@@ -88285,12 +88404,12 @@
         "error": null
       },
       "In de media": {
-        "checked": "2026-12-02T12:46:06+00:00",
+        "checked": "2026-12-02T13:03:29+00:00",
         "ok": true,
         "note": "Google Nieuws even overgeslagen (te veel verzoeken); straks weer."
       },
       "Raadsinstrumenten": {
-        "checked": "2026-12-02T12:46:04+00:00",
+        "checked": "2026-12-02T13:03:27+00:00",
         "ok": true,
         "count": 54,
         "new": 0,
@@ -88300,22 +88419,20 @@
     },
     "drechterland": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-02T12:46:07+00:00",
-        "ok": true,
-        "count": 54,
-        "new": 0,
-        "note": "Laatste 30 dagen: 54 van 54 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
+        "checked": "2026-12-02T13:04:30+00:00",
+        "ok": false,
+        "error": "504 Server Error: Gateway Time-out for url: https://repository.overheid.nl/sru?operation=searchRetrieve&version=2.0&query=c.product-area%3D%3D%22officielepublicaties%22+AND+dt.creator%3D%3D%22Drechterland%22+AND+dt.available%3E%3D2026-11-02&maximumRe"
       },
       "Raadsstukken": {
-        "checked": "2026-12-02T12:46:12+00:00",
+        "checked": "2026-12-02T13:04:51+00:00",
         "ok": true,
-        "count": 3,
+        "count": 6,
         "new": 0,
         "error": null,
-        "note": "gemeenteraad.drechterland.nl (GO. vergaderen). 3 vergaderpagina's bijgewerkt, 15 vergaderingen tussen 2026-10-03 en 2027-01-16, 144 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
+        "note": "gemeenteraad.drechterland.nl (GO. vergaderen). 6 vergaderpagina's bijgewerkt, 15 vergaderingen tussen 2026-10-03 en 2027-01-16, 144 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
       },
       "Nieuws": {
-        "checked": "2026-12-02T12:46:20+00:00",
+        "checked": "2026-12-02T13:04:59+00:00",
         "ok": true,
         "count": 65,
         "new": 0,
@@ -88323,12 +88440,12 @@
         "error": null
       },
       "In de media": {
-        "checked": "2026-12-02T12:46:20+00:00",
+        "checked": "2026-12-02T13:04:59+00:00",
         "ok": true,
         "note": "Google Nieuws even overgeslagen (te veel verzoeken); straks weer."
       },
       "Raadsinstrumenten": {
-        "checked": "2026-12-02T12:46:18+00:00",
+        "checked": "2026-12-02T13:04:57+00:00",
         "ok": true,
         "count": 54,
         "new": 0,
@@ -88346,25 +88463,25 @@
         "note": "open.overheid.nl (Woo-publicaties, laatste 45 dagen): alles wat de drie gemeenten openbaar maken, plus documenten van andere overheden met een van de plaatsen in titel of omschrijving. Eén keer per uur."
       },
       "Termijn raadsvragen": {
-        "checked": "2026-12-02T12:46:32+00:00",
+        "checked": "2026-12-02T13:04:59+00:00",
         "ok": true,
         "count": 0,
         "note": "0 raadsvragen staan langer open dan de termijn uit het reglement van orde (Medemblik en Opmeer: 30 dagen). Een uitstelbericht aan de vragensteller is in het portaal niet te zien."
       },
       "Documentcontrole": {
-        "checked": "2026-12-02T12:46:38+00:00",
+        "checked": "2026-12-02T13:05:08+00:00",
         "ok": true,
-        "count": 6,
+        "count": 8,
         "errors": 0,
-        "note": "6 documenten gecontroleerd (1 pdf), 631 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
+        "note": "8 documenten gecontroleerd (3 pdf), 631 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
       },
       "Trefwoorden": {
-        "checked": "2026-12-02T12:46:38+00:00",
+        "checked": "2026-12-02T13:05:08+00:00",
         "ok": true,
         "note": "Nog geen trefwoorden ingesteld (trefwoorden.txt). Deze run 0 stukken doorzocht, 0 nieuwe treffer(s). Gezocht wordt in titel, omschrijving en de volledige tekst van pdf’s, pagina’s en bijlagen."
       },
       "Meldingen": {
-        "checked": "2026-12-02T12:46:38+00:00",
+        "checked": "2026-12-02T13:05:08+00:00",
         "ok": true,
         "note": "Pushmeldingen niet ingesteld (geheim NTFY_TOPIC ontbreekt). Dagelijkse e-mail niet ingesteld (geheimen MAIL_USER en MAIL_APP_PASSWORD ontbreken).",
         "error": null
@@ -88399,7 +88516,7 @@
         "tijd": "20:00"
       },
       "/Vergaderingen/Raadsvergadering/2026/15-december/20:00": {
-        "checked": "2026-12-02T12:31:08+00:00",
+        "checked": "2026-12-02T13:03:17+00:00",
         "gemeente": "enkhuizen",
         "type": "Raadsvergadering",
         "date": "2026-12-15",
@@ -88558,7 +88675,7 @@
         ]
       },
       "/Vergaderingen/Presidium/2026/17-november/20:00": {
-        "checked": "2026-12-02T07:01:15+00:00",
+        "checked": "2026-12-02T13:03:19+00:00",
         "gemeente": "enkhuizen",
         "type": "Presidium",
         "date": "2026-11-17",
@@ -88585,7 +88702,7 @@
         "tijd": "20:00"
       },
       "/Vergaderingen/Commissie-Bestuur-Openbare-Orde-en-Veiligheid-Erfgoed-Grondgebied-BOEG/2026/05-oktober/20:00": {
-        "checked": "2026-12-02T07:01:14+00:00",
+        "checked": "2026-12-02T13:03:18+00:00",
         "gemeente": "enkhuizen",
         "type": "Commissie Bestuur Openbare Orde en Veiligheid Erfgoed Grondgebied BOEG",
         "date": "2026-10-05",
@@ -88698,7 +88815,7 @@
         "tijd": "20:00"
       },
       "/Vergaderingen/Overige-evenementen/2027/05-januari/20:00": {
-        "checked": "2026-12-02T07:01:44+00:00",
+        "checked": "2026-12-02T13:04:49+00:00",
         "gemeente": "drechterland",
         "type": "Overige evenementen",
         "date": "2027-01-05",
@@ -88897,7 +89014,7 @@
         "tijd": "20:00"
       },
       "/Vergaderingen/Rondetafelgesprekken/2026/19-oktober/20:00": {
-        "checked": "2026-12-02T07:01:45+00:00",
+        "checked": "2026-12-02T13:04:50+00:00",
         "gemeente": "drechterland",
         "type": "Rondetafelgesprekken",
         "date": "2026-10-19",
@@ -88915,7 +89032,7 @@
         "tijd": "20:00"
       },
       "/Vergaderingen/Raadsvergadering/2026/14-december/20:00": {
-        "checked": "2026-12-02T12:31:34+00:00",
+        "checked": "2026-12-02T13:04:45+00:00",
         "gemeente": "drechterland",
         "type": "Raadsvergadering",
         "date": "2026-12-14",
@@ -88924,7 +89041,7 @@
         "agenda": []
       },
       "/Vergaderingen/Themabijeenkomst/2026/03-december/20:00": {
-        "checked": "2026-12-02T12:31:37+00:00",
+        "checked": "2026-12-02T13:04:48+00:00",
         "gemeente": "drechterland",
         "type": "Themabijeenkomst",
         "date": "2026-12-03",
@@ -88954,7 +89071,7 @@
         "tijd": "19:00"
       },
       "/Vergaderingen/Rondetafelgesprekken/2026/09-november/20:00": {
-        "checked": "2026-12-02T07:01:46+00:00",
+        "checked": "2026-12-02T13:04:51+00:00",
         "gemeente": "drechterland",
         "type": "Rondetafelgesprekken",
         "date": "2026-11-09",
@@ -88996,7 +89113,7 @@
         ]
       },
       "/Vergaderingen/Verdiepende-sessie/2026/03-december/20:00": {
-        "checked": "2026-12-02T12:31:35+00:00",
+        "checked": "2026-12-02T13:04:46+00:00",
         "gemeente": "drechterland",
         "type": "Verdiepende sessie",
         "date": "2026-12-03",
@@ -89030,7 +89147,7 @@
         "tijd": "20:00"
       },
       "/Vergaderingen/Raadsvergadering/2026/07-december/20:00": {
-        "checked": "2026-12-02T12:31:06+00:00",
+        "checked": "2026-12-02T13:03:15+00:00",
         "gemeente": "enkhuizen",
         "type": "Raadsvergadering",
         "date": "2026-12-07",
@@ -89046,25 +89163,27 @@
         ]
       },
       "/Vergaderingen/Commissie-Sociaal-Domein-Financien-Bedrijfsvoering-SFB/2026/09-december/20:00": {
-        "checked": "2026-12-02T12:31:07+00:00",
+        "checked": "2026-12-02T13:03:16+00:00",
         "gemeente": "enkhuizen",
         "type": "Commissie Sociaal Domein Financien Bedrijfsvoering SFB",
         "date": "2026-12-09",
         "tijd": "20:00",
-        "documents": 0,
+        "documents": 22,
         "agenda": [
           "1 Opening",
           "2 Vertel het uw raad",
           "3 Definitieve vaststelling agenda",
           "4 Gelegenheid tot het stellen van vragen",
           "5 Mededelingen",
-          "Sluiting"
+          "6 Najaarsnota 2026",
+          "7 Belastingverordeningen 2027",
+          "8 Sluiting"
         ]
       }
     },
     "go_listed": {
-      "enkhuizen": "2026-12-02T12:31:05+00:00",
-      "drechterland": "2026-12-02T12:31:33+00:00"
+      "enkhuizen": "2026-12-02T13:03:13+00:00",
+      "drechterland": "2026-12-02T13:04:44+00:00"
     },
     "elders": {
       "woo": "2026-12-02T12:46:20+00:00"
