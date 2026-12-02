@@ -5,6 +5,84 @@
     "stedebroec"
   ],
   "items": {
+    "4098d270d88f6ef927a23af75776877788d97da5f5cbc280a0a520f9e8a36dd7": {
+      "title": "Free Your Mindz",
+      "url": "https://www.drechterland.nl/actueel/free-your-mintz",
+      "source": "Nieuws",
+      "gemeente": "drechterland",
+      "first_seen": "2026-11-17T17:53:55+00:00",
+      "updated": "2026-12-02T04:46:17+00:00",
+      "last_change": "2026-12-02T04:46:17+00:00",
+      "hash": "",
+      "revisions": 5,
+      "excerpt": "Ben je bezig met school, studie, werk of de vraag wat je later wilt doen? En wil je meer inzicht krijgen in jezelf, meer zelfvertrouwen opbouwen of beter leren omgaan met druk en verwachtingen? Dan is Free Your Mindz misschien iets voor jou. Gratis programma voor jongeren en jongvolwassenen: ontdek…",
+      "doc_date": "2026-10-05",
+      "doc_date_label": "publicatiedatum",
+      "published_at": "2026-10-05T10:46:42+00:00",
+      "last_seen": "2026-12-02",
+      "kw_sig": "4f53cda18c2b|d9d8aca8f699f21b1a0f5a2d43d1301c5fe80de451bcf038ae218358fe72fed9|Free Your Mindz|Ben je bezig met school, studie, werk of de vraag wat je later wilt doen? En wil je meer inzicht krijgen in jezelf, meer zelfvertrouwen opbouwen of beter leren omgaan met druk en verwachtingen? Dan is Free Your Mindz misschien iets voor jou. Gratis programma voor jongeren en jongvolwassenen: ontdek…",
+      "missing_count": 0,
+      "text_hash": "d9d8aca8f699f21b1a0f5a2d43d1301c5fe80de451bcf038ae218358fe72fed9",
+      "content_checked": "2026-12-02T04:46:17+00:00",
+      "changes": [
+        {
+          "at": "2026-11-21T08:10:38+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "2 zin(nen) toegevoegd of aangepast, 2 verwijderd of vervangen",
+          "added": [
+            "Beheer voormalige vuilstort Westwoud overgedragen",
+            "20 november 2026"
+          ],
+          "removed": [
+            "Gratis kennismakingsclinic Frame Schaatsen in Hoorn",
+            "9 november 2026"
+          ]
+        },
+        {
+          "at": "2026-11-26T04:16:29+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "2 zin(nen) toegevoegd of aangepast, 2 verwijderd of vervangen",
+          "added": [
+            "Het college bezoekt Bouw '85",
+            "25 november 2026"
+          ],
+          "removed": [
+            "Gratis woningcheck van de brandweer voor een veiliger thuis",
+            "10 november 2026"
+          ]
+        },
+        {
+          "at": "2026-11-28T04:16:45+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "4 zin(nen) toegevoegd of aangepast, 4 verwijderd of vervangen",
+          "added": [
+            "Wegafsluiting Dorpsweg Schellinkhout",
+            "27 november 2026",
+            "Vier Little Local regelingen van start"
+          ],
+          "removed": [
+            "Voorkom een woninginbraak: maak het inbrekers niet te makkelijk",
+            "13 november 2026",
+            "COA vraagt vergunning aan voor asielopvanglocatie"
+          ]
+        },
+        {
+          "at": "2026-12-02T04:46:17+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "3 zin(nen) toegevoegd of aangepast, 2 verwijderd of vervangen",
+          "added": [
+            "Op de koffie bij….",
+            "Molen de Krijgsman in Oosterblokker",
+            "1 december 2026"
+          ],
+          "removed": [
+            "Veel belangstelling voor slim omgaan met eigen opgewekte energie",
+            "13 november 2026"
+          ]
+        }
+      ],
+      "change_type": "Tekst gewijzigd"
+    },
     "678b489d69946669ad81c9d3441ca269e2365b3ee2e1a7277c29b30605fcd6ee": {
       "title": "Hybride warmtepomp mogelijk verplicht vanaf 2029: tienduizenden ketels in Noord-Holland aan vervanging toe",
       "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPXzh2M0s3MFd2Zk9pRzJoWUdvZWZUdWNQZGxobmFwZ2Z5VFVEaGpmVUlic2dNOE1MVXNEYVU4WTY4ZGlLMG03U2M4QUZIc0VkOHlvSUVPLXduTXRhZHNIcWJRLU9fTEljZXlpVjVGZGFob0xTVXlRRUUyZ0xPeGxKYUNMVElLMy1aMnZsdm1TTmFJcjNycWJ4NmhpMXgwTjRzTVpNZnNUQzVSRjJuU0ZFcUZ1UnZxUVh6V29xTWdmc3pWMjNGSDd0cm44dWlCRGNOWWM3X203N1dVZC02RHNjSWZ1dDVNQTlvTEhR?oc=5",
@@ -11072,70 +11150,6 @@
         },
         {
           "at": "2026-11-28T04:31:14+00:00",
-          "type": "Tekst gewijzigd",
-          "summary": "4 zin(nen) toegevoegd of aangepast, 4 verwijderd of vervangen",
-          "added": [
-            "Wegafsluiting Dorpsweg Schellinkhout",
-            "27 november 2026",
-            "Vier Little Local regelingen van start"
-          ],
-          "removed": [
-            "Voorkom een woninginbraak: maak het inbrekers niet te makkelijk",
-            "13 november 2026",
-            "COA vraagt vergunning aan voor asielopvanglocatie"
-          ]
-        }
-      ],
-      "change_type": "Tekst gewijzigd"
-    },
-    "4098d270d88f6ef927a23af75776877788d97da5f5cbc280a0a520f9e8a36dd7": {
-      "title": "Free Your Mindz",
-      "url": "https://www.drechterland.nl/actueel/free-your-mintz",
-      "source": "Nieuws",
-      "gemeente": "drechterland",
-      "first_seen": "2026-11-17T17:53:55+00:00",
-      "updated": "2026-11-28T04:16:45+00:00",
-      "last_change": "2026-11-28T04:16:45+00:00",
-      "hash": "",
-      "revisions": 4,
-      "excerpt": "Ben je bezig met school, studie, werk of de vraag wat je later wilt doen? En wil je meer inzicht krijgen in jezelf, meer zelfvertrouwen opbouwen of beter leren omgaan met druk en verwachtingen? Dan is Free Your Mindz misschien iets voor jou. Gratis programma voor jongeren en jongvolwassenen: ontdek…",
-      "doc_date": "2026-10-05",
-      "doc_date_label": "publicatiedatum",
-      "published_at": "2026-10-05T10:46:42+00:00",
-      "last_seen": "2026-12-02",
-      "kw_sig": "4f53cda18c2b|fdea2e47b0d53262d943bfa92479024f803de0cab1db9581d4f46b41a7723678|Free Your Mindz|Ben je bezig met school, studie, werk of de vraag wat je later wilt doen? En wil je meer inzicht krijgen in jezelf, meer zelfvertrouwen opbouwen of beter leren omgaan met druk en verwachtingen? Dan is Free Your Mindz misschien iets voor jou. Gratis programma voor jongeren en jongvolwassenen: ontdek…",
-      "missing_count": 0,
-      "text_hash": "fdea2e47b0d53262d943bfa92479024f803de0cab1db9581d4f46b41a7723678",
-      "content_checked": "2026-12-01T04:46:00+00:00",
-      "changes": [
-        {
-          "at": "2026-11-21T08:10:38+00:00",
-          "type": "Tekst gewijzigd",
-          "summary": "2 zin(nen) toegevoegd of aangepast, 2 verwijderd of vervangen",
-          "added": [
-            "Beheer voormalige vuilstort Westwoud overgedragen",
-            "20 november 2026"
-          ],
-          "removed": [
-            "Gratis kennismakingsclinic Frame Schaatsen in Hoorn",
-            "9 november 2026"
-          ]
-        },
-        {
-          "at": "2026-11-26T04:16:29+00:00",
-          "type": "Tekst gewijzigd",
-          "summary": "2 zin(nen) toegevoegd of aangepast, 2 verwijderd of vervangen",
-          "added": [
-            "Het college bezoekt Bouw '85",
-            "25 november 2026"
-          ],
-          "removed": [
-            "Gratis woningcheck van de brandweer voor een veiliger thuis",
-            "10 november 2026"
-          ]
-        },
-        {
-          "at": "2026-11-28T04:16:45+00:00",
           "type": "Tekst gewijzigd",
           "summary": "4 zin(nen) toegevoegd of aangepast, 4 verwijderd of vervangen",
           "added": [
@@ -87654,14 +87668,14 @@
   "status": {
     "stedebroec": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-02T04:30:45+00:00",
+        "checked": "2026-12-02T04:45:41+00:00",
         "ok": true,
         "count": 34,
         "new": 0,
         "note": "Laatste 30 dagen: 34 van 34 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Nieuws": {
-        "checked": "2026-12-02T04:30:47+00:00",
+        "checked": "2026-12-02T04:45:44+00:00",
         "ok": true,
         "count": 62,
         "new": 0,
@@ -87669,29 +87683,29 @@
         "error": null
       },
       "In de media": {
-        "checked": "2026-12-02T04:30:47+00:00",
+        "checked": "2026-12-02T04:45:44+00:00",
         "ok": true,
         "note": "Google Nieuws even overgeslagen (te veel verzoeken); straks weer."
       }
     },
     "enkhuizen": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-02T04:30:48+00:00",
+        "checked": "2026-12-02T04:45:45+00:00",
         "ok": true,
         "count": 111,
         "new": 0,
         "note": "Laatste 30 dagen: 111 van 111 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Raadsstukken": {
-        "checked": "2026-12-02T04:31:06+00:00",
+        "checked": "2026-12-02T04:45:45+00:00",
         "ok": true,
-        "count": 1,
+        "count": 0,
         "new": 0,
         "error": null,
-        "note": "gemeenteraad.enkhuizen.nl (GO. vergaderen). 1 vergaderpagina's bijgewerkt, 9 vergaderingen tussen 2026-10-03 en 2027-01-16, 96 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
+        "note": "gemeenteraad.enkhuizen.nl (GO. vergaderen). 0 vergaderpagina's bijgewerkt, 9 vergaderingen tussen 2026-10-03 en 2027-01-16, 96 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
       },
       "Nieuws": {
-        "checked": "2026-12-02T04:31:16+00:00",
+        "checked": "2026-12-02T04:45:56+00:00",
         "ok": true,
         "count": 65,
         "new": 0,
@@ -87699,12 +87713,12 @@
         "error": null
       },
       "In de media": {
-        "checked": "2026-12-02T04:31:16+00:00",
+        "checked": "2026-12-02T04:45:56+00:00",
         "ok": true,
         "note": "Google Nieuws even overgeslagen (te veel verzoeken); straks weer."
       },
       "Raadsinstrumenten": {
-        "checked": "2026-12-02T04:31:14+00:00",
+        "checked": "2026-12-02T04:45:53+00:00",
         "ok": true,
         "count": 54,
         "new": 0,
@@ -87714,22 +87728,22 @@
     },
     "drechterland": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-02T04:31:17+00:00",
+        "checked": "2026-12-02T04:45:56+00:00",
         "ok": true,
         "count": 49,
         "new": 0,
         "note": "Laatste 30 dagen: 49 van 49 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Raadsstukken": {
-        "checked": "2026-12-02T04:31:36+00:00",
+        "checked": "2026-12-02T04:45:56+00:00",
         "ok": true,
-        "count": 3,
+        "count": 0,
         "new": 0,
         "error": null,
-        "note": "gemeenteraad.drechterland.nl (GO. vergaderen). 3 vergaderpagina's bijgewerkt, 15 vergaderingen tussen 2026-10-03 en 2027-01-16, 144 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
+        "note": "gemeenteraad.drechterland.nl (GO. vergaderen). 0 vergaderpagina's bijgewerkt, 15 vergaderingen tussen 2026-10-03 en 2027-01-16, 144 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
       },
       "Nieuws": {
-        "checked": "2026-12-02T04:31:43+00:00",
+        "checked": "2026-12-02T04:46:05+00:00",
         "ok": true,
         "count": 65,
         "new": 0,
@@ -87737,12 +87751,12 @@
         "error": null
       },
       "In de media": {
-        "checked": "2026-12-02T04:31:43+00:00",
+        "checked": "2026-12-02T04:46:05+00:00",
         "ok": true,
         "note": "Google Nieuws even overgeslagen (te veel verzoeken); straks weer."
       },
       "Raadsinstrumenten": {
-        "checked": "2026-12-02T04:31:41+00:00",
+        "checked": "2026-12-02T04:46:03+00:00",
         "ok": true,
         "count": 54,
         "new": 0,
@@ -87752,7 +87766,7 @@
     },
     "algemeen": {
       "Woo-publicaties": {
-        "checked": "2026-12-02T03:46:05+00:00",
+        "checked": "2026-12-02T04:46:15+00:00",
         "ok": true,
         "count": 0,
         "new": 0,
@@ -87760,25 +87774,25 @@
         "note": "open.overheid.nl (Woo-publicaties, laatste 45 dagen): alles wat de drie gemeenten openbaar maken, plus documenten van andere overheden met een van de plaatsen in titel of omschrijving. Eén keer per uur."
       },
       "Termijn raadsvragen": {
-        "checked": "2026-12-02T04:31:43+00:00",
+        "checked": "2026-12-02T04:46:15+00:00",
         "ok": true,
         "count": 0,
         "note": "0 raadsvragen staan langer open dan de termijn uit het reglement van orde (Medemblik en Opmeer: 30 dagen). Een uitstelbericht aan de vragensteller is in het portaal niet te zien."
       },
       "Documentcontrole": {
-        "checked": "2026-12-02T04:31:48+00:00",
+        "checked": "2026-12-02T04:46:17+00:00",
         "ok": true,
-        "count": 5,
+        "count": 1,
         "errors": 0,
-        "note": "5 documenten gecontroleerd (1 pdf), 628 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
+        "note": "1 documenten gecontroleerd (0 pdf), 628 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
       },
       "Trefwoorden": {
-        "checked": "2026-12-02T04:31:48+00:00",
+        "checked": "2026-12-02T04:46:17+00:00",
         "ok": true,
         "note": "Nog geen trefwoorden ingesteld (trefwoorden.txt). Deze run 0 stukken doorzocht, 0 nieuwe treffer(s). Gezocht wordt in titel, omschrijving en de volledige tekst van pdf’s, pagina’s en bijlagen."
       },
       "Meldingen": {
-        "checked": "2026-12-02T04:31:48+00:00",
+        "checked": "2026-12-02T04:46:17+00:00",
         "ok": true,
         "note": "Pushmeldingen niet ingesteld (geheim NTFY_TOPIC ontbreekt). Dagelijkse e-mail niet ingesteld (geheimen MAIL_USER en MAIL_APP_PASSWORD ontbreken).",
         "error": null
@@ -88449,7 +88463,7 @@
       "drechterland": "2026-12-02T04:31:31+00:00"
     },
     "elders": {
-      "woo": "2026-12-02T03:45:58+00:00"
+      "woo": "2026-12-02T04:46:05+00:00"
     },
     "termijn_v1": true,
     "keywords": {
