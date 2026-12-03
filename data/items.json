@@ -5,6 +5,43 @@
     "stedebroec"
   ],
   "items": {
+    "ced36695cc47b51dfd705354af92719e6faf7485b24d7f64a5178fd0d92b79c4": {
+      "title": "20. Brief inwoner Enkhuizen - Blauwdruk ministerie IW, Stookwijzer Longfonds, folder houtrookvrij",
+      "url": "https://gemeenteraad.enkhuizen.nl/Overzichten/stukken/20-Brief-inwoner-Enkhuizen-Blauwdruk-ministerie-IW-Stookwijzer-Longfonds-folder-houtrookvrij/",
+      "source": "Raadsstukken",
+      "gemeente": "enkhuizen",
+      "first_seen": "2026-12-01T08:31:08+00:00",
+      "updated": "2026-12-03T16:15:54+00:00",
+      "last_change": "2026-12-03T16:15:54+00:00",
+      "hash": "",
+      "revisions": 2,
+      "excerpt": "Ingekomen stukken · afgedaan 2026-12-15",
+      "kind": "raadsinstrument",
+      "afgedaan": true,
+      "rapport": "Ingekomen stukken",
+      "doc_date": "2026-12-01",
+      "doc_date_label": "bijgewerkt",
+      "last_seen": "2026-12-03",
+      "go_seen": true,
+      "missing_count": 0,
+      "text_hash": "ae09fa08c87f6289a86f97bbd4044d10c730e59806c2447c0f68ccb6703cd4b5",
+      "content_checked": "2026-12-03T16:15:54+00:00",
+      "kw_sig": "4f53cda18c2b|ae09fa08c87f6289a86f97bbd4044d10c730e59806c2447c0f68ccb6703cd4b5|20. Brief inwoner Enkhuizen - Blauwdruk ministerie IW, Stookwijzer Longfonds, folder houtrookvrij|Ingekomen stukken · afgedaan 2026-12-15",
+      "changes": [
+        {
+          "at": "2026-12-03T16:15:54+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "5 zin(nen) toegevoegd of aangepast, 0 verwijderd of vervangen",
+          "added": [
+            "Planning",
+            "Raadsvergadering",
+            "15 dec."
+          ],
+          "removed": []
+        }
+      ],
+      "change_type": "Tekst gewijzigd"
+    },
     "b1206d811803309cb41b654716e938e51cc8e0b111bc2362d5631da8b757c319": {
       "title": "18. Ledenbrief VNG - Lbr. 26/050 - Bekendmaking van het ontbreken van andere kandidaten voor VNG-bestuur en commissies",
       "url": "https://gemeenteraad.enkhuizen.nl/Overzichten/stukken/18-Ledenbrief-VNG-Lbr-26-050-Bekendmaking-van-het-ontbreken-van-andere-kandidaten-voor-VNG-bestuur-en-commissies/",
@@ -5450,7 +5487,7 @@
       "go_seen": true,
       "missing_count": 0,
       "text_hash": "eb484ac5d71e47f44cecd1fa1e0ada1e12b2f4d9969661f446797ecf00d20ddc",
-      "content_checked": "2026-12-03T10:02:22+00:00",
+      "content_checked": "2026-12-03T16:15:55+00:00",
       "kw_sig": "4f53cda18c2b|eb484ac5d71e47f44cecd1fa1e0ada1e12b2f4d9969661f446797ecf00d20ddc|Persbericht Integrale controle in Westwoud leidt tot aantreffen goederen voor drugsproductie|Ingekomen stukken"
     },
     "4fb60ad1a0efb078ec8c4f545c8bfb13ed47ed0d8f9bfa33b1b4eea4fb7f4b4b": {
@@ -10246,29 +10283,6 @@
       "published_at": "2026-12-01T06:37+01:00",
       "published_at_source": "Google Nieuws",
       "kw_sig": "4f53cda18c2b||Vier Enkhuizer initiatieven krijgen steun uit Regio Deal|"
-    },
-    "ced36695cc47b51dfd705354af92719e6faf7485b24d7f64a5178fd0d92b79c4": {
-      "title": "20. Brief inwoner Enkhuizen - Blauwdruk ministerie IW, Stookwijzer Longfonds, folder houtrookvrij",
-      "url": "https://gemeenteraad.enkhuizen.nl/Overzichten/stukken/20-Brief-inwoner-Enkhuizen-Blauwdruk-ministerie-IW-Stookwijzer-Longfonds-folder-houtrookvrij/",
-      "source": "Raadsstukken",
-      "gemeente": "enkhuizen",
-      "first_seen": "2026-12-01T08:31:08+00:00",
-      "updated": "2026-12-01T08:31:08+00:00",
-      "last_change": null,
-      "hash": "",
-      "revisions": 1,
-      "excerpt": "Ingekomen stukken · afgedaan 2026-12-15",
-      "kind": "raadsinstrument",
-      "afgedaan": true,
-      "rapport": "Ingekomen stukken",
-      "doc_date": "2026-12-01",
-      "doc_date_label": "bijgewerkt",
-      "last_seen": "2026-12-03",
-      "go_seen": true,
-      "missing_count": 0,
-      "text_hash": "f04f2f6e0df001486fec3e29ee55811229468ea7f43fa5450c6f96f3cedae9d3",
-      "content_checked": "2026-12-03T10:02:21+00:00",
-      "kw_sig": "4f53cda18c2b|f04f2f6e0df001486fec3e29ee55811229468ea7f43fa5450c6f96f3cedae9d3|20. Brief inwoner Enkhuizen - Blauwdruk ministerie IW, Stookwijzer Longfonds, folder houtrookvrij|Ingekomen stukken · afgedaan 2026-12-15"
     },
     "543978aa1887c2b5cd63c2a9d5389d812e5b75156896cc44414c2e96726eb9ce": {
       "title": "Kennisgeving voornemen wijziging Omgevingsplan Enkhuizen - onderdeel Nijevoert",
@@ -91237,14 +91251,14 @@
   "status": {
     "stedebroec": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-03T16:01:03+00:00",
+        "checked": "2026-12-03T16:15:33+00:00",
         "ok": true,
         "count": 37,
         "new": 0,
         "note": "Laatste 30 dagen: 37 van 37 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Nieuws": {
-        "checked": "2026-12-03T16:01:06+00:00",
+        "checked": "2026-12-03T16:15:35+00:00",
         "ok": true,
         "count": 62,
         "new": 0,
@@ -91252,29 +91266,29 @@
         "error": null
       },
       "In de media": {
-        "checked": "2026-12-03T16:01:06+00:00",
+        "checked": "2026-12-03T16:15:35+00:00",
         "ok": true,
         "note": "Google Nieuws even overgeslagen (te veel verzoeken); straks weer."
       }
     },
     "enkhuizen": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-03T16:01:07+00:00",
+        "checked": "2026-12-03T16:15:36+00:00",
         "ok": true,
         "count": 119,
         "new": 0,
         "note": "Laatste 30 dagen: 119 van 119 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Raadsstukken": {
-        "checked": "2026-12-03T16:01:27+00:00",
+        "checked": "2026-12-03T16:15:36+00:00",
         "ok": true,
-        "count": 3,
+        "count": 0,
         "new": 0,
         "error": null,
-        "note": "gemeenteraad.enkhuizen.nl (GO. vergaderen). 3 vergaderpagina's bijgewerkt, 11 vergaderingen tussen 2026-10-04 en 2027-01-17, 97 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
+        "note": "gemeenteraad.enkhuizen.nl (GO. vergaderen). 0 vergaderpagina's bijgewerkt, 11 vergaderingen tussen 2026-10-04 en 2027-01-17, 97 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
       },
       "Nieuws": {
-        "checked": "2026-12-03T16:01:36+00:00",
+        "checked": "2026-12-03T16:15:45+00:00",
         "ok": true,
         "count": 65,
         "new": 0,
@@ -91282,12 +91296,12 @@
         "error": null
       },
       "In de media": {
-        "checked": "2026-12-03T16:01:36+00:00",
+        "checked": "2026-12-03T16:15:45+00:00",
         "ok": true,
         "note": "Google Nieuws even overgeslagen (te veel verzoeken); straks weer."
       },
       "Raadsinstrumenten": {
-        "checked": "2026-12-03T16:01:34+00:00",
+        "checked": "2026-12-03T16:15:43+00:00",
         "ok": true,
         "count": 54,
         "new": 0,
@@ -91297,22 +91311,22 @@
     },
     "drechterland": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-03T16:01:40+00:00",
+        "checked": "2026-12-03T16:15:46+00:00",
         "ok": true,
         "count": 53,
         "new": 0,
         "note": "Laatste 30 dagen: 53 van 53 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Raadsstukken": {
-        "checked": "2026-12-03T16:01:57+00:00",
+        "checked": "2026-12-03T16:15:46+00:00",
         "ok": true,
-        "count": 3,
+        "count": 0,
         "new": 0,
         "error": null,
-        "note": "gemeenteraad.drechterland.nl (GO. vergaderen). 3 vergaderpagina's bijgewerkt, 15 vergaderingen tussen 2026-10-04 en 2027-01-17, 144 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
+        "note": "gemeenteraad.drechterland.nl (GO. vergaderen). 0 vergaderpagina's bijgewerkt, 15 vergaderingen tussen 2026-10-04 en 2027-01-17, 144 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
       },
       "Nieuws": {
-        "checked": "2026-12-03T16:02:05+00:00",
+        "checked": "2026-12-03T16:15:53+00:00",
         "ok": true,
         "count": 65,
         "new": 0,
@@ -91320,12 +91334,12 @@
         "error": null
       },
       "In de media": {
-        "checked": "2026-12-03T16:02:05+00:00",
+        "checked": "2026-12-03T16:15:53+00:00",
         "ok": true,
         "note": "Google Nieuws even overgeslagen (te veel verzoeken); straks weer."
       },
       "Raadsinstrumenten": {
-        "checked": "2026-12-03T16:02:02+00:00",
+        "checked": "2026-12-03T16:15:51+00:00",
         "ok": true,
         "count": 54,
         "new": 0,
@@ -91343,25 +91357,25 @@
         "note": "open.overheid.nl (Woo-publicaties, laatste 45 dagen): alles wat de drie gemeenten openbaar maken, plus documenten van andere overheden met een van de plaatsen in titel of omschrijving. Eén keer per uur."
       },
       "Termijn raadsvragen": {
-        "checked": "2026-12-03T16:02:15+00:00",
+        "checked": "2026-12-03T16:15:53+00:00",
         "ok": true,
         "count": 0,
         "note": "0 raadsvragen staan langer open dan de termijn uit het reglement van orde (Medemblik en Opmeer: 30 dagen). Een uitstelbericht aan de vragensteller is in het portaal niet te zien."
       },
       "Documentcontrole": {
-        "checked": "2026-12-03T16:02:15+00:00",
+        "checked": "2026-12-03T16:15:55+00:00",
         "ok": true,
-        "count": 0,
+        "count": 2,
         "errors": 0,
-        "note": "0 documenten gecontroleerd (0 pdf), 655 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
+        "note": "2 documenten gecontroleerd (0 pdf), 655 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
       },
       "Trefwoorden": {
-        "checked": "2026-12-03T16:02:15+00:00",
+        "checked": "2026-12-03T16:15:55+00:00",
         "ok": true,
         "note": "Nog geen trefwoorden ingesteld (trefwoorden.txt). Deze run 0 stukken doorzocht, 0 nieuwe treffer(s). Gezocht wordt in titel, omschrijving en de volledige tekst van pdf’s, pagina’s en bijlagen."
       },
       "Meldingen": {
-        "checked": "2026-12-03T16:02:15+00:00",
+        "checked": "2026-12-03T16:15:55+00:00",
         "ok": true,
         "note": "Pushmeldingen niet ingesteld (geheim NTFY_TOPIC ontbreekt). Dagelijkse e-mail niet ingesteld (geheimen MAIL_USER en MAIL_APP_PASSWORD ontbreken).",
         "error": null
