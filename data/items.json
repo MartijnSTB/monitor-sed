@@ -5,6 +5,80 @@
     "stedebroec"
   ],
   "items": {
+    "0560ae6e18c241a1e27275e45b5827c35b39a797d558646a4302436c192e9932": {
+      "title": "25. Ledenbrief VNG - Lbr. 26/053 - Tweede nazending Najaars ALV: Samenwerkingsagenda en moties/amendementen",
+      "url": "https://gemeenteraad.enkhuizen.nl/Overzichten/stukken/25-Ledenbrief-VNG-Lbr-26-053-Tweede-nazending-Najaars-ALV-Samenwerkingsagenda-en-moties-amendementen/",
+      "source": "Raadsstukken",
+      "gemeente": "enkhuizen",
+      "first_seen": "2026-12-03T12:01:35+00:00",
+      "updated": "2026-12-03T18:02:29+00:00",
+      "last_change": "2026-12-03T18:02:29+00:00",
+      "hash": "",
+      "revisions": 2,
+      "excerpt": "Ingekomen stukken · afgedaan 2026-12-15",
+      "kind": "raadsinstrument",
+      "afgedaan": true,
+      "rapport": "Ingekomen stukken",
+      "doc_date": "2026-12-03",
+      "doc_date_label": "bijgewerkt",
+      "last_seen": "2026-12-03",
+      "go_seen": true,
+      "missing_count": 0,
+      "text_hash": "3727fae47e5d5c0b910d42f8231c443f301846dcf125f3e5031963fd48e55cb4",
+      "content_checked": "2026-12-03T18:02:29+00:00",
+      "kw_sig": "4f53cda18c2b|3727fae47e5d5c0b910d42f8231c443f301846dcf125f3e5031963fd48e55cb4|25. Ledenbrief VNG - Lbr. 26/053 - Tweede nazending Najaars ALV: Samenwerkingsagenda en moties/amendementen|Ingekomen stukken · afgedaan 2026-12-15",
+      "changes": [
+        {
+          "at": "2026-12-03T18:02:29+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "5 zin(nen) toegevoegd of aangepast, 0 verwijderd of vervangen",
+          "added": [
+            "Planning",
+            "Raadsvergadering",
+            "15 dec."
+          ],
+          "removed": []
+        }
+      ],
+      "change_type": "Tekst gewijzigd"
+    },
+    "11e06c8bca45124f80aac911fba8a9521fb2d6fc3763c18d8aa6eedbcab49dbe": {
+      "title": "24. Raadsbrief Aanstraalverlichting Stadhuis",
+      "url": "https://gemeenteraad.enkhuizen.nl/Overzichten/stukken/24-Raadsbrief-Aanstraalverlichting-Stadhuis/",
+      "source": "Collegebesluiten",
+      "gemeente": "enkhuizen",
+      "first_seen": "2026-12-03T12:01:28+00:00",
+      "updated": "2026-12-03T18:02:28+00:00",
+      "last_change": "2026-12-03T18:02:28+00:00",
+      "hash": "",
+      "revisions": 2,
+      "excerpt": "Raadsbrief · afgedaan 2026-12-15",
+      "kind": "raadsbrief",
+      "afgedaan": true,
+      "rapport": "Raadsbrief",
+      "doc_date": "2026-12-03",
+      "doc_date_label": "bijgewerkt",
+      "last_seen": "2026-12-03",
+      "go_seen": true,
+      "missing_count": 0,
+      "text_hash": "7a859d7f544301afc0a7ff5595bb09f6908acde02aa45794e9fd717ec647f02b",
+      "content_checked": "2026-12-03T18:02:28+00:00",
+      "kw_sig": "4f53cda18c2b|7a859d7f544301afc0a7ff5595bb09f6908acde02aa45794e9fd717ec647f02b|24. Raadsbrief Aanstraalverlichting Stadhuis|Raadsbrief · afgedaan 2026-12-15",
+      "changes": [
+        {
+          "at": "2026-12-03T18:02:28+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "5 zin(nen) toegevoegd of aangepast, 0 verwijderd of vervangen",
+          "added": [
+            "Planning",
+            "Raadsvergadering",
+            "15 dec."
+          ],
+          "removed": []
+        }
+      ],
+      "change_type": "Tekst gewijzigd"
+    },
     "32704fd993fe022340a1744a8a25d43ad89930e8dda119ba6a92f578b50c974d": {
       "title": "Technische vragen grondbeleid PDL",
       "url": "https://gemeenteraad.drechterland.nl/Documenten/raadsinstrumenten/Technische-vragen-grondbeleid-PDL/",
@@ -3995,52 +4069,6 @@
       "published_at_source": "Google Nieuws",
       "kw_sig": "4f53cda18c2b||Eigenaren De Werf worden moedeloos van klachten buurt. ’Hoeveel aanpassingen moeten we nog doen?’|"
     },
-    "0560ae6e18c241a1e27275e45b5827c35b39a797d558646a4302436c192e9932": {
-      "title": "25. Ledenbrief VNG - Lbr. 26/053 - Tweede nazending Najaars ALV: Samenwerkingsagenda en moties/amendementen",
-      "url": "https://gemeenteraad.enkhuizen.nl/Overzichten/stukken/25-Ledenbrief-VNG-Lbr-26-053-Tweede-nazending-Najaars-ALV-Samenwerkingsagenda-en-moties-amendementen/",
-      "source": "Raadsstukken",
-      "gemeente": "enkhuizen",
-      "first_seen": "2026-12-03T12:01:35+00:00",
-      "updated": "2026-12-03T12:01:35+00:00",
-      "last_change": null,
-      "hash": "",
-      "revisions": 1,
-      "excerpt": "Ingekomen stukken · afgedaan 2026-12-15",
-      "kind": "raadsinstrument",
-      "afgedaan": true,
-      "rapport": "Ingekomen stukken",
-      "doc_date": "2026-12-03",
-      "doc_date_label": "bijgewerkt",
-      "last_seen": "2026-12-03",
-      "go_seen": true,
-      "missing_count": 0,
-      "text_hash": "b3a3b316263ddd36488b2938a847d0b187a242a6963ca5f41600ef4c1022631d",
-      "content_checked": "2026-12-03T12:02:15+00:00",
-      "kw_sig": "4f53cda18c2b|b3a3b316263ddd36488b2938a847d0b187a242a6963ca5f41600ef4c1022631d|25. Ledenbrief VNG - Lbr. 26/053 - Tweede nazending Najaars ALV: Samenwerkingsagenda en moties/amendementen|Ingekomen stukken · afgedaan 2026-12-15"
-    },
-    "11e06c8bca45124f80aac911fba8a9521fb2d6fc3763c18d8aa6eedbcab49dbe": {
-      "title": "24. Raadsbrief Aanstraalverlichting Stadhuis",
-      "url": "https://gemeenteraad.enkhuizen.nl/Overzichten/stukken/24-Raadsbrief-Aanstraalverlichting-Stadhuis/",
-      "source": "Collegebesluiten",
-      "gemeente": "enkhuizen",
-      "first_seen": "2026-12-03T12:01:28+00:00",
-      "updated": "2026-12-03T12:01:28+00:00",
-      "last_change": null,
-      "hash": "",
-      "revisions": 1,
-      "excerpt": "Raadsbrief · afgedaan 2026-12-15",
-      "kind": "raadsbrief",
-      "afgedaan": true,
-      "rapport": "Raadsbrief",
-      "doc_date": "2026-12-03",
-      "doc_date_label": "bijgewerkt",
-      "last_seen": "2026-12-03",
-      "go_seen": true,
-      "missing_count": 0,
-      "text_hash": "1d82fa6d2235dcd44b800d562e1b4d0cfec310f03f9fbfd26015c1de3c704deb",
-      "content_checked": "2026-12-03T12:02:14+00:00",
-      "kw_sig": "4f53cda18c2b|1d82fa6d2235dcd44b800d562e1b4d0cfec310f03f9fbfd26015c1de3c704deb|24. Raadsbrief Aanstraalverlichting Stadhuis|Raadsbrief · afgedaan 2026-12-15"
-    },
     "4a8c3f71675649570dce21d7ef2c0528f92d2ca31e3246f416dc3758e6ba0d21": {
       "title": "De krant van deze week staat online!",
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOMWxldFdsZG40NWhLekxMcVdPSDlsb25pN0ZSTjk1WDlFZXowbVFZRTRpU0tOSWg5MXNDS1AwR1NuWW1kYWdWSldtZlRKY2JSVmt6Skt3X2p6ZE1EYTdTczdvcjNtMFNYaGRyank2MlFqRVBoWmstYktoWjltcHkzTmFaSklqMXIwcjRwNGtkOEI?oc=5",
@@ -7052,7 +7080,7 @@
       "go_seen": true,
       "missing_count": 0,
       "text_hash": "920eab93108dcea2efc91ef888c0637fa74cd1f5a4e6a90632fd4ce8728683b9",
-      "content_checked": "2026-12-03T11:46:09+00:00",
+      "content_checked": "2026-12-03T18:02:26+00:00",
       "kw_sig": "4f53cda18c2b|920eab93108dcea2efc91ef888c0637fa74cd1f5a4e6a90632fd4ce8728683b9|Agenda en stukken Algemeen Bestuur Recreatieschap WestFriesland - 9 december 2026|Ingekomen stukken · afgedaan 2026-12-02"
     },
     "250fde62a9603188ebe93b233f83a9af28b91334ddf247b712567b258875dea9": {
@@ -91457,14 +91485,14 @@
   "status": {
     "stedebroec": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-03T17:45:34+00:00",
+        "checked": "2026-12-03T18:01:04+00:00",
         "ok": true,
         "count": 37,
         "new": 0,
         "note": "Laatste 30 dagen: 37 van 37 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Nieuws": {
-        "checked": "2026-12-03T17:45:36+00:00",
+        "checked": "2026-12-03T18:01:07+00:00",
         "ok": true,
         "count": 62,
         "new": 0,
@@ -91472,29 +91500,29 @@
         "error": null
       },
       "In de media": {
-        "checked": "2026-12-03T17:45:36+00:00",
+        "checked": "2026-12-03T18:01:07+00:00",
         "ok": true,
         "note": "Google Nieuws even overgeslagen (te veel verzoeken); straks weer."
       }
     },
     "enkhuizen": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-03T17:45:37+00:00",
+        "checked": "2026-12-03T18:01:08+00:00",
         "ok": true,
         "count": 119,
         "new": 0,
         "note": "Laatste 30 dagen: 119 van 119 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Raadsstukken": {
-        "checked": "2026-12-03T17:45:37+00:00",
+        "checked": "2026-12-03T18:01:30+00:00",
         "ok": true,
-        "count": 0,
+        "count": 3,
         "new": 0,
         "error": null,
-        "note": "gemeenteraad.enkhuizen.nl (GO. vergaderen). 0 vergaderpagina's bijgewerkt, 11 vergaderingen tussen 2026-10-04 en 2027-01-17, 100 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
+        "note": "gemeenteraad.enkhuizen.nl (GO. vergaderen). 3 vergaderpagina's bijgewerkt, 11 vergaderingen tussen 2026-10-04 en 2027-01-17, 100 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
       },
       "Nieuws": {
-        "checked": "2026-12-03T17:45:47+00:00",
+        "checked": "2026-12-03T18:01:41+00:00",
         "ok": true,
         "count": 65,
         "new": 0,
@@ -91502,12 +91530,12 @@
         "error": null
       },
       "In de media": {
-        "checked": "2026-12-03T17:45:47+00:00",
+        "checked": "2026-12-03T18:01:41+00:00",
         "ok": true,
         "note": "Google Nieuws even overgeslagen (te veel verzoeken); straks weer."
       },
       "Raadsinstrumenten": {
-        "checked": "2026-12-03T17:45:44+00:00",
+        "checked": "2026-12-03T18:01:38+00:00",
         "ok": true,
         "count": 54,
         "new": 0,
@@ -91517,22 +91545,22 @@
     },
     "drechterland": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-03T17:45:47+00:00",
+        "checked": "2026-12-03T18:01:42+00:00",
         "ok": true,
         "count": 53,
         "new": 0,
         "note": "Laatste 30 dagen: 53 van 53 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Raadsstukken": {
-        "checked": "2026-12-03T17:45:48+00:00",
+        "checked": "2026-12-03T18:02:02+00:00",
         "ok": true,
-        "count": 1,
+        "count": 3,
         "new": 0,
         "error": null,
-        "note": "gemeenteraad.drechterland.nl (GO. vergaderen). 1 vergaderpagina's bijgewerkt, 15 vergaderingen tussen 2026-10-04 en 2027-01-17, 144 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
+        "note": "gemeenteraad.drechterland.nl (GO. vergaderen). 3 vergaderpagina's bijgewerkt, 15 vergaderingen tussen 2026-10-04 en 2027-01-17, 144 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
       },
       "Nieuws": {
-        "checked": "2026-12-03T17:45:55+00:00",
+        "checked": "2026-12-03T18:02:10+00:00",
         "ok": true,
         "count": 65,
         "new": 0,
@@ -91540,12 +91568,12 @@
         "error": null
       },
       "In de media": {
-        "checked": "2026-12-03T17:45:55+00:00",
+        "checked": "2026-12-03T18:02:10+00:00",
         "ok": true,
         "note": "Google Nieuws even overgeslagen (te veel verzoeken); straks weer."
       },
       "Raadsinstrumenten": {
-        "checked": "2026-12-03T17:45:53+00:00",
+        "checked": "2026-12-03T18:02:08+00:00",
         "ok": true,
         "count": 54,
         "new": 0,
@@ -91555,7 +91583,7 @@
     },
     "algemeen": {
       "Woo-publicaties": {
-        "checked": "2026-12-03T17:02:18+00:00",
+        "checked": "2026-12-03T18:02:25+00:00",
         "ok": true,
         "count": 0,
         "new": 0,
@@ -91563,25 +91591,25 @@
         "note": "open.overheid.nl (Woo-publicaties, laatste 45 dagen): alles wat de drie gemeenten openbaar maken, plus documenten van andere overheden met een van de plaatsen in titel of omschrijving. Eén keer per uur."
       },
       "Termijn raadsvragen": {
-        "checked": "2026-12-03T17:45:55+00:00",
+        "checked": "2026-12-03T18:02:25+00:00",
         "ok": true,
         "count": 0,
         "note": "0 raadsvragen staan langer open dan de termijn uit het reglement van orde (Medemblik en Opmeer: 30 dagen). Een uitstelbericht aan de vragensteller is in het portaal niet te zien."
       },
       "Documentcontrole": {
-        "checked": "2026-12-03T17:45:55+00:00",
+        "checked": "2026-12-03T18:02:29+00:00",
         "ok": true,
-        "count": 0,
+        "count": 3,
         "errors": 0,
-        "note": "0 documenten gecontroleerd (0 pdf), 658 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
+        "note": "3 documenten gecontroleerd (0 pdf), 658 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
       },
       "Trefwoorden": {
-        "checked": "2026-12-03T17:45:55+00:00",
+        "checked": "2026-12-03T18:02:29+00:00",
         "ok": true,
         "note": "Nog geen trefwoorden ingesteld (trefwoorden.txt). Deze run 0 stukken doorzocht, 0 nieuwe treffer(s). Gezocht wordt in titel, omschrijving en de volledige tekst van pdf’s, pagina’s en bijlagen."
       },
       "Meldingen": {
-        "checked": "2026-12-03T17:45:55+00:00",
+        "checked": "2026-12-03T18:02:29+00:00",
         "ok": true,
         "note": "Pushmeldingen niet ingesteld (geheim NTFY_TOPIC ontbreekt). Dagelijkse e-mail niet ingesteld (geheimen MAIL_USER en MAIL_APP_PASSWORD ontbreken).",
         "error": null
@@ -91616,7 +91644,7 @@
         "tijd": "20:00"
       },
       "/Vergaderingen/Raadsvergadering/2026/15-december/20:00": {
-        "checked": "2026-12-03T17:31:07+00:00",
+        "checked": "2026-12-03T18:01:30+00:00",
         "gemeente": "enkhuizen",
         "type": "Raadsvergadering",
         "date": "2026-12-15",
@@ -92149,7 +92177,7 @@
         "tijd": "20:00"
       },
       "/Vergaderingen/Raadsvergadering/2026/14-december/20:00": {
-        "checked": "2026-12-03T17:31:30+00:00",
+        "checked": "2026-12-03T18:01:58+00:00",
         "gemeente": "drechterland",
         "type": "Raadsvergadering",
         "date": "2026-12-14",
@@ -92158,7 +92186,7 @@
         "agenda": []
       },
       "/Vergaderingen/Themabijeenkomst/2026/03-december/20:00": {
-        "checked": "2026-12-03T17:31:33+00:00",
+        "checked": "2026-12-03T18:02:02+00:00",
         "gemeente": "drechterland",
         "type": "Themabijeenkomst",
         "date": "2026-12-03",
@@ -92230,7 +92258,7 @@
         ]
       },
       "/Vergaderingen/Verdiepende-sessie/2026/03-december/20:00": {
-        "checked": "2026-12-03T17:31:31+00:00",
+        "checked": "2026-12-03T18:01:59+00:00",
         "gemeente": "drechterland",
         "type": "Verdiepende sessie",
         "date": "2026-12-03",
@@ -92264,7 +92292,7 @@
         "tijd": "20:00"
       },
       "/Vergaderingen/Raadsvergadering/2026/07-december/20:00": {
-        "checked": "2026-12-03T17:31:04+00:00",
+        "checked": "2026-12-03T18:01:27+00:00",
         "gemeente": "enkhuizen",
         "type": "Raadsvergadering",
         "date": "2026-12-07",
@@ -92282,7 +92310,7 @@
         ]
       },
       "/Vergaderingen/Commissie-Sociaal-Domein-Financien-Bedrijfsvoering-SFB/2026/09-december/20:00": {
-        "checked": "2026-12-03T17:31:05+00:00",
+        "checked": "2026-12-03T18:01:28+00:00",
         "gemeente": "enkhuizen",
         "type": "Commissie Sociaal Domein Financien Bedrijfsvoering SFB",
         "date": "2026-12-09",
@@ -92301,11 +92329,11 @@
       }
     },
     "go_listed": {
-      "enkhuizen": "2026-12-03T17:31:03+00:00",
-      "drechterland": "2026-12-03T17:31:29+00:00"
+      "enkhuizen": "2026-12-03T18:01:26+00:00",
+      "drechterland": "2026-12-03T18:01:57+00:00"
     },
     "elders": {
-      "woo": "2026-12-03T17:02:09+00:00"
+      "woo": "2026-12-03T18:02:10+00:00"
     },
     "termijn_v1": true,
     "keywords": {
