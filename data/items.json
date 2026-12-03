@@ -5,6 +5,447 @@
     "stedebroec"
   ],
   "items": {
+    "e07428497916c20595dcb9b96075eaaa0b4bec6523979353058c34ba07d7e023": {
+      "title": "Amendement SP - Stadskade",
+      "url": "https://gemeenteraad.enkhuizen.nl/Overzichten/stukken/Amendement-SP-Stadskade/",
+      "source": "Raadsstukken",
+      "gemeente": "enkhuizen",
+      "first_seen": "2026-11-23T11:55:13+00:00",
+      "updated": "2026-12-03T08:15:43+00:00",
+      "last_change": "2026-12-03T08:15:43+00:00",
+      "hash": "",
+      "revisions": 2,
+      "excerpt": "Amendement · portefeuillehouder H.P.F. Nederpelt · planning 2026-10-27",
+      "kind": "raadsinstrument",
+      "afgedaan": false,
+      "rapport": "Amendement",
+      "doc_date": "2026-10-26",
+      "doc_date_label": "bijgewerkt",
+      "last_seen": "2026-12-03",
+      "go_seen": true,
+      "kw_sig": "4f53cda18c2b|b3e797c0a230435a91454f72c085e96c704092bef7dd93573976a521d284e9c9|Amendement SP - Stadskade|Amendement · portefeuillehouder H.P.F. Nederpelt · planning 2026-10-27",
+      "missing_count": 0,
+      "text_hash": "b3e797c0a230435a91454f72c085e96c704092bef7dd93573976a521d284e9c9",
+      "content_checked": "2026-12-02T13:18:31+00:00",
+      "changes": [
+        {
+          "at": "2026-12-03T08:15:43+00:00",
+          "type": "Termijn verlopen",
+          "summary": "planning was 2026-10-27, nog niet afgedaan",
+          "added": [],
+          "removed": []
+        }
+      ],
+      "change_type": "Termijn verlopen",
+      "termijn_verlopen": "2026-10-27"
+    },
+    "878e89efcd54ebfc96cbe21e76b68b7e09d3823c1d8847a8ee575b7ff3d7d646": {
+      "title": "Amendement SP - kcr2 aangepast",
+      "url": "https://gemeenteraad.enkhuizen.nl/Overzichten/stukken/Amendement-SP-kcr2-aangepast/",
+      "source": "Raadsstukken",
+      "gemeente": "enkhuizen",
+      "first_seen": "2026-11-23T11:55:13+00:00",
+      "updated": "2026-12-03T08:15:43+00:00",
+      "last_change": "2026-12-03T08:15:43+00:00",
+      "hash": "",
+      "revisions": 2,
+      "excerpt": "Amendement · afgedaan 2026-09-22",
+      "kind": "raadsinstrument",
+      "afgedaan": true,
+      "rapport": "Amendement",
+      "doc_date": "2026-09-28",
+      "doc_date_label": "bijgewerkt",
+      "last_seen": "2026-12-03",
+      "go_seen": true,
+      "kw_sig": "4f53cda18c2b|8e1626efd9fe1f743087775e68da699e365aae30bac1495884e95f9f4c6ae88d|Amendement SP - kcr2 aangepast|Amendement · afgedaan 2026-09-22",
+      "missing_count": 0,
+      "text_hash": "8e1626efd9fe1f743087775e68da699e365aae30bac1495884e95f9f4c6ae88d",
+      "content_checked": "2026-11-27T12:31:50+00:00",
+      "changes": [
+        {
+          "at": "2026-12-03T08:15:43+00:00",
+          "type": "Beantwoord",
+          "summary": "afgedaan 2026-09-22",
+          "added": [],
+          "removed": []
+        }
+      ],
+      "change_type": "Beantwoord",
+      "antwoord_datum": "2026-09-22"
+    },
+    "f85abdf25dd95fcfbf6fde82adb9f4e459a4afd68f05a922273ce3336be91417": {
+      "title": "Amendement SP - Oprichting en deelname stichting Knooppunt Coördinatie Rijk-Regio’s - ingetrokken",
+      "url": "https://gemeenteraad.enkhuizen.nl/Overzichten/stukken/Amendement-SP-Oprichting-en-deelname-stichting-Knooppunt-Cooerdinatie-Rijk-Regio-s-ingetrokken/",
+      "source": "Raadsstukken",
+      "gemeente": "enkhuizen",
+      "first_seen": "2026-11-23T11:55:13+00:00",
+      "updated": "2026-12-03T08:15:43+00:00",
+      "last_change": "2026-12-03T08:15:43+00:00",
+      "hash": "",
+      "revisions": 2,
+      "excerpt": "Amendement · portefeuillehouder J. Hoekstra-Sikkema · afgedaan 2026-09-22",
+      "kind": "raadsinstrument",
+      "afgedaan": true,
+      "rapport": "Amendement",
+      "doc_date": "2026-09-22",
+      "doc_date_label": "bijgewerkt",
+      "last_seen": "2026-12-03",
+      "go_seen": true,
+      "motie_status": "Ingetrokken",
+      "kw_sig": "4f53cda18c2b|40660ca70807fb09c2e12710ba7d0e354f84043d6a248fff046b7ed14b998d8c|Amendement SP - Oprichting en deelname stichting Knooppunt Coördinatie Rijk-Regio’s - ingetrokken|Amendement · portefeuillehouder J. Hoekstra-Sikkema · afgedaan 2026-09-22",
+      "missing_count": 0,
+      "text_hash": "40660ca70807fb09c2e12710ba7d0e354f84043d6a248fff046b7ed14b998d8c",
+      "content_checked": "2026-11-30T12:02:14+00:00",
+      "changes": [
+        {
+          "at": "2026-12-03T08:15:43+00:00",
+          "type": "Beantwoord",
+          "summary": "afgedaan 2026-09-22",
+          "added": [],
+          "removed": []
+        }
+      ],
+      "change_type": "Beantwoord",
+      "antwoord_datum": "2026-09-22"
+    },
+    "3c019d895dbc47a1ef7d29fa91f442a587810029e6a7cd7161d22e9a87f37d61": {
+      "title": "Brief De Bruggenbouwers - tekstvoorstel motie participatie",
+      "url": "https://gemeenteraad.enkhuizen.nl/Overzichten/stukken/Brief-De-Bruggenbouwers-tekstvoorstel-motie-participatie/",
+      "source": "Collegebesluiten",
+      "gemeente": "enkhuizen",
+      "first_seen": "2026-12-03T08:15:42+00:00",
+      "updated": "2026-12-03T08:15:42+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "excerpt": "Raadsbrief · afgedaan 2026-12-03",
+      "kind": "raadsbrief",
+      "afgedaan": true,
+      "rapport": "Raadsbrief",
+      "doc_date": "2026-12-01",
+      "doc_date_label": "bijgewerkt",
+      "last_seen": "2026-12-03",
+      "go_seen": true,
+      "missing_count": 0,
+      "text_hash": "cf1663f8cfc7d3884ce3643691ca98438c5d29cbcbd84198cfecbed93ad1d7a9",
+      "content_checked": "2026-12-03T08:16:10+00:00",
+      "kw_sig": "4f53cda18c2b|cf1663f8cfc7d3884ce3643691ca98438c5d29cbcbd84198cfecbed93ad1d7a9|Brief De Bruggenbouwers - tekstvoorstel motie participatie|Raadsbrief · afgedaan 2026-12-03"
+    },
+    "c0c65d11b19cdd1ab7a2a7cd85037ce7e6ebe962a5b60f67c2922958922e0910": {
+      "title": "Nieuwsbrief VNG - Weekoverzicht 23 - 27 november 2026",
+      "url": "https://gemeenteraad.enkhuizen.nl/Overzichten/stukken/Nieuwsbrief-VNG-Weekoverzicht-23-27-november-2026/",
+      "source": "Collegebesluiten",
+      "gemeente": "enkhuizen",
+      "first_seen": "2026-12-03T08:15:42+00:00",
+      "updated": "2026-12-03T08:15:42+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "excerpt": "Raadsbrief · afgedaan 2026-12-03",
+      "kind": "raadsbrief",
+      "afgedaan": true,
+      "rapport": "Raadsbrief",
+      "doc_date": "2026-12-01",
+      "doc_date_label": "bijgewerkt",
+      "last_seen": "2026-12-03",
+      "go_seen": true,
+      "missing_count": 0,
+      "text_hash": "7342a2b185192a634edbe7faa6c8218efddcd374c00add024cce351ad65c2d54",
+      "content_checked": "2026-12-03T08:16:11+00:00",
+      "kw_sig": "4f53cda18c2b|7342a2b185192a634edbe7faa6c8218efddcd374c00add024cce351ad65c2d54|Nieuwsbrief VNG - Weekoverzicht 23 - 27 november 2026|Raadsbrief · afgedaan 2026-12-03"
+    },
+    "6a0ad1265edaefe7fd8d22ba9fcffc0572e883aaf0b06d720a1181be77031bdd": {
+      "title": "Uitnodiging Beleef Westfriesland - redactievergadering 2 december 10.00-12.00 uur te Hoorn",
+      "url": "https://gemeenteraad.enkhuizen.nl/Overzichten/stukken/Uitnodiging-Beleef-Westfriesland-redactievergadering-2-december-10-00-12-00-uur-te-Hoorn/",
+      "source": "Collegebesluiten",
+      "gemeente": "enkhuizen",
+      "first_seen": "2026-12-03T08:15:42+00:00",
+      "updated": "2026-12-03T08:15:42+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "excerpt": "Raadsbrief · afgedaan 2026-12-03",
+      "kind": "raadsbrief",
+      "afgedaan": true,
+      "rapport": "Raadsbrief",
+      "doc_date": "2026-11-26",
+      "doc_date_label": "bijgewerkt",
+      "last_seen": "2026-12-03",
+      "go_seen": true,
+      "missing_count": 0,
+      "text_hash": "e7a475a0d5e9919cdc52caec074ae62b14c66e9d200c723c7b04eea14667afdd",
+      "content_checked": "2026-12-03T08:16:12+00:00",
+      "kw_sig": "4f53cda18c2b|e7a475a0d5e9919cdc52caec074ae62b14c66e9d200c723c7b04eea14667afdd|Uitnodiging Beleef Westfriesland - redactievergadering 2 december 10.00-12.00 uur te Hoorn|Raadsbrief · afgedaan 2026-12-03"
+    },
+    "666d9d7f82eb0dd57a506a83c9b58d0be469645382abcbe4a1fc55a75f2e8a72": {
+      "title": "Infographic Gemeenteraden aan zet! Regionale samenwerking 2026-2027",
+      "url": "https://gemeenteraad.enkhuizen.nl/Overzichten/stukken/Infographic-Gemeenteraden-aan-zet-Regionale-samenwerking-2026-2027/",
+      "source": "Collegebesluiten",
+      "gemeente": "enkhuizen",
+      "first_seen": "2026-12-03T08:15:42+00:00",
+      "updated": "2026-12-03T08:15:42+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "excerpt": "Raadsbrief · afgedaan 2026-11-26",
+      "kind": "raadsbrief",
+      "afgedaan": true,
+      "rapport": "Raadsbrief",
+      "doc_date": "2026-11-26",
+      "doc_date_label": "bijgewerkt",
+      "last_seen": "2026-12-03",
+      "go_seen": true,
+      "missing_count": 0,
+      "text_hash": "a752e372d4861f164871b6798e3ced150c88984c17d39d5680d9776ea19a92f2",
+      "content_checked": "2026-12-03T08:16:13+00:00",
+      "kw_sig": "4f53cda18c2b|a752e372d4861f164871b6798e3ced150c88984c17d39d5680d9776ea19a92f2|Infographic Gemeenteraden aan zet! Regionale samenwerking 2026-2027|Raadsbrief · afgedaan 2026-11-26"
+    },
+    "b1c2cad9742153e742e9a1ba204b3d0b5f644cff95f8b9fda9c43b0564a0ed1a": {
+      "title": "Nieuwsbrief Platform 31 - november 2026",
+      "url": "https://gemeenteraad.enkhuizen.nl/Overzichten/stukken/Nieuwsbrief-Platform-31-november-2026/",
+      "source": "Collegebesluiten",
+      "gemeente": "enkhuizen",
+      "first_seen": "2026-12-03T08:15:42+00:00",
+      "updated": "2026-12-03T08:15:42+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "excerpt": "Raadsbrief · afgedaan 2026-11-26",
+      "kind": "raadsbrief",
+      "afgedaan": true,
+      "rapport": "Raadsbrief",
+      "doc_date": "2026-11-26",
+      "doc_date_label": "bijgewerkt",
+      "last_seen": "2026-12-03",
+      "go_seen": true,
+      "missing_count": 0,
+      "text_hash": "020656cc979fceef9cb0ff31dc665c6f37120ed3e1a98813d6ff1a0162827f22",
+      "content_checked": "2026-12-03T08:16:14+00:00",
+      "kw_sig": "4f53cda18c2b|020656cc979fceef9cb0ff31dc665c6f37120ed3e1a98813d6ff1a0162827f22|Nieuwsbrief Platform 31 - november 2026|Raadsbrief · afgedaan 2026-11-26"
+    },
+    "85b0a859dfe6f46235823f3a6bc7b8e1f4679de20d292f07bdc1bc0f2f16f010": {
+      "title": "Motie Gemeente Stede Broec - CDA controle opgevoerde fatbikes en e-bikes",
+      "url": "https://gemeenteraad.enkhuizen.nl/Overzichten/stukken/Motie-Gemeente-Stede-Broec-CDA-controle-opgevoerde-fatbikes-en-e-bikes/",
+      "source": "Collegebesluiten",
+      "gemeente": "enkhuizen",
+      "first_seen": "2026-12-03T08:15:42+00:00",
+      "updated": "2026-12-03T08:15:42+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "excerpt": "Raadsbrief · afgedaan 2026-11-26",
+      "kind": "raadsbrief",
+      "afgedaan": true,
+      "rapport": "Raadsbrief",
+      "doc_date": "2026-11-24",
+      "doc_date_label": "bijgewerkt",
+      "last_seen": "2026-12-03",
+      "go_seen": true,
+      "missing_count": 0,
+      "text_hash": "411017b626f38a6a8192a0af1ce53d687f3d83a4fc6fb12270783a2537f2250d",
+      "content_checked": "2026-12-03T08:16:15+00:00",
+      "kw_sig": "4f53cda18c2b|411017b626f38a6a8192a0af1ce53d687f3d83a4fc6fb12270783a2537f2250d|Motie Gemeente Stede Broec - CDA controle opgevoerde fatbikes en e-bikes|Raadsbrief · afgedaan 2026-11-26"
+    },
+    "250b1a0cc9f9d321bdd9ad50083f70eab0ec81d8ac4469b9e6d8c2c9c62981cf": {
+      "title": "Nieuwsbrief VNG - Weekoverzicht 16 - 20 november 2026",
+      "url": "https://gemeenteraad.enkhuizen.nl/Overzichten/stukken/Nieuwsbrief-VNG-Weekoverzicht-16-20-november-2026/",
+      "source": "Collegebesluiten",
+      "gemeente": "enkhuizen",
+      "first_seen": "2026-12-03T08:15:42+00:00",
+      "updated": "2026-12-03T08:15:42+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "excerpt": "Raadsbrief · afgedaan 2026-11-26",
+      "kind": "raadsbrief",
+      "afgedaan": true,
+      "rapport": "Raadsbrief",
+      "doc_date": "2026-11-24",
+      "doc_date_label": "bijgewerkt",
+      "last_seen": "2026-12-03",
+      "go_seen": true,
+      "missing_count": 0,
+      "text_hash": "3a4a579bc223241cb70da127d74eef52afdffd08c6a0a95661daffd682d4c9c4",
+      "content_checked": "2026-12-03T08:16:17+00:00",
+      "kw_sig": "4f53cda18c2b|3a4a579bc223241cb70da127d74eef52afdffd08c6a0a95661daffd682d4c9c4|Nieuwsbrief VNG - Weekoverzicht 16 - 20 november 2026|Raadsbrief · afgedaan 2026-11-26"
+    },
+    "f71aba1b1beeee91dbac6f71c8adcaed1d5419086bd1faf302ff93f1b5abc0f2": {
+      "title": "Persbericht Afvalbeheer Westfriesland - Overdracht vuilstortplaats Westwoud",
+      "url": "https://gemeenteraad.enkhuizen.nl/Overzichten/stukken/Persbericht-Afvalbeheer-Westfriesland-Overdracht-vuilstortplaats-Westwoud/",
+      "source": "Collegebesluiten",
+      "gemeente": "enkhuizen",
+      "first_seen": "2026-12-03T08:15:42+00:00",
+      "updated": "2026-12-03T08:15:42+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "excerpt": "Raadsbrief · afgedaan 2026-11-26",
+      "kind": "raadsbrief",
+      "afgedaan": true,
+      "rapport": "Raadsbrief",
+      "doc_date": "2026-11-24",
+      "doc_date_label": "bijgewerkt",
+      "last_seen": "2026-12-03",
+      "go_seen": true,
+      "missing_count": 0,
+      "text_hash": "85856633c78b4fcf5006a658531447125e10e0935a9385f2028acd71f2a1a36a",
+      "content_checked": "2026-12-03T08:16:18+00:00",
+      "kw_sig": "4f53cda18c2b|85856633c78b4fcf5006a658531447125e10e0935a9385f2028acd71f2a1a36a|Persbericht Afvalbeheer Westfriesland - Overdracht vuilstortplaats Westwoud|Raadsbrief · afgedaan 2026-11-26"
+    },
+    "0e07d610d8f85f2bd9aae5b10b7b1aabfbb6fa8259ebcb6e44ca3cd273e4f3b9": {
+      "title": "Motie Gemeente Hoorn - verbeteren aanpak huiselijk geweld, femicide, vrouwenhaat en straatintimida",
+      "url": "https://gemeenteraad.enkhuizen.nl/Overzichten/stukken/Motie-Gemeente-Hoorn-verbeteren-aanpak-huiselijk-geweld-femicide-vrouwenhaat-en-straatintimida/",
+      "source": "Collegebesluiten",
+      "gemeente": "enkhuizen",
+      "first_seen": "2026-12-03T08:15:42+00:00",
+      "updated": "2026-12-03T08:15:42+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "excerpt": "Raadsbrief · afgedaan 2026-11-19",
+      "kind": "raadsbrief",
+      "afgedaan": true,
+      "rapport": "Raadsbrief",
+      "doc_date": "2026-11-19",
+      "doc_date_label": "bijgewerkt",
+      "last_seen": "2026-12-03",
+      "go_seen": true,
+      "missing_count": 0,
+      "text_hash": "0be04c9863dc878481c34332a1adef0399edc77f00a747ddf4ea4cd222ef08e8",
+      "content_checked": "2026-12-03T08:16:19+00:00",
+      "kw_sig": "4f53cda18c2b|0be04c9863dc878481c34332a1adef0399edc77f00a747ddf4ea4cd222ef08e8|Motie Gemeente Hoorn - verbeteren aanpak huiselijk geweld, femicide, vrouwenhaat en straatintimida|Raadsbrief · afgedaan 2026-11-19"
+    },
+    "a8f11eda09e925055a83e805973a240aa97c6e08c62faa6e07cd28ebcde4f4f4": {
+      "title": "Motie vreemd Gemeente Opmeer - VVD, PRO, GB, LPO over Iedereen verdient een thuis en perspectief AANGENOMEN",
+      "url": "https://gemeenteraad.enkhuizen.nl/Overzichten/stukken/Motie-vreemd-Gemeente-Opmeer-VVD-PRO-GB-LPO-over-Iedereen-verdient-een-thuis-en-perspectief-AANGENOMEN/",
+      "source": "Collegebesluiten",
+      "gemeente": "enkhuizen",
+      "first_seen": "2026-12-03T08:15:42+00:00",
+      "updated": "2026-12-03T08:15:42+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "excerpt": "Raadsbrief · afgedaan 2026-11-19",
+      "kind": "raadsbrief",
+      "afgedaan": true,
+      "rapport": "Raadsbrief",
+      "doc_date": "2026-11-19",
+      "doc_date_label": "bijgewerkt",
+      "last_seen": "2026-12-03",
+      "go_seen": true,
+      "missing_count": 0,
+      "text_hash": "6ff703c015cecbb227fcca3d7e08ac38233ac4f652b818af513e785910fff280",
+      "content_checked": "2026-12-03T08:16:20+00:00",
+      "kw_sig": "4f53cda18c2b|6ff703c015cecbb227fcca3d7e08ac38233ac4f652b818af513e785910fff280|Motie vreemd Gemeente Opmeer - VVD, PRO, GB, LPO over Iedereen verdient een thuis en perspectief AANGENOMEN|Raadsbrief · afgedaan 2026-11-19"
+    },
+    "f26378095b789fc7d090c77ec038accd238b192d5b747d7a02d7c182334500ad": {
+      "title": "Kennisgeving besluit op aanvraag, Westeinde 107, 1601BL Enkhuizen",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-562669.html",
+      "source": "Officiele bekendmakingen (KOOP)",
+      "gemeente": "enkhuizen",
+      "first_seen": "2026-12-03T08:15:40+00:00",
+      "updated": "2026-12-03T08:15:40+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "koop_version": "1|2026-12-03",
+      "koop_dates": {
+        "available": "2026-12-03",
+        "issued": null,
+        "date": "2026-12-03"
+      },
+      "doc_date": "2026-12-03",
+      "doc_date_label": "publicatiedatum (KOOP)",
+      "publication_date": "2026-12-03",
+      "last_seen": "2026-12-03",
+      "koop_type": "omgevingsvergunning",
+      "locatie": "Westeinde 107, 1601BL Enkhuizen",
+      "publicatie": "Gemeenteblad",
+      "excerpt": "Betreft: Beschikking verlenging beslistermijn op locatie Westeinde 107, 1601BL Enkhuizen",
+      "published_at_tried": true,
+      "published_at": "2026-12-03T09:00+01:00",
+      "published_at_source": "officielebekendmakingen.nl",
+      "geo_tried": true,
+      "geo": [
+        52.700456,
+        5.266676
+      ],
+      "geo_src": "PDOK",
+      "plaats": "Enkhuizen",
+      "kw_sig": "4f53cda18c2b||Kennisgeving besluit op aanvraag, Westeinde 107, 1601BL Enkhuizen|Betreft: Beschikking verlenging beslistermijn op locatie Westeinde 107, 1601BL Enkhuizen"
+    },
+    "d6a0a333fbff528a8f36222404fbb19f75151a1da5872b5f8528ed3a0458e803": {
+      "title": "Kennisgeving ontvangst aanvraag Omgevingsvergunning, Karnemelksluis 12, 1601JR Enkhuizen",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-562365.html",
+      "source": "Officiele bekendmakingen (KOOP)",
+      "gemeente": "enkhuizen",
+      "first_seen": "2026-12-03T08:15:40+00:00",
+      "updated": "2026-12-03T08:15:40+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "koop_version": "1|2026-12-03",
+      "koop_dates": {
+        "available": "2026-12-03",
+        "issued": null,
+        "date": "2026-12-03"
+      },
+      "doc_date": "2026-12-03",
+      "doc_date_label": "publicatiedatum (KOOP)",
+      "publication_date": "2026-12-03",
+      "last_seen": "2026-12-03",
+      "koop_type": "omgevingsvergunning",
+      "locatie": "Karnemelksluis 12, 1601JR Enkhuizen",
+      "publicatie": "Gemeenteblad",
+      "excerpt": "Betreft: Aanvraag op locatie Karnemelksluis 12, 1601JR Enkhuizen",
+      "published_at_tried": true,
+      "published_at": "2026-12-03T09:00+01:00",
+      "published_at_source": "officielebekendmakingen.nl",
+      "geo_tried": true,
+      "geo": [
+        52.705101,
+        5.291517
+      ],
+      "geo_src": "PDOK",
+      "plaats": "Enkhuizen",
+      "kw_sig": "4f53cda18c2b||Kennisgeving ontvangst aanvraag Omgevingsvergunning, Karnemelksluis 12, 1601JR Enkhuizen|Betreft: Aanvraag op locatie Karnemelksluis 12, 1601JR Enkhuizen"
+    },
+    "f87e3a233b6c4f52e3e329e507217a2d8378b651deb04120a015a525b5aaa2fc": {
+      "title": "Kennisgeving ontvangst aanvraag Omgevingsvergunning, Middenweg 42, 1611KP Bovenkarspel",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-562389.html",
+      "source": "Officiele bekendmakingen (KOOP)",
+      "gemeente": "stedebroec",
+      "first_seen": "2026-12-03T08:15:36+00:00",
+      "updated": "2026-12-03T08:15:36+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "koop_version": "1|2026-12-03",
+      "koop_dates": {
+        "available": "2026-12-03",
+        "issued": null,
+        "date": "2026-12-03"
+      },
+      "doc_date": "2026-12-03",
+      "doc_date_label": "publicatiedatum (KOOP)",
+      "publication_date": "2026-12-03",
+      "last_seen": "2026-12-03",
+      "koop_type": "omgevingsvergunning",
+      "locatie": "Middenweg 42, 1611KP Bovenkarspel",
+      "publicatie": "Gemeenteblad",
+      "excerpt": "Betreft: Aanvraag op locatie Middenweg 42, 1611KP Bovenkarspel",
+      "published_at_tried": true,
+      "published_at": "2026-12-03T09:00+01:00",
+      "published_at_source": "officielebekendmakingen.nl",
+      "geo_tried": true,
+      "geo": [
+        52.696731,
+        5.240346
+      ],
+      "geo_src": "PDOK",
+      "plaats": "Bovenkarspel",
+      "kw_sig": "4f53cda18c2b||Kennisgeving ontvangst aanvraag Omgevingsvergunning, Middenweg 42, 1611KP Bovenkarspel|Betreft: Aanvraag op locatie Middenweg 42, 1611KP Bovenkarspel"
+    },
     "a854e1c3031322b294b1844c7764234d1bd56790e212fb5c5a0d8b8211b6e5b5": {
       "title": "Ondernemers in Drechterland in gesprek over netcongestie en energie",
       "url": "https://www.drechterland.nl/actueel/ondernemers-in-drechterland-in-gesprek-over-netcongestie-en-energie",
@@ -6159,10 +6600,10 @@
       "last_change": null,
       "hash": "",
       "revisions": 1,
-      "excerpt": "Ingekomen stukken · afgedaan 2026-12-15",
+      "excerpt": "Motie · afgedaan 2026-12-15",
       "kind": "raadsinstrument",
       "afgedaan": true,
-      "rapport": "Ingekomen stukken",
+      "rapport": "Motie",
       "doc_date": "2026-12-01",
       "doc_date_label": "bijgewerkt",
       "last_seen": "2026-12-03",
@@ -6170,7 +6611,7 @@
       "missing_count": 0,
       "text_hash": "582f47ed0c9b5b07e17e741c9c1d259017ae2e33e9bcf23ab68b4f8366107359",
       "content_checked": "2026-12-03T06:16:24+00:00",
-      "kw_sig": "4f53cda18c2b|582f47ed0c9b5b07e17e741c9c1d259017ae2e33e9bcf23ab68b4f8366107359|23. Ledenbrief VNG - Lbr. 26/052 - VNG Model Verordening nadeelcompensatie (nieuw)|Ingekomen stukken · afgedaan 2026-12-15"
+      "kw_sig": "4f53cda18c2b|582f47ed0c9b5b07e17e741c9c1d259017ae2e33e9bcf23ab68b4f8366107359|23. Ledenbrief VNG - Lbr. 26/052 - VNG Model Verordening nadeelcompensatie (nieuw)|Motie · afgedaan 2026-12-15"
     },
     "19e36f328f3e483da6344775dbcbbca59468dadb48b369feacd77a6cafec2475": {
       "title": "22. Ledenbrief VNG - Lbr. 26/051 - Herziene versie Model Wegsleepverordening 2026",
@@ -6182,10 +6623,10 @@
       "last_change": null,
       "hash": "",
       "revisions": 1,
-      "excerpt": "Ingekomen stukken · afgedaan 2026-12-15",
+      "excerpt": "Motie · afgedaan 2026-12-15",
       "kind": "raadsinstrument",
       "afgedaan": true,
-      "rapport": "Ingekomen stukken",
+      "rapport": "Motie",
       "doc_date": "2026-12-01",
       "doc_date_label": "bijgewerkt",
       "last_seen": "2026-12-03",
@@ -6193,7 +6634,7 @@
       "missing_count": 0,
       "text_hash": "a0b732bd9968f8b3cc570040930f276f7456510b724951f1082b61f795ba5ee4",
       "content_checked": "2026-12-03T06:16:25+00:00",
-      "kw_sig": "4f53cda18c2b|a0b732bd9968f8b3cc570040930f276f7456510b724951f1082b61f795ba5ee4|22. Ledenbrief VNG - Lbr. 26/051 - Herziene versie Model Wegsleepverordening 2026|Ingekomen stukken · afgedaan 2026-12-15"
+      "kw_sig": "4f53cda18c2b|a0b732bd9968f8b3cc570040930f276f7456510b724951f1082b61f795ba5ee4|22. Ledenbrief VNG - Lbr. 26/051 - Herziene versie Model Wegsleepverordening 2026|Motie · afgedaan 2026-12-15"
     },
     "f27258c710f392e39567ae45584f8189778d68edd8a7909da2e0c152227a1c66": {
       "title": "VNG Lbr. 26/051 - Herziene versie Model Wegsleepverordening 2026",
@@ -6297,10 +6738,10 @@
       "last_change": null,
       "hash": "",
       "revisions": 1,
-      "excerpt": "Ingekomen stukken · afgedaan 2026-12-15",
+      "excerpt": "Motie · afgedaan 2026-12-15",
       "kind": "raadsinstrument",
       "afgedaan": true,
-      "rapport": "Ingekomen stukken",
+      "rapport": "Motie",
       "doc_date": "2026-12-01",
       "doc_date_label": "bijgewerkt",
       "last_seen": "2026-12-03",
@@ -6308,7 +6749,7 @@
       "missing_count": 0,
       "text_hash": "ba656e82fac803055a3b070a0d70daa750e8918208d158c66a83787e9e33fe4a",
       "content_checked": "2026-12-03T04:46:19+00:00",
-      "kw_sig": "4f53cda18c2b|ba656e82fac803055a3b070a0d70daa750e8918208d158c66a83787e9e33fe4a|21. Brief cvdK aan gemeenten regio Noord-Holland Noord inzake provinciaal verslag asielopvang NH - tweede cyclus spreidingswet|Ingekomen stukken · afgedaan 2026-12-15"
+      "kw_sig": "4f53cda18c2b|ba656e82fac803055a3b070a0d70daa750e8918208d158c66a83787e9e33fe4a|21. Brief cvdK aan gemeenten regio Noord-Holland Noord inzake provinciaal verslag asielopvang NH - tweede cyclus spreidingswet|Motie · afgedaan 2026-12-15"
     },
     "b6e253af1af4689599054cc755ba905fe9224901472078c63989ea5a89d16ca7": {
       "title": "Inloopmoment over plannen De Gouwe Vaart op 2 december",
@@ -6440,10 +6881,10 @@
       "last_change": null,
       "hash": "",
       "revisions": 1,
-      "excerpt": "Ingekomen stukken · afgedaan 2026-12-15",
+      "excerpt": "Motie · afgedaan 2026-12-15",
       "kind": "raadsinstrument",
       "afgedaan": true,
-      "rapport": "Ingekomen stukken",
+      "rapport": "Motie",
       "doc_date": "2026-12-01",
       "doc_date_label": "bijgewerkt",
       "last_seen": "2026-12-03",
@@ -6451,7 +6892,7 @@
       "missing_count": 0,
       "text_hash": "f04f2f6e0df001486fec3e29ee55811229468ea7f43fa5450c6f96f3cedae9d3",
       "content_checked": "2026-12-03T03:45:57+00:00",
-      "kw_sig": "4f53cda18c2b|f04f2f6e0df001486fec3e29ee55811229468ea7f43fa5450c6f96f3cedae9d3|20. Brief inwoner Enkhuizen - Blauwdruk ministerie IW, Stookwijzer Longfonds, folder houtrookvrij|Ingekomen stukken · afgedaan 2026-12-15"
+      "kw_sig": "4f53cda18c2b|f04f2f6e0df001486fec3e29ee55811229468ea7f43fa5450c6f96f3cedae9d3|20. Brief inwoner Enkhuizen - Blauwdruk ministerie IW, Stookwijzer Longfonds, folder houtrookvrij|Motie · afgedaan 2026-12-15"
     },
     "543978aa1887c2b5cd63c2a9d5389d812e5b75156896cc44414c2e96726eb9ce": {
       "title": "Kennisgeving voornemen wijziging Omgevingsplan Enkhuizen - onderdeel Nijevoert",
@@ -6655,10 +7096,10 @@
       "last_change": null,
       "hash": "",
       "revisions": 1,
-      "excerpt": "Ingekomen stukken · afgedaan 2026-12-15",
+      "excerpt": "Motie · afgedaan 2026-12-15",
       "kind": "raadsinstrument",
       "afgedaan": true,
-      "rapport": "Ingekomen stukken",
+      "rapport": "Motie",
       "doc_date": "2026-12-01",
       "doc_date_label": "bijgewerkt",
       "last_seen": "2026-12-03",
@@ -6666,7 +7107,7 @@
       "missing_count": 0,
       "text_hash": "0ab1f037b2281ad0e5b6c6e3558df69e5b116791fe87be3850243650515e5366",
       "content_checked": "2026-12-03T03:16:18+00:00",
-      "kw_sig": "4f53cda18c2b|0ab1f037b2281ad0e5b6c6e3558df69e5b116791fe87be3850243650515e5366|19. Brief Alliantie Vrijwillige Schuldhulp - Vrijwillige schuldhulp: een warm hart met impact|Ingekomen stukken · afgedaan 2026-12-15"
+      "kw_sig": "4f53cda18c2b|0ab1f037b2281ad0e5b6c6e3558df69e5b116791fe87be3850243650515e5366|19. Brief Alliantie Vrijwillige Schuldhulp - Vrijwillige schuldhulp: een warm hart met impact|Motie · afgedaan 2026-12-15"
     },
     "b1206d811803309cb41b654716e938e51cc8e0b111bc2362d5631da8b757c319": {
       "title": "18. Ledenbrief VNG - Lbr. 26/050 - Bekendmaking van het ontbreken van andere kandidaten voor VNG-bestuur en commissies",
@@ -6678,10 +7119,10 @@
       "last_change": null,
       "hash": "",
       "revisions": 1,
-      "excerpt": "Ingekomen stukken · afgedaan 2026-12-15",
+      "excerpt": "Motie · afgedaan 2026-12-15",
       "kind": "raadsinstrument",
       "afgedaan": true,
-      "rapport": "Ingekomen stukken",
+      "rapport": "Motie",
       "doc_date": "2026-12-01",
       "doc_date_label": "bijgewerkt",
       "last_seen": "2026-12-03",
@@ -6689,7 +7130,7 @@
       "missing_count": 0,
       "text_hash": "6be9bc0231f867ba21ce417492a06126db4d69e068ff5cb3668524e215508a96",
       "content_checked": "2026-12-03T03:16:19+00:00",
-      "kw_sig": "4f53cda18c2b|6be9bc0231f867ba21ce417492a06126db4d69e068ff5cb3668524e215508a96|18. Ledenbrief VNG - Lbr. 26/050 - Bekendmaking van het ontbreken van andere kandidaten voor VNG-bestuur en commissies|Ingekomen stukken · afgedaan 2026-12-15"
+      "kw_sig": "4f53cda18c2b|6be9bc0231f867ba21ce417492a06126db4d69e068ff5cb3668524e215508a96|18. Ledenbrief VNG - Lbr. 26/050 - Bekendmaking van het ontbreken van andere kandidaten voor VNG-bestuur en commissies|Motie · afgedaan 2026-12-15"
     },
     "a154b1eca2e20c1289626ff020be7e49c6a067402e0e18d4801356f21e50b0e1": {
       "title": "Free Your Mindz",
@@ -16922,7 +17363,7 @@
       "go_seen": true,
       "missing_count": 0,
       "text_hash": "99c78ccf7a1b7dfdfd21a722ef198eaed18a8102102ff1ce4851a40866db230a",
-      "content_checked": "2026-12-03T02:04:23+00:00",
+      "content_checked": "2026-12-03T08:16:50+00:00",
       "kw_sig": "4f53cda18c2b|99c78ccf7a1b7dfdfd21a722ef198eaed18a8102102ff1ce4851a40866db230a|Technische vraag CDA ten aanzien van de bodemkaart|Technische vragen · portefeuillehouder M.H. Have"
     },
     "8f4c10b29f242dde0a859bba0ee42ed6163d508285ec91f727911c0429d4512a": {
@@ -18865,10 +19306,10 @@
       "last_change": null,
       "hash": "",
       "revisions": 1,
-      "excerpt": "Ingekomen stukken · afgedaan 2026-12-15",
+      "excerpt": "Motie · afgedaan 2026-12-15",
       "kind": "raadsinstrument",
       "afgedaan": true,
-      "rapport": "Ingekomen stukken",
+      "rapport": "Motie",
       "doc_date": "2026-11-26",
       "doc_date_label": "bijgewerkt",
       "last_seen": "2026-12-03",
@@ -18876,7 +19317,7 @@
       "missing_count": 0,
       "text_hash": "8121fc19e4f791472f84edc004e455c3eeca977511b48190b9b09070a623a673",
       "content_checked": "2026-12-03T07:32:16+00:00",
-      "kw_sig": "4f53cda18c2b|8121fc19e4f791472f84edc004e455c3eeca977511b48190b9b09070a623a673|17. Ledenbrief VNG - Lbr. 26/049 - Eerste nazending Najaars ALV: 'Samenwerkingsagenda'|Ingekomen stukken · afgedaan 2026-12-15"
+      "kw_sig": "4f53cda18c2b|8121fc19e4f791472f84edc004e455c3eeca977511b48190b9b09070a623a673|17. Ledenbrief VNG - Lbr. 26/049 - Eerste nazending Najaars ALV: 'Samenwerkingsagenda'|Motie · afgedaan 2026-12-15"
     },
     "130f065ce44aaffa97c3fb958c10956c969d1d78ffd2479b84dcf833d1026e80": {
       "title": "16. Brief ESN - Koeling als integraal onderdeel van het Warmteprogramma",
@@ -18888,10 +19329,10 @@
       "last_change": null,
       "hash": "",
       "revisions": 1,
-      "excerpt": "Ingekomen stukken · afgedaan 2026-12-15",
+      "excerpt": "Motie · afgedaan 2026-12-15",
       "kind": "raadsinstrument",
       "afgedaan": true,
-      "rapport": "Ingekomen stukken",
+      "rapport": "Motie",
       "doc_date": "2026-11-26",
       "doc_date_label": "bijgewerkt",
       "last_seen": "2026-12-03",
@@ -18899,7 +19340,7 @@
       "missing_count": 0,
       "text_hash": "2e7ab0dcaa80f7c9c9fdc8e74226f3b028f3ba57f8e87baebb320e0f4f4fd0bf",
       "content_checked": "2026-12-03T06:16:18+00:00",
-      "kw_sig": "4f53cda18c2b|2e7ab0dcaa80f7c9c9fdc8e74226f3b028f3ba57f8e87baebb320e0f4f4fd0bf|16. Brief ESN - Koeling als integraal onderdeel van het Warmteprogramma|Ingekomen stukken · afgedaan 2026-12-15"
+      "kw_sig": "4f53cda18c2b|2e7ab0dcaa80f7c9c9fdc8e74226f3b028f3ba57f8e87baebb320e0f4f4fd0bf|16. Brief ESN - Koeling als integraal onderdeel van het Warmteprogramma|Motie · afgedaan 2026-12-15"
     },
     "c68a0f27ecd8d92946ff4371464104a3c68bec812261f074773207ddeb5c7551": {
       "title": "Sporthal De Banne in Venhuizen komt gratis in handen gemeente: kantine blijft voorlopig dicht",
@@ -19383,9 +19824,9 @@
       "last_change": "2026-11-25T21:31:05+00:00",
       "hash": "",
       "revisions": 2,
-      "excerpt": "Schriftelijke vragen · portefeuillehouder M. Ven · planning 2026-12-23",
+      "excerpt": "Toezeggingen · portefeuillehouder M. Ven · planning 2026-12-23",
       "kind": "raadsinstrument",
-      "rapport": "Schriftelijke vragen",
+      "rapport": "Toezeggingen",
       "doc_date": "2026-11-25",
       "doc_date_label": "bijgewerkt",
       "last_seen": "2026-12-03",
@@ -19393,7 +19834,7 @@
       "missing_count": 0,
       "text_hash": "050f373e8c40f0c5d47e0e161da776cf2aed858b78aea8446699963c5671a9e5",
       "content_checked": "2026-12-03T03:16:09+00:00",
-      "kw_sig": "4f53cda18c2b|050f373e8c40f0c5d47e0e161da776cf2aed858b78aea8446699963c5671a9e5|2026-11-25 Schriftelijke vragen SP - Stalling scootmobielen|Schriftelijke vragen · portefeuillehouder M. Ven · planning 2026-12-23",
+      "kw_sig": "4f53cda18c2b|050f373e8c40f0c5d47e0e161da776cf2aed858b78aea8446699963c5671a9e5|2026-11-25 Schriftelijke vragen SP - Stalling scootmobielen|Toezeggingen · portefeuillehouder M. Ven · planning 2026-12-23",
       "changes": [
         {
           "at": "2026-11-25T21:31:05+00:00",
@@ -19409,7 +19850,8 @@
           ]
         }
       ],
-      "change_type": "Tekst gewijzigd"
+      "change_type": "Tekst gewijzigd",
+      "afgedaan": false
     },
     "89b63b72d35e0389d160b0e9195bae539786da85ad8671e0cbc5bd842cdab773": {
       "title": "Aanvraag omgevingsvergunning voor legalisatie van zonnepanelen aan Drie Zalmen 10 in Enkhuizen ontvangen",
@@ -21655,9 +22097,9 @@
       "last_change": null,
       "hash": "",
       "revisions": 1,
-      "excerpt": "Schriftelijke vragen · portefeuillehouder J. Hoekstra-Sikkema · planning 2026-12-22",
+      "excerpt": "Toezeggingen · portefeuillehouder J. Hoekstra-Sikkema · planning 2026-12-22",
       "kind": "raadsinstrument",
-      "rapport": "Schriftelijke vragen",
+      "rapport": "Toezeggingen",
       "doc_date": "2026-11-24",
       "doc_date_label": "bijgewerkt",
       "last_seen": "2026-12-03",
@@ -21665,7 +22107,8 @@
       "missing_count": 0,
       "text_hash": "d60634829eeaf42a822f0988847583feed781dab0d22390f4eb954aaa01da7c3",
       "content_checked": "2026-12-03T06:16:20+00:00",
-      "kw_sig": "4f53cda18c2b|d60634829eeaf42a822f0988847583feed781dab0d22390f4eb954aaa01da7c3|Schriftelijke vragen SGP - Achterstand publicatie openbare besluitenlijsten college van B&W|Schriftelijke vragen · portefeuillehouder J. Hoekstra-Sikkema · planning 2026-12-22"
+      "kw_sig": "4f53cda18c2b|d60634829eeaf42a822f0988847583feed781dab0d22390f4eb954aaa01da7c3|Schriftelijke vragen SGP - Achterstand publicatie openbare besluitenlijsten college van B&W|Toezeggingen · portefeuillehouder J. Hoekstra-Sikkema · planning 2026-12-22",
+      "afgedaan": false
     },
     "7bed6adf89ae62609db90b179b3107baaad0d96b349811f245d66bbeee1b3c0b": {
       "title": "🔴 Haarlem regelt extra opvang voor daklozen vanwege de vrieskou • Twee gewonden bij kop-staartbotsing",
@@ -22412,10 +22855,10 @@
       "last_change": null,
       "hash": "",
       "revisions": 1,
-      "excerpt": "Ingekomen stukken · afgedaan 2026-11-24",
+      "excerpt": "Motie · afgedaan 2026-11-24",
       "kind": "raadsinstrument",
       "afgedaan": true,
-      "rapport": "Ingekomen stukken",
+      "rapport": "Motie",
       "doc_date": "2026-11-24",
       "doc_date_label": "bijgewerkt",
       "last_seen": "2026-12-03",
@@ -22423,7 +22866,7 @@
       "missing_count": 0,
       "text_hash": "a21e109b649dd57d4d18eb1fa27974257c210030137047b3fcd1693a1ae06f39",
       "content_checked": "2026-12-03T06:16:11+00:00",
-      "kw_sig": "4f53cda18c2b|a21e109b649dd57d4d18eb1fa27974257c210030137047b3fcd1693a1ae06f39|16. Brief inwoner gemeente Enkhuizen - Zonnepanelen in de binnenstad|Ingekomen stukken · afgedaan 2026-11-24"
+      "kw_sig": "4f53cda18c2b|a21e109b649dd57d4d18eb1fa27974257c210030137047b3fcd1693a1ae06f39|16. Brief inwoner gemeente Enkhuizen - Zonnepanelen in de binnenstad|Motie · afgedaan 2026-11-24"
     },
     "4fb6b0d695dc500f5f3a8cac9c8faee0f6cc46a6baefc4363db4c1ffd7f187a7": {
       "title": "15. Brief Regionale werkgroep van raadsleden in Noord Holland-Noord - aanmelden werkgroep",
@@ -22435,10 +22878,10 @@
       "last_change": null,
       "hash": "",
       "revisions": 1,
-      "excerpt": "Ingekomen stukken · afgedaan 2026-12-15",
+      "excerpt": "Motie · afgedaan 2026-12-15",
       "kind": "raadsinstrument",
       "afgedaan": true,
-      "rapport": "Ingekomen stukken",
+      "rapport": "Motie",
       "doc_date": "2026-11-24",
       "doc_date_label": "bijgewerkt",
       "last_seen": "2026-12-03",
@@ -22446,7 +22889,7 @@
       "missing_count": 0,
       "text_hash": "19a738dfca5b30dc03428a53bde220ea65efb1adfd344ffc9cfd4aa817e3952f",
       "content_checked": "2026-12-03T06:16:12+00:00",
-      "kw_sig": "4f53cda18c2b|19a738dfca5b30dc03428a53bde220ea65efb1adfd344ffc9cfd4aa817e3952f|15. Brief Regionale werkgroep van raadsleden in Noord Holland-Noord - aanmelden werkgroep|Ingekomen stukken · afgedaan 2026-12-15"
+      "kw_sig": "4f53cda18c2b|19a738dfca5b30dc03428a53bde220ea65efb1adfd344ffc9cfd4aa817e3952f|15. Brief Regionale werkgroep van raadsleden in Noord Holland-Noord - aanmelden werkgroep|Motie · afgedaan 2026-12-15"
     },
     "d57c4c014ce1e02c070630351a440e5a08135687c585f67a31990af6ad0eff42": {
       "title": "19. Brief Ouderennetwerk West-Friesland - overlast bewoner",
@@ -22843,9 +23286,9 @@
       "last_change": null,
       "hash": "",
       "revisions": 1,
-      "excerpt": "Schriftelijke vragen · portefeuillehouder H.P.F. Nederpelt · planning 2026-12-22",
+      "excerpt": "Toezeggingen · portefeuillehouder H.P.F. Nederpelt · planning 2026-12-22",
       "kind": "raadsinstrument",
-      "rapport": "Schriftelijke vragen",
+      "rapport": "Toezeggingen",
       "doc_date": "2026-11-24",
       "doc_date_label": "bijgewerkt",
       "last_seen": "2026-12-03",
@@ -22853,7 +23296,8 @@
       "missing_count": 0,
       "text_hash": "2fc0c2d0c757b36760cef2bfa0ffd3be659c20871c435204fa59a779503bb1f8",
       "content_checked": "2026-12-03T04:46:06+00:00",
-      "kw_sig": "4f53cda18c2b|2fc0c2d0c757b36760cef2bfa0ffd3be659c20871c435204fa59a779503bb1f8|Schriftelijke vragen EV! - Aanvullende vragen woonwagenbewoners|Schriftelijke vragen · portefeuillehouder H.P.F. Nederpelt · planning 2026-12-22"
+      "kw_sig": "4f53cda18c2b|2fc0c2d0c757b36760cef2bfa0ffd3be659c20871c435204fa59a779503bb1f8|Schriftelijke vragen EV! - Aanvullende vragen woonwagenbewoners|Toezeggingen · portefeuillehouder H.P.F. Nederpelt · planning 2026-12-22",
+      "afgedaan": false
     },
     "4a653f3a0d7ce4c3fe0d1574655404f7d19a3711a67666580ff9c4e8e5248e3a": {
       "title": "Kennisgeving ontvangst aanvraag Omgevingsvergunning, Noorder Havendijk 1, 1601JL Enkhuizen",
@@ -25088,10 +25532,10 @@
       "last_change": null,
       "hash": "",
       "revisions": 1,
-      "excerpt": "Toezeggingen",
+      "excerpt": "Ingekomen stukken",
       "kind": "raadsinstrument",
       "afgedaan": false,
-      "rapport": "Toezeggingen",
+      "rapport": "Ingekomen stukken",
       "doc_date": "2026-11-12",
       "doc_date_label": "bijgewerkt",
       "last_seen": "2026-12-03",
@@ -25099,7 +25543,7 @@
       "missing_count": 0,
       "text_hash": "2c7baae62bf13e000e9c249fa27e030dc4a472b4af42aea77f36c8ca1b67f695",
       "content_checked": "2026-12-02T22:16:00+00:00",
-      "kw_sig": "4f53cda18c2b|2c7baae62bf13e000e9c249fa27e030dc4a472b4af42aea77f36c8ca1b67f695|Opdracht voor de herijking van het Sociaal Domein Enkhuizen 2026-2040|Toezeggingen"
+      "kw_sig": "4f53cda18c2b|2c7baae62bf13e000e9c249fa27e030dc4a472b4af42aea77f36c8ca1b67f695|Opdracht voor de herijking van het Sociaal Domein Enkhuizen 2026-2040|Ingekomen stukken"
     },
     "975c3507062db6df1aa2552cc20475d5fde6511c55d5cf949ea70c983d71192f": {
       "title": "Toezegging POET-lijsten",
@@ -25111,15 +25555,15 @@
       "last_change": null,
       "hash": "",
       "revisions": 1,
-      "excerpt": "Toezeggingen",
+      "excerpt": "Ingekomen stukken",
       "kind": "raadsinstrument",
       "afgedaan": false,
-      "rapport": "Toezeggingen",
+      "rapport": "Ingekomen stukken",
       "doc_date": "2026-10-08",
       "doc_date_label": "bijgewerkt",
       "last_seen": "2026-12-03",
       "go_seen": true,
-      "kw_sig": "4f53cda18c2b|6463f31824edecead6545946f5e53f08ac54e2adede5853c0453295ceb6441c5|Toezegging POET-lijsten|Toezeggingen",
+      "kw_sig": "4f53cda18c2b|6463f31824edecead6545946f5e53f08ac54e2adede5853c0453295ceb6441c5|Toezegging POET-lijsten|Ingekomen stukken",
       "missing_count": 0,
       "text_hash": "6463f31824edecead6545946f5e53f08ac54e2adede5853c0453295ceb6441c5",
       "content_checked": "2026-12-02T13:18:39+00:00"
@@ -25134,15 +25578,15 @@
       "last_change": null,
       "hash": "",
       "revisions": 1,
-      "excerpt": "Toezeggingen · afgedaan 2026-10-08",
+      "excerpt": "Ingekomen stukken · afgedaan 2026-10-08",
       "kind": "raadsinstrument",
       "afgedaan": true,
-      "rapport": "Toezeggingen",
+      "rapport": "Ingekomen stukken",
       "doc_date": "2026-10-08",
       "doc_date_label": "bijgewerkt",
       "last_seen": "2026-12-03",
       "go_seen": true,
-      "kw_sig": "4f53cda18c2b|e9066d86fae0cf8f409ce09f9abdcec8671143369f9a440ad358f9077ba1f628|Toezegging afschrift bewonersbrief|Toezeggingen · afgedaan 2026-10-08",
+      "kw_sig": "4f53cda18c2b|e9066d86fae0cf8f409ce09f9abdcec8671143369f9a440ad358f9077ba1f628|Toezegging afschrift bewonersbrief|Ingekomen stukken · afgedaan 2026-10-08",
       "missing_count": 0,
       "text_hash": "e9066d86fae0cf8f409ce09f9abdcec8671143369f9a440ad358f9077ba1f628",
       "content_checked": "2026-12-02T13:18:40+00:00"
@@ -25169,76 +25613,6 @@
       "missing_count": 0,
       "text_hash": "d0a118b7bd2e9db946d08229594d65b5f273d0b7f0b538c72531af009b886677",
       "content_checked": "2026-12-02T13:18:10+00:00"
-    },
-    "e07428497916c20595dcb9b96075eaaa0b4bec6523979353058c34ba07d7e023": {
-      "title": "Amendement SP - Stadskade",
-      "url": "https://gemeenteraad.enkhuizen.nl/Overzichten/stukken/Amendement-SP-Stadskade/",
-      "source": "Raadsstukken",
-      "gemeente": "enkhuizen",
-      "first_seen": "2026-11-23T11:55:13+00:00",
-      "updated": "2026-11-23T11:55:13+00:00",
-      "last_change": null,
-      "hash": "",
-      "revisions": 1,
-      "excerpt": "Amendement · portefeuillehouder H.P.F. Nederpelt · planning 2026-10-27",
-      "kind": "raadsinstrument",
-      "afgedaan": false,
-      "rapport": "Amendement",
-      "doc_date": "2026-10-26",
-      "doc_date_label": "bijgewerkt",
-      "last_seen": "2026-12-03",
-      "go_seen": true,
-      "kw_sig": "4f53cda18c2b|b3e797c0a230435a91454f72c085e96c704092bef7dd93573976a521d284e9c9|Amendement SP - Stadskade|Amendement · portefeuillehouder H.P.F. Nederpelt · planning 2026-10-27",
-      "missing_count": 0,
-      "text_hash": "b3e797c0a230435a91454f72c085e96c704092bef7dd93573976a521d284e9c9",
-      "content_checked": "2026-12-02T13:18:31+00:00"
-    },
-    "878e89efcd54ebfc96cbe21e76b68b7e09d3823c1d8847a8ee575b7ff3d7d646": {
-      "title": "Amendement SP - kcr2 aangepast",
-      "url": "https://gemeenteraad.enkhuizen.nl/Overzichten/stukken/Amendement-SP-kcr2-aangepast/",
-      "source": "Raadsstukken",
-      "gemeente": "enkhuizen",
-      "first_seen": "2026-11-23T11:55:13+00:00",
-      "updated": "2026-11-23T11:55:13+00:00",
-      "last_change": null,
-      "hash": "",
-      "revisions": 1,
-      "excerpt": "Amendement · afgedaan 2026-09-22",
-      "kind": "raadsinstrument",
-      "afgedaan": true,
-      "rapport": "Amendement",
-      "doc_date": "2026-09-28",
-      "doc_date_label": "bijgewerkt",
-      "last_seen": "2026-12-03",
-      "go_seen": true,
-      "kw_sig": "4f53cda18c2b|8e1626efd9fe1f743087775e68da699e365aae30bac1495884e95f9f4c6ae88d|Amendement SP - kcr2 aangepast|Amendement · afgedaan 2026-09-22",
-      "missing_count": 0,
-      "text_hash": "8e1626efd9fe1f743087775e68da699e365aae30bac1495884e95f9f4c6ae88d",
-      "content_checked": "2026-11-27T12:31:50+00:00"
-    },
-    "f85abdf25dd95fcfbf6fde82adb9f4e459a4afd68f05a922273ce3336be91417": {
-      "title": "Amendement SP - Oprichting en deelname stichting Knooppunt Coördinatie Rijk-Regio’s - ingetrokken",
-      "url": "https://gemeenteraad.enkhuizen.nl/Overzichten/stukken/Amendement-SP-Oprichting-en-deelname-stichting-Knooppunt-Cooerdinatie-Rijk-Regio-s-ingetrokken/",
-      "source": "Raadsstukken",
-      "gemeente": "enkhuizen",
-      "first_seen": "2026-11-23T11:55:13+00:00",
-      "updated": "2026-11-23T11:55:13+00:00",
-      "last_change": null,
-      "hash": "",
-      "revisions": 1,
-      "excerpt": "Amendement · portefeuillehouder J. Hoekstra-Sikkema · afgedaan 2026-09-22",
-      "kind": "raadsinstrument",
-      "afgedaan": true,
-      "rapport": "Amendement",
-      "doc_date": "2026-09-22",
-      "doc_date_label": "bijgewerkt",
-      "last_seen": "2026-12-03",
-      "go_seen": true,
-      "motie_status": "Ingetrokken",
-      "kw_sig": "4f53cda18c2b|40660ca70807fb09c2e12710ba7d0e354f84043d6a248fff046b7ed14b998d8c|Amendement SP - Oprichting en deelname stichting Knooppunt Coördinatie Rijk-Regio’s - ingetrokken|Amendement · portefeuillehouder J. Hoekstra-Sikkema · afgedaan 2026-09-22",
-      "missing_count": 0,
-      "text_hash": "40660ca70807fb09c2e12710ba7d0e354f84043d6a248fff046b7ed14b998d8c",
-      "content_checked": "2026-11-30T12:02:14+00:00"
     },
     "4e6371303f8c55ad0b31b66a8b94f5a38eee0102a329177ab77ba37a10d5cc06": {
       "title": "13. Motie vadovdd SGP - Standpuntbepaling cao-inzet functiewaardering griffie",
@@ -25595,9 +25969,9 @@
       "last_change": null,
       "hash": "",
       "revisions": 1,
-      "excerpt": "Schriftelijke vragen · portefeuillehouder H.P.F. Nederpelt · planning 2026-12-21",
+      "excerpt": "Toezeggingen · portefeuillehouder H.P.F. Nederpelt · planning 2026-12-21",
       "kind": "raadsinstrument",
-      "rapport": "Schriftelijke vragen",
+      "rapport": "Toezeggingen",
       "doc_date": "2026-11-23",
       "doc_date_label": "bijgewerkt",
       "last_seen": "2026-12-03",
@@ -25605,7 +25979,8 @@
       "missing_count": 0,
       "text_hash": "1e08ae431f73ffddc70023d330ddd9a30be23b2777daa216e83e1790a0565f28",
       "content_checked": "2026-12-03T02:31:52+00:00",
-      "kw_sig": "4f53cda18c2b|1e08ae431f73ffddc70023d330ddd9a30be23b2777daa216e83e1790a0565f28|Schriftelijke vragen SP - verplaatsing woonwagenkamp|Schriftelijke vragen · portefeuillehouder H.P.F. Nederpelt · planning 2026-12-21"
+      "kw_sig": "4f53cda18c2b|1e08ae431f73ffddc70023d330ddd9a30be23b2777daa216e83e1790a0565f28|Schriftelijke vragen SP - verplaatsing woonwagenkamp|Toezeggingen · portefeuillehouder H.P.F. Nederpelt · planning 2026-12-21",
+      "afgedaan": false
     },
     "125961a40f0d8fe90970936e400236061dbfd78278e962f851ad92c7e88392ec": {
       "title": "Schriftelijke vragen SGP - Parkeerbeleid",
@@ -25617,10 +25992,10 @@
       "last_change": null,
       "hash": "",
       "revisions": 1,
-      "excerpt": "Schriftelijke vragen · afgedaan 2026-11-19",
+      "excerpt": "Toezeggingen · afgedaan 2026-11-19",
       "kind": "raadsinstrument",
       "antwoord_datum": "2026-11-19",
-      "rapport": "Schriftelijke vragen",
+      "rapport": "Toezeggingen",
       "doc_date": "2026-11-19",
       "doc_date_label": "bijgewerkt",
       "last_seen": "2026-12-03",
@@ -25628,7 +26003,8 @@
       "missing_count": 0,
       "text_hash": "9e4d965e8046d661ae94a787cb2480aa2e716b3a32cd1e095b50bb871f5a7957",
       "content_checked": "2026-12-03T02:46:03+00:00",
-      "kw_sig": "4f53cda18c2b|9e4d965e8046d661ae94a787cb2480aa2e716b3a32cd1e095b50bb871f5a7957|Schriftelijke vragen SGP - Parkeerbeleid|Schriftelijke vragen · afgedaan 2026-11-19"
+      "kw_sig": "4f53cda18c2b|9e4d965e8046d661ae94a787cb2480aa2e716b3a32cd1e095b50bb871f5a7957|Schriftelijke vragen SGP - Parkeerbeleid|Toezeggingen · afgedaan 2026-11-19",
+      "afgedaan": true
     },
     "c05e4e831cbae78568645295220c6d0b839cca3d14297863a4363ddd04267654": {
       "title": "Schriftelijke vragen HEA - WMO afspraken en evaluatie",
@@ -25640,9 +26016,9 @@
       "last_change": null,
       "hash": "",
       "revisions": 1,
-      "excerpt": "Schriftelijke vragen · portefeuillehouder M. Ven · planning 2026-12-17",
+      "excerpt": "Toezeggingen · portefeuillehouder M. Ven · planning 2026-12-17",
       "kind": "raadsinstrument",
-      "rapport": "Schriftelijke vragen",
+      "rapport": "Toezeggingen",
       "doc_date": "2026-11-19",
       "doc_date_label": "bijgewerkt",
       "last_seen": "2026-12-03",
@@ -25650,7 +26026,8 @@
       "missing_count": 0,
       "text_hash": "2911c34d4fc3def494617eb1b5c96e1b4be4ab16faa4fa68d46e35f86d05c125",
       "content_checked": "2026-12-03T02:46:05+00:00",
-      "kw_sig": "4f53cda18c2b|2911c34d4fc3def494617eb1b5c96e1b4be4ab16faa4fa68d46e35f86d05c125|Schriftelijke vragen HEA - WMO afspraken en evaluatie|Schriftelijke vragen · portefeuillehouder M. Ven · planning 2026-12-17"
+      "kw_sig": "4f53cda18c2b|2911c34d4fc3def494617eb1b5c96e1b4be4ab16faa4fa68d46e35f86d05c125|Schriftelijke vragen HEA - WMO afspraken en evaluatie|Toezeggingen · portefeuillehouder M. Ven · planning 2026-12-17",
+      "afgedaan": false
     },
     "e995e96c6d73f1f85123d732b0e15f1d7b88f0a88c20bffebc6af02b6458aed7": {
       "title": "Schriftelijke vragen CDA Hitteplan en beschikbaar maken koelteplekken in Enkhuizen bij extreme hitte (code rood)",
@@ -25662,10 +26039,10 @@
       "last_change": null,
       "hash": "",
       "revisions": 1,
-      "excerpt": "Schriftelijke vragen · afgedaan 2026-11-13",
+      "excerpt": "Toezeggingen · afgedaan 2026-11-13",
       "kind": "raadsinstrument",
       "antwoord_datum": "2026-11-13",
-      "rapport": "Schriftelijke vragen",
+      "rapport": "Toezeggingen",
       "doc_date": "2026-11-17",
       "doc_date_label": "bijgewerkt",
       "last_seen": "2026-12-03",
@@ -25673,7 +26050,8 @@
       "missing_count": 0,
       "text_hash": "c954fcd65081e49c846953d249b5344bdcf628669968b7d1f50356ce5bf4eeb0",
       "content_checked": "2026-12-02T20:03:21+00:00",
-      "kw_sig": "4f53cda18c2b|c954fcd65081e49c846953d249b5344bdcf628669968b7d1f50356ce5bf4eeb0|Schriftelijke vragen CDA Hitteplan en beschikbaar maken koelteplekken in Enkhuizen bij extreme hitte (code rood)|Schriftelijke vragen · afgedaan 2026-11-13"
+      "kw_sig": "4f53cda18c2b|c954fcd65081e49c846953d249b5344bdcf628669968b7d1f50356ce5bf4eeb0|Schriftelijke vragen CDA Hitteplan en beschikbaar maken koelteplekken in Enkhuizen bij extreme hitte (code rood)|Toezeggingen · afgedaan 2026-11-13",
+      "afgedaan": true
     },
     "3e332e8881b6619e0ff46315bb7da5ec3d0c1180cf5560ea87b8e17951c8d936": {
       "title": "Schriftelijke vragen SP - voormalige parlan woningen toereppel",
@@ -25685,9 +26063,9 @@
       "last_change": null,
       "hash": "",
       "revisions": 1,
-      "excerpt": "Schriftelijke vragen · portefeuillehouder H.P.F. Nederpelt · planning 2026-12-09",
+      "excerpt": "Toezeggingen · portefeuillehouder H.P.F. Nederpelt · planning 2026-12-09",
       "kind": "raadsinstrument",
-      "rapport": "Schriftelijke vragen",
+      "rapport": "Toezeggingen",
       "doc_date": "2026-11-11",
       "doc_date_label": "bijgewerkt",
       "last_seen": "2026-12-03",
@@ -25695,7 +26073,8 @@
       "missing_count": 0,
       "text_hash": "21962cf92914e348abe09fe55228cb943461e4c1230917172709e0fcf5b2656b",
       "content_checked": "2026-12-02T21:16:28+00:00",
-      "kw_sig": "4f53cda18c2b|21962cf92914e348abe09fe55228cb943461e4c1230917172709e0fcf5b2656b|Schriftelijke vragen SP - voormalige parlan woningen toereppel|Schriftelijke vragen · portefeuillehouder H.P.F. Nederpelt · planning 2026-12-09"
+      "kw_sig": "4f53cda18c2b|21962cf92914e348abe09fe55228cb943461e4c1230917172709e0fcf5b2656b|Schriftelijke vragen SP - voormalige parlan woningen toereppel|Toezeggingen · portefeuillehouder H.P.F. Nederpelt · planning 2026-12-09",
+      "afgedaan": false
     },
     "1bfff2eb5f71028ec0290beca68b290f6a48a1c87b9f693720dc612e2a1c37af": {
       "title": "Schriftelijke vragen SP - overdracht woningen svl",
@@ -25707,9 +26086,9 @@
       "last_change": null,
       "hash": "",
       "revisions": 1,
-      "excerpt": "Schriftelijke vragen · portefeuillehouder H.P.F. Nederpelt · planning 2026-12-09",
+      "excerpt": "Toezeggingen · portefeuillehouder H.P.F. Nederpelt · planning 2026-12-09",
       "kind": "raadsinstrument",
-      "rapport": "Schriftelijke vragen",
+      "rapport": "Toezeggingen",
       "doc_date": "2026-11-11",
       "doc_date_label": "bijgewerkt",
       "last_seen": "2026-12-03",
@@ -25717,7 +26096,8 @@
       "missing_count": 0,
       "text_hash": "9b3579dd0be18b3242bd07c946ebfe540f2ea15ea6a8b132530af880a318d908",
       "content_checked": "2026-12-02T21:16:30+00:00",
-      "kw_sig": "4f53cda18c2b|9b3579dd0be18b3242bd07c946ebfe540f2ea15ea6a8b132530af880a318d908|Schriftelijke vragen SP - overdracht woningen svl|Schriftelijke vragen · portefeuillehouder H.P.F. Nederpelt · planning 2026-12-09"
+      "kw_sig": "4f53cda18c2b|9b3579dd0be18b3242bd07c946ebfe540f2ea15ea6a8b132530af880a318d908|Schriftelijke vragen SP - overdracht woningen svl|Toezeggingen · portefeuillehouder H.P.F. Nederpelt · planning 2026-12-09",
+      "afgedaan": false
     },
     "35e4cf4e6c9a456d545881811de877bacb382fb879653d466a017892c6d6e79e": {
       "title": "Schriftelijke vragen SP - grondkwaliteit bloemenbuurt",
@@ -25729,9 +26109,9 @@
       "last_change": null,
       "hash": "",
       "revisions": 1,
-      "excerpt": "Schriftelijke vragen · portefeuillehouder H.P.F. Nederpelt · planning 2026-12-09",
+      "excerpt": "Toezeggingen · portefeuillehouder H.P.F. Nederpelt · planning 2026-12-09",
       "kind": "raadsinstrument",
-      "rapport": "Schriftelijke vragen",
+      "rapport": "Toezeggingen",
       "doc_date": "2026-11-11",
       "doc_date_label": "bijgewerkt",
       "last_seen": "2026-12-03",
@@ -25739,7 +26119,8 @@
       "missing_count": 0,
       "text_hash": "7a685c51c023a7a3a527744809b7684da666807f582afc881dd4f05d8ef4b0f2",
       "content_checked": "2026-12-02T21:16:31+00:00",
-      "kw_sig": "4f53cda18c2b|7a685c51c023a7a3a527744809b7684da666807f582afc881dd4f05d8ef4b0f2|Schriftelijke vragen SP - grondkwaliteit bloemenbuurt|Schriftelijke vragen · portefeuillehouder H.P.F. Nederpelt · planning 2026-12-09"
+      "kw_sig": "4f53cda18c2b|7a685c51c023a7a3a527744809b7684da666807f582afc881dd4f05d8ef4b0f2|Schriftelijke vragen SP - grondkwaliteit bloemenbuurt|Toezeggingen · portefeuillehouder H.P.F. Nederpelt · planning 2026-12-09",
+      "afgedaan": false
     },
     "97cc79f494c2394e7c6a62cf78e3a8b800851cabf97121d9acf60ae8d94ef7ab": {
       "title": "Schriftelijke vragen CDA - verkeersveiligheid",
@@ -27421,7 +27802,7 @@
       "excerpt": "Rondetafelgesprekken 30 november 2026 20:00 · agendapunt 1 Vaststellen integraal veiligheidsplan 2027-2030 (2026-56) · Raadsvoorstel",
       "missing_count": 0,
       "text_hash": "9092fced02aef515a5e4b4c7dd252b581588e03ef90e1f087cfa4dfb3a8498f8",
-      "content_checked": "2026-12-03T02:04:21+00:00",
+      "content_checked": "2026-12-03T08:16:49+00:00",
       "kw_sig": "4f53cda18c2b|9092fced02aef515a5e4b4c7dd252b581588e03ef90e1f087cfa4dfb3a8498f8|Raadsvoorstel aan de gemeenteraad IVP 2027-2030 DL (2026-56)|Rondetafelgesprekken 30 november 2026 20:00 · agendapunt 1 Vaststellen integraal veiligheidsplan 2027-2030 (2026-56) · Raadsvoorstel"
     },
     "ad298714dbc3dd64a7ba4608ef5f70a98fe42463a017858adc16911ef430e9f9": {
@@ -27452,7 +27833,7 @@
       "excerpt": "Rondetafelgesprekken 30 november 2026 20:00 · agendapunt 1 Vaststellen integraal veiligheidsplan 2027-2030 (2026-56) · Raadsbesluit",
       "missing_count": 0,
       "text_hash": "5b2201b63c8d76e74a5701ec7d329089d9bfe2cf518aba07a8df12843d67953c",
-      "content_checked": "2026-12-03T02:04:24+00:00",
+      "content_checked": "2026-12-03T08:16:51+00:00",
       "kw_sig": "4f53cda18c2b|5b2201b63c8d76e74a5701ec7d329089d9bfe2cf518aba07a8df12843d67953c|Raadsbesluit van de gemeenteraad IVP 2027-2030 DL (2026-56)|Rondetafelgesprekken 30 november 2026 20:00 · agendapunt 1 Vaststellen integraal veiligheidsplan 2027-2030 (2026-56) · Raadsbesluit"
     },
     "ce15ef7d506867203b9a8a468a534a3a3bf72ecf3c270e68e69492ba4a5486a1": {
@@ -27483,7 +27864,7 @@
       "excerpt": "Rondetafelgesprekken 30 november 2026 20:00 · agendapunt 1 Vaststellen integraal veiligheidsplan 2027-2030 (2026-56) · Overige bijlagen",
       "missing_count": 0,
       "text_hash": "9af03a976882147d0b42a0bc6f2b96ff325c12adb0a94db9f6eedf481862e497",
-      "content_checked": "2026-12-03T02:04:27+00:00",
+      "content_checked": "2026-12-03T08:16:53+00:00",
       "kw_sig": "4f53cda18c2b|9af03a976882147d0b42a0bc6f2b96ff325c12adb0a94db9f6eedf481862e497|Integraal veiligheidsplan Drechterland (2026-56)|Rondetafelgesprekken 30 november 2026 20:00 · agendapunt 1 Vaststellen integraal veiligheidsplan 2027-2030 (2026-56) · Overige bijlagen"
     },
     "01c5e0789c5c76123a644fc60c93cc8261a28869ab004f67887cfa6e42e2ccbe": {
@@ -27514,7 +27895,7 @@
       "excerpt": "Rondetafelgesprekken 30 november 2026 20:00 · agendapunt 2 Actualisatie Algemene Plaatselijke Verordening (APV) (2026-60) · Raadsvoorstel",
       "missing_count": 0,
       "text_hash": "f372f67bf348774b8fae688ed840a4eeb2b8ad01f1c0aaccf9139c00d051fb15",
-      "content_checked": "2026-12-03T02:15:59+00:00",
+      "content_checked": "2026-12-03T08:16:55+00:00",
       "kw_sig": "4f53cda18c2b|f372f67bf348774b8fae688ed840a4eeb2b8ad01f1c0aaccf9139c00d051fb15|RV wijziging Algemeen Plaatselijk Verordening Drechterland 2019 (2026-60)|Rondetafelgesprekken 30 november 2026 20:00 · agendapunt 2 Actualisatie Algemene Plaatselijke Verordening (APV) (2026-60) · Raadsvoorstel"
     },
     "df71a5d09f3e49378e81f4e8bf6601419dd0bd686191c8df63b0baa07042f8ce": {
@@ -27545,7 +27926,7 @@
       "excerpt": "Rondetafelgesprekken 30 november 2026 20:00 · agendapunt 2 Actualisatie Algemene Plaatselijke Verordening (APV) (2026-60) · Raadsbesluit",
       "missing_count": 0,
       "text_hash": "02553fab147c3c7eb1b6115d39606f5aa41b8f0ed466e7bf3bca4c01afd4c05f",
-      "content_checked": "2026-12-03T02:16:00+00:00",
+      "content_checked": "2026-12-03T08:16:56+00:00",
       "kw_sig": "4f53cda18c2b|02553fab147c3c7eb1b6115d39606f5aa41b8f0ed466e7bf3bca4c01afd4c05f|RB wijziging Algemeen Plaatselijk Verordening Drechterland 2019 (2026-60)|Rondetafelgesprekken 30 november 2026 20:00 · agendapunt 2 Actualisatie Algemene Plaatselijke Verordening (APV) (2026-60) · Raadsbesluit"
     },
     "1279e5d1f7f5577d9cb0591b30a92b40b56246244090b7a74186671e91212d3a": {
@@ -27576,7 +27957,7 @@
       "excerpt": "Rondetafelgesprekken 30 november 2026 20:00 · agendapunt 2 Actualisatie Algemene Plaatselijke Verordening (APV) (2026-60) · Overige bijlagen",
       "missing_count": 0,
       "text_hash": "54091da2a866d67f7723b640f94ac0cec6aaf564d6b1ca5fd3a1a673a16a35d0",
-      "content_checked": "2026-12-03T02:16:02+00:00",
+      "content_checked": "2026-12-03T08:16:58+00:00",
       "kw_sig": "4f53cda18c2b|54091da2a866d67f7723b640f94ac0cec6aaf564d6b1ca5fd3a1a673a16a35d0|was-wordt tabel wijziging apv Drechterland 2019|Rondetafelgesprekken 30 november 2026 20:00 · agendapunt 2 Actualisatie Algemene Plaatselijke Verordening (APV) (2026-60) · Overige bijlagen"
     },
     "5889749f127e1b191dc2829906068c6417ac738e57827ffa48d27f919c17a234": {
@@ -27607,7 +27988,7 @@
       "excerpt": "Rondetafelgesprekken 30 november 2026 20:00 · agendapunt 3 Nota grondbeleid (2026-57) · Raadsvoorstel",
       "missing_count": 0,
       "text_hash": "056b888984bf2d19020ec476c28bfafeb8e2eebc068fdf131918bc78cc07593e",
-      "content_checked": "2026-12-03T02:16:03+00:00",
+      "content_checked": "2026-12-03T08:16:59+00:00",
       "kw_sig": "4f53cda18c2b|056b888984bf2d19020ec476c28bfafeb8e2eebc068fdf131918bc78cc07593e|Raadsvoorstel Nota Grondbeleid Drechterland (2026-57)|Rondetafelgesprekken 30 november 2026 20:00 · agendapunt 3 Nota grondbeleid (2026-57) · Raadsvoorstel"
     },
     "6c24b35ca5458e620db934ca3b49d22da17f309107ba9390bf371d6fe2cf2ae7": {
@@ -27638,7 +28019,7 @@
       "excerpt": "Rondetafelgesprekken 30 november 2026 20:00 · agendapunt 3 Nota grondbeleid (2026-57) · Raadsbesluit",
       "missing_count": 0,
       "text_hash": "2909efe3bd62c415d7361a8dadcec2e587287bd6a54d2f4fbc81f902b29b3d24",
-      "content_checked": "2026-12-03T02:16:03+00:00",
+      "content_checked": "2026-12-03T08:17:00+00:00",
       "kw_sig": "4f53cda18c2b|2909efe3bd62c415d7361a8dadcec2e587287bd6a54d2f4fbc81f902b29b3d24|Raadsbesluit Nota Grondbeleid 2026 Drechterland (2026-57)|Rondetafelgesprekken 30 november 2026 20:00 · agendapunt 3 Nota grondbeleid (2026-57) · Raadsbesluit"
     },
     "2e9ac77a9e27b11d64f7afa7bb4aa5c3e986e07dc590c3612a13428f6e229271": {
@@ -27669,7 +28050,7 @@
       "excerpt": "Rondetafelgesprekken 30 november 2026 20:00 · agendapunt 3 Nota grondbeleid (2026-57) · Nota",
       "missing_count": 0,
       "text_hash": "16cc105abf23ef6ad8166a2a614afebe5b5f76adfd0b89a7ba0ec2aeea4ac337",
-      "content_checked": "2026-12-03T02:16:05+00:00",
+      "content_checked": "2026-12-03T08:17:03+00:00",
       "kw_sig": "4f53cda18c2b|16cc105abf23ef6ad8166a2a614afebe5b5f76adfd0b89a7ba0ec2aeea4ac337|Nota grondbeleid gemeente Drechterland 2026 (2026-57)|Rondetafelgesprekken 30 november 2026 20:00 · agendapunt 3 Nota grondbeleid (2026-57) · Nota"
     },
     "1126803a08280c78cbca81a539a0717b9909f698eb2ec17a76d3d5595610c045": {
@@ -27700,7 +28081,7 @@
       "excerpt": "Rondetafelgesprekken 30 november 2026 20:00 · agendapunt 3 Nota grondbeleid (2026-57) · Overige bijlagen",
       "missing_count": 0,
       "text_hash": "ab0840afa737ff70d47e7a6199c1f36bedc9251dd4743c06395bdc112eece06d",
-      "content_checked": "2026-12-03T02:16:06+00:00",
+      "content_checked": "2026-12-03T08:17:04+00:00",
       "kw_sig": "4f53cda18c2b|ab0840afa737ff70d47e7a6199c1f36bedc9251dd4743c06395bdc112eece06d|Was-wordt lijst Nota Grondbeleid Drechterland (2026-57)|Rondetafelgesprekken 30 november 2026 20:00 · agendapunt 3 Nota grondbeleid (2026-57) · Overige bijlagen"
     },
     "2ef8ee8df4c393a311e0653094afcafdd55ec483b29c195530af87d40c269943": {
@@ -27731,7 +28112,7 @@
       "excerpt": "Rondetafelgesprekken 30 november 2026 20:00 · agendapunt 1 Vaststellen najaarsnota 2026 (2026-58) · Raadsvoorstel",
       "missing_count": 0,
       "text_hash": "3b249bc15e44b73e5adf6660d81e950f3139ab231221e20ec834d1dabe25fd5c",
-      "content_checked": "2026-12-03T02:16:06+00:00",
+      "content_checked": "2026-12-03T08:17:05+00:00",
       "kw_sig": "4f53cda18c2b|3b249bc15e44b73e5adf6660d81e950f3139ab231221e20ec834d1dabe25fd5c|RV Najaarsnota 2026 Drechterland (2026-58)|Rondetafelgesprekken 30 november 2026 20:00 · agendapunt 1 Vaststellen najaarsnota 2026 (2026-58) · Raadsvoorstel"
     },
     "8b652b0b4e7935a63e070bb9d5017e2e1b5ce1b5d360a8832c7e47327f12f98f": {
@@ -27762,7 +28143,7 @@
       "excerpt": "Rondetafelgesprekken 30 november 2026 20:00 · agendapunt 1 Vaststellen najaarsnota 2026 (2026-58) · Raadsbesluit",
       "missing_count": 0,
       "text_hash": "a34d3205e13c8b9aae9e3aee5ee4247233edc7d5eedd646bc9af2fe35050e524",
-      "content_checked": "2026-12-03T02:16:07+00:00",
+      "content_checked": "2026-12-03T08:17:06+00:00",
       "kw_sig": "4f53cda18c2b|a34d3205e13c8b9aae9e3aee5ee4247233edc7d5eedd646bc9af2fe35050e524|RB Najaarsnota 2026 Drechterland (2026-58)|Rondetafelgesprekken 30 november 2026 20:00 · agendapunt 1 Vaststellen najaarsnota 2026 (2026-58) · Raadsbesluit"
     },
     "be30b7e5a3d120e7a75b5ece8cdce3eb618d0ab3dfe0f999acf15e092b9c87c3": {
@@ -31498,7 +31879,7 @@
       "excerpt": "Raadsvergadering 23 november 2026 20:00 · agendapunt 3 Vaststelling besluitenlijsten van de openbare raadsvergaderingen van 26 oktober 2026 en 2 november 2026 · Besluitenlijst",
       "missing_count": 0,
       "text_hash": "90813db46e13745689c2347f12ec6a26603fb9a5e44d4c5f17034abc023be5a3",
-      "content_checked": "2026-12-03T02:04:10+00:00",
+      "content_checked": "2026-12-03T08:16:41+00:00",
       "kw_sig": "4f53cda18c2b|90813db46e13745689c2347f12ec6a26603fb9a5e44d4c5f17034abc023be5a3|Besluitenlijst openbare raadsvergadering 2 november 2026 (definitief)|Raadsvergadering 23 november 2026 20:00 · agendapunt 3 Vaststelling besluitenlijsten van de openbare raadsvergaderingen van 26 oktober 2026 en 2 november 2026 · Besluitenlijst",
       "changes": [
         {
@@ -31547,7 +31928,7 @@
       "excerpt": "Raadsvergadering 24 november 2026 20:00 · agendapunt 11* Rekenkameronderzoek “Huisvesting van arbeidsmigranten in de SED-gemeenten” · Raadsbesluit",
       "missing_count": 0,
       "text_hash": "64cc44ca6596599e58bb0b85b65e5e81c85d5aa3a485fd68eb12fe4dc19346b9",
-      "content_checked": "2026-12-03T02:04:06+00:00",
+      "content_checked": "2026-12-03T08:16:37+00:00",
       "kw_sig": "4f53cda18c2b|64cc44ca6596599e58bb0b85b65e5e81c85d5aa3a485fd68eb12fe4dc19346b9|Rekenkameronderzoek arbeidsmigranten - raadsBESLUIT|Raadsvergadering 24 november 2026 20:00 · agendapunt 11* Rekenkameronderzoek “Huisvesting van arbeidsmigranten in de SED-gemeenten” · Raadsbesluit",
       "changes": [
         {
@@ -77185,7 +77566,7 @@
       "excerpt": "Raadsvergadering 23 november 2026 20:00 · agendapunt 3 Vaststelling besluitenlijsten van de openbare raadsvergaderingen van 26 oktober 2026 en 2 november 2026 · Besluitenlijst",
       "missing_count": 0,
       "text_hash": "eed2f9abfed674362efd06679ec7b4d78b518205dd207ed67cace188cb19d14c",
-      "content_checked": "2026-12-03T02:04:13+00:00",
+      "content_checked": "2026-12-03T08:16:42+00:00",
       "kw_sig": "4f53cda18c2b|eed2f9abfed674362efd06679ec7b4d78b518205dd207ed67cace188cb19d14c|Besluitenlijst openbare raadsvergadering 26 oktober 2026 (definitief)|Raadsvergadering 23 november 2026 20:00 · agendapunt 3 Vaststelling besluitenlijsten van de openbare raadsvergaderingen van 26 oktober 2026 en 2 november 2026 · Besluitenlijst"
     },
     "d14de388e5b165f3483310a2394805e85c1bf7bc0d412910adff553eff12d4b8": {
@@ -77216,7 +77597,7 @@
       "excerpt": "Raadsvergadering 23 november 2026 20:00 · agendapunt 4 Vaststelling besluitenlijst Rondetafelgesprekken van 9 november 2026 · Besluitenlijst",
       "missing_count": 0,
       "text_hash": "b6839043f47858e9184eccfe513b8fdb4aede7f613ffa666c35fd08165799ece",
-      "content_checked": "2026-12-03T02:04:14+00:00",
+      "content_checked": "2026-12-03T08:16:44+00:00",
       "kw_sig": "4f53cda18c2b|b6839043f47858e9184eccfe513b8fdb4aede7f613ffa666c35fd08165799ece|Besluitenlijst RTG 9-11-2026|Raadsvergadering 23 november 2026 20:00 · agendapunt 4 Vaststelling besluitenlijst Rondetafelgesprekken van 9 november 2026 · Besluitenlijst"
     },
     "42154eb69f9c447a2781204cba789027edc3cf8f8ccaffe896f6606f2c7b6c2f": {
@@ -77252,7 +77633,7 @@
       "excerpt": "Raadsvergadering 23 november 2026 20:00 · agendapunt 5 Verzoek tot inlichting (art. 34 RvO) van alle gerelateerde stukken inzake het 15 jarig onderhoud Dr. Singelenbergpark · Vragen van raadsleden · ook in 1 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "56e3f4f1a61de3cd16cb9d56241faaf649707159396f12af4a15bf09a7a35f3f",
-      "content_checked": "2026-12-03T02:04:15+00:00",
+      "content_checked": "2026-12-03T08:16:45+00:00",
       "kw_sig": "4f53cda18c2b|56e3f4f1a61de3cd16cb9d56241faaf649707159396f12af4a15bf09a7a35f3f|art. 34 RvO Verzoek tot inzage van alle gerelateerde stukken inzake het 15 jarig onderhoud Dr. Singelenbergpark|Raadsvergadering 23 november 2026 20:00 · agendapunt 5 Verzoek tot inlichting (art. 34 RvO) van alle gerelateerde stukken inzake het 15 jarig onderhoud Dr. Singelenbergpark · Vragen van raadsleden · ook in 1 andere vergadering(en)"
     },
     "9eac52e3312ade87983b81f678644a15162e2cb0fed28ceb9590c199b229dc44": {
@@ -77288,7 +77669,7 @@
       "excerpt": "Raadsvergadering 23 november 2026 20:00 · agendapunt 5 Verzoek tot inlichting (art. 34 RvO) van alle gerelateerde stukken inzake het 15 jarig onderhoud Dr. Singelenbergpark · Raadsbrief · ook in 1 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "6c3c5045d7fd554f6b192b3d36563fccae0e0cee351525a3fcd5169bd40c353a",
-      "content_checked": "2026-12-03T02:04:17+00:00",
+      "content_checked": "2026-12-03T08:16:46+00:00",
       "kw_sig": "4f53cda18c2b|6c3c5045d7fd554f6b192b3d36563fccae0e0cee351525a3fcd5169bd40c353a|Raadsbrief dr Singelenbergpark|Raadsvergadering 23 november 2026 20:00 · agendapunt 5 Verzoek tot inlichting (art. 34 RvO) van alle gerelateerde stukken inzake het 15 jarig onderhoud Dr. Singelenbergpark · Raadsbrief · ook in 1 andere vergadering(en)"
     },
     "8d3bd728b1e808527587f96dcd2c028cfc9965a6c499377eeb0c2363574cdd26": {
@@ -77324,7 +77705,7 @@
       "excerpt": "Raadsvergadering 23 november 2026 20:00 · agendapunt 6 Herstel structureel en reëel begrotingsevenwicht 2027 (2026-59) · Raadsvoorstel · ook in 1 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "b6edeb9935e024930c40a8920035abfa8909d68865911d061a9b4e9cfd53b763",
-      "content_checked": "2026-12-03T02:04:19+00:00",
+      "content_checked": "2026-12-03T08:16:47+00:00",
       "kw_sig": "4f53cda18c2b|b6edeb9935e024930c40a8920035abfa8909d68865911d061a9b4e9cfd53b763|RV herstel structureel en reëel evenwicht begrotingsevenwicht 2027 (2026-59)|Raadsvergadering 23 november 2026 20:00 · agendapunt 6 Herstel structureel en reëel begrotingsevenwicht 2027 (2026-59) · Raadsvoorstel · ook in 1 andere vergadering(en)"
     },
     "811620c96194d96bdc61cdd4e52bcfe81678beaa16c13ca52c3dabb5585a49f5": {
@@ -77360,7 +77741,7 @@
       "excerpt": "Raadsvergadering 23 november 2026 20:00 · agendapunt 6 Herstel structureel en reëel begrotingsevenwicht 2027 (2026-59) · Raadsbesluit · ook in 1 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "4807e6e282f30d99b5b57aaa02812c3daa9ee42cd5318be12a7b2c3a50346a6a",
-      "content_checked": "2026-12-03T02:04:20+00:00",
+      "content_checked": "2026-12-03T08:16:48+00:00",
       "kw_sig": "4f53cda18c2b|4807e6e282f30d99b5b57aaa02812c3daa9ee42cd5318be12a7b2c3a50346a6a|RB Herstel structureel en reëel begrotingsevenwicht 2027 (2026-59)|Raadsvergadering 23 november 2026 20:00 · agendapunt 6 Herstel structureel en reëel begrotingsevenwicht 2027 (2026-59) · Raadsbesluit · ook in 1 andere vergadering(en)"
     },
     "7c9ec98d909e956e91935c3eaa4fbc12fed09b7550aef46b3f8981e0dc0f8390": {
@@ -82316,7 +82697,7 @@
       "excerpt": "Raadsvergadering 24 november 2026 20:00 · agendapunt 10 Actualisatie Bodemkwaliteitskaart en Handreiking bodembeheer · Raadsvoorstel",
       "missing_count": 0,
       "file_hash": "5315db1c3266ad29c60bc8ccfef46bf12ea7dc669e8ffff5ecc7004e4c24a93a",
-      "content_checked": "2026-12-03T02:03:53+00:00",
+      "content_checked": "2026-12-03T08:16:27+00:00",
       "kw_sig": "4f53cda18c2b||Actualisatie Bodemkwaliteitskaart en Handreiking bodembeheer - raadsVOORSTEL|Raadsvergadering 24 november 2026 20:00 · agendapunt 10 Actualisatie Bodemkwaliteitskaart en Handreiking bodembeheer · Raadsvoorstel"
     },
     "681fb01d297233d595ff216bff2ac4db0b937704603126de9ec8d531f8f936ed": {
@@ -82347,7 +82728,7 @@
       "excerpt": "Raadsvergadering 24 november 2026 20:00 · agendapunt 10 Actualisatie Bodemkwaliteitskaart en Handreiking bodembeheer · Raadsbesluit",
       "missing_count": 0,
       "text_hash": "987bea454132b408c4110e46eb94fa1d722138674223a4fb9cb265ad9e86e081",
-      "content_checked": "2026-12-03T02:03:55+00:00",
+      "content_checked": "2026-12-03T08:16:28+00:00",
       "kw_sig": "4f53cda18c2b|987bea454132b408c4110e46eb94fa1d722138674223a4fb9cb265ad9e86e081|Actualisatie Bodemkwaliteitskaart en Handreiking bodembeheer - raadsBESLUIT|Raadsvergadering 24 november 2026 20:00 · agendapunt 10 Actualisatie Bodemkwaliteitskaart en Handreiking bodembeheer · Raadsbesluit"
     },
     "f69e309dcb3f2ab4067ecd0ddf399b023929b7a82003dc33e854829b8041b9ce": {
@@ -82378,7 +82759,7 @@
       "excerpt": "Raadsvergadering 24 november 2026 20:00 · agendapunt 10 Actualisatie Bodemkwaliteitskaart en Handreiking bodembeheer · Raadsstukken",
       "missing_count": 0,
       "file_hash": "groot|inline; filename=\"Bijlage-1-Bodemkwaliteitskaart-Regio-Noord-Holland-incl.-BFKK-compressed.pdf\"|6c1398a815d6b4e908f41db7eccce95703a8e22b62414c228a6b3a7dc655f04d",
-      "content_checked": "2026-12-03T02:03:59+00:00",
+      "content_checked": "2026-12-03T08:16:31+00:00",
       "kw_sig": "4f53cda18c2b||Bijlage 1 Bodemkwaliteitskaart Regio Noord-Holland (incl. BFKK)|Raadsvergadering 24 november 2026 20:00 · agendapunt 10 Actualisatie Bodemkwaliteitskaart en Handreiking bodembeheer · Raadsstukken"
     },
     "5a0abec4998b5f10314dfe1352c0f360f399f027a11b7be34cbdd917f7e2bc00": {
@@ -82409,7 +82790,7 @@
       "excerpt": "Raadsvergadering 24 november 2026 20:00 · agendapunt 10 Actualisatie Bodemkwaliteitskaart en Handreiking bodembeheer · Raadsstukken",
       "missing_count": 0,
       "file_hash": "groot|inline; filename=\"Bijlage-2-Handreiking-bodembeheer-regio-Noord-Holland.pdf\"|8f6413e45f18e1ba70bbff0990a5f7ce16cff454ec9cf895ac84d24f5736d766",
-      "content_checked": "2026-12-03T02:04:03+00:00",
+      "content_checked": "2026-12-03T08:16:34+00:00",
       "kw_sig": "4f53cda18c2b||Bijlage 2 Handreiking bodembeheer regio Noord-Holland|Raadsvergadering 24 november 2026 20:00 · agendapunt 10 Actualisatie Bodemkwaliteitskaart en Handreiking bodembeheer · Raadsstukken"
     },
     "53c94442492e06e6054d486af987f0f4614c7d12054144b809360aea4e7fab1c": {
@@ -82440,7 +82821,7 @@
       "excerpt": "Raadsvergadering 24 november 2026 20:00 · agendapunt 11* Rekenkameronderzoek “Huisvesting van arbeidsmigranten in de SED-gemeenten” · Raadsstukken",
       "missing_count": 0,
       "text_hash": "0d3ca56efe1d37693064825fe265a4b8c4bc51ef22b98951f99e14e7f9c81a66",
-      "content_checked": "2026-12-03T02:04:08+00:00",
+      "content_checked": "2026-12-03T08:16:40+00:00",
       "kw_sig": "4f53cda18c2b|0d3ca56efe1d37693064825fe265a4b8c4bc51ef22b98951f99e14e7f9c81a66|Rekenkameronderzoek arbeidsmigranten Enkhuizen|Raadsvergadering 24 november 2026 20:00 · agendapunt 11* Rekenkameronderzoek “Huisvesting van arbeidsmigranten in de SED-gemeenten” · Raadsstukken"
     },
     "eae3d138204acad4e9180dde29ddb66513ff170ef6acbe141c5bcb166ea9918f": {
@@ -89247,14 +89628,14 @@
   "status": {
     "stedebroec": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-03T08:00:54+00:00",
+        "checked": "2026-12-03T08:15:36+00:00",
         "ok": true,
-        "count": 34,
-        "new": 0,
-        "note": "Laatste 30 dagen: 34 van 34 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
+        "count": 35,
+        "new": 1,
+        "note": "Laatste 30 dagen: 35 van 35 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Nieuws": {
-        "checked": "2026-12-03T08:00:56+00:00",
+        "checked": "2026-12-03T08:15:39+00:00",
         "ok": true,
         "count": 62,
         "new": 0,
@@ -89262,29 +89643,29 @@
         "error": null
       },
       "In de media": {
-        "checked": "2026-12-03T08:00:56+00:00",
+        "checked": "2026-12-03T08:15:39+00:00",
         "ok": true,
         "note": "Google Nieuws even overgeslagen (te veel verzoeken); straks weer."
       }
     },
     "enkhuizen": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-03T08:00:57+00:00",
+        "checked": "2026-12-03T08:15:40+00:00",
         "ok": true,
-        "count": 114,
-        "new": 0,
-        "note": "Laatste 30 dagen: 114 van 114 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
+        "count": 116,
+        "new": 2,
+        "note": "Laatste 30 dagen: 116 van 116 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Raadsstukken": {
-        "checked": "2026-12-03T08:01:19+00:00",
+        "checked": "2026-12-03T08:15:40+00:00",
         "ok": true,
-        "count": 3,
+        "count": 0,
         "new": 0,
         "error": null,
-        "note": "gemeenteraad.enkhuizen.nl (GO. vergaderen). 3 vergaderpagina's bijgewerkt, 11 vergaderingen tussen 2026-10-04 en 2027-01-17, 96 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
+        "note": "gemeenteraad.enkhuizen.nl (GO. vergaderen). 0 vergaderpagina's bijgewerkt, 11 vergaderingen tussen 2026-10-04 en 2027-01-17, 96 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
       },
       "Nieuws": {
-        "checked": "2026-12-03T08:01:29+00:00",
+        "checked": "2026-12-03T08:15:52+00:00",
         "ok": true,
         "count": 65,
         "new": 0,
@@ -89292,37 +89673,37 @@
         "error": null
       },
       "In de media": {
-        "checked": "2026-12-03T08:01:29+00:00",
+        "checked": "2026-12-03T08:15:52+00:00",
         "ok": true,
         "note": "Google Nieuws even overgeslagen (te veel verzoeken); straks weer."
       },
       "Raadsinstrumenten": {
-        "checked": "2026-12-03T08:01:27+00:00",
+        "checked": "2026-12-03T08:15:49+00:00",
         "ok": true,
-        "count": 54,
-        "new": 0,
+        "count": 53,
+        "new": 10,
         "error": null,
         "note": "Overzichten op gemeenteraad.enkhuizen.nl: raadsbrieven (in de kolom College), schriftelijke en technische vragen, moties, amendementen, toezeggingen en ingekomen stukken. Steeds de 10 laatst bijgewerkte per overzicht."
       }
     },
     "drechterland": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-03T08:01:30+00:00",
+        "checked": "2026-12-03T08:15:53+00:00",
         "ok": true,
         "count": 50,
         "new": 0,
         "note": "Laatste 30 dagen: 50 van 50 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Raadsstukken": {
-        "checked": "2026-12-03T08:01:49+00:00",
+        "checked": "2026-12-03T08:15:54+00:00",
         "ok": true,
-        "count": 3,
+        "count": 1,
         "new": 0,
         "error": null,
-        "note": "gemeenteraad.drechterland.nl (GO. vergaderen). 3 vergaderpagina's bijgewerkt, 15 vergaderingen tussen 2026-10-04 en 2027-01-17, 144 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
+        "note": "gemeenteraad.drechterland.nl (GO. vergaderen). 1 vergaderpagina's bijgewerkt, 15 vergaderingen tussen 2026-10-04 en 2027-01-17, 144 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
       },
       "Nieuws": {
-        "checked": "2026-12-03T08:01:57+00:00",
+        "checked": "2026-12-03T08:16:03+00:00",
         "ok": true,
         "count": 65,
         "new": 0,
@@ -89330,12 +89711,12 @@
         "error": null
       },
       "In de media": {
-        "checked": "2026-12-03T08:01:57+00:00",
+        "checked": "2026-12-03T08:16:03+00:00",
         "ok": true,
         "note": "Google Nieuws even overgeslagen (te veel verzoeken); straks weer."
       },
       "Raadsinstrumenten": {
-        "checked": "2026-12-03T08:01:55+00:00",
+        "checked": "2026-12-03T08:16:00+00:00",
         "ok": true,
         "count": 54,
         "new": 0,
@@ -89353,25 +89734,25 @@
         "note": "open.overheid.nl (Woo-publicaties, laatste 45 dagen): alles wat de drie gemeenten openbaar maken, plus documenten van andere overheden met een van de plaatsen in titel of omschrijving. Eén keer per uur."
       },
       "Termijn raadsvragen": {
-        "checked": "2026-12-03T08:01:57+00:00",
+        "checked": "2026-12-03T08:16:03+00:00",
         "ok": true,
         "count": 0,
         "note": "0 raadsvragen staan langer open dan de termijn uit het reglement van orde (Medemblik en Opmeer: 30 dagen). Een uitstelbericht aan de vragensteller is in het portaal niet te zien."
       },
       "Documentcontrole": {
-        "checked": "2026-12-03T08:02:13+00:00",
+        "checked": "2026-12-03T08:17:06+00:00",
         "ok": true,
-        "count": 12,
+        "count": 36,
         "errors": 0,
-        "note": "12 documenten gecontroleerd (10 pdf), 635 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
+        "note": "36 documenten gecontroleerd (22 pdf), 645 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer. 1 pdf zonder tekst deze run."
       },
       "Trefwoorden": {
-        "checked": "2026-12-03T08:02:13+00:00",
+        "checked": "2026-12-03T08:17:06+00:00",
         "ok": true,
         "note": "Nog geen trefwoorden ingesteld (trefwoorden.txt). Deze run 0 stukken doorzocht, 0 nieuwe treffer(s). Gezocht wordt in titel, omschrijving en de volledige tekst van pdf’s, pagina’s en bijlagen."
       },
       "Meldingen": {
-        "checked": "2026-12-03T08:02:13+00:00",
+        "checked": "2026-12-03T08:17:06+00:00",
         "ok": true,
         "note": "Pushmeldingen niet ingesteld (geheim NTFY_TOPIC ontbreekt). Dagelijkse e-mail niet ingesteld (geheimen MAIL_USER en MAIL_APP_PASSWORD ontbreken).",
         "error": null
@@ -89757,7 +90138,7 @@
         "agenda": []
       },
       "/Vergaderingen/Themabijeenkomst/2026/29-oktober/20:00": {
-        "checked": "2026-12-03T02:03:32+00:00",
+        "checked": "2026-12-03T08:15:54+00:00",
         "gemeente": "drechterland",
         "type": "Themabijeenkomst",
         "date": "2026-10-29",
