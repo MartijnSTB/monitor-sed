@@ -5,6 +5,92 @@
     "stedebroec"
   ],
   "items": {
+    "6498ff630a5809e0b18271296bcfd37cd57c7ff346e3224e36866fbf92489b19": {
+      "title": "Vaste aanbiedplaatsen oud papier en karton",
+      "url": "https://www.enkhuizen.nl/actueel/vaste-aanbiedplaatsen-oud-papier-en-karton",
+      "source": "Nieuws",
+      "gemeente": "enkhuizen",
+      "first_seen": "2026-11-26T09:16:05+00:00",
+      "updated": "2026-12-04T10:16:00+00:00",
+      "last_change": "2026-12-04T10:16:00+00:00",
+      "hash": "",
+      "revisions": 6,
+      "excerpt": "In een deel van Enkhuizen zijn speciale aanbiedplaatsen voor oud papier en karton. Aanbiedplaatsen zijn vaste plekken in de wijk waar u uw oud papier en karton neer kunt zetten voor de inzameling. De aanbiedplaatsen zijn herkenbaar aan de tekst ‘papier hier’ op de stoep of op de straat. Zet…",
+      "doc_date": "2026-11-26",
+      "doc_date_label": "publicatiedatum",
+      "published_at": "2026-11-26T10:08:44+00:00",
+      "last_seen": "2026-12-04",
+      "missing_count": 0,
+      "text_hash": "4e550e803b83165f86d944021e561bb9ab60fb604b20f43d6963fa8e27302593",
+      "content_checked": "2026-12-04T10:16:00+00:00",
+      "kw_sig": "4f53cda18c2b|4e550e803b83165f86d944021e561bb9ab60fb604b20f43d6963fa8e27302593|Vaste aanbiedplaatsen oud papier en karton|In een deel van Enkhuizen zijn speciale aanbiedplaatsen voor oud papier en karton. Aanbiedplaatsen zijn vaste plekken in de wijk waar u uw oud papier en karton neer kunt zetten voor de inzameling. De aanbiedplaatsen zijn herkenbaar aan de tekst ‘papier hier’ op de stoep of op de straat. Zet…",
+      "changes": [
+        {
+          "at": "2026-11-26T15:31:09+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "1 zin(nen) toegevoegd of aangepast, 1 verwijderd of vervangen",
+          "added": [
+            "Let op: alleen het oud papier en karton dat op de aanbiedplaats staat wordt ingezameld."
+          ],
+          "removed": [
+            "Let op: Alleen het oud papier en karton dat op de aanbiedplaats staat wordt ingezameld."
+          ]
+        },
+        {
+          "at": "2026-11-27T16:17:25+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "2 zin(nen) toegevoegd of aangepast, 2 verwijderd of vervangen",
+          "added": [
+            "Vier Little Local regelingen van start",
+            "27 november 2026"
+          ],
+          "removed": [
+            "Gratis kennismakingsclinic Frame Schaatsen in Hoorn",
+            "9 november 2026"
+          ]
+        },
+        {
+          "at": "2026-11-30T19:03:54+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "2 zin(nen) toegevoegd of aangepast, 2 verwijderd of vervangen",
+          "added": [
+            "Inloopmoment De Gouwe Vaart",
+            "30 november 2026"
+          ],
+          "removed": [
+            "Enkhuizen verlicht tijdens Lichtjesloop",
+            "9 november 2026"
+          ]
+        },
+        {
+          "at": "2026-12-03T15:32:44+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "2 zin(nen) toegevoegd of aangepast, 2 verwijderd of vervangen",
+          "added": [
+            "Nieuwe wintermelodieën op de carillons",
+            "3 december 2026"
+          ],
+          "removed": [
+            "Inloopmoment De Gouwe Vaart",
+            "30 november 2026"
+          ]
+        },
+        {
+          "at": "2026-12-04T10:16:00+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "2 zin(nen) toegevoegd of aangepast, 2 verwijderd of vervangen",
+          "added": [
+            "Storing openbare verlichting omgeving Meeuwenlaan en Tureluurstraat",
+            "4 december 2026"
+          ],
+          "removed": [
+            "Gratis woningcheck van de brandweer voor een veiliger thuis",
+            "10 november 2026"
+          ]
+        }
+      ],
+      "change_type": "Tekst gewijzigd"
+    },
     "ba998ddbb0d332a6f7d287e507b29cc12771a74ae529ecfe7667752c3bd090da": {
       "title": "Beheer voormalige vuilstort Westwoud overgedragen",
       "url": "https://www.drechterland.nl/actueel/beheer-voormalige-vuilstort-westwoud-overgedragen",
@@ -5593,79 +5679,6 @@
       ],
       "change_type": "Tekst gewijzigd"
     },
-    "6498ff630a5809e0b18271296bcfd37cd57c7ff346e3224e36866fbf92489b19": {
-      "title": "Vaste aanbiedplaatsen oud papier en karton",
-      "url": "https://www.enkhuizen.nl/actueel/vaste-aanbiedplaatsen-oud-papier-en-karton",
-      "source": "Nieuws",
-      "gemeente": "enkhuizen",
-      "first_seen": "2026-11-26T09:16:05+00:00",
-      "updated": "2026-12-03T15:32:44+00:00",
-      "last_change": "2026-12-03T15:32:44+00:00",
-      "hash": "",
-      "revisions": 5,
-      "excerpt": "In een deel van Enkhuizen zijn speciale aanbiedplaatsen voor oud papier en karton. Aanbiedplaatsen zijn vaste plekken in de wijk waar u uw oud papier en karton neer kunt zetten voor de inzameling. De aanbiedplaatsen zijn herkenbaar aan de tekst ‘papier hier’ op de stoep of op de straat. Zet…",
-      "doc_date": "2026-11-26",
-      "doc_date_label": "publicatiedatum",
-      "published_at": "2026-11-26T10:08:44+00:00",
-      "last_seen": "2026-12-04",
-      "missing_count": 0,
-      "text_hash": "92cf2bda1050af476bcba9e45099ca9f3c3f872e43633394899762eb7e1bb2ae",
-      "content_checked": "2026-12-04T04:02:12+00:00",
-      "kw_sig": "4f53cda18c2b|92cf2bda1050af476bcba9e45099ca9f3c3f872e43633394899762eb7e1bb2ae|Vaste aanbiedplaatsen oud papier en karton|In een deel van Enkhuizen zijn speciale aanbiedplaatsen voor oud papier en karton. Aanbiedplaatsen zijn vaste plekken in de wijk waar u uw oud papier en karton neer kunt zetten voor de inzameling. De aanbiedplaatsen zijn herkenbaar aan de tekst ‘papier hier’ op de stoep of op de straat. Zet…",
-      "changes": [
-        {
-          "at": "2026-11-26T15:31:09+00:00",
-          "type": "Tekst gewijzigd",
-          "summary": "1 zin(nen) toegevoegd of aangepast, 1 verwijderd of vervangen",
-          "added": [
-            "Let op: alleen het oud papier en karton dat op de aanbiedplaats staat wordt ingezameld."
-          ],
-          "removed": [
-            "Let op: Alleen het oud papier en karton dat op de aanbiedplaats staat wordt ingezameld."
-          ]
-        },
-        {
-          "at": "2026-11-27T16:17:25+00:00",
-          "type": "Tekst gewijzigd",
-          "summary": "2 zin(nen) toegevoegd of aangepast, 2 verwijderd of vervangen",
-          "added": [
-            "Vier Little Local regelingen van start",
-            "27 november 2026"
-          ],
-          "removed": [
-            "Gratis kennismakingsclinic Frame Schaatsen in Hoorn",
-            "9 november 2026"
-          ]
-        },
-        {
-          "at": "2026-11-30T19:03:54+00:00",
-          "type": "Tekst gewijzigd",
-          "summary": "2 zin(nen) toegevoegd of aangepast, 2 verwijderd of vervangen",
-          "added": [
-            "Inloopmoment De Gouwe Vaart",
-            "30 november 2026"
-          ],
-          "removed": [
-            "Enkhuizen verlicht tijdens Lichtjesloop",
-            "9 november 2026"
-          ]
-        },
-        {
-          "at": "2026-12-03T15:32:44+00:00",
-          "type": "Tekst gewijzigd",
-          "summary": "2 zin(nen) toegevoegd of aangepast, 2 verwijderd of vervangen",
-          "added": [
-            "Nieuwe wintermelodieën op de carillons",
-            "3 december 2026"
-          ],
-          "removed": [
-            "Inloopmoment De Gouwe Vaart",
-            "30 november 2026"
-          ]
-        }
-      ],
-      "change_type": "Tekst gewijzigd"
-    },
     "c016c0278dbf11979d717f2c1c3226fa7b5967a80132807fa585f9857af8c8d8": {
       "title": "Raadsvergadering 15 december 2026 20:00",
       "url": "https://gemeenteraad.enkhuizen.nl/Vergaderingen/Raadsvergadering/2026/15-december/20:00",
@@ -10551,7 +10564,7 @@
       "go_seen": true,
       "missing_count": 0,
       "text_hash": "08acae120447a73214d62e3bf3b80a9a97b8095a7f0c6bf5deede06c2cb94c7e",
-      "content_checked": "2026-12-04T04:02:09+00:00",
+      "content_checked": "2026-12-04T10:15:57+00:00",
       "kw_sig": "4f53cda18c2b|08acae120447a73214d62e3bf3b80a9a97b8095a7f0c6bf5deede06c2cb94c7e|Raadsbrief provinciaal verdeelbesluit|Raadsbrief · afgedaan 2026-12-02"
     },
     "8e75f29c9b787922acc35e85f0d78744ed2bbe4aec41457f676e52c7c2e9a4f7": {
@@ -25427,9 +25440,9 @@
       "doc_date_label": "bijgewerkt",
       "last_seen": "2026-11-24",
       "go_seen": true,
-      "missing_count": 38,
+      "missing_count": 39,
       "text_hash": "731268b5e4c61f3f7162e41ee025709d5565a1ab45cd31fd97eb4e6f1dd40f6b",
-      "content_checked": "2026-12-04T04:02:10+00:00",
+      "content_checked": "2026-12-04T10:15:58+00:00",
       "kw_sig": "4f53cda18c2b|731268b5e4c61f3f7162e41ee025709d5565a1ab45cd31fd97eb4e6f1dd40f6b|16. Brief Ouderennetwerk West-Friesland - overlast bewoner|Ingekomen stukken · afgedaan 2026-12-15",
       "removed": "2026-11-24T19:46:36+00:00",
       "changes": [
@@ -93327,14 +93340,14 @@
   "status": {
     "stedebroec": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-04T10:00:56+00:00",
+        "checked": "2026-12-04T10:15:33+00:00",
         "ok": true,
         "count": 38,
         "new": 0,
         "note": "Laatste 30 dagen: 38 van 38 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Nieuws": {
-        "checked": "2026-12-04T10:00:59+00:00",
+        "checked": "2026-12-04T10:15:36+00:00",
         "ok": true,
         "count": 63,
         "new": 0,
@@ -93342,29 +93355,29 @@
         "error": null
       },
       "In de media": {
-        "checked": "2026-12-04T10:00:59+00:00",
+        "checked": "2026-12-04T10:15:36+00:00",
         "ok": true,
         "note": "Google Nieuws even overgeslagen (te veel verzoeken); straks weer."
       }
     },
     "enkhuizen": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-04T10:01:00+00:00",
+        "checked": "2026-12-04T10:15:37+00:00",
         "ok": true,
         "count": 121,
         "new": 0,
         "note": "Laatste 30 dagen: 121 van 121 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Raadsstukken": {
-        "checked": "2026-12-04T10:01:20+00:00",
+        "checked": "2026-12-04T10:15:37+00:00",
         "ok": true,
-        "count": 3,
+        "count": 0,
         "new": 0,
         "error": null,
-        "note": "gemeenteraad.enkhuizen.nl (GO. vergaderen). 3 vergaderpagina's bijgewerkt, 11 vergaderingen tussen 2026-10-05 en 2027-01-18, 100 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
+        "note": "gemeenteraad.enkhuizen.nl (GO. vergaderen). 0 vergaderpagina's bijgewerkt, 11 vergaderingen tussen 2026-10-05 en 2027-01-18, 100 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
       },
       "Nieuws": {
-        "checked": "2026-12-04T10:01:31+00:00",
+        "checked": "2026-12-04T10:15:47+00:00",
         "ok": true,
         "count": 66,
         "new": 0,
@@ -93372,12 +93385,12 @@
         "error": null
       },
       "In de media": {
-        "checked": "2026-12-04T10:01:31+00:00",
+        "checked": "2026-12-04T10:15:47+00:00",
         "ok": true,
         "note": "Google Nieuws even overgeslagen (te veel verzoeken); straks weer."
       },
       "Raadsinstrumenten": {
-        "checked": "2026-12-04T10:01:28+00:00",
+        "checked": "2026-12-04T10:15:44+00:00",
         "ok": true,
         "count": 54,
         "new": 0,
@@ -93387,22 +93400,22 @@
     },
     "drechterland": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-04T10:01:32+00:00",
+        "checked": "2026-12-04T10:15:47+00:00",
         "ok": true,
         "count": 56,
         "new": 0,
         "note": "Laatste 30 dagen: 56 van 56 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Raadsstukken": {
-        "checked": "2026-12-04T10:01:47+00:00",
+        "checked": "2026-12-04T10:15:47+00:00",
         "ok": true,
-        "count": 1,
+        "count": 0,
         "new": 0,
         "error": null,
-        "note": "gemeenteraad.drechterland.nl (GO. vergaderen). 1 vergaderpagina's bijgewerkt, 15 vergaderingen tussen 2026-10-05 en 2027-01-18, 154 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
+        "note": "gemeenteraad.drechterland.nl (GO. vergaderen). 0 vergaderpagina's bijgewerkt, 15 vergaderingen tussen 2026-10-05 en 2027-01-18, 154 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
       },
       "Nieuws": {
-        "checked": "2026-12-04T10:01:55+00:00",
+        "checked": "2026-12-04T10:15:56+00:00",
         "ok": true,
         "count": 65,
         "new": 0,
@@ -93410,12 +93423,12 @@
         "error": null
       },
       "In de media": {
-        "checked": "2026-12-04T10:01:55+00:00",
+        "checked": "2026-12-04T10:15:56+00:00",
         "ok": true,
         "note": "Google Nieuws even overgeslagen (te veel verzoeken); straks weer."
       },
       "Raadsinstrumenten": {
-        "checked": "2026-12-04T10:01:53+00:00",
+        "checked": "2026-12-04T10:15:53+00:00",
         "ok": true,
         "count": 54,
         "new": 0,
@@ -93433,25 +93446,25 @@
         "note": "open.overheid.nl (Woo-publicaties, laatste 45 dagen): alles wat de drie gemeenten openbaar maken, plus documenten van andere overheden met een van de plaatsen in titel of omschrijving. Eén keer per uur."
       },
       "Termijn raadsvragen": {
-        "checked": "2026-12-04T10:02:08+00:00",
+        "checked": "2026-12-04T10:15:56+00:00",
         "ok": true,
         "count": 0,
         "note": "0 raadsvragen staan langer open dan de termijn uit het reglement van orde (Medemblik en Opmeer: 30 dagen). Een uitstelbericht aan de vragensteller is in het portaal niet te zien."
       },
       "Documentcontrole": {
-        "checked": "2026-12-04T10:02:42+00:00",
+        "checked": "2026-12-04T10:16:00+00:00",
         "ok": true,
-        "count": 27,
+        "count": 3,
         "errors": 0,
-        "note": "27 documenten gecontroleerd (20 pdf), 673 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer. 2 pdf zonder tekst deze run."
+        "note": "3 documenten gecontroleerd (0 pdf), 673 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
       },
       "Trefwoorden": {
-        "checked": "2026-12-04T10:02:42+00:00",
+        "checked": "2026-12-04T10:16:00+00:00",
         "ok": true,
         "note": "Nog geen trefwoorden ingesteld (trefwoorden.txt). Deze run 0 stukken doorzocht, 0 nieuwe treffer(s). Gezocht wordt in titel, omschrijving en de volledige tekst van pdf’s, pagina’s en bijlagen."
       },
       "Meldingen": {
-        "checked": "2026-12-04T10:02:42+00:00",
+        "checked": "2026-12-04T10:16:00+00:00",
         "ok": true,
         "note": "Pushmeldingen niet ingesteld (geheim NTFY_TOPIC ontbreekt). Dagelijkse e-mail niet ingesteld (geheimen MAIL_USER en MAIL_APP_PASSWORD ontbreken).",
         "error": null
