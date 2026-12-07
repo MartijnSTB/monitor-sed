@@ -844,8 +844,9 @@
       "go_seen": true,
       "missing_count": 0,
       "text_hash": "a35be748275ffa69f323c470f6351ddfc872e07066c8c90d07e5956f1704c7ae",
-      "content_checked": "2026-12-07T17:31:49+00:00",
-      "kw_sig": "4f53cda18c2b|a35be748275ffa69f323c470f6351ddfc872e07066c8c90d07e5956f1704c7ae|Uitnodiging nieuwjaarsreceptie gemeente Drechterland|Ingekomen stukken · afgedaan 2026-12-07"
+      "content_checked": "2026-12-07T23:43:34+00:00",
+      "kw_sig": "4f53cda18c2b|a35be748275ffa69f323c470f6351ddfc872e07066c8c90d07e5956f1704c7ae|Uitnodiging nieuwjaarsreceptie gemeente Drechterland|Ingekomen stukken · afgedaan 2026-12-07",
+      "content_error": "HTTPSConnectionPool(host='gemeenteraad.drechterland.nl', port=443): Read timed out. (read timeout=30)"
     },
     "e177a624f28f398f97d351df6e84c31839eeef4f238642b21bd23d0f56fe3674": {
       "title": "Onderzoek naar openbare toiletten: Stede Broec, Enkhuizen en Drechterland scoren ruime onvoldoende",
@@ -6205,7 +6206,7 @@
       "last_seen": "2026-12-07",
       "missing_count": 0,
       "text_hash": "61bcd557dfc63ac59323a9b39a00ee98e083bf2f4c80cb42381adf64e93df45e",
-      "content_checked": "2026-12-06T23:31:48+00:00",
+      "content_checked": "2026-12-07T23:43:02+00:00",
       "kw_sig": "4f53cda18c2b|61bcd557dfc63ac59323a9b39a00ee98e083bf2f4c80cb42381adf64e93df45e|Voorkom een woninginbraak: maak het inbrekers niet te makkelijk|De dagen worden korter en het wordt steeds vroeger donker. Helaas is dit ook de periode waarin het aantal woninginbraken vaak toeneemt. Gelukkig kunt u het inbrekers een stuk moeilijker maken met een paar kleine aanpassingen. Sluit uw woning goed af Een openstaand raam of een niet-afgesloten deur maakt het…",
       "changes": [
         {
@@ -6324,7 +6325,7 @@
       "last_seen": "2026-12-07",
       "missing_count": 0,
       "text_hash": "01a88fdabca28debfe4863ea252a4bba1bc5e31254b7e99c68cbf716a1954a0b",
-      "content_checked": "2026-12-06T23:31:46+00:00",
+      "content_checked": "2026-12-07T23:43:00+00:00",
       "kw_sig": "4f53cda18c2b|01a88fdabca28debfe4863ea252a4bba1bc5e31254b7e99c68cbf716a1954a0b|Veel belangstelling voor slim omgaan met eigen opgewekte energie|De informatieavonden in Stede Broec, Enkhuizen en Drechterland, tijdens de Westfriese Klimaatweek, over de salderingsregeling en de thuisbatterij trokken veel belangstelling. In totaal kwamen maar liefst 150 inwoners bijeen om meer te ontdekken over slim omgaan met zelf opgewekte energie. Ook gingen inwoners actief in gesprek met deskundigen over de…",
       "changes": [
         {
@@ -6443,7 +6444,7 @@
       "last_seen": "2026-12-07",
       "missing_count": 0,
       "text_hash": "03ec6e4737e76efa619031cea16cbda06b9f2279c65aa84a6b0640401f31dd62",
-      "content_checked": "2026-12-06T23:31:45+00:00",
+      "content_checked": "2026-12-07T23:42:58+00:00",
       "kw_sig": "4f53cda18c2b|03ec6e4737e76efa619031cea16cbda06b9f2279c65aa84a6b0640401f31dd62|Kruising Binnenwijzend en Wijtemalaan in Westwoud vernieuwd|De kruising Binnenwijzend en de Wijtemalaan in Westwoud is vernieuwd. Het asfalt is hersteld en voorzien van een nieuwe deklaag. Daarmee is de weg weer netjes afgewerkt en kan deze weer jaren mee. Asfalt hersteld De werkzaamheden bestonden uit het herstellen van de nutsvakken. Dit zijn stukken weg die tijdelijk…",
       "changes": [
         {
@@ -6562,7 +6563,7 @@
       "last_seen": "2026-12-07",
       "missing_count": 0,
       "text_hash": "b23f3b74ee81211eea93fbf4d0da2b6f47967a45255a018b5592c3a07e096707",
-      "content_checked": "2026-12-06T23:31:43+00:00",
+      "content_checked": "2026-12-07T23:42:56+00:00",
       "kw_sig": "4f53cda18c2b|b23f3b74ee81211eea93fbf4d0da2b6f47967a45255a018b5592c3a07e096707|Voorkom een woninginbraak: maak het inbrekers niet te makkelijk|De dagen worden korter en het wordt steeds vroeger donker. Helaas is dit ook de periode waarin het aantal woninginbraken vaak toeneemt. Gelukkig kunt u het inbrekers een stuk moeilijker maken met een paar kleine aanpassingen. Sluit uw woning goed af Een openstaand raam of een niet-afgesloten deur maakt het…",
       "changes": [
         {
@@ -6680,7 +6681,7 @@
       "last_seen": "2026-12-07",
       "missing_count": 0,
       "text_hash": "d660e63f5f32655dd7bb1542c610105e62b332635c663855de8e9b0bc70fecf6",
-      "content_checked": "2026-12-06T23:31:42+00:00",
+      "content_checked": "2026-12-07T23:42:54+00:00",
       "kw_sig": "4f53cda18c2b|d660e63f5f32655dd7bb1542c610105e62b332635c663855de8e9b0bc70fecf6|Veel belangstelling voor slim omgaan met eigen opgewekte energie|De informatieavonden in Stede Broec, Enkhuizen en Drechterland, tijdens de Westfriese Klimaatweek, over de salderingsregeling en de thuisbatterij trokken veel belangstelling. In totaal kwamen maar liefst 150 inwoners bijeen om meer te ontdekken over slim omgaan met zelf opgewekte energie. Ook gingen inwoners actief in gesprek met deskundigen over de…",
       "changes": [
         {
@@ -98154,14 +98155,14 @@
   "status": {
     "stedebroec": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-07T23:30:43+00:00",
+        "checked": "2026-12-07T23:42:15+00:00",
         "ok": true,
         "count": 34,
         "new": 0,
         "note": "Laatste 30 dagen: 34 van 34 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Nieuws": {
-        "checked": "2026-12-07T23:30:46+00:00",
+        "checked": "2026-12-07T23:42:17+00:00",
         "ok": true,
         "count": 62,
         "new": 0,
@@ -98169,29 +98170,29 @@
         "error": null
       },
       "In de media": {
-        "checked": "2026-12-07T23:30:46+00:00",
+        "checked": "2026-12-07T23:42:17+00:00",
         "ok": true,
         "note": "Google Nieuws even overgeslagen (te veel verzoeken); straks weer."
       }
     },
     "enkhuizen": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-07T23:30:47+00:00",
+        "checked": "2026-12-07T23:42:19+00:00",
         "ok": true,
         "count": 111,
         "new": 0,
         "note": "Laatste 30 dagen: 111 van 111 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Raadsstukken": {
-        "checked": "2026-12-07T23:31:06+00:00",
+        "checked": "2026-12-07T23:42:19+00:00",
         "ok": true,
-        "count": 3,
+        "count": 0,
         "new": 0,
         "error": null,
-        "note": "gemeenteraad.enkhuizen.nl (GO. vergaderen). 3 vergaderpagina's bijgewerkt, 9 vergaderingen tussen 2026-10-08 en 2027-01-21, 102 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
+        "note": "gemeenteraad.enkhuizen.nl (GO. vergaderen). 0 vergaderpagina's bijgewerkt, 9 vergaderingen tussen 2026-10-08 en 2027-01-21, 102 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
       },
       "Nieuws": {
-        "checked": "2026-12-07T23:31:15+00:00",
+        "checked": "2026-12-07T23:42:28+00:00",
         "ok": true,
         "count": 63,
         "new": 0,
@@ -98199,12 +98200,12 @@
         "error": null
       },
       "In de media": {
-        "checked": "2026-12-07T23:31:15+00:00",
+        "checked": "2026-12-07T23:42:28+00:00",
         "ok": true,
         "note": "Google Nieuws even overgeslagen (te veel verzoeken); straks weer."
       },
       "Raadsinstrumenten": {
-        "checked": "2026-12-07T23:31:13+00:00",
+        "checked": "2026-12-07T23:42:25+00:00",
         "ok": true,
         "count": 55,
         "new": 0,
@@ -98214,22 +98215,22 @@
     },
     "drechterland": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-07T23:31:16+00:00",
+        "checked": "2026-12-07T23:42:29+00:00",
         "ok": true,
         "count": 54,
         "new": 0,
         "note": "Laatste 30 dagen: 54 van 54 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Raadsstukken": {
-        "checked": "2026-12-07T23:31:33+00:00",
+        "checked": "2026-12-07T23:42:35+00:00",
         "ok": true,
-        "count": 1,
+        "count": 5,
         "new": 0,
         "error": null,
-        "note": "gemeenteraad.drechterland.nl (GO. vergaderen). 1 vergaderpagina's bijgewerkt, 14 vergaderingen tussen 2026-10-08 en 2027-01-21, 156 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
+        "note": "gemeenteraad.drechterland.nl (GO. vergaderen). 5 vergaderpagina's bijgewerkt, 14 vergaderingen tussen 2026-10-08 en 2027-01-21, 156 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
       },
       "Nieuws": {
-        "checked": "2026-12-07T23:31:41+00:00",
+        "checked": "2026-12-07T23:42:43+00:00",
         "ok": true,
         "count": 62,
         "new": 0,
@@ -98237,12 +98238,12 @@
         "error": null
       },
       "In de media": {
-        "checked": "2026-12-07T23:31:41+00:00",
+        "checked": "2026-12-07T23:42:43+00:00",
         "ok": true,
         "note": "Google Nieuws even overgeslagen (te veel verzoeken); straks weer."
       },
       "Raadsinstrumenten": {
-        "checked": "2026-12-07T23:31:39+00:00",
+        "checked": "2026-12-07T23:42:41+00:00",
         "ok": true,
         "count": 54,
         "new": 0,
@@ -98252,7 +98253,7 @@
     },
     "algemeen": {
       "Woo-publicaties": {
-        "checked": "2026-12-07T22:31:53+00:00",
+        "checked": "2026-12-07T23:42:53+00:00",
         "ok": true,
         "count": 0,
         "new": 0,
@@ -98260,25 +98261,25 @@
         "note": "open.overheid.nl (Woo-publicaties, laatste 45 dagen): alles wat de drie gemeenten openbaar maken, plus documenten van andere overheden met een van de plaatsen in titel of omschrijving. Eén keer per uur."
       },
       "Termijn raadsvragen": {
-        "checked": "2026-12-07T23:31:41+00:00",
+        "checked": "2026-12-07T23:42:53+00:00",
         "ok": true,
         "count": 0,
         "note": "0 raadsvragen staan langer open dan de termijn uit het reglement van orde (Medemblik en Opmeer: 30 dagen). Een uitstelbericht aan de vragensteller is in het portaal niet te zien."
       },
       "Documentcontrole": {
-        "checked": "2026-12-07T23:32:15+00:00",
-        "ok": true,
-        "count": 28,
-        "errors": 0,
-        "note": "28 documenten gecontroleerd (18 pdf), 687 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
+        "checked": "2026-12-07T23:43:34+00:00",
+        "ok": false,
+        "count": 5,
+        "errors": 1,
+        "note": "5 documenten gecontroleerd (0 pdf), 687 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
       },
       "Trefwoorden": {
-        "checked": "2026-12-07T23:32:15+00:00",
+        "checked": "2026-12-07T23:43:34+00:00",
         "ok": true,
         "note": "Nog geen trefwoorden ingesteld (trefwoorden.txt). Deze run 0 stukken doorzocht, 0 nieuwe treffer(s). Gezocht wordt in titel, omschrijving en de volledige tekst van pdf’s, pagina’s en bijlagen."
       },
       "Meldingen": {
-        "checked": "2026-12-07T23:32:15+00:00",
+        "checked": "2026-12-07T23:43:34+00:00",
         "ok": true,
         "note": "Pushmeldingen niet ingesteld (geheim NTFY_TOPIC ontbreekt). Dagelijkse e-mail niet ingesteld (geheimen MAIL_USER en MAIL_APP_PASSWORD ontbreken).",
         "error": null
@@ -98652,7 +98653,7 @@
         "tijd": "20:00"
       },
       "/Vergaderingen/Raadsvergadering/2026/26-oktober/20:00": {
-        "checked": "2026-12-07T17:31:36+00:00",
+        "checked": "2026-12-07T23:42:33+00:00",
         "gemeente": "drechterland",
         "type": "Raadsvergadering",
         "date": "2026-10-26",
@@ -98681,7 +98682,7 @@
         "agenda": []
       },
       "/Vergaderingen/Themabijeenkomst/2026/29-oktober/20:00": {
-        "checked": "2026-12-07T17:31:37+00:00",
+        "checked": "2026-12-07T23:42:35+00:00",
         "gemeente": "drechterland",
         "type": "Themabijeenkomst",
         "date": "2026-10-29",
@@ -98828,7 +98829,7 @@
         "tijd": "20:00"
       },
       "/Vergaderingen/Rondetafelgesprekken/2026/19-oktober/20:00": {
-        "checked": "2026-12-07T17:31:32+00:00",
+        "checked": "2026-12-07T23:42:30+00:00",
         "gemeente": "drechterland",
         "type": "Rondetafelgesprekken",
         "date": "2026-10-19",
@@ -98898,7 +98899,7 @@
         "tijd": "19:00"
       },
       "/Vergaderingen/Rondetafelgesprekken/2026/09-november/20:00": {
-        "checked": "2026-12-07T17:31:33+00:00",
+        "checked": "2026-12-07T23:42:31+00:00",
         "gemeente": "drechterland",
         "type": "Rondetafelgesprekken",
         "date": "2026-11-09",
@@ -98913,7 +98914,7 @@
         ]
       },
       "/Vergaderingen/Technisch-vragenuurtje-PB/2026/19-oktober/19:00": {
-        "checked": "2026-12-07T17:31:34+00:00",
+        "checked": "2026-12-07T23:42:32+00:00",
         "gemeente": "drechterland",
         "type": "Technisch vragenuurtje PB",
         "date": "2026-10-19",
@@ -99022,7 +99023,7 @@
       "drechterland": "2026-12-07T23:31:31+00:00"
     },
     "elders": {
-      "woo": "2026-12-07T22:31:46+00:00"
+      "woo": "2026-12-07T23:42:43+00:00"
     },
     "termijn_v1": true,
     "keywords": {
