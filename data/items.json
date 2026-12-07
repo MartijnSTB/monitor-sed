@@ -5,6 +5,78 @@
     "stedebroec"
   ],
   "items": {
+    "7790e57c4d300b2d72e902f6327ec15854d9c007deaaeb392fe9212a8a9f0df5": {
+      "title": "Kennisgeving besluit op aanvraag, Dorpsweg 66, 1697KC Schellinkhout",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-569216.html",
+      "source": "Officiele bekendmakingen (KOOP)",
+      "gemeente": "drechterland",
+      "first_seen": "2026-12-07T08:31:13+00:00",
+      "updated": "2026-12-07T08:31:13+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "koop_version": "1|2026-12-07",
+      "koop_dates": {
+        "available": "2026-12-07",
+        "issued": null,
+        "date": "2026-12-07"
+      },
+      "doc_date": "2026-12-07",
+      "doc_date_label": "publicatiedatum (KOOP)",
+      "publication_date": "2026-12-07",
+      "last_seen": "2026-12-07",
+      "koop_type": "omgevingsvergunning",
+      "locatie": "Dorpsweg 66, 1697KC Schellinkhout",
+      "publicatie": "Gemeenteblad",
+      "excerpt": "Betreft: Beschikking verlenging beslistermijn op locatie Dorpsweg 66, 1697KC Schellinkhout",
+      "published_at_tried": true,
+      "published_at": "2026-12-07T09:00+01:00",
+      "published_at_source": "officielebekendmakingen.nl",
+      "geo_tried": true,
+      "geo": [
+        52.639807,
+        5.122643
+      ],
+      "geo_src": "PDOK",
+      "plaats": "Schellinkhout",
+      "kw_sig": "4f53cda18c2b||Kennisgeving besluit op aanvraag, Dorpsweg 66, 1697KC Schellinkhout|Betreft: Beschikking verlenging beslistermijn op locatie Dorpsweg 66, 1697KC Schellinkhout"
+    },
+    "ff4b1fa430ce839b1827a2e7d97aef7845697d81ce12192f0cd77eb22ab235e8": {
+      "title": "Kennisgeving ontvangst aanvraag Omgevingsvergunning, Venuslaan 34, 1601RL Enkhuizen",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-568786.html",
+      "source": "Officiele bekendmakingen (KOOP)",
+      "gemeente": "enkhuizen",
+      "first_seen": "2026-12-07T08:30:47+00:00",
+      "updated": "2026-12-07T08:30:47+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "koop_version": "1|2026-12-07",
+      "koop_dates": {
+        "available": "2026-12-07",
+        "issued": null,
+        "date": "2026-12-07"
+      },
+      "doc_date": "2026-12-07",
+      "doc_date_label": "publicatiedatum (KOOP)",
+      "publication_date": "2026-12-07",
+      "last_seen": "2026-12-07",
+      "koop_type": "omgevingsvergunning",
+      "locatie": "Venuslaan 34, 1601RL Enkhuizen",
+      "publicatie": "Gemeenteblad",
+      "excerpt": "Betreft: Aanvraag op locatie Venuslaan 34, 1601RL Enkhuizen",
+      "published_at_tried": true,
+      "published_at": "2026-12-07T09:00+01:00",
+      "published_at_source": "officielebekendmakingen.nl",
+      "geo_tried": true,
+      "geo": [
+        52.705044,
+        5.284652
+      ],
+      "geo_src": "PDOK",
+      "plaats": "Enkhuizen",
+      "kw_sig": "4f53cda18c2b||Kennisgeving ontvangst aanvraag Omgevingsvergunning, Venuslaan 34, 1601RL Enkhuizen|Betreft: Aanvraag op locatie Venuslaan 34, 1601RL Enkhuizen"
+    },
     "fec5b859688270356adb2f4d67c4d372288ce8fa640e33097de892e7ee2129b6": {
       "title": "Kennisgeving besluit op aanvraag, Kosterij 4, 1616PK Hoogkarspel",
       "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-567480.html",
@@ -96817,14 +96889,14 @@
   "status": {
     "stedebroec": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-07T08:15:38+00:00",
+        "checked": "2026-12-07T08:30:44+00:00",
         "ok": true,
         "count": 34,
-        "new": 1,
+        "new": 0,
         "note": "Laatste 30 dagen: 34 van 34 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Nieuws": {
-        "checked": "2026-12-07T08:15:41+00:00",
+        "checked": "2026-12-07T08:30:47+00:00",
         "ok": true,
         "count": 62,
         "new": 0,
@@ -96832,29 +96904,29 @@
         "error": null
       },
       "In de media": {
-        "checked": "2026-12-07T08:15:41+00:00",
+        "checked": "2026-12-07T08:30:47+00:00",
         "ok": true,
         "note": "Google Nieuws even overgeslagen (te veel verzoeken); straks weer."
       }
     },
     "enkhuizen": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-07T08:15:43+00:00",
+        "checked": "2026-12-07T08:30:47+00:00",
         "ok": true,
-        "count": 110,
-        "new": 3,
-        "note": "Laatste 30 dagen: 110 van 110 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
+        "count": 111,
+        "new": 1,
+        "note": "Laatste 30 dagen: 111 van 111 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Raadsstukken": {
-        "checked": "2026-12-07T08:15:43+00:00",
+        "checked": "2026-12-07T08:31:04+00:00",
         "ok": true,
-        "count": 0,
+        "count": 3,
         "new": 0,
         "error": null,
-        "note": "gemeenteraad.enkhuizen.nl (GO. vergaderen). 0 vergaderpagina's bijgewerkt, 9 vergaderingen tussen 2026-10-08 en 2027-01-21, 102 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
+        "note": "gemeenteraad.enkhuizen.nl (GO. vergaderen). 3 vergaderpagina's bijgewerkt, 9 vergaderingen tussen 2026-10-08 en 2027-01-21, 102 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
       },
       "Nieuws": {
-        "checked": "2026-12-07T08:15:51+00:00",
+        "checked": "2026-12-07T08:31:12+00:00",
         "ok": true,
         "count": 63,
         "new": 0,
@@ -96862,12 +96934,12 @@
         "error": null
       },
       "In de media": {
-        "checked": "2026-12-07T08:15:51+00:00",
+        "checked": "2026-12-07T08:31:12+00:00",
         "ok": true,
         "note": "Google Nieuws even overgeslagen (te veel verzoeken); straks weer."
       },
       "Raadsinstrumenten": {
-        "checked": "2026-12-07T08:15:48+00:00",
+        "checked": "2026-12-07T08:31:10+00:00",
         "ok": true,
         "count": 54,
         "new": 0,
@@ -96877,22 +96949,22 @@
     },
     "drechterland": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-07T08:15:53+00:00",
+        "checked": "2026-12-07T08:31:13+00:00",
         "ok": true,
-        "count": 53,
+        "count": 54,
         "new": 1,
-        "note": "Laatste 30 dagen: 53 van 53 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
+        "note": "Laatste 30 dagen: 54 van 54 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Raadsstukken": {
-        "checked": "2026-12-07T08:15:53+00:00",
+        "checked": "2026-12-07T08:31:30+00:00",
         "ok": true,
-        "count": 0,
+        "count": 1,
         "new": 0,
         "error": null,
-        "note": "gemeenteraad.drechterland.nl (GO. vergaderen). 0 vergaderpagina's bijgewerkt, 14 vergaderingen tussen 2026-10-08 en 2027-01-21, 154 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
+        "note": "gemeenteraad.drechterland.nl (GO. vergaderen). 1 vergaderpagina's bijgewerkt, 14 vergaderingen tussen 2026-10-08 en 2027-01-21, 154 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
       },
       "Nieuws": {
-        "checked": "2026-12-07T08:16:02+00:00",
+        "checked": "2026-12-07T08:31:39+00:00",
         "ok": true,
         "count": 62,
         "new": 0,
@@ -96900,12 +96972,12 @@
         "error": null
       },
       "In de media": {
-        "checked": "2026-12-07T08:16:02+00:00",
+        "checked": "2026-12-07T08:31:39+00:00",
         "ok": true,
         "note": "Google Nieuws even overgeslagen (te veel verzoeken); straks weer."
       },
       "Raadsinstrumenten": {
-        "checked": "2026-12-07T08:15:59+00:00",
+        "checked": "2026-12-07T08:31:36+00:00",
         "ok": true,
         "count": 54,
         "new": 0,
@@ -96923,25 +96995,25 @@
         "note": "open.overheid.nl (Woo-publicaties, laatste 45 dagen): alles wat de drie gemeenten openbaar maken, plus documenten van andere overheden met een van de plaatsen in titel of omschrijving. Eén keer per uur."
       },
       "Termijn raadsvragen": {
-        "checked": "2026-12-07T08:16:02+00:00",
+        "checked": "2026-12-07T08:31:39+00:00",
         "ok": true,
         "count": 0,
         "note": "0 raadsvragen staan langer open dan de termijn uit het reglement van orde (Medemblik en Opmeer: 30 dagen). Een uitstelbericht aan de vragensteller is in het portaal niet te zien."
       },
       "Documentcontrole": {
-        "checked": "2026-12-07T08:16:07+00:00",
+        "checked": "2026-12-07T08:31:42+00:00",
         "ok": true,
         "count": 0,
         "errors": 0,
         "note": "0 documenten gecontroleerd (0 pdf), 678 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
       },
       "Trefwoorden": {
-        "checked": "2026-12-07T08:16:07+00:00",
+        "checked": "2026-12-07T08:31:42+00:00",
         "ok": true,
         "note": "Nog geen trefwoorden ingesteld (trefwoorden.txt). Deze run 0 stukken doorzocht, 0 nieuwe treffer(s). Gezocht wordt in titel, omschrijving en de volledige tekst van pdf’s, pagina’s en bijlagen."
       },
       "Meldingen": {
-        "checked": "2026-12-07T08:16:07+00:00",
+        "checked": "2026-12-07T08:31:42+00:00",
         "ok": true,
         "note": "Pushmeldingen niet ingesteld (geheim NTFY_TOPIC ontbreekt). Dagelijkse e-mail niet ingesteld (geheimen MAIL_USER en MAIL_APP_PASSWORD ontbreken).",
         "error": null
@@ -96976,7 +97048,7 @@
         "tijd": "20:00"
       },
       "/Vergaderingen/Raadsvergadering/2026/15-december/20:00": {
-        "checked": "2026-12-07T08:01:17+00:00",
+        "checked": "2026-12-07T08:31:04+00:00",
         "gemeente": "enkhuizen",
         "type": "Raadsvergadering",
         "date": "2026-12-15",
@@ -97509,7 +97581,7 @@
         "tijd": "20:00"
       },
       "/Vergaderingen/Raadsvergadering/2026/14-december/20:00": {
-        "checked": "2026-12-07T08:01:47+00:00",
+        "checked": "2026-12-07T08:31:30+00:00",
         "gemeente": "drechterland",
         "type": "Raadsvergadering",
         "date": "2026-12-14",
@@ -97637,7 +97709,7 @@
         "tijd": "20:00"
       },
       "/Vergaderingen/Raadsvergadering/2026/07-december/20:00": {
-        "checked": "2026-12-07T08:01:15+00:00",
+        "checked": "2026-12-07T08:31:02+00:00",
         "gemeente": "enkhuizen",
         "type": "Raadsvergadering",
         "date": "2026-12-07",
@@ -97655,7 +97727,7 @@
         ]
       },
       "/Vergaderingen/Commissie-Sociaal-Domein-Financien-Bedrijfsvoering-SFB/2026/09-december/20:00": {
-        "checked": "2026-12-07T08:01:16+00:00",
+        "checked": "2026-12-07T08:31:03+00:00",
         "gemeente": "enkhuizen",
         "type": "Commissie Sociaal Domein Financien Bedrijfsvoering SFB",
         "date": "2026-12-09",
@@ -97681,8 +97753,8 @@
       }
     },
     "go_listed": {
-      "enkhuizen": "2026-12-07T08:01:14+00:00",
-      "drechterland": "2026-12-07T08:01:45+00:00"
+      "enkhuizen": "2026-12-07T08:31:01+00:00",
+      "drechterland": "2026-12-07T08:31:28+00:00"
     },
     "elders": {
       "woo": "2026-12-07T07:45:58+00:00"
