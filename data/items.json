@@ -13373,7 +13373,7 @@
       "kw_sig": "4f53cda18c2b|7ff0979382344a704df7cc99e57192eb66d91f23fc5c534ca952cf82428db80c|Meer kennis, minder risico: senioren leren online oplichting herkennen|Ruim 300 senioren meldden zich aan voor de bijeenkomst over online veiligheid op donderdag 29 oktober in café De Paus in Lutjebroek. Een mooie opkomst! Onder leiding van Anita Witzier kregen bezoekers uitleg over verschillende vormen van online oplichting. Zo bekeken zij een video van een slachtoffer van bankhelpdeskfraude en…",
       "missing_count": 0,
       "text_hash": "7ff0979382344a704df7cc99e57192eb66d91f23fc5c534ca952cf82428db80c",
-      "content_checked": "2026-12-06T14:32:16+00:00",
+      "content_checked": "2026-12-07T14:45:57+00:00",
       "changes": [
         {
           "at": "2026-11-20T11:15:36+00:00",
@@ -13491,7 +13491,7 @@
       "kw_sig": "4f53cda18c2b|d976d046f98eac1f3813852e5d27b2575156aa5d97852a6ec66bf5b25e65adda|Leer kijken door de ogen van het kind|Gaat u scheiden, of bent u al gescheiden? En heeft u kinderen? Kom dan langs bij de inspirerende bijeenkomst voor ouders Leer kijken door de ogen van het kind. Twee jongeren met gescheiden ouders delen deze avond hun persoonlijke verhaal met ouders die eraan denken om uit elkaar te gaan…",
       "missing_count": 0,
       "text_hash": "d976d046f98eac1f3813852e5d27b2575156aa5d97852a6ec66bf5b25e65adda",
-      "content_checked": "2026-12-06T14:32:14+00:00",
+      "content_checked": "2026-12-07T14:45:56+00:00",
       "changes": [
         {
           "at": "2026-11-20T11:15:34+00:00",
@@ -13609,7 +13609,7 @@
       "kw_sig": "4f53cda18c2b|54835f8d29223e0141e6655bc49330a3a122c83050e94732c2d7c9072fcac9c5|Meer kennis, minder risico: senioren leren online oplichting herkennen|Ruim 300 senioren meldden zich aan voor de bijeenkomst over online veiligheid op donderdag 29 oktober in café De Paus in Lutjebroek. Een mooie opkomst! Onder leiding van Anita Witzier kregen bezoekers uitleg over verschillende vormen van online oplichting. Zo bekeken zij een video van een slachtoffer van bankhelpdeskfraude en…",
       "missing_count": 0,
       "text_hash": "54835f8d29223e0141e6655bc49330a3a122c83050e94732c2d7c9072fcac9c5",
-      "content_checked": "2026-12-06T14:32:12+00:00",
+      "content_checked": "2026-12-07T14:45:54+00:00",
       "changes": [
         {
           "at": "2026-11-20T11:15:33+00:00",
@@ -97558,14 +97558,14 @@
   "status": {
     "stedebroec": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-07T14:30:56+00:00",
+        "checked": "2026-12-07T14:45:31+00:00",
         "ok": true,
         "count": 34,
         "new": 0,
         "note": "Laatste 30 dagen: 34 van 34 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Nieuws": {
-        "checked": "2026-12-07T14:30:58+00:00",
+        "checked": "2026-12-07T14:45:34+00:00",
         "ok": true,
         "count": 62,
         "new": 0,
@@ -97573,29 +97573,29 @@
         "error": null
       },
       "In de media": {
-        "checked": "2026-12-07T14:30:58+00:00",
+        "checked": "2026-12-07T14:45:34+00:00",
         "ok": true,
         "note": "Google Nieuws even overgeslagen (te veel verzoeken); straks weer."
       }
     },
     "enkhuizen": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-07T14:30:59+00:00",
+        "checked": "2026-12-07T14:45:35+00:00",
         "ok": true,
         "count": 111,
         "new": 0,
         "note": "Laatste 30 dagen: 111 van 111 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Raadsstukken": {
-        "checked": "2026-12-07T14:31:16+00:00",
+        "checked": "2026-12-07T14:45:35+00:00",
         "ok": true,
-        "count": 3,
+        "count": 0,
         "new": 0,
         "error": null,
-        "note": "gemeenteraad.enkhuizen.nl (GO. vergaderen). 3 vergaderpagina's bijgewerkt, 9 vergaderingen tussen 2026-10-08 en 2027-01-21, 102 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
+        "note": "gemeenteraad.enkhuizen.nl (GO. vergaderen). 0 vergaderpagina's bijgewerkt, 9 vergaderingen tussen 2026-10-08 en 2027-01-21, 102 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
       },
       "Nieuws": {
-        "checked": "2026-12-07T14:31:25+00:00",
+        "checked": "2026-12-07T14:45:43+00:00",
         "ok": true,
         "count": 63,
         "new": 0,
@@ -97603,12 +97603,12 @@
         "error": null
       },
       "In de media": {
-        "checked": "2026-12-07T14:31:25+00:00",
+        "checked": "2026-12-07T14:45:43+00:00",
         "ok": true,
         "note": "Google Nieuws even overgeslagen (te veel verzoeken); straks weer."
       },
       "Raadsinstrumenten": {
-        "checked": "2026-12-07T14:31:22+00:00",
+        "checked": "2026-12-07T14:45:41+00:00",
         "ok": true,
         "count": 54,
         "new": 0,
@@ -97618,22 +97618,22 @@
     },
     "drechterland": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-07T14:31:25+00:00",
+        "checked": "2026-12-07T14:45:44+00:00",
         "ok": true,
         "count": 54,
         "new": 0,
         "note": "Laatste 30 dagen: 54 van 54 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Raadsstukken": {
-        "checked": "2026-12-07T14:31:42+00:00",
+        "checked": "2026-12-07T14:45:44+00:00",
         "ok": true,
-        "count": 1,
+        "count": 0,
         "new": 0,
         "error": null,
-        "note": "gemeenteraad.drechterland.nl (GO. vergaderen). 1 vergaderpagina's bijgewerkt, 14 vergaderingen tussen 2026-10-08 en 2027-01-21, 156 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
+        "note": "gemeenteraad.drechterland.nl (GO. vergaderen). 0 vergaderpagina's bijgewerkt, 14 vergaderingen tussen 2026-10-08 en 2027-01-21, 156 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
       },
       "Nieuws": {
-        "checked": "2026-12-07T14:31:51+00:00",
+        "checked": "2026-12-07T14:45:52+00:00",
         "ok": true,
         "count": 62,
         "new": 0,
@@ -97641,12 +97641,12 @@
         "error": null
       },
       "In de media": {
-        "checked": "2026-12-07T14:31:51+00:00",
+        "checked": "2026-12-07T14:45:52+00:00",
         "ok": true,
         "note": "Google Nieuws even overgeslagen (te veel verzoeken); straks weer."
       },
       "Raadsinstrumenten": {
-        "checked": "2026-12-07T14:31:49+00:00",
+        "checked": "2026-12-07T14:45:50+00:00",
         "ok": true,
         "count": 54,
         "new": 0,
@@ -97664,25 +97664,25 @@
         "note": "open.overheid.nl (Woo-publicaties, laatste 45 dagen): alles wat de drie gemeenten openbaar maken, plus documenten van andere overheden met een van de plaatsen in titel of omschrijving. Eén keer per uur."
       },
       "Termijn raadsvragen": {
-        "checked": "2026-12-07T14:31:51+00:00",
+        "checked": "2026-12-07T14:45:52+00:00",
         "ok": true,
         "count": 0,
         "note": "0 raadsvragen staan langer open dan de termijn uit het reglement van orde (Medemblik en Opmeer: 30 dagen). Een uitstelbericht aan de vragensteller is in het portaal niet te zien."
       },
       "Documentcontrole": {
-        "checked": "2026-12-07T14:31:51+00:00",
+        "checked": "2026-12-07T14:45:57+00:00",
         "ok": true,
-        "count": 0,
+        "count": 3,
         "errors": 0,
-        "note": "0 documenten gecontroleerd (0 pdf), 685 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
+        "note": "3 documenten gecontroleerd (0 pdf), 685 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
       },
       "Trefwoorden": {
-        "checked": "2026-12-07T14:31:51+00:00",
+        "checked": "2026-12-07T14:45:57+00:00",
         "ok": true,
         "note": "Nog geen trefwoorden ingesteld (trefwoorden.txt). Deze run 0 stukken doorzocht, 0 nieuwe treffer(s). Gezocht wordt in titel, omschrijving en de volledige tekst van pdf’s, pagina’s en bijlagen."
       },
       "Meldingen": {
-        "checked": "2026-12-07T14:31:51+00:00",
+        "checked": "2026-12-07T14:45:57+00:00",
         "ok": true,
         "note": "Pushmeldingen niet ingesteld (geheim NTFY_TOPIC ontbreekt). Dagelijkse e-mail niet ingesteld (geheimen MAIL_USER en MAIL_APP_PASSWORD ontbreken).",
         "error": null
