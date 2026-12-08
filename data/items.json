@@ -5,6 +5,80 @@
     "stedebroec"
   ],
   "items": {
+    "3956ef14f2615dcd3d7ea59af7830a30caf258c49bf0547d45757061c975f897": {
+      "title": "Brief Veiligheidsregio NHN - Besluitvorming oprichting en deelname stichting KCR2",
+      "url": "https://gemeenteraad.enkhuizen.nl/Overzichten/stukken/Brief-Veiligheidsregio-NHN-Besluitvorming-oprichting-en-deelname-stichting-KCR2/",
+      "source": "Raadsstukken",
+      "gemeente": "enkhuizen",
+      "first_seen": "2026-12-08T11:31:10+00:00",
+      "updated": "2026-12-08T11:31:10+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "excerpt": "Ingekomen stukken · afgedaan 2026-12-04",
+      "kind": "raadsinstrument",
+      "afgedaan": true,
+      "rapport": "Ingekomen stukken",
+      "doc_date": "2026-12-08",
+      "doc_date_label": "bijgewerkt",
+      "last_seen": "2026-12-08",
+      "go_seen": true,
+      "missing_count": 0,
+      "text_hash": "46badef53e516db038f18a6352407c64e712af518257508c7724e3fdac0673ae",
+      "content_checked": "2026-12-08T11:31:36+00:00",
+      "kw_sig": "4f53cda18c2b|46badef53e516db038f18a6352407c64e712af518257508c7724e3fdac0673ae|Brief Veiligheidsregio NHN - Besluitvorming oprichting en deelname stichting KCR2|Ingekomen stukken · afgedaan 2026-12-04"
+    },
+    "d4ba84b20ed39e7ff6b72b25c59b9a36e8f7de058fda0447d3dd900177db4bef": {
+      "title": "Commissie Sociaal Domein Financien Bedrijfsvoering SFB 12 januari 2027 20:00",
+      "url": "https://gemeenteraad.enkhuizen.nl/Vergaderingen/Commissie-Sociaal-Domein-Financien-Bedrijfsvoering-SFB/2027/12-januari/20:00",
+      "source": "Raadsportaal",
+      "gemeente": "enkhuizen",
+      "first_seen": "2026-12-08T11:31:01+00:00",
+      "updated": "2026-12-08T11:31:01+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "excerpt": "",
+      "kind": "vergadering",
+      "doc_date": "2027-01-12",
+      "doc_date_label": "vergaderdatum",
+      "last_seen": "2026-12-08",
+      "kw_sig": "4f53cda18c2b||Commissie Sociaal Domein Financien Bedrijfsvoering SFB 12 januari 2027 20:00|"
+    },
+    "5d38ddf1ada3041796681cb121000b17787044b68cf8d46a4b15c6be57c0fd7d": {
+      "title": "Commissie Bestuur Openbare Orde en Veiligheid Erfgoed Grondgebied BOEG 11 januari 2027 20:00",
+      "url": "https://gemeenteraad.enkhuizen.nl/Vergaderingen/Commissie-Bestuur-Openbare-Orde-en-Veiligheid-Erfgoed-Grondgebied-BOEG/2027/11-januari/20:00",
+      "source": "Raadsportaal",
+      "gemeente": "enkhuizen",
+      "first_seen": "2026-12-08T11:31:00+00:00",
+      "updated": "2026-12-08T11:31:00+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "excerpt": "",
+      "kind": "vergadering",
+      "doc_date": "2027-01-11",
+      "doc_date_label": "vergaderdatum",
+      "last_seen": "2026-12-08",
+      "kw_sig": "4f53cda18c2b||Commissie Bestuur Openbare Orde en Veiligheid Erfgoed Grondgebied BOEG 11 januari 2027 20:00|"
+    },
+    "b0e1d32bbec886053e6a672887b5b54d3f71440dc0ce8757aab6951178c47285": {
+      "title": "Presidium 19 januari 2027 20:00",
+      "url": "https://gemeenteraad.enkhuizen.nl/Vergaderingen/Presidium/2027/19-januari/20:00",
+      "source": "Raadsportaal",
+      "gemeente": "enkhuizen",
+      "first_seen": "2026-12-08T11:31:00+00:00",
+      "updated": "2026-12-08T11:31:00+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "excerpt": "",
+      "kind": "vergadering",
+      "doc_date": "2027-01-19",
+      "doc_date_label": "vergaderdatum",
+      "last_seen": "2026-12-08",
+      "kw_sig": "4f53cda18c2b||Presidium 19 januari 2027 20:00|"
+    },
     "613a286968a83e4cf1cccd3ed5b71140d756c80bdb6e91cc9635ef66fb6040c9": {
       "title": "Mail inzake overlast vuurwerk in Hoogkarspel",
       "url": "https://gemeenteraad.drechterland.nl/Documenten/raadsinstrumenten/Mail-inzake-overlast-vuurwerk-in-Hoogkarspel/",
@@ -98560,14 +98634,14 @@
   "status": {
     "stedebroec": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-08T11:15:32+00:00",
+        "checked": "2026-12-08T11:30:41+00:00",
         "ok": true,
         "count": 34,
         "new": 0,
         "note": "Laatste 30 dagen: 34 van 34 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Nieuws": {
-        "checked": "2026-12-08T11:15:34+00:00",
+        "checked": "2026-12-08T11:30:43+00:00",
         "ok": true,
         "count": 62,
         "new": 0,
@@ -98575,29 +98649,29 @@
         "error": null
       },
       "In de media": {
-        "checked": "2026-12-08T11:15:34+00:00",
+        "checked": "2026-12-08T11:30:43+00:00",
         "ok": true,
         "note": "Google Nieuws even overgeslagen (te veel verzoeken); straks weer."
       }
     },
     "enkhuizen": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-08T11:15:35+00:00",
+        "checked": "2026-12-08T11:30:44+00:00",
         "ok": true,
         "count": 113,
         "new": 0,
         "note": "Laatste 30 dagen: 113 van 113 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Raadsstukken": {
-        "checked": "2026-12-08T11:15:39+00:00",
+        "checked": "2026-12-08T11:31:04+00:00",
         "ok": true,
-        "count": 3,
+        "count": 5,
         "new": 0,
         "error": null,
-        "note": "gemeenteraad.enkhuizen.nl (GO. vergaderen). 3 vergaderpagina's bijgewerkt, 9 vergaderingen tussen 2026-10-09 en 2027-01-22, 102 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
+        "note": "gemeenteraad.enkhuizen.nl (GO. vergaderen). 5 vergaderpagina's bijgewerkt, 12 vergaderingen tussen 2026-10-09 en 2027-01-22, 102 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
       },
       "Nieuws": {
-        "checked": "2026-12-08T11:15:47+00:00",
+        "checked": "2026-12-08T11:31:12+00:00",
         "ok": true,
         "count": 63,
         "new": 0,
@@ -98605,37 +98679,37 @@
         "error": null
       },
       "In de media": {
-        "checked": "2026-12-08T11:15:47+00:00",
+        "checked": "2026-12-08T11:31:12+00:00",
         "ok": true,
         "note": "Google Nieuws even overgeslagen (te veel verzoeken); straks weer."
       },
       "Raadsinstrumenten": {
-        "checked": "2026-12-08T11:15:45+00:00",
+        "checked": "2026-12-08T11:31:10+00:00",
         "ok": true,
         "count": 55,
-        "new": 0,
+        "new": 1,
         "error": null,
         "note": "Overzichten op gemeenteraad.enkhuizen.nl: raadsbrieven (in de kolom College), schriftelijke en technische vragen, moties, amendementen, toezeggingen en ingekomen stukken. Steeds de 10 laatst bijgewerkte per overzicht."
       }
     },
     "drechterland": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-08T11:15:47+00:00",
+        "checked": "2026-12-08T11:31:13+00:00",
         "ok": true,
         "count": 56,
         "new": 0,
         "note": "Laatste 30 dagen: 56 van 56 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Raadsstukken": {
-        "checked": "2026-12-08T11:15:47+00:00",
+        "checked": "2026-12-08T11:31:28+00:00",
         "ok": true,
-        "count": 0,
+        "count": 1,
         "new": 0,
         "error": null,
-        "note": "gemeenteraad.drechterland.nl (GO. vergaderen). 0 vergaderpagina's bijgewerkt, 14 vergaderingen tussen 2026-10-09 en 2027-01-22, 157 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
+        "note": "gemeenteraad.drechterland.nl (GO. vergaderen). 1 vergaderpagina's bijgewerkt, 14 vergaderingen tussen 2026-10-09 en 2027-01-22, 157 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
       },
       "Nieuws": {
-        "checked": "2026-12-08T11:15:55+00:00",
+        "checked": "2026-12-08T11:31:35+00:00",
         "ok": true,
         "count": 62,
         "new": 0,
@@ -98643,12 +98717,12 @@
         "error": null
       },
       "In de media": {
-        "checked": "2026-12-08T11:15:55+00:00",
+        "checked": "2026-12-08T11:31:35+00:00",
         "ok": true,
         "note": "Google Nieuws even overgeslagen (te veel verzoeken); straks weer."
       },
       "Raadsinstrumenten": {
-        "checked": "2026-12-08T11:15:53+00:00",
+        "checked": "2026-12-08T11:31:33+00:00",
         "ok": true,
         "count": 54,
         "new": 0,
@@ -98666,25 +98740,25 @@
         "note": "open.overheid.nl (Woo-publicaties, laatste 45 dagen): alles wat de drie gemeenten openbaar maken, plus documenten van andere overheden met een van de plaatsen in titel of omschrijving. Eén keer per uur."
       },
       "Termijn raadsvragen": {
-        "checked": "2026-12-08T11:15:55+00:00",
+        "checked": "2026-12-08T11:31:35+00:00",
         "ok": true,
         "count": 0,
         "note": "0 raadsvragen staan langer open dan de termijn uit het reglement van orde (Medemblik en Opmeer: 30 dagen). Een uitstelbericht aan de vragensteller is in het portaal niet te zien."
       },
       "Documentcontrole": {
-        "checked": "2026-12-08T11:15:56+00:00",
+        "checked": "2026-12-08T11:31:36+00:00",
         "ok": true,
-        "count": 2,
+        "count": 1,
         "errors": 0,
-        "note": "2 documenten gecontroleerd (1 pdf), 692 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
+        "note": "1 documenten gecontroleerd (0 pdf), 693 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
       },
       "Trefwoorden": {
-        "checked": "2026-12-08T11:15:56+00:00",
+        "checked": "2026-12-08T11:31:36+00:00",
         "ok": true,
         "note": "Nog geen trefwoorden ingesteld (trefwoorden.txt). Deze run 0 stukken doorzocht, 0 nieuwe treffer(s). Gezocht wordt in titel, omschrijving en de volledige tekst van pdf’s, pagina’s en bijlagen."
       },
       "Meldingen": {
-        "checked": "2026-12-08T11:15:56+00:00",
+        "checked": "2026-12-08T11:31:36+00:00",
         "ok": true,
         "note": "Pushmeldingen niet ingesteld (geheim NTFY_TOPIC ontbreekt). Dagelijkse e-mail niet ingesteld (geheimen MAIL_USER en MAIL_APP_PASSWORD ontbreken).",
         "error": null
@@ -98719,7 +98793,7 @@
         "tijd": "20:00"
       },
       "/Vergaderingen/Raadsvergadering/2026/15-december/20:00": {
-        "checked": "2026-12-08T11:01:18+00:00",
+        "checked": "2026-12-08T11:31:04+00:00",
         "gemeente": "enkhuizen",
         "type": "Raadsvergadering",
         "date": "2026-12-15",
@@ -99252,7 +99326,7 @@
         "tijd": "20:00"
       },
       "/Vergaderingen/Raadsvergadering/2026/14-december/20:00": {
-        "checked": "2026-12-08T11:01:46+00:00",
+        "checked": "2026-12-08T11:31:28+00:00",
         "gemeente": "drechterland",
         "type": "Raadsvergadering",
         "date": "2026-12-14",
@@ -99398,7 +99472,7 @@
         ]
       },
       "/Vergaderingen/Commissie-Sociaal-Domein-Financien-Bedrijfsvoering-SFB/2026/09-december/20:00": {
-        "checked": "2026-12-08T11:01:16+00:00",
+        "checked": "2026-12-08T11:31:02+00:00",
         "gemeente": "enkhuizen",
         "type": "Commissie Sociaal Domein Financien Bedrijfsvoering SFB",
         "date": "2026-12-09",
@@ -99421,11 +99495,38 @@
         "type": "Rondetafelgesprekken",
         "date": "2027-02-08",
         "tijd": "20:00"
+      },
+      "/Vergaderingen/Commissie-Bestuur-Openbare-Orde-en-Veiligheid-Erfgoed-Grondgebied-BOEG/2027/11-januari/20:00": {
+        "checked": "2026-12-08T11:31:00+00:00",
+        "gemeente": "enkhuizen",
+        "type": "Commissie Bestuur Openbare Orde en Veiligheid Erfgoed Grondgebied BOEG",
+        "date": "2027-01-11",
+        "tijd": "20:00",
+        "documents": 0,
+        "agenda": []
+      },
+      "/Vergaderingen/Presidium/2027/19-januari/20:00": {
+        "checked": "2026-12-08T11:31:00+00:00",
+        "gemeente": "enkhuizen",
+        "type": "Presidium",
+        "date": "2027-01-19",
+        "tijd": "20:00",
+        "documents": 0,
+        "agenda": []
+      },
+      "/Vergaderingen/Commissie-Sociaal-Domein-Financien-Bedrijfsvoering-SFB/2027/12-januari/20:00": {
+        "checked": "2026-12-08T11:31:01+00:00",
+        "gemeente": "enkhuizen",
+        "type": "Commissie Sociaal Domein Financien Bedrijfsvoering SFB",
+        "date": "2027-01-12",
+        "tijd": "20:00",
+        "documents": 0,
+        "agenda": []
       }
     },
     "go_listed": {
-      "enkhuizen": "2026-12-08T11:01:15+00:00",
-      "drechterland": "2026-12-08T11:01:44+00:00"
+      "enkhuizen": "2026-12-08T11:30:59+00:00",
+      "drechterland": "2026-12-08T11:31:26+00:00"
     },
     "elders": {
       "woo": "2026-12-08T10:35:45+00:00"
