@@ -5,6 +5,170 @@
     "stedebroec"
   ],
   "items": {
+    "f30cec724acadc43e4c8b5d68e6c7e1f1f265a9136ddaaab50acd4b0cb0c40b5": {
+      "title": "Lbr. 26/054 - Derde nazending Najaars ALV: amendement en twee moties met preadviezen",
+      "url": "https://gemeenteraad.drechterland.nl/Documenten/raadsinstrumenten/Lbr-26-054-Derde-nazending-Najaars-ALV-amendement-en-twee-moties-met-preadviezen/",
+      "source": "Raadsstukken",
+      "gemeente": "drechterland",
+      "first_seen": "2026-12-08T08:15:52+00:00",
+      "updated": "2026-12-08T08:15:52+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "excerpt": "Ingekomen stukken",
+      "kind": "raadsinstrument",
+      "afgedaan": false,
+      "rapport": "Ingekomen stukken",
+      "doc_date": "2026-12-08",
+      "doc_date_label": "bijgewerkt",
+      "last_seen": "2026-12-08",
+      "go_seen": true,
+      "missing_count": 0,
+      "text_hash": "9cfd9095ccda8a39e3a0349bf558ff9b30a2af957a03375bc61f548ecd4a0755",
+      "content_checked": "2026-12-08T08:16:00+00:00",
+      "kw_sig": "4f53cda18c2b|9cfd9095ccda8a39e3a0349bf558ff9b30a2af957a03375bc61f548ecd4a0755|Lbr. 26/054 - Derde nazending Najaars ALV: amendement en twee moties met preadviezen|Ingekomen stukken"
+    },
+    "3c1d3b637985caf65fbd271cb00fb8a4c9ce59af1b24aa499a5eefa1c8a83709": {
+      "title": "Technische vraag CDA ten aanzien van de bodemkaart",
+      "url": "https://gemeenteraad.drechterland.nl/Documenten/raadsinstrumenten/Technische-vraag-CDA-ten-aanzien-van-de-bodemkaart/",
+      "source": "Raadsstukken",
+      "gemeente": "drechterland",
+      "first_seen": "2026-11-26T14:31:07+00:00",
+      "updated": "2026-12-08T08:15:49+00:00",
+      "last_change": "2026-12-08T08:15:49+00:00",
+      "hash": "",
+      "revisions": 2,
+      "excerpt": "Technische vragen · portefeuillehouder M.H. Have · afgedaan 2026-12-08",
+      "kind": "raadsinstrument",
+      "rapport": "Technische vragen",
+      "doc_date": "2026-12-08",
+      "doc_date_label": "bijgewerkt",
+      "last_seen": "2026-12-08",
+      "go_seen": true,
+      "missing_count": 0,
+      "text_hash": "99c78ccf7a1b7dfdfd21a722ef198eaed18a8102102ff1ce4851a40866db230a",
+      "content_checked": "2026-12-08T06:16:33+00:00",
+      "kw_sig": "4f53cda18c2b|99c78ccf7a1b7dfdfd21a722ef198eaed18a8102102ff1ce4851a40866db230a|Technische vraag CDA ten aanzien van de bodemkaart|Technische vragen · portefeuillehouder M.H. Have · afgedaan 2026-12-08",
+      "changes": [
+        {
+          "at": "2026-12-08T08:15:49+00:00",
+          "type": "Beantwoord",
+          "summary": "afgedaan 2026-12-08",
+          "added": [],
+          "removed": []
+        }
+      ],
+      "change_type": "Beantwoord",
+      "antwoord_datum": "2026-12-08"
+    },
+    "485b77a7b26a3b5b04dd8a360ad5108202b512d7d3345f219c6191c9d2461b38": {
+      "title": "Kennisgeving ontvangst aanvraag Omgevingsvergunning, Dorpsweg 2, 1697KA Schellinkhout",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-569696.html",
+      "source": "Officiele bekendmakingen (KOOP)",
+      "gemeente": "drechterland",
+      "first_seen": "2026-12-08T08:15:46+00:00",
+      "updated": "2026-12-08T08:15:46+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "koop_version": "1|2026-12-08",
+      "koop_dates": {
+        "available": "2026-12-08",
+        "issued": null,
+        "date": "2026-12-08"
+      },
+      "doc_date": "2026-12-08",
+      "doc_date_label": "publicatiedatum (KOOP)",
+      "publication_date": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "koop_type": "omgevingsvergunning",
+      "locatie": "Dorpsweg 2, 1697KA Schellinkhout",
+      "publicatie": "Gemeenteblad",
+      "excerpt": "Betreft: Aanvraag op locatie Dorpsweg 2, 1697KA Schellinkhout",
+      "published_at_tried": true,
+      "published_at": "2026-12-08T09:00+01:00",
+      "published_at_source": "officielebekendmakingen.nl",
+      "geo_tried": true,
+      "geo": [
+        52.649838,
+        5.118666
+      ],
+      "geo_src": "PDOK",
+      "plaats": "Schellinkhout",
+      "kw_sig": "4f53cda18c2b||Kennisgeving ontvangst aanvraag Omgevingsvergunning, Dorpsweg 2, 1697KA Schellinkhout|Betreft: Aanvraag op locatie Dorpsweg 2, 1697KA Schellinkhout"
+    },
+    "e1d4e2242aa3c488c352876e34ea0dd3fdb40151b18333323afc49369a0561a1": {
+      "title": "Kennisgeving ontvangst aanvraag Omgevingsvergunning, Dr.Nuijensstraat 74, 1617KD Westwoud",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-569838.html",
+      "source": "Officiele bekendmakingen (KOOP)",
+      "gemeente": "drechterland",
+      "first_seen": "2026-12-08T08:15:46+00:00",
+      "updated": "2026-12-08T08:15:46+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "koop_version": "1|2026-12-08",
+      "koop_dates": {
+        "available": "2026-12-08",
+        "issued": null,
+        "date": "2026-12-08"
+      },
+      "doc_date": "2026-12-08",
+      "doc_date_label": "publicatiedatum (KOOP)",
+      "publication_date": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "koop_type": "omgevingsvergunning",
+      "locatie": "Dr.Nuijensstraat 74, 1617KD Westwoud",
+      "publicatie": "Gemeenteblad",
+      "excerpt": "Betreft: Aanvraag op locatie Dr.Nuijensstraat 74, 1617KD Westwoud",
+      "published_at_tried": true,
+      "published_at": "2026-12-08T09:00+01:00",
+      "published_at_source": "officielebekendmakingen.nl",
+      "geo_tried": true,
+      "geo": [
+        52.686039,
+        5.144624
+      ],
+      "geo_src": "PDOK",
+      "plaats": "Westwoud",
+      "kw_sig": "4f53cda18c2b||Kennisgeving ontvangst aanvraag Omgevingsvergunning, Dr.Nuijensstraat 74, 1617KD Westwoud|Betreft: Aanvraag op locatie Dr.Nuijensstraat 74, 1617KD Westwoud"
+    },
+    "797b1b43ac610eb799923e75648c107533e556cca532500db67cad63434b37fe": {
+      "title": "Kennisgeving ontvangst aanvraag Omgevingsvergunning, Dijk 74, 1601GK Enkhuizen",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-569958.html",
+      "source": "Officiele bekendmakingen (KOOP)",
+      "gemeente": "enkhuizen",
+      "first_seen": "2026-12-08T08:15:36+00:00",
+      "updated": "2026-12-08T08:15:36+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "koop_version": "1|2026-12-08",
+      "koop_dates": {
+        "available": "2026-12-08",
+        "issued": null,
+        "date": "2026-12-08"
+      },
+      "doc_date": "2026-12-08",
+      "doc_date_label": "publicatiedatum (KOOP)",
+      "publication_date": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "koop_type": "omgevingsvergunning",
+      "locatie": "Dijk 74, 1601GK Enkhuizen",
+      "publicatie": "Gemeenteblad",
+      "excerpt": "Betreft: Aanvraag op locatie Dijk 74, 1601GK Enkhuizen",
+      "published_at_tried": true,
+      "published_at": "2026-12-08T09:00+01:00",
+      "published_at_source": "officielebekendmakingen.nl",
+      "geo_tried": true,
+      "geo": [
+        52.702251,
+        5.290601
+      ],
+      "geo_src": "PDOK",
+      "plaats": "Enkhuizen",
+      "kw_sig": "4f53cda18c2b||Kennisgeving ontvangst aanvraag Omgevingsvergunning, Dijk 74, 1601GK Enkhuizen|Betreft: Aanvraag op locatie Dijk 74, 1601GK Enkhuizen"
+    },
     "ba84f485dd9d170aeead482a6925cb8c98842aae657f650dbc25d6af29e51e1c": {
       "title": "Test je muziekkennis tijdens top 2000-quiz in De Stek",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNbUk4Rzk4SmVHRDdqUnVxall2Z3lWRXNVNk9UWlZSUDNRWXhHM210MmlHdDMwWXNjV0tONGdUTjlTWXZjaGhDQU5yNnl1UkNBcWN2UWMtRlZjalUya3l1VVY1RFlVR3FUZWxKUDh0M3drZ0ttOUZVXzE1d05VamxhemJaVUNENUFhNUN1S1hkN1B0bXZIWUJKUUs2UQ?oc=5",
@@ -27719,28 +27883,6 @@
       ],
       "change_type": "Tekst gewijzigd",
       "antwoord_datum": "2026-11-26"
-    },
-    "3c1d3b637985caf65fbd271cb00fb8a4c9ce59af1b24aa499a5eefa1c8a83709": {
-      "title": "Technische vraag CDA ten aanzien van de bodemkaart",
-      "url": "https://gemeenteraad.drechterland.nl/Documenten/raadsinstrumenten/Technische-vraag-CDA-ten-aanzien-van-de-bodemkaart/",
-      "source": "Raadsstukken",
-      "gemeente": "drechterland",
-      "first_seen": "2026-11-26T14:31:07+00:00",
-      "updated": "2026-11-26T14:31:07+00:00",
-      "last_change": null,
-      "hash": "",
-      "revisions": 1,
-      "excerpt": "Technische vragen · portefeuillehouder M.H. Have",
-      "kind": "raadsinstrument",
-      "rapport": "Technische vragen",
-      "doc_date": "2026-11-26",
-      "doc_date_label": "bijgewerkt",
-      "last_seen": "2026-12-08",
-      "go_seen": true,
-      "missing_count": 0,
-      "text_hash": "99c78ccf7a1b7dfdfd21a722ef198eaed18a8102102ff1ce4851a40866db230a",
-      "content_checked": "2026-12-08T06:16:33+00:00",
-      "kw_sig": "4f53cda18c2b|99c78ccf7a1b7dfdfd21a722ef198eaed18a8102102ff1ce4851a40866db230a|Technische vraag CDA ten aanzien van de bodemkaart|Technische vragen · portefeuillehouder M.H. Have"
     },
     "8f4c10b29f242dde0a859bba0ee42ed6163d508285ec91f727911c0429d4512a": {
       "title": "Platform31 Nieuwsbrief | 26 november 2026",
@@ -98229,14 +98371,14 @@
   "status": {
     "stedebroec": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-08T08:00:53+00:00",
+        "checked": "2026-12-08T08:15:33+00:00",
         "ok": true,
         "count": 34,
         "new": 0,
         "note": "Laatste 30 dagen: 34 van 34 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Nieuws": {
-        "checked": "2026-12-08T08:00:56+00:00",
+        "checked": "2026-12-08T08:15:35+00:00",
         "ok": true,
         "count": 62,
         "new": 0,
@@ -98244,31 +98386,29 @@
         "error": null
       },
       "In de media": {
-        "checked": "2026-12-08T08:00:57+00:00",
+        "checked": "2026-12-08T08:15:35+00:00",
         "ok": true,
-        "count": 12,
-        "new": 0,
-        "note": "Google Nieuws, artikelen van de laatste 3 dagen over Stede Broec, Bovenkarspel, Grootebroek, Lutjebroek. Telt mee als de plaats in de kop staat, of als een regionaal medium hem in de tekst noemt."
+        "note": "Google Nieuws even overgeslagen (te veel verzoeken); straks weer."
       }
     },
     "enkhuizen": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-08T08:01:05+00:00",
+        "checked": "2026-12-08T08:15:36+00:00",
         "ok": true,
-        "count": 111,
-        "new": 0,
-        "note": "Laatste 30 dagen: 111 van 111 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
+        "count": 112,
+        "new": 1,
+        "note": "Laatste 30 dagen: 112 van 112 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Raadsstukken": {
-        "checked": "2026-12-08T08:01:24+00:00",
+        "checked": "2026-12-08T08:15:36+00:00",
         "ok": true,
-        "count": 2,
+        "count": 0,
         "new": 0,
         "error": null,
-        "note": "gemeenteraad.enkhuizen.nl (GO. vergaderen). 2 vergaderpagina's bijgewerkt, 9 vergaderingen tussen 2026-10-09 en 2027-01-22, 102 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
+        "note": "gemeenteraad.enkhuizen.nl (GO. vergaderen). 0 vergaderpagina's bijgewerkt, 9 vergaderingen tussen 2026-10-09 en 2027-01-22, 102 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
       },
       "Nieuws": {
-        "checked": "2026-12-08T08:01:32+00:00",
+        "checked": "2026-12-08T08:15:45+00:00",
         "ok": true,
         "count": 63,
         "new": 0,
@@ -98276,12 +98416,12 @@
         "error": null
       },
       "In de media": {
-        "checked": "2026-12-08T08:01:33+00:00",
-        "ok": false,
-        "error": "Google Nieuws gaf HTTP 429; 2 uur pauze"
+        "checked": "2026-12-08T08:15:45+00:00",
+        "ok": true,
+        "note": "Google Nieuws even overgeslagen (te veel verzoeken); straks weer."
       },
       "Raadsinstrumenten": {
-        "checked": "2026-12-08T08:01:30+00:00",
+        "checked": "2026-12-08T08:15:43+00:00",
         "ok": true,
         "count": 55,
         "new": 0,
@@ -98291,22 +98431,22 @@
     },
     "drechterland": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-08T08:02:00+00:00",
+        "checked": "2026-12-08T08:15:46+00:00",
         "ok": true,
-        "count": 54,
-        "new": 0,
-        "note": "Laatste 30 dagen: 54 van 54 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
+        "count": 56,
+        "new": 2,
+        "note": "Laatste 30 dagen: 56 van 56 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Raadsstukken": {
-        "checked": "2026-12-08T08:02:17+00:00",
+        "checked": "2026-12-08T08:15:46+00:00",
         "ok": true,
-        "count": 1,
+        "count": 0,
         "new": 0,
         "error": null,
-        "note": "gemeenteraad.drechterland.nl (GO. vergaderen). 1 vergaderpagina's bijgewerkt, 14 vergaderingen tussen 2026-10-09 en 2027-01-22, 156 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
+        "note": "gemeenteraad.drechterland.nl (GO. vergaderen). 0 vergaderpagina's bijgewerkt, 14 vergaderingen tussen 2026-10-09 en 2027-01-22, 156 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
       },
       "Nieuws": {
-        "checked": "2026-12-08T08:02:26+00:00",
+        "checked": "2026-12-08T08:15:54+00:00",
         "ok": true,
         "count": 62,
         "new": 0,
@@ -98314,15 +98454,15 @@
         "error": null
       },
       "In de media": {
-        "checked": "2026-12-08T08:02:26+00:00",
+        "checked": "2026-12-08T08:15:54+00:00",
         "ok": true,
         "note": "Google Nieuws even overgeslagen (te veel verzoeken); straks weer."
       },
       "Raadsinstrumenten": {
-        "checked": "2026-12-08T08:02:23+00:00",
+        "checked": "2026-12-08T08:15:52+00:00",
         "ok": true,
         "count": 54,
-        "new": 0,
+        "new": 1,
         "error": null,
         "note": "Overzichten op gemeenteraad.drechterland.nl: raadsbrieven (in de kolom College), schriftelijke en technische vragen, moties, amendementen, toezeggingen en ingekomen stukken. Steeds de 10 laatst bijgewerkte per overzicht."
       }
@@ -98337,25 +98477,25 @@
         "note": "open.overheid.nl (Woo-publicaties, laatste 45 dagen): alles wat de drie gemeenten openbaar maken, plus documenten van andere overheden met een van de plaatsen in titel of omschrijving. Eén keer per uur."
       },
       "Termijn raadsvragen": {
-        "checked": "2026-12-08T08:02:26+00:00",
+        "checked": "2026-12-08T08:15:54+00:00",
         "ok": true,
         "count": 0,
         "note": "0 raadsvragen staan langer open dan de termijn uit het reglement van orde (Medemblik en Opmeer: 30 dagen). Een uitstelbericht aan de vragensteller is in het portaal niet te zien."
       },
       "Documentcontrole": {
-        "checked": "2026-12-08T08:02:45+00:00",
+        "checked": "2026-12-08T08:16:00+00:00",
         "ok": true,
-        "count": 16,
+        "count": 1,
         "errors": 0,
-        "note": "16 documenten gecontroleerd (6 pdf), 687 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
+        "note": "1 documenten gecontroleerd (0 pdf), 688 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
       },
       "Trefwoorden": {
-        "checked": "2026-12-08T08:02:45+00:00",
+        "checked": "2026-12-08T08:16:00+00:00",
         "ok": true,
         "note": "Nog geen trefwoorden ingesteld (trefwoorden.txt). Deze run 0 stukken doorzocht, 0 nieuwe treffer(s). Gezocht wordt in titel, omschrijving en de volledige tekst van pdf’s, pagina’s en bijlagen."
       },
       "Meldingen": {
-        "checked": "2026-12-08T08:02:45+00:00",
+        "checked": "2026-12-08T08:16:00+00:00",
         "ok": true,
         "note": "Pushmeldingen niet ingesteld (geheim NTFY_TOPIC ontbreekt). Dagelijkse e-mail niet ingesteld (geheimen MAIL_USER en MAIL_APP_PASSWORD ontbreken).",
         "error": null
