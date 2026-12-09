@@ -5,6 +5,48 @@
     "stedebroec"
   ],
   "items": {
+    "c016c0278dbf11979d717f2c1c3226fa7b5967a80132807fa585f9857af8c8d8": {
+      "title": "Raadsvergadering 15 december 2026 20:00",
+      "url": "https://gemeenteraad.enkhuizen.nl/Vergaderingen/Raadsvergadering/2026/15-december/20:00",
+      "source": "Raadsportaal",
+      "gemeente": "enkhuizen",
+      "first_seen": "2026-11-17T17:53:26+00:00",
+      "updated": "2026-12-09T11:31:05+00:00",
+      "last_change": "2026-12-09T11:31:05+00:00",
+      "hash": "",
+      "revisions": 3,
+      "excerpt": "",
+      "kind": "vergadering",
+      "doc_date": "2026-12-15",
+      "doc_date_label": "vergaderdatum",
+      "last_seen": "2026-12-09",
+      "kw_sig": "4f53cda18c2b||Raadsvergadering 15 december 2026 20:00|",
+      "changes": [
+        {
+          "at": "2026-12-03T15:31:23+00:00",
+          "type": "Agenda gepubliceerd",
+          "summary": "agenda online met 16 punten",
+          "added": [
+            "1 Opening",
+            "2 Bepaling volgorde bij stemming",
+            "3 Definitieve vaststelling agenda"
+          ],
+          "removed": []
+        },
+        {
+          "at": "2026-12-09T11:31:05+00:00",
+          "type": "Agenda gewijzigd",
+          "summary": "1 punt(en) erbij, 1 punt(en) eraf",
+          "added": [
+            "9 Wijzigingsvoorstel Parkeerverordening 2026 *"
+          ],
+          "removed": [
+            "9 Wijzigingsvoorstel Parkeerverordening 2026"
+          ]
+        }
+      ],
+      "change_type": "Agenda gewijzigd"
+    },
     "fa4e1a27368a16f0d0ee575b8d6c14eec58138ee2f5a1d392b13c257e64f5dc1": {
       "title": "2026-11-10 Besluitenlijst raadsvergadering",
       "url": "https://gemeenteraad.enkhuizen.nl/Vergaderingen/Raadsvergadering/2026/15-december/20:00/Vaststelling-van-de-besluitenlijst-gemeenteraad/2026-11-10-Besluitenlijst-raadsvergadering.pdf",
@@ -20105,37 +20147,6 @@
         }
       ],
       "change_type": "Tekst gewijzigd"
-    },
-    "c016c0278dbf11979d717f2c1c3226fa7b5967a80132807fa585f9857af8c8d8": {
-      "title": "Raadsvergadering 15 december 2026 20:00",
-      "url": "https://gemeenteraad.enkhuizen.nl/Vergaderingen/Raadsvergadering/2026/15-december/20:00",
-      "source": "Raadsportaal",
-      "gemeente": "enkhuizen",
-      "first_seen": "2026-11-17T17:53:26+00:00",
-      "updated": "2026-12-03T15:31:23+00:00",
-      "last_change": "2026-12-03T15:31:23+00:00",
-      "hash": "",
-      "revisions": 2,
-      "excerpt": "",
-      "kind": "vergadering",
-      "doc_date": "2026-12-15",
-      "doc_date_label": "vergaderdatum",
-      "last_seen": "2026-12-09",
-      "kw_sig": "4f53cda18c2b||Raadsvergadering 15 december 2026 20:00|",
-      "changes": [
-        {
-          "at": "2026-12-03T15:31:23+00:00",
-          "type": "Agenda gepubliceerd",
-          "summary": "agenda online met 16 punten",
-          "added": [
-            "1 Opening",
-            "2 Bepaling volgorde bij stemming",
-            "3 Definitieve vaststelling agenda"
-          ],
-          "removed": []
-        }
-      ],
-      "change_type": "Agenda gepubliceerd"
     },
     "4b55fdfa313126cfcf0d4bca872ec3685aca837de7545310c6dd1da2cb16ce54": {
       "title": "Aanvraag spoeddebat",
@@ -47505,7 +47516,7 @@
       "change_type": "Agenda gepubliceerd"
     },
     "938f5d5f52b62dbe1fda696be68a298322ea8ca1b6fbd093c9225e91197d4285": {
-      "title": "Najaarsnota 2026 - raadsVOORSTEL",
+      "title": "Najaarsnota 2026 - raadsVOORSTEL *",
       "url": "https://gemeenteraad.enkhuizen.nl/Vergaderingen/Commissie-Sociaal-Domein-Financien-Bedrijfsvoering-SFB/2026/01-december/20:00/Najaarsnota-2026/Najaarsnota-2026-raadsVOORSTEL-1.pdf",
       "source": "Raadsstukken",
       "gemeente": "enkhuizen",
@@ -47543,10 +47554,10 @@
       "missing_count": 0,
       "text_hash": "8c89707e49a520955ab0274fe7c2a3ff91f51688bafe4920caa74dc6e8649ad0",
       "content_checked": "2026-12-09T07:32:18+00:00",
-      "kw_sig": "4f53cda18c2b|8c89707e49a520955ab0274fe7c2a3ff91f51688bafe4920caa74dc6e8649ad0|Najaarsnota 2026 - raadsVOORSTEL|Commissie Sociaal Domein Financien Bedrijfsvoering SFB 1 december 2026 20:00 · agendapunt 6 Najaarsnota 2026 · Raadsvoorstel · ook in 2 andere vergadering(en)"
+      "kw_sig": "4f53cda18c2b|8c89707e49a520955ab0274fe7c2a3ff91f51688bafe4920caa74dc6e8649ad0|Najaarsnota 2026 - raadsVOORSTEL *|Commissie Sociaal Domein Financien Bedrijfsvoering SFB 1 december 2026 20:00 · agendapunt 6 Najaarsnota 2026 · Raadsvoorstel · ook in 2 andere vergadering(en)"
     },
     "d4c33d8ea0d9f9a1afbee81cce2ba84b8ef2276221b02931c94265acc89caf47": {
-      "title": "Najaarsnota 2026 - raadsBESLUIT",
+      "title": "Najaarsnota 2026 - raadsBESLUIT *",
       "url": "https://gemeenteraad.enkhuizen.nl/Vergaderingen/Commissie-Sociaal-Domein-Financien-Bedrijfsvoering-SFB/2026/01-december/20:00/Najaarsnota-2026/Najaarsnota-2026-raadsBESLUIT.pdf",
       "source": "Raadsstukken",
       "gemeente": "enkhuizen",
@@ -47584,7 +47595,7 @@
       "missing_count": 0,
       "text_hash": "a08d149c70dd147455699ea433f84fcd99bbfcde5afceb7d3afbc052dd17d7c7",
       "content_checked": "2026-12-09T07:32:19+00:00",
-      "kw_sig": "4f53cda18c2b|a08d149c70dd147455699ea433f84fcd99bbfcde5afceb7d3afbc052dd17d7c7|Najaarsnota 2026 - raadsBESLUIT|Commissie Sociaal Domein Financien Bedrijfsvoering SFB 1 december 2026 20:00 · agendapunt 6 Najaarsnota 2026 · Raadsbesluit · ook in 2 andere vergadering(en)"
+      "kw_sig": "4f53cda18c2b|a08d149c70dd147455699ea433f84fcd99bbfcde5afceb7d3afbc052dd17d7c7|Najaarsnota 2026 - raadsBESLUIT *|Commissie Sociaal Domein Financien Bedrijfsvoering SFB 1 december 2026 20:00 · agendapunt 6 Najaarsnota 2026 · Raadsbesluit · ook in 2 andere vergadering(en)"
     },
     "1829eabd25d07bdb9a8952264d4fcc409ec75a6509e86ca88a854d56c3b74f5e": {
       "title": "Bijlage 1. Najaarsnota 2026 Enkhuizen",
@@ -47628,7 +47639,7 @@
       "kw_sig": "4f53cda18c2b|40475ac49a3f60ae990395e4c5c0fafc81985e92b72ba998fef866ec41e373c8|Bijlage 1. Najaarsnota 2026 Enkhuizen|Commissie Sociaal Domein Financien Bedrijfsvoering SFB 1 december 2026 20:00 · agendapunt 6 Najaarsnota 2026 · Raadsstukken · ook in 2 andere vergadering(en)"
     },
     "a4d2a6eb4d0cbffe5c14f42f80108beb450eb3cf0447d6fb18cbc8651cd15287": {
-      "title": "Belastingmaatregelen Enkhuizen 2027 - raadsVOORSTEL",
+      "title": "Belastingmaatregelen Enkhuizen 2027 - raadsVOORSTEL*",
       "url": "https://gemeenteraad.enkhuizen.nl/Vergaderingen/Commissie-Sociaal-Domein-Financien-Bedrijfsvoering-SFB/2026/01-december/20:00/Belastingverordeningen-2027/01-Raadsvoorstel-Belastingmaatregelen-Enkhuizen-2027.pdf",
       "source": "Raadsstukken",
       "gemeente": "enkhuizen",
@@ -47666,7 +47677,7 @@
       "missing_count": 0,
       "text_hash": "97aeadfe632895d61e5e5e82e04dd1832415e47094f96c1fb3ff15e928c38105",
       "content_checked": "2026-12-09T07:32:22+00:00",
-      "kw_sig": "4f53cda18c2b|97aeadfe632895d61e5e5e82e04dd1832415e47094f96c1fb3ff15e928c38105|Belastingmaatregelen Enkhuizen 2027 - raadsVOORSTEL|Commissie Sociaal Domein Financien Bedrijfsvoering SFB 1 december 2026 20:00 · agendapunt 7 Belastingverordeningen 2027 · Raadsvoorstel · ook in 2 andere vergadering(en)"
+      "kw_sig": "4f53cda18c2b|97aeadfe632895d61e5e5e82e04dd1832415e47094f96c1fb3ff15e928c38105|Belastingmaatregelen Enkhuizen 2027 - raadsVOORSTEL*|Commissie Sociaal Domein Financien Bedrijfsvoering SFB 1 december 2026 20:00 · agendapunt 7 Belastingverordeningen 2027 · Raadsvoorstel · ook in 2 andere vergadering(en)"
     },
     "b3de4157ff42b01c379cbe52989077bb61863eb6e65dbf7a66ef5a812974f16f": {
       "title": "1. Verordening onroerendezaakbelastingen Enkhuizen 2027",
@@ -48426,6 +48437,11 @@
           "date": "2026-12-15",
           "meeting": "Raadsvergadering 15 december 2026 20:00",
           "agendapunt": "9 Wijzigingsvoorstel Parkeerverordening 2026"
+        },
+        {
+          "date": "2026-12-15",
+          "meeting": "Raadsvergadering 15 december 2026 20:00",
+          "agendapunt": "9 Wijzigingsvoorstel Parkeerverordening 2026 *"
         }
       ],
       "file_url": "https://gemeenteraad.enkhuizen.nl/Vergaderingen/Commissie-Bestuur-Openbare-Orde-en-Veiligheid-Erfgoed-Grondgebied-BOEG/2026/30-november/20:00/Wijzigingsvoorstel-Parkeerverordening-2026/Wijzigingsvoorstel-Parkeerverordening-2026-raadsVOORSTEL.pdf",
@@ -48435,11 +48451,11 @@
       "meeting_title": "Commissie Bestuur Openbare Orde en Veiligheid Erfgoed Grondgebied BOEG 30 november 2026 20:00",
       "agendapunt": "6 Wijzigingsvoorstel Parkeerverordening 2026",
       "last_seen": "2026-12-09",
-      "excerpt": "Commissie Bestuur Openbare Orde en Veiligheid Erfgoed Grondgebied BOEG 30 november 2026 20:00 · agendapunt 6 Wijzigingsvoorstel Parkeerverordening 2026 · Raadsvoorstel · ook in 1 andere vergadering(en)",
+      "excerpt": "Commissie Bestuur Openbare Orde en Veiligheid Erfgoed Grondgebied BOEG 30 november 2026 20:00 · agendapunt 6 Wijzigingsvoorstel Parkeerverordening 2026 · Raadsvoorstel · ook in 2 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "26af10eda2e408b71bdca089492d7b2bddacc5aee36fb8cbf47b2a36e4536ea9",
       "content_checked": "2026-12-09T06:16:43+00:00",
-      "kw_sig": "4f53cda18c2b|26af10eda2e408b71bdca089492d7b2bddacc5aee36fb8cbf47b2a36e4536ea9|Wijzigingsvoorstel Parkeerverordening 2026 - raadsVOORSTEL|Commissie Bestuur Openbare Orde en Veiligheid Erfgoed Grondgebied BOEG 30 november 2026 20:00 · agendapunt 6 Wijzigingsvoorstel Parkeerverordening 2026 · Raadsvoorstel · ook in 1 andere vergadering(en)"
+      "kw_sig": "4f53cda18c2b|26af10eda2e408b71bdca089492d7b2bddacc5aee36fb8cbf47b2a36e4536ea9|Wijzigingsvoorstel Parkeerverordening 2026 - raadsVOORSTEL|Commissie Bestuur Openbare Orde en Veiligheid Erfgoed Grondgebied BOEG 30 november 2026 20:00 · agendapunt 6 Wijzigingsvoorstel Parkeerverordening 2026 · Raadsvoorstel · ook in 2 andere vergadering(en)"
     },
     "7ef4bb2e6aeb81839aa816ec7fc9cc714bc0adbda8691c9ce8861a16386eeeed": {
       "title": "Wijzigingsvoorstel Parkeerverordening 2026 - raadsBESLUIT",
@@ -48462,6 +48478,11 @@
           "date": "2026-12-15",
           "meeting": "Raadsvergadering 15 december 2026 20:00",
           "agendapunt": "9 Wijzigingsvoorstel Parkeerverordening 2026"
+        },
+        {
+          "date": "2026-12-15",
+          "meeting": "Raadsvergadering 15 december 2026 20:00",
+          "agendapunt": "9 Wijzigingsvoorstel Parkeerverordening 2026 *"
         }
       ],
       "file_url": "https://gemeenteraad.enkhuizen.nl/Vergaderingen/Commissie-Bestuur-Openbare-Orde-en-Veiligheid-Erfgoed-Grondgebied-BOEG/2026/30-november/20:00/Wijzigingsvoorstel-Parkeerverordening-2026/Wijzigingsvoorstel-Parkeerverordening-2026-raadsBESLUIT.pdf",
@@ -48471,11 +48492,11 @@
       "meeting_title": "Commissie Bestuur Openbare Orde en Veiligheid Erfgoed Grondgebied BOEG 30 november 2026 20:00",
       "agendapunt": "6 Wijzigingsvoorstel Parkeerverordening 2026",
       "last_seen": "2026-12-09",
-      "excerpt": "Commissie Bestuur Openbare Orde en Veiligheid Erfgoed Grondgebied BOEG 30 november 2026 20:00 · agendapunt 6 Wijzigingsvoorstel Parkeerverordening 2026 · Raadsbesluit · ook in 1 andere vergadering(en)",
+      "excerpt": "Commissie Bestuur Openbare Orde en Veiligheid Erfgoed Grondgebied BOEG 30 november 2026 20:00 · agendapunt 6 Wijzigingsvoorstel Parkeerverordening 2026 · Raadsbesluit · ook in 2 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "4be6e1ea57f6cf2850b87796eca7c2d50fb9dac7543ba83ce4e0067dad251ac2",
       "content_checked": "2026-12-09T06:16:44+00:00",
-      "kw_sig": "4f53cda18c2b|4be6e1ea57f6cf2850b87796eca7c2d50fb9dac7543ba83ce4e0067dad251ac2|Wijzigingsvoorstel Parkeerverordening 2026 - raadsBESLUIT|Commissie Bestuur Openbare Orde en Veiligheid Erfgoed Grondgebied BOEG 30 november 2026 20:00 · agendapunt 6 Wijzigingsvoorstel Parkeerverordening 2026 · Raadsbesluit · ook in 1 andere vergadering(en)"
+      "kw_sig": "4f53cda18c2b|4be6e1ea57f6cf2850b87796eca7c2d50fb9dac7543ba83ce4e0067dad251ac2|Wijzigingsvoorstel Parkeerverordening 2026 - raadsBESLUIT|Commissie Bestuur Openbare Orde en Veiligheid Erfgoed Grondgebied BOEG 30 november 2026 20:00 · agendapunt 6 Wijzigingsvoorstel Parkeerverordening 2026 · Raadsbesluit · ook in 2 andere vergadering(en)"
     },
     "cbc325408c4b4546dd5a3fb5281aa8a0ceb2ffc0ec1f366acfa65a756b112c0f": {
       "title": "Bijlage 1. Parkeerverordening Enkhuizen na wijziging 2026",
@@ -48498,6 +48519,11 @@
           "date": "2026-12-15",
           "meeting": "Raadsvergadering 15 december 2026 20:00",
           "agendapunt": "9 Wijzigingsvoorstel Parkeerverordening 2026"
+        },
+        {
+          "date": "2026-12-15",
+          "meeting": "Raadsvergadering 15 december 2026 20:00",
+          "agendapunt": "9 Wijzigingsvoorstel Parkeerverordening 2026 *"
         }
       ],
       "file_url": "https://gemeenteraad.enkhuizen.nl/Vergaderingen/Commissie-Bestuur-Openbare-Orde-en-Veiligheid-Erfgoed-Grondgebied-BOEG/2026/30-november/20:00/Wijzigingsvoorstel-Parkeerverordening-2026/Bijlage-1-Parkeerverordening-Enkhuizen-na-wijziging-2026.pdf",
@@ -48507,11 +48533,11 @@
       "meeting_title": "Commissie Bestuur Openbare Orde en Veiligheid Erfgoed Grondgebied BOEG 30 november 2026 20:00",
       "agendapunt": "6 Wijzigingsvoorstel Parkeerverordening 2026",
       "last_seen": "2026-12-09",
-      "excerpt": "Commissie Bestuur Openbare Orde en Veiligheid Erfgoed Grondgebied BOEG 30 november 2026 20:00 · agendapunt 6 Wijzigingsvoorstel Parkeerverordening 2026 · Raadsstukken · ook in 1 andere vergadering(en)",
+      "excerpt": "Commissie Bestuur Openbare Orde en Veiligheid Erfgoed Grondgebied BOEG 30 november 2026 20:00 · agendapunt 6 Wijzigingsvoorstel Parkeerverordening 2026 · Raadsstukken · ook in 2 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "6319e1294cd69f8f682c9dad720b0ff715e1814943cdc191199c957c423ba43c",
       "content_checked": "2026-12-09T06:16:45+00:00",
-      "kw_sig": "4f53cda18c2b|6319e1294cd69f8f682c9dad720b0ff715e1814943cdc191199c957c423ba43c|Bijlage 1. Parkeerverordening Enkhuizen na wijziging 2026|Commissie Bestuur Openbare Orde en Veiligheid Erfgoed Grondgebied BOEG 30 november 2026 20:00 · agendapunt 6 Wijzigingsvoorstel Parkeerverordening 2026 · Raadsstukken · ook in 1 andere vergadering(en)"
+      "kw_sig": "4f53cda18c2b|6319e1294cd69f8f682c9dad720b0ff715e1814943cdc191199c957c423ba43c|Bijlage 1. Parkeerverordening Enkhuizen na wijziging 2026|Commissie Bestuur Openbare Orde en Veiligheid Erfgoed Grondgebied BOEG 30 november 2026 20:00 · agendapunt 6 Wijzigingsvoorstel Parkeerverordening 2026 · Raadsstukken · ook in 2 andere vergadering(en)"
     },
     "85eebe563bc1a2ca746cd9adf977340d6460554067fa568acf5d0a7bbf6de4e5": {
       "title": "Lidmaatschap ServiceHuis Parkeer- en Verblijfsrechten - raadsVOORSTEL",
@@ -99953,14 +99979,14 @@
   "status": {
     "stedebroec": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-09T11:15:33+00:00",
+        "checked": "2026-12-09T11:30:41+00:00",
         "ok": true,
         "count": 37,
         "new": 0,
         "note": "Laatste 30 dagen: 37 van 37 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Nieuws": {
-        "checked": "2026-12-09T11:15:36+00:00",
+        "checked": "2026-12-09T11:30:43+00:00",
         "ok": true,
         "count": 62,
         "new": 0,
@@ -99968,29 +99994,29 @@
         "error": null
       },
       "In de media": {
-        "checked": "2026-12-09T11:15:36+00:00",
+        "checked": "2026-12-09T11:30:43+00:00",
         "ok": true,
         "note": "Google Nieuws even overgeslagen (te veel verzoeken); straks weer."
       }
     },
     "enkhuizen": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-09T11:15:37+00:00",
+        "checked": "2026-12-09T11:30:44+00:00",
         "ok": true,
         "count": 121,
         "new": 0,
         "note": "Laatste 30 dagen: 121 van 121 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Raadsstukken": {
-        "checked": "2026-12-09T11:15:37+00:00",
+        "checked": "2026-12-09T11:31:05+00:00",
         "ok": true,
-        "count": 0,
+        "count": 2,
         "new": 0,
         "error": null,
-        "note": "gemeenteraad.enkhuizen.nl (GO. vergaderen). 0 vergaderpagina's bijgewerkt, 12 vergaderingen tussen 2026-10-10 en 2027-01-23, 112 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
+        "note": "gemeenteraad.enkhuizen.nl (GO. vergaderen). 2 vergaderpagina's bijgewerkt, 12 vergaderingen tussen 2026-10-10 en 2027-01-23, 112 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
       },
       "Nieuws": {
-        "checked": "2026-12-09T11:15:47+00:00",
+        "checked": "2026-12-09T11:31:14+00:00",
         "ok": true,
         "count": 63,
         "new": 0,
@@ -99998,12 +100024,12 @@
         "error": null
       },
       "In de media": {
-        "checked": "2026-12-09T11:15:47+00:00",
+        "checked": "2026-12-09T11:31:14+00:00",
         "ok": true,
         "note": "Google Nieuws even overgeslagen (te veel verzoeken); straks weer."
       },
       "Raadsinstrumenten": {
-        "checked": "2026-12-09T11:15:44+00:00",
+        "checked": "2026-12-09T11:31:12+00:00",
         "ok": true,
         "count": 55,
         "new": 0,
@@ -100013,22 +100039,22 @@
     },
     "drechterland": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-09T11:15:48+00:00",
+        "checked": "2026-12-09T11:31:16+00:00",
         "ok": true,
         "count": 57,
         "new": 0,
         "note": "Laatste 30 dagen: 57 van 57 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Raadsstukken": {
-        "checked": "2026-12-09T11:15:48+00:00",
+        "checked": "2026-12-09T11:31:34+00:00",
         "ok": true,
-        "count": 0,
+        "count": 1,
         "new": 0,
         "error": null,
-        "note": "gemeenteraad.drechterland.nl (GO. vergaderen). 0 vergaderpagina's bijgewerkt, 14 vergaderingen tussen 2026-10-10 en 2027-01-23, 157 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
+        "note": "gemeenteraad.drechterland.nl (GO. vergaderen). 1 vergaderpagina's bijgewerkt, 14 vergaderingen tussen 2026-10-10 en 2027-01-23, 157 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
       },
       "Nieuws": {
-        "checked": "2026-12-09T11:15:57+00:00",
+        "checked": "2026-12-09T11:31:43+00:00",
         "ok": true,
         "count": 61,
         "new": 0,
@@ -100036,12 +100062,12 @@
         "error": null
       },
       "In de media": {
-        "checked": "2026-12-09T11:15:57+00:00",
+        "checked": "2026-12-09T11:31:43+00:00",
         "ok": true,
         "note": "Google Nieuws even overgeslagen (te veel verzoeken); straks weer."
       },
       "Raadsinstrumenten": {
-        "checked": "2026-12-09T11:15:54+00:00",
+        "checked": "2026-12-09T11:31:41+00:00",
         "ok": true,
         "count": 54,
         "new": 0,
@@ -100059,25 +100085,25 @@
         "note": "open.overheid.nl (Woo-publicaties, laatste 45 dagen): alles wat de drie gemeenten openbaar maken, plus documenten van andere overheden met een van de plaatsen in titel of omschrijving. Eén keer per uur."
       },
       "Termijn raadsvragen": {
-        "checked": "2026-12-09T11:15:57+00:00",
+        "checked": "2026-12-09T11:31:43+00:00",
         "ok": true,
         "count": 0,
         "note": "0 raadsvragen staan langer open dan de termijn uit het reglement van orde (Medemblik en Opmeer: 30 dagen). Een uitstelbericht aan de vragensteller is in het portaal niet te zien."
       },
       "Documentcontrole": {
-        "checked": "2026-12-09T11:16:01+00:00",
+        "checked": "2026-12-09T11:31:43+00:00",
         "ok": true,
-        "count": 3,
+        "count": 0,
         "errors": 0,
-        "note": "3 documenten gecontroleerd (2 pdf), 709 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
+        "note": "0 documenten gecontroleerd (0 pdf), 709 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
       },
       "Trefwoorden": {
-        "checked": "2026-12-09T11:16:01+00:00",
+        "checked": "2026-12-09T11:31:43+00:00",
         "ok": true,
         "note": "Nog geen trefwoorden ingesteld (trefwoorden.txt). Deze run 0 stukken doorzocht, 0 nieuwe treffer(s). Gezocht wordt in titel, omschrijving en de volledige tekst van pdf’s, pagina’s en bijlagen."
       },
       "Meldingen": {
-        "checked": "2026-12-09T11:16:01+00:00",
+        "checked": "2026-12-09T11:31:43+00:00",
         "ok": true,
         "note": "Pushmeldingen niet ingesteld (geheim NTFY_TOPIC ontbreekt). Dagelijkse e-mail niet ingesteld (geheimen MAIL_USER en MAIL_APP_PASSWORD ontbreken).",
         "error": null
@@ -100112,7 +100138,7 @@
         "tijd": "20:00"
       },
       "/Vergaderingen/Raadsvergadering/2026/15-december/20:00": {
-        "checked": "2026-12-09T11:01:16+00:00",
+        "checked": "2026-12-09T11:31:04+00:00",
         "gemeente": "enkhuizen",
         "type": "Raadsvergadering",
         "date": "2026-12-15",
@@ -100127,7 +100153,7 @@
           "6 Spreekrecht",
           "7 Gelegenheid tot het stellen van vragen",
           "8 Mededelingen",
-          "9 Wijzigingsvoorstel Parkeerverordening 2026",
+          "9 Wijzigingsvoorstel Parkeerverordening 2026 *",
           "10 Wensen en bedenkingen Ontwikkelperspectief Noord-Holland Noord",
           "11 Najaarsnota 2026",
           "12 Belastingverordeningen 2027",
@@ -100645,7 +100671,7 @@
         "tijd": "20:00"
       },
       "/Vergaderingen/Raadsvergadering/2026/14-december/20:00": {
-        "checked": "2026-12-09T11:01:44+00:00",
+        "checked": "2026-12-09T11:31:34+00:00",
         "gemeente": "drechterland",
         "type": "Raadsvergadering",
         "date": "2026-12-14",
@@ -100791,7 +100817,7 @@
         ]
       },
       "/Vergaderingen/Commissie-Sociaal-Domein-Financien-Bedrijfsvoering-SFB/2026/09-december/20:00": {
-        "checked": "2026-12-09T11:01:15+00:00",
+        "checked": "2026-12-09T11:31:03+00:00",
         "gemeente": "enkhuizen",
         "type": "Commissie Sociaal Domein Financien Bedrijfsvoering SFB",
         "date": "2026-12-09",
@@ -100844,8 +100870,8 @@
       }
     },
     "go_listed": {
-      "enkhuizen": "2026-12-09T11:01:13+00:00",
-      "drechterland": "2026-12-09T11:01:43+00:00"
+      "enkhuizen": "2026-12-09T11:31:02+00:00",
+      "drechterland": "2026-12-09T11:31:32+00:00"
     },
     "elders": {
       "woo": "2026-12-09T10:31:46+00:00"
