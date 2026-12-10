@@ -5,6 +5,129 @@
     "stedebroec"
   ],
   "items": {
+    "af9b07519257ca6dd64f362a3bb27f7e1d854128bc0c757f73891961cf89789c": {
+      "title": "Vier Little Local regelingen van start",
+      "url": "https://www.stedebroec.nl/actueel/vier-little-local-regelingen-van-start",
+      "source": "Nieuws",
+      "gemeente": "stedebroec",
+      "first_seen": "2026-11-27T13:45:37+00:00",
+      "updated": "2026-12-10T17:32:12+00:00",
+      "last_change": "2026-12-10T17:32:12+00:00",
+      "hash": "",
+      "revisions": 5,
+      "excerpt": "De Little Local-regeling Regio Deal Noord-Holland Noord zorgt ervoor dat kleinschalige, lokale initiatieven kunnen uitgroeien tot projecten met zichtbare impact voor de regio. Het project ging eerder dit jaar van start, en tot 30 september konden de aanvragen worden ingediend. Inmiddels zijn de aanvragen beoordeeld en kunnen tientallen lokale initiatieven…",
+      "doc_date": "2026-11-27",
+      "doc_date_label": "publicatiedatum",
+      "published_at": "2026-11-27T14:45:05+00:00",
+      "last_seen": "2026-12-10",
+      "missing_count": 0,
+      "text_hash": "4ef1debf1a7cdd65facc7a37fedae951f9179f8ea14823d7ab609b67a3e821be",
+      "content_checked": "2026-12-10T17:32:12+00:00",
+      "kw_sig": "4f53cda18c2b|4ef1debf1a7cdd65facc7a37fedae951f9179f8ea14823d7ab609b67a3e821be|Vier Little Local regelingen van start|De Little Local-regeling Regio Deal Noord-Holland Noord zorgt ervoor dat kleinschalige, lokale initiatieven kunnen uitgroeien tot projecten met zichtbare impact voor de regio. Het project ging eerder dit jaar van start, en tot 30 september konden de aanvragen worden ingediend. Inmiddels zijn de aanvragen beoordeeld en kunnen tientallen lokale initiatieven…",
+      "changes": [
+        {
+          "at": "2026-12-04T13:02:06+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "2 zin(nen) toegevoegd of aangepast, 2 verwijderd of vervangen",
+          "added": [
+            "Storing openbare verlichting Woidzicht in Lutjebroek",
+            "4 december 2026"
+          ],
+          "removed": [
+            "Voorkom een woninginbraak: maak het inbrekers niet te makkelijk",
+            "13 november 2026"
+          ]
+        },
+        {
+          "at": "2026-12-04T19:03:20+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "2 zin(nen) toegevoegd of aangepast, 2 verwijderd of vervangen",
+          "added": [
+            "Veiligheid is van ons allemaal: veiligheidsplan 2027-2030",
+            "4 december 2026"
+          ],
+          "removed": [
+            "Veel belangstelling voor slim omgaan met eigen opgewekte energie",
+            "13 november 2026"
+          ]
+        },
+        {
+          "at": "2026-12-10T11:31:56+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "2 zin(nen) toegevoegd of aangepast, 2 verwijderd of vervangen",
+          "added": [
+            "Openingstijden gemeentehuis in december",
+            "10 december 2026"
+          ],
+          "removed": [
+            "Anonieme tips cruciaal bij aanpak illegale vuurwerkhandel",
+            "18 november 2026"
+          ]
+        },
+        {
+          "at": "2026-12-10T17:32:12+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "2 zin(nen) toegevoegd of aangepast, 2 verwijderd of vervangen",
+          "added": [
+            "Begroting 2027 vastgesteld: samen werken aan een fijn Stede Broec",
+            "10 december 2026"
+          ],
+          "removed": [
+            "Onderhoud openbare ruimte",
+            "18 november 2026"
+          ]
+        }
+      ],
+      "change_type": "Tekst gewijzigd"
+    },
+    "11e06c8bca45124f80aac911fba8a9521fb2d6fc3763c18d8aa6eedbcab49dbe": {
+      "title": "24. Raadsbrief Aanstraalverlichting Stadhuis",
+      "url": "https://gemeenteraad.enkhuizen.nl/Overzichten/stukken/24-Raadsbrief-Aanstraalverlichting-Stadhuis/",
+      "source": "Collegebesluiten",
+      "gemeente": "enkhuizen",
+      "first_seen": "2026-12-03T12:01:28+00:00",
+      "updated": "2026-12-10T17:32:02+00:00",
+      "last_change": "2026-12-10T17:32:02+00:00",
+      "hash": "",
+      "revisions": 3,
+      "excerpt": "Raadsbrief · afgedaan 2026-12-15",
+      "kind": "raadsbrief",
+      "afgedaan": true,
+      "rapport": "Raadsbrief",
+      "doc_date": "2026-12-10",
+      "doc_date_label": "bijgewerkt",
+      "last_seen": "2026-12-10",
+      "go_seen": true,
+      "missing_count": 0,
+      "text_hash": "6554410c7f6a9ba58777981e63b6a8d593290a66f4394ff9523d5cd7af27a647",
+      "content_checked": "2026-12-10T17:32:02+00:00",
+      "kw_sig": "4f53cda18c2b|6554410c7f6a9ba58777981e63b6a8d593290a66f4394ff9523d5cd7af27a647|24. Raadsbrief Aanstraalverlichting Stadhuis|Raadsbrief · afgedaan 2026-12-15",
+      "changes": [
+        {
+          "at": "2026-12-03T18:02:28+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "5 zin(nen) toegevoegd of aangepast, 0 verwijderd of vervangen",
+          "added": [
+            "Planning",
+            "Raadsvergadering",
+            "15 dec."
+          ],
+          "removed": []
+        },
+        {
+          "at": "2026-12-10T17:32:02+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "6 zin(nen) toegevoegd of aangepast, 0 verwijderd of vervangen",
+          "added": [
+            "2026-12-03 B1 Themakalender aanstraalverlichting stadhuis",
+            "(Ongelezen)",
+            "Raadsbrief"
+          ],
+          "removed": []
+        }
+      ],
+      "change_type": "Tekst gewijzigd"
+    },
     "b8d3a11819c7e05d52e84c8fa5748733de84f7cca4561066194e732514622f4d": {
       "title": "Technische vragen SPD - Nota grondbeleid",
       "url": "https://gemeenteraad.drechterland.nl/Documenten/raadsinstrumenten/Technische-vragen-SPD-Nota-grondbeleid/",
@@ -6950,7 +7073,7 @@
       "last_seen": "2026-12-10",
       "missing_count": 0,
       "text_hash": "64e60fff2bd9e5b492ce59bedf7a239221ea31f79be1ed83f60a8cb3b0407144",
-      "content_checked": "2026-12-10T11:31:58+00:00",
+      "content_checked": "2026-12-10T17:32:18+00:00",
       "kw_sig": "4f53cda18c2b|64e60fff2bd9e5b492ce59bedf7a239221ea31f79be1ed83f60a8cb3b0407144|Vier Little Local regelingen van start|De Little Local-regeling Regio Deal Noord-Holland Noord zorgt ervoor dat kleinschalige, lokale initiatieven kunnen uitgroeien tot projecten met zichtbare impact voor de regio. Het project ging eerder dit jaar van start, en tot 30 september konden de aanvragen worden ingediend. Inmiddels zijn de aanvragen beoordeeld en kunnen tientallen lokale initiatieven…",
       "changes": [
         {
@@ -7021,68 +7144,6 @@
       ],
       "change_type": "Tekst gewijzigd"
     },
-    "af9b07519257ca6dd64f362a3bb27f7e1d854128bc0c757f73891961cf89789c": {
-      "title": "Vier Little Local regelingen van start",
-      "url": "https://www.stedebroec.nl/actueel/vier-little-local-regelingen-van-start",
-      "source": "Nieuws",
-      "gemeente": "stedebroec",
-      "first_seen": "2026-11-27T13:45:37+00:00",
-      "updated": "2026-12-10T11:31:56+00:00",
-      "last_change": "2026-12-10T11:31:56+00:00",
-      "hash": "",
-      "revisions": 4,
-      "excerpt": "De Little Local-regeling Regio Deal Noord-Holland Noord zorgt ervoor dat kleinschalige, lokale initiatieven kunnen uitgroeien tot projecten met zichtbare impact voor de regio. Het project ging eerder dit jaar van start, en tot 30 september konden de aanvragen worden ingediend. Inmiddels zijn de aanvragen beoordeeld en kunnen tientallen lokale initiatieven…",
-      "doc_date": "2026-11-27",
-      "doc_date_label": "publicatiedatum",
-      "published_at": "2026-11-27T14:45:05+00:00",
-      "last_seen": "2026-12-10",
-      "missing_count": 0,
-      "text_hash": "2344d4a750187328c568bd83aa3399832ca74baeefba30478e3b1f316766cef8",
-      "content_checked": "2026-12-10T11:31:56+00:00",
-      "kw_sig": "4f53cda18c2b|2344d4a750187328c568bd83aa3399832ca74baeefba30478e3b1f316766cef8|Vier Little Local regelingen van start|De Little Local-regeling Regio Deal Noord-Holland Noord zorgt ervoor dat kleinschalige, lokale initiatieven kunnen uitgroeien tot projecten met zichtbare impact voor de regio. Het project ging eerder dit jaar van start, en tot 30 september konden de aanvragen worden ingediend. Inmiddels zijn de aanvragen beoordeeld en kunnen tientallen lokale initiatieven…",
-      "changes": [
-        {
-          "at": "2026-12-04T13:02:06+00:00",
-          "type": "Tekst gewijzigd",
-          "summary": "2 zin(nen) toegevoegd of aangepast, 2 verwijderd of vervangen",
-          "added": [
-            "Storing openbare verlichting Woidzicht in Lutjebroek",
-            "4 december 2026"
-          ],
-          "removed": [
-            "Voorkom een woninginbraak: maak het inbrekers niet te makkelijk",
-            "13 november 2026"
-          ]
-        },
-        {
-          "at": "2026-12-04T19:03:20+00:00",
-          "type": "Tekst gewijzigd",
-          "summary": "2 zin(nen) toegevoegd of aangepast, 2 verwijderd of vervangen",
-          "added": [
-            "Veiligheid is van ons allemaal: veiligheidsplan 2027-2030",
-            "4 december 2026"
-          ],
-          "removed": [
-            "Veel belangstelling voor slim omgaan met eigen opgewekte energie",
-            "13 november 2026"
-          ]
-        },
-        {
-          "at": "2026-12-10T11:31:56+00:00",
-          "type": "Tekst gewijzigd",
-          "summary": "2 zin(nen) toegevoegd of aangepast, 2 verwijderd of vervangen",
-          "added": [
-            "Openingstijden gemeentehuis in december",
-            "10 december 2026"
-          ],
-          "removed": [
-            "Anonieme tips cruciaal bij aanpak illegale vuurwerkhandel",
-            "18 november 2026"
-          ]
-        }
-      ],
-      "change_type": "Tekst gewijzigd"
-    },
     "543569ae7528d8b5f8aeeb8ca1a5e4628ff276990cb3ab5bfe4109207eb1ce7c": {
       "title": "De Woonschakel, kwartaalmagazine De Koppeling (winter 2026)",
       "url": "https://gemeenteraad.drechterland.nl/Documenten/raadsinstrumenten/De-Woonschakel-kwartaalmagazine-De-Koppeling-winter-2026/",
@@ -7101,9 +7162,10 @@
       "doc_date_label": "bijgewerkt",
       "last_seen": "2026-12-10",
       "go_seen": true,
-      "content_checked": "2026-12-10T11:31:53+00:00",
-      "content_error": "HTTPSConnectionPool(host='gemeenteraad.drechterland.nl', port=443): Max retries exceeded with url: /Documenten/raadsinst",
-      "kw_sig": "4f53cda18c2b||De Woonschakel, kwartaalmagazine De Koppeling (winter 2026)|Ingekomen stukken"
+      "content_checked": "2026-12-10T17:31:59+00:00",
+      "kw_sig": "4f53cda18c2b|f1c3ce08b4bed667f979b16e414431f27fdafe8bd6292ebb579d479d362442be|De Woonschakel, kwartaalmagazine De Koppeling (winter 2026)|Ingekomen stukken",
+      "missing_count": 0,
+      "text_hash": "f1c3ce08b4bed667f979b16e414431f27fdafe8bd6292ebb579d479d362442be"
     },
     "121e1c0feb9020f845f761c37b3e0e653201f0d6abc0ff984c9bdeee5df91ad4": {
       "title": "8.1 Tarieventabel haven- en liggelden Enkhuizen 2027 aangepast",
@@ -8854,7 +8916,7 @@
       "go_seen": true,
       "missing_count": 0,
       "text_hash": "1789e79bfb294d8eac4b7abccf1e0157df7ebf097a828cc6f8a4a59ff905a9a4",
-      "content_checked": "2026-12-10T11:31:58+00:00",
+      "content_checked": "2026-12-10T17:32:13+00:00",
       "kw_sig": "4f53cda18c2b|1789e79bfb294d8eac4b7abccf1e0157df7ebf097a828cc6f8a4a59ff905a9a4|Technische vragen HEA - Belastingverordeningen 2027|Technische vragen · portefeuillehouder H.P.F. Nederpelt · afgedaan 2026-12-09",
       "changes": [
         {
@@ -8892,8 +8954,7 @@
         }
       ],
       "change_type": "Tekst gewijzigd",
-      "antwoord_datum": "2026-12-09",
-      "content_error": "HTTPSConnectionPool(host='gemeenteraad.enkhuizen.nl', port=443): Max retries exceeded with url: /Overzichten/stukken/Tec"
+      "antwoord_datum": "2026-12-09"
     },
     "b492e9fe1f9b9aa8f4a1d38660c71bd82e664afd9c9e9189673618b83d78781e": {
       "title": "Verlichte tractoren en lichtjesroutes brengen Westfriesland drie avonden in kerstsfeer",
@@ -11338,7 +11399,7 @@
       "go_seen": true,
       "missing_count": 0,
       "text_hash": "43a744b5e9c3dd2c1318331f21151c9e29a8a694eb6982802a1d3245d255277b",
-      "content_checked": "2026-12-10T11:31:58+00:00",
+      "content_checked": "2026-12-10T17:32:15+00:00",
       "kw_sig": "4f53cda18c2b|43a744b5e9c3dd2c1318331f21151c9e29a8a694eb6982802a1d3245d255277b|Technische vragen SP PRO - 1e begrotingswijziging|Technische vragen · portefeuillehouder H.P.F. Nederpelt · afgedaan 2026-12-07",
       "changes": [
         {
@@ -11363,8 +11424,7 @@
         }
       ],
       "change_type": "Tekst gewijzigd",
-      "antwoord_datum": "2026-12-07",
-      "content_error": "HTTPSConnectionPool(host='gemeenteraad.enkhuizen.nl', port=443): Max retries exceeded with url: /Overzichten/stukken/Tec"
+      "antwoord_datum": "2026-12-07"
     },
     "8d68bfc8afdc45dc825a2bd1dbd2e427f1ff582138cf96b63f51b919b1db6e54": {
       "title": "Verhoging OZB ten behoeve van achterstallig groenonderhoud",
@@ -11386,9 +11446,8 @@
       "go_seen": true,
       "missing_count": 0,
       "text_hash": "be0279f7284e4c3ad3a19fa3a7626e6223428db584b914c8702e79f2e6ef8ea8",
-      "content_checked": "2026-12-10T11:31:58+00:00",
-      "kw_sig": "4f53cda18c2b|be0279f7284e4c3ad3a19fa3a7626e6223428db584b914c8702e79f2e6ef8ea8|Verhoging OZB ten behoeve van achterstallig groenonderhoud|Amendement · portefeuillehouder H.P.F. Nederpelt",
-      "content_error": "HTTPSConnectionPool(host='gemeenteraad.enkhuizen.nl', port=443): Max retries exceeded with url: /Overzichten/stukken/Ver"
+      "content_checked": "2026-12-10T17:32:16+00:00",
+      "kw_sig": "4f53cda18c2b|be0279f7284e4c3ad3a19fa3a7626e6223428db584b914c8702e79f2e6ef8ea8|Verhoging OZB ten behoeve van achterstallig groenonderhoud|Amendement · portefeuillehouder H.P.F. Nederpelt"
     },
     "03a7b60c52dea76b6f733cbdbeca128074e5340ce3c362f492d01a1b2a363d00": {
       "title": "Ongeval met letsel op Kastanjelaan in Enkhuizen",
@@ -11845,7 +11904,7 @@
       "go_seen": true,
       "missing_count": 0,
       "text_hash": "7935c004f04fefcd0a71ca547c0263c2351e4980820d31ef3e91e694a32940b3",
-      "content_checked": "2026-12-10T11:31:54+00:00",
+      "content_checked": "2026-12-10T17:32:03+00:00",
       "kw_sig": "4f53cda18c2b|7935c004f04fefcd0a71ca547c0263c2351e4980820d31ef3e91e694a32940b3|Technische vragen grondbeleid PDL|Technische vragen · portefeuillehouder M.H. Have · afgedaan 2026-12-04",
       "changes": [
         {
@@ -11892,8 +11951,7 @@
         }
       ],
       "change_type": "Tekst gewijzigd",
-      "antwoord_datum": "2026-12-04",
-      "content_error": "HTTPSConnectionPool(host='gemeenteraad.drechterland.nl', port=443): Max retries exceeded with url: /Documenten/raadsinst"
+      "antwoord_datum": "2026-12-04"
     },
     "cc0045502930e1fd1ea20c27e9d25a203d62554625bca57cd16b96ad32f6821c": {
       "title": "Gemeente Drechterland zet extra surveillance in tegen jongerenoverlast in Hoogkarspel",
@@ -25248,7 +25306,7 @@
       "go_seen": true,
       "missing_count": 0,
       "text_hash": "488d0a82dd2c6b1e5382aa17b9481a3b08ab3ac07bd2372432847a605dbfbe4b",
-      "content_checked": "2026-12-10T11:31:54+00:00",
+      "content_checked": "2026-12-10T17:32:04+00:00",
       "kw_sig": "4f53cda18c2b|488d0a82dd2c6b1e5382aa17b9481a3b08ab3ac07bd2372432847a605dbfbe4b|26. Brief Ouderennetwerk West-Friesland - overlast bewoner|Ingekomen stukken · afgedaan 2026-12-15",
       "changes": [
         {
@@ -25263,8 +25321,7 @@
           "removed": []
         }
       ],
-      "change_type": "Tekst gewijzigd",
-      "content_error": "HTTPSConnectionPool(host='gemeenteraad.enkhuizen.nl', port=443): Max retries exceeded with url: /Overzichten/stukken/26-"
+      "change_type": "Tekst gewijzigd"
     },
     "52e13188e4c2cb299bed0d804607c0a63c6a3c419a4bb73b040b800d0356bca6": {
       "title": "27. Brief inwoner Enkhuizen - Komst kinderspeelplaats",
@@ -25286,7 +25343,7 @@
       "go_seen": true,
       "missing_count": 0,
       "text_hash": "a61172e6488260162357e90e6fad5b6d619d848e2044028c243a1040981b60be",
-      "content_checked": "2026-12-10T11:31:54+00:00",
+      "content_checked": "2026-12-10T17:32:06+00:00",
       "kw_sig": "4f53cda18c2b|a61172e6488260162357e90e6fad5b6d619d848e2044028c243a1040981b60be|27. Brief inwoner Enkhuizen - Komst kinderspeelplaats|Ingekomen stukken · afgedaan 2026-12-15",
       "changes": [
         {
@@ -25301,8 +25358,7 @@
           "removed": []
         }
       ],
-      "change_type": "Tekst gewijzigd",
-      "content_error": "HTTPSConnectionPool(host='gemeenteraad.enkhuizen.nl', port=443): Max retries exceeded with url: /Overzichten/stukken/27-"
+      "change_type": "Tekst gewijzigd"
     },
     "0560ae6e18c241a1e27275e45b5827c35b39a797d558646a4302436c192e9932": {
       "title": "25. Ledenbrief VNG - Lbr. 26/053 - Tweede nazending Najaars ALV: Samenwerkingsagenda en moties/amendementen",
@@ -25324,7 +25380,7 @@
       "go_seen": true,
       "missing_count": 0,
       "text_hash": "3727fae47e5d5c0b910d42f8231c443f301846dcf125f3e5031963fd48e55cb4",
-      "content_checked": "2026-12-10T11:31:54+00:00",
+      "content_checked": "2026-12-10T17:32:07+00:00",
       "kw_sig": "4f53cda18c2b|3727fae47e5d5c0b910d42f8231c443f301846dcf125f3e5031963fd48e55cb4|25. Ledenbrief VNG - Lbr. 26/053 - Tweede nazending Najaars ALV: Samenwerkingsagenda en moties/amendementen|Ingekomen stukken · afgedaan 2026-12-15",
       "changes": [
         {
@@ -25339,46 +25395,7 @@
           "removed": []
         }
       ],
-      "change_type": "Tekst gewijzigd",
-      "content_error": "HTTPSConnectionPool(host='gemeenteraad.enkhuizen.nl', port=443): Max retries exceeded with url: /Overzichten/stukken/25-"
-    },
-    "11e06c8bca45124f80aac911fba8a9521fb2d6fc3763c18d8aa6eedbcab49dbe": {
-      "title": "24. Raadsbrief Aanstraalverlichting Stadhuis",
-      "url": "https://gemeenteraad.enkhuizen.nl/Overzichten/stukken/24-Raadsbrief-Aanstraalverlichting-Stadhuis/",
-      "source": "Collegebesluiten",
-      "gemeente": "enkhuizen",
-      "first_seen": "2026-12-03T12:01:28+00:00",
-      "updated": "2026-12-03T18:02:28+00:00",
-      "last_change": "2026-12-03T18:02:28+00:00",
-      "hash": "",
-      "revisions": 2,
-      "excerpt": "Raadsbrief · afgedaan 2026-12-15",
-      "kind": "raadsbrief",
-      "afgedaan": true,
-      "rapport": "Raadsbrief",
-      "doc_date": "2026-12-10",
-      "doc_date_label": "bijgewerkt",
-      "last_seen": "2026-12-10",
-      "go_seen": true,
-      "missing_count": 0,
-      "text_hash": "7a859d7f544301afc0a7ff5595bb09f6908acde02aa45794e9fd717ec647f02b",
-      "content_checked": "2026-12-10T11:31:54+00:00",
-      "kw_sig": "4f53cda18c2b|7a859d7f544301afc0a7ff5595bb09f6908acde02aa45794e9fd717ec647f02b|24. Raadsbrief Aanstraalverlichting Stadhuis|Raadsbrief · afgedaan 2026-12-15",
-      "changes": [
-        {
-          "at": "2026-12-03T18:02:28+00:00",
-          "type": "Tekst gewijzigd",
-          "summary": "5 zin(nen) toegevoegd of aangepast, 0 verwijderd of vervangen",
-          "added": [
-            "Planning",
-            "Raadsvergadering",
-            "15 dec."
-          ],
-          "removed": []
-        }
-      ],
-      "change_type": "Tekst gewijzigd",
-      "content_error": "HTTPSConnectionPool(host='gemeenteraad.enkhuizen.nl', port=443): Max retries exceeded with url: /Overzichten/stukken/24-"
+      "change_type": "Tekst gewijzigd"
     },
     "4864349a1db289a98cdfda12c871f264c204b95ff059b4ce7152cef080ea91c4": {
       "title": "21. Brief cvdK aan gemeenten regio Noord-Holland Noord inzake provinciaal verslag asielopvang NH - tweede cyclus spreidingswet",
@@ -28170,9 +28187,8 @@
       "go_seen": true,
       "missing_count": 0,
       "text_hash": "920eab93108dcea2efc91ef888c0637fa74cd1f5a4e6a90632fd4ce8728683b9",
-      "content_checked": "2026-12-10T11:31:54+00:00",
-      "kw_sig": "4f53cda18c2b|920eab93108dcea2efc91ef888c0637fa74cd1f5a4e6a90632fd4ce8728683b9|Agenda en stukken Algemeen Bestuur Recreatieschap WestFriesland - 9 december 2026|Ingekomen stukken · afgedaan 2026-12-02",
-      "content_error": "HTTPSConnectionPool(host='gemeenteraad.drechterland.nl', port=443): Max retries exceeded with url: /Documenten/raadsinst"
+      "content_checked": "2026-12-10T17:32:08+00:00",
+      "kw_sig": "4f53cda18c2b|920eab93108dcea2efc91ef888c0637fa74cd1f5a4e6a90632fd4ce8728683b9|Agenda en stukken Algemeen Bestuur Recreatieschap WestFriesland - 9 december 2026|Ingekomen stukken · afgedaan 2026-12-02"
     },
     "250fde62a9603188ebe93b233f83a9af28b91334ddf247b712567b258875dea9": {
       "title": "Melding ontvangen voor Dr. Wijtemalaan 31 M te Westwoud (Gesloten bodemenergiesysteem)",
@@ -29159,9 +29175,8 @@
       "go_seen": true,
       "missing_count": 0,
       "text_hash": "72f7b44d2f5e1a55eb27764189427c4d1f62ae7ad46089cc57bdfecc73c77308",
-      "content_checked": "2026-12-10T11:31:54+00:00",
-      "kw_sig": "4f53cda18c2b|72f7b44d2f5e1a55eb27764189427c4d1f62ae7ad46089cc57bdfecc73c77308|VNG Lbr. 26/051 - Herziene versie Model Wegsleepverordening 2026|Ingekomen stukken",
-      "content_error": "HTTPSConnectionPool(host='gemeenteraad.drechterland.nl', port=443): Max retries exceeded with url: /Documenten/raadsinst"
+      "content_checked": "2026-12-10T17:32:09+00:00",
+      "kw_sig": "4f53cda18c2b|72f7b44d2f5e1a55eb27764189427c4d1f62ae7ad46089cc57bdfecc73c77308|VNG Lbr. 26/051 - Herziene versie Model Wegsleepverordening 2026|Ingekomen stukken"
     },
     "391a09a644470b528fc2f9a162a59a229bcdfcfe1a79500fb301f2913a1a2195": {
       "title": "Nieuwsbrief Oorlogsmuseum Medemblik - november 2026",
@@ -29206,9 +29221,8 @@
       "go_seen": true,
       "missing_count": 0,
       "text_hash": "709aae93af77e3062af5ce8aa16582157b97797bf41bc4d2bc972c35b05412f0",
-      "content_checked": "2026-12-10T11:31:53+00:00",
-      "kw_sig": "4f53cda18c2b|709aae93af77e3062af5ce8aa16582157b97797bf41bc4d2bc972c35b05412f0|Provinciaal verslag asielopvang Noord-Holland|Ingekomen stukken",
-      "content_error": "HTTPSConnectionPool(host='gemeenteraad.drechterland.nl', port=443): Max retries exceeded with url: /Documenten/raadsinst"
+      "content_checked": "2026-12-10T17:32:00+00:00",
+      "kw_sig": "4f53cda18c2b|709aae93af77e3062af5ce8aa16582157b97797bf41bc4d2bc972c35b05412f0|Provinciaal verslag asielopvang Noord-Holland|Ingekomen stukken"
     },
     "b6e253af1af4689599054cc755ba905fe9224901472078c63989ea5a89d16ca7": {
       "title": "Inloopmoment over plannen De Gouwe Vaart op 2 december",
@@ -29541,9 +29555,8 @@
       "go_seen": true,
       "missing_count": 0,
       "text_hash": "f562722c241133dbed7fe4591d3fe7e0ac4abdd7e9f3f7aada5fcde6c2dfa802",
-      "content_checked": "2026-12-10T11:31:53+00:00",
-      "kw_sig": "4f53cda18c2b|f562722c241133dbed7fe4591d3fe7e0ac4abdd7e9f3f7aada5fcde6c2dfa802|Schriftelijke vragen PDL over rooien bomen, vervangen en communicatie richting inwoners|Schriftelijke vragen · portefeuillehouder Sjon Wagenaar",
-      "content_error": "HTTPSConnectionPool(host='gemeenteraad.drechterland.nl', port=443): Max retries exceeded with url: /Documenten/raadsinst"
+      "content_checked": "2026-12-10T17:32:01+00:00",
+      "kw_sig": "4f53cda18c2b|f562722c241133dbed7fe4591d3fe7e0ac4abdd7e9f3f7aada5fcde6c2dfa802|Schriftelijke vragen PDL over rooien bomen, vervangen en communicatie richting inwoners|Schriftelijke vragen · portefeuillehouder Sjon Wagenaar"
     },
     "e26c8aa19c0ab276a5622a109e1a74b34fe9266d2ef75c1a95988d6f78e591a3": {
       "title": "Verdachte aangehouden voor overval cafetaria in Grootebroek",
@@ -30265,9 +30278,8 @@
       "excerpt": "Commissie Sociaal Domein Financien Bedrijfsvoering SFB 1 december 2026 20:00 · agendapunt 7 Belastingverordeningen 2027 · Raadsstukken · ook in 4 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "63908f07da1c232cd2318d6238732448902ac3c10150c555e7d591f61d7d9ea5",
-      "content_checked": "2026-12-10T11:31:54+00:00",
-      "kw_sig": "4f53cda18c2b|63908f07da1c232cd2318d6238732448902ac3c10150c555e7d591f61d7d9ea5|8.1 Tarieventabel behorende bijde Verordening op heffing en invordering van haven- en liggelden Enkhui|Commissie Sociaal Domein Financien Bedrijfsvoering SFB 1 december 2026 20:00 · agendapunt 7 Belastingverordeningen 2027 · Raadsstukken · ook in 4 andere vergadering(en)",
-      "content_error": "HTTPSConnectionPool(host='gemeenteraad.enkhuizen.nl', port=443): Max retries exceeded with url: /Vergaderingen/Commissie"
+      "content_checked": "2026-12-10T17:32:11+00:00",
+      "kw_sig": "4f53cda18c2b|63908f07da1c232cd2318d6238732448902ac3c10150c555e7d591f61d7d9ea5|8.1 Tarieventabel behorende bijde Verordening op heffing en invordering van haven- en liggelden Enkhui|Commissie Sociaal Domein Financien Bedrijfsvoering SFB 1 december 2026 20:00 · agendapunt 7 Belastingverordeningen 2027 · Raadsstukken · ook in 4 andere vergadering(en)"
     },
     "b7c7101f4034b4bafc95f2783b69cb1b5e659e97f84ec363e581c73c6136c21e": {
       "title": "Kennisgeving besluit op aanvraag, Kerkbuurt 62, 1608EN Wijdenes",
@@ -103503,14 +103515,14 @@
   "status": {
     "stedebroec": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-10T17:15:33+00:00",
+        "checked": "2026-12-10T17:30:54+00:00",
         "ok": true,
         "count": 35,
         "new": 0,
         "note": "Laatste 30 dagen: 35 van 35 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Nieuws": {
-        "checked": "2026-12-10T17:15:35+00:00",
+        "checked": "2026-12-10T17:30:56+00:00",
         "ok": true,
         "count": 63,
         "new": 0,
@@ -103518,29 +103530,29 @@
         "error": null
       },
       "In de media": {
-        "checked": "2026-12-10T17:15:35+00:00",
+        "checked": "2026-12-10T17:30:56+00:00",
         "ok": true,
         "note": "Google Nieuws even overgeslagen (te veel verzoeken); straks weer."
       }
     },
     "enkhuizen": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-10T17:15:37+00:00",
+        "checked": "2026-12-10T17:30:57+00:00",
         "ok": true,
         "count": 110,
         "new": 0,
         "note": "Laatste 30 dagen: 110 van 110 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Raadsstukken": {
-        "checked": "2026-12-10T17:15:38+00:00",
+        "checked": "2026-12-10T17:31:20+00:00",
         "ok": true,
-        "count": 1,
+        "count": 2,
         "new": 0,
         "error": null,
-        "note": "gemeenteraad.enkhuizen.nl (GO. vergaderen). 1 vergaderpagina's bijgewerkt, 12 vergaderingen tussen 2026-10-11 en 2027-01-24, 112 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
+        "note": "gemeenteraad.enkhuizen.nl (GO. vergaderen). 2 vergaderpagina's bijgewerkt, 12 vergaderingen tussen 2026-10-11 en 2027-01-24, 112 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
       },
       "Nieuws": {
-        "checked": "2026-12-10T17:15:47+00:00",
+        "checked": "2026-12-10T17:31:30+00:00",
         "ok": true,
         "count": 64,
         "new": 0,
@@ -103548,12 +103560,12 @@
         "error": null
       },
       "In de media": {
-        "checked": "2026-12-10T17:15:47+00:00",
+        "checked": "2026-12-10T17:31:30+00:00",
         "ok": true,
         "note": "Google Nieuws even overgeslagen (te veel verzoeken); straks weer."
       },
       "Raadsinstrumenten": {
-        "checked": "2026-12-10T17:15:45+00:00",
+        "checked": "2026-12-10T17:31:28+00:00",
         "ok": true,
         "count": 55,
         "new": 0,
@@ -103563,22 +103575,22 @@
     },
     "drechterland": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-10T17:15:47+00:00",
+        "checked": "2026-12-10T17:31:32+00:00",
         "ok": true,
         "count": 50,
         "new": 0,
         "note": "Laatste 30 dagen: 50 van 50 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Raadsstukken": {
-        "checked": "2026-12-10T17:15:47+00:00",
+        "checked": "2026-12-10T17:31:49+00:00",
         "ok": true,
-        "count": 0,
+        "count": 1,
         "new": 0,
         "error": null,
-        "note": "gemeenteraad.drechterland.nl (GO. vergaderen). 0 vergaderpagina's bijgewerkt, 14 vergaderingen tussen 2026-10-11 en 2027-01-24, 159 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
+        "note": "gemeenteraad.drechterland.nl (GO. vergaderen). 1 vergaderpagina's bijgewerkt, 14 vergaderingen tussen 2026-10-11 en 2027-01-24, 159 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
       },
       "Nieuws": {
-        "checked": "2026-12-10T17:15:55+00:00",
+        "checked": "2026-12-10T17:31:58+00:00",
         "ok": true,
         "count": 63,
         "new": 0,
@@ -103586,12 +103598,12 @@
         "error": null
       },
       "In de media": {
-        "checked": "2026-12-10T17:15:55+00:00",
+        "checked": "2026-12-10T17:31:58+00:00",
         "ok": true,
         "note": "Google Nieuws even overgeslagen (te veel verzoeken); straks weer."
       },
       "Raadsinstrumenten": {
-        "checked": "2026-12-10T17:15:52+00:00",
+        "checked": "2026-12-10T17:31:55+00:00",
         "ok": true,
         "count": 54,
         "new": 0,
@@ -103609,25 +103621,25 @@
         "note": "open.overheid.nl (Woo-publicaties, laatste 45 dagen): alles wat de drie gemeenten openbaar maken, plus documenten van andere overheden met een van de plaatsen in titel of omschrijving. Eén keer per uur."
       },
       "Termijn raadsvragen": {
-        "checked": "2026-12-10T17:16:02+00:00",
+        "checked": "2026-12-10T17:31:58+00:00",
         "ok": true,
         "count": 0,
         "note": "0 raadsvragen staan langer open dan de termijn uit het reglement van orde (Medemblik en Opmeer: 30 dagen). Een uitstelbericht aan de vragensteller is in het portaal niet te zien."
       },
       "Documentcontrole": {
-        "checked": "2026-12-10T17:16:11+00:00",
+        "checked": "2026-12-10T17:32:18+00:00",
         "ok": true,
-        "count": 10,
+        "count": 16,
         "errors": 0,
-        "note": "10 documenten gecontroleerd (5 pdf), 728 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
+        "note": "16 documenten gecontroleerd (1 pdf), 728 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
       },
       "Trefwoorden": {
-        "checked": "2026-12-10T17:16:11+00:00",
+        "checked": "2026-12-10T17:32:18+00:00",
         "ok": true,
         "note": "Nog geen trefwoorden ingesteld (trefwoorden.txt). Deze run 0 stukken doorzocht, 0 nieuwe treffer(s). Gezocht wordt in titel, omschrijving en de volledige tekst van pdf’s, pagina’s en bijlagen."
       },
       "Meldingen": {
-        "checked": "2026-12-10T17:16:11+00:00",
+        "checked": "2026-12-10T17:32:18+00:00",
         "ok": true,
         "note": "Pushmeldingen niet ingesteld (geheim NTFY_TOPIC ontbreekt). Dagelijkse e-mail niet ingesteld (geheimen MAIL_USER en MAIL_APP_PASSWORD ontbreken).",
         "error": null
@@ -103662,7 +103674,7 @@
         "tijd": "20:00"
       },
       "/Vergaderingen/Raadsvergadering/2026/15-december/20:00": {
-        "checked": "2026-12-10T17:01:25+00:00",
+        "checked": "2026-12-10T17:31:18+00:00",
         "gemeente": "enkhuizen",
         "type": "Raadsvergadering",
         "date": "2026-12-15",
@@ -103930,7 +103942,7 @@
         "tijd": "20:00"
       },
       "/Vergaderingen/Raadsvergadering/2026/24-november/20:00": {
-        "checked": "2026-12-10T11:31:09+00:00",
+        "checked": "2026-12-10T17:31:20+00:00",
         "gemeente": "enkhuizen",
         "type": "Raadsvergadering",
         "date": "2026-11-24",
@@ -104196,7 +104208,7 @@
         "tijd": "20:00"
       },
       "/Vergaderingen/Raadsvergadering/2026/14-december/20:00": {
-        "checked": "2026-12-10T17:01:52+00:00",
+        "checked": "2026-12-10T17:31:49+00:00",
         "gemeente": "drechterland",
         "type": "Raadsvergadering",
         "date": "2026-12-14",
@@ -104403,8 +104415,8 @@
       }
     },
     "go_listed": {
-      "enkhuizen": "2026-12-10T17:01:24+00:00",
-      "drechterland": "2026-12-10T17:01:50+00:00"
+      "enkhuizen": "2026-12-10T17:31:16+00:00",
+      "drechterland": "2026-12-10T17:31:48+00:00"
     },
     "elders": {
       "woo": "2026-12-10T17:15:55+00:00"
