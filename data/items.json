@@ -5,6 +5,70 @@
     "stedebroec"
   ],
   "items": {
+    "121e1c0feb9020f845f761c37b3e0e653201f0d6abc0ff984c9bdeee5df91ad4": {
+      "title": "8.1 Tarieventabel haven- en liggelden Enkhuizen 2027 aangepast",
+      "url": "https://gemeenteraad.enkhuizen.nl/Vergaderingen/Commissie-Sociaal-Domein-Financien-Bedrijfsvoering-SFB/2026/09-december/20:00/Belastingverordeningen-2027/8-1-Tarieventabel-haven-en-liggelden-Enkhuizen-2027-aangepast.pdf",
+      "source": "Raadsstukken",
+      "gemeente": "enkhuizen",
+      "first_seen": "2026-12-08T15:31:07+00:00",
+      "updated": "2026-12-10T11:02:15+00:00",
+      "last_change": "2026-12-10T11:02:15+00:00",
+      "hash": "",
+      "revisions": 2,
+      "kind": "raadsdocument",
+      "meetings": [
+        {
+          "date": "2026-12-09",
+          "meeting": "Commissie Sociaal Domein Financien Bedrijfsvoering SFB 9 december 2026 20:00",
+          "agendapunt": "7 Belastingverordeningen 2027"
+        },
+        {
+          "date": "2026-12-15",
+          "meeting": "Raadsvergadering 15 december 2026 20:00",
+          "agendapunt": "12 Belastingverordeningen 2027"
+        },
+        {
+          "date": "2026-12-15",
+          "meeting": "Raadsvergadering 15 december 2026 20:00",
+          "agendapunt": "11 Belastingverordeningen 2027"
+        },
+        {
+          "date": "2026-12-15",
+          "meeting": "Raadsvergadering 15 december 2026 20:00",
+          "agendapunt": "13 Belastingverordeningen 2027"
+        }
+      ],
+      "file_url": "https://gemeenteraad.enkhuizen.nl/Vergaderingen/Commissie-Sociaal-Domein-Financien-Bedrijfsvoering-SFB/2026/09-december/20:00/Belastingverordeningen-2027/8-1-Tarieventabel-haven-en-liggelden-Enkhuizen-2027-aangepast.pdf",
+      "rapport": "Raadsbesluit",
+      "doc_date": "2026-12-09",
+      "doc_date_label": "vergaderdatum",
+      "meeting_title": "Commissie Sociaal Domein Financien Bedrijfsvoering SFB 9 december 2026 20:00",
+      "agendapunt": "7 Belastingverordeningen 2027",
+      "last_seen": "2026-12-10",
+      "excerpt": "Commissie Sociaal Domein Financien Bedrijfsvoering SFB 9 december 2026 20:00 · agendapunt 7 Belastingverordeningen 2027 · Raadsbesluit · ook in 3 andere vergadering(en)",
+      "missing_count": 0,
+      "text_hash": "847cede0fa69a5843c9ac1b230179cb95af25f9e370bfbca7a3f6c3e69a7cf83",
+      "content_checked": "2026-12-10T11:02:15+00:00",
+      "kw_sig": "4f53cda18c2b|847cede0fa69a5843c9ac1b230179cb95af25f9e370bfbca7a3f6c3e69a7cf83|8.1 Tarieventabel haven- en liggelden Enkhuizen 2027 aangepast|Commissie Sociaal Domein Financien Bedrijfsvoering SFB 9 december 2026 20:00 · agendapunt 7 Belastingverordeningen 2027 · Raadsbesluit · ook in 3 andere vergadering(en)",
+      "changes": [
+        {
+          "at": "2026-12-10T11:02:15+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "77 zin(nen) toegevoegd of aangepast, 138 verwijderd of vervangen",
+          "added": [
+            "Categorie Code Begripsomschr.",
+            "Havenverord.",
+            "Periode Grondslag Eenheid Excl."
+          ],
+          "removed": [
+            "Categorie Code Periode Grondslag Eenheid",
+            "Woonschip I Woonark Jaar Oppervlakte M2",
+            "H Woonschip Jaar Oppervlakte M2"
+          ]
+        }
+      ],
+      "change_type": "Tekst gewijzigd"
+    },
     "cbbe37e2444d47f52d19facb244a8c0c1ae47e88dc4a2a19b0ce64497fdeb8b7": {
       "title": "Vergunning verleend voor Westfries Bierfestival aan Dr. Nuijensstraat 14b in Westwoud",
       "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOWUM5WkNLM2ZmeU9zS2wxdGpoZ1V6RE82WnctMzctMmRmMEJ2WXpxTnZBZm40OElrNTFFb0ZTZ3g5UmV6eFZyOVNfTzJYbGVNdkhSNGp6SlljbGU3TVJ3cnZWc2MzaVpTMHppM0prYUFiTFgwS1dFNUMtQkpUOXpIYU9LeEpMX3pOVlNaVjNpaGIwT19DMkQxLWF1OE1YZVB6RzRZaGdyODNERkw1S3RtNFBaeGZZdU5RUF93bGxNYU5vaWdoMmhtQU9tWkNKV1ZPRzI3Tw?oc=5",
@@ -2547,7 +2611,7 @@
       "go_seen": true,
       "missing_count": 0,
       "text_hash": "a5e8f28f9e982541dbd76a9d8da4ee43f24b8d41ebacdd29ae51aff5679d6af5",
-      "content_checked": "2026-12-10T05:01:56+00:00",
+      "content_checked": "2026-12-10T11:02:17+00:00",
       "kw_sig": "4f53cda18c2b|a5e8f28f9e982541dbd76a9d8da4ee43f24b8d41ebacdd29ae51aff5679d6af5|Raadsbrief beantwoording schriftelijke vragen VVD m.b.t. lekkage De Westwijzer Westwoud|Raadsbrief · afgedaan 2026-12-09"
     },
     "88a7cadf4fdede7d9c4b6ed4b9aaf24fa7baae4f979d7814d81991c46c644709": {
@@ -2570,7 +2634,7 @@
       "go_seen": true,
       "missing_count": 0,
       "text_hash": "df106e3bfa0a9fd2fdb7e24c435267a67f74673de5066981e711847e6593da59",
-      "content_checked": "2026-12-10T05:01:57+00:00",
+      "content_checked": "2026-12-10T11:02:18+00:00",
       "kw_sig": "4f53cda18c2b|df106e3bfa0a9fd2fdb7e24c435267a67f74673de5066981e711847e6593da59|Raadsinformatiebrief Meerjarenagenda 2026-2030 Arbeidsmarktregio Noord-Holland Noord|Raadsbrief · afgedaan 2026-12-09"
     },
     "fddc457b513bd0c1a7945132c0b7e3c7e544e898cc18ca23f269fe07106219f9": {
@@ -3528,7 +3592,7 @@
       "excerpt": "Commissie Sociaal Domein Financien Bedrijfsvoering SFB 9 december 2026 20:00 · agendapunt 6 Najaarsnota 2026 · Raadsbesluit · ook in 3 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "6527dec22e0f112ebf9fb37faf84dad7acafe4a6584f0ac424b9b01328d11cef",
-      "content_checked": "2026-12-10T04:46:55+00:00",
+      "content_checked": "2026-12-10T11:02:12+00:00",
       "kw_sig": "4f53cda18c2b|6527dec22e0f112ebf9fb37faf84dad7acafe4a6584f0ac424b9b01328d11cef|Najaarsnota 2026 aangepast - raadsBESLUIT|Commissie Sociaal Domein Financien Bedrijfsvoering SFB 9 december 2026 20:00 · agendapunt 6 Najaarsnota 2026 · Raadsbesluit · ook in 3 andere vergadering(en)"
     },
     "481ae1d65feec5db342c08bd6549cbe86d51f26e7e970627fe388b2627b75f24": {
@@ -3574,7 +3638,7 @@
       "excerpt": "Commissie Sociaal Domein Financien Bedrijfsvoering SFB 9 december 2026 20:00 · agendapunt 7 Belastingverordeningen 2027 · Raadsstukken · ook in 3 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "ea5f33526c2ff069d68ab4865bece55c28e0e5b7694e67d2abbc73fe778202b4",
-      "content_checked": "2026-12-10T04:46:56+00:00",
+      "content_checked": "2026-12-10T11:02:13+00:00",
       "kw_sig": "4f53cda18c2b|ea5f33526c2ff069d68ab4865bece55c28e0e5b7694e67d2abbc73fe778202b4|Addendum voor raadsvergadering van 15 december 2026|Commissie Sociaal Domein Financien Bedrijfsvoering SFB 9 december 2026 20:00 · agendapunt 7 Belastingverordeningen 2027 · Raadsstukken · ook in 3 andere vergadering(en)"
     },
     "a961f1da9d9ce0c8d98af46fd9283fb4d75bb1269eba6b57a151b9b5abd20efc": {
@@ -3620,54 +3684,8 @@
       "excerpt": "Commissie Sociaal Domein Financien Bedrijfsvoering SFB 9 december 2026 20:00 · agendapunt 7 Belastingverordeningen 2027 · Raadsvoorstel · ook in 3 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "8780205feb8a65abc61a68939e8cd5cf95afebbb3822d2491b93330f0f264b96",
-      "content_checked": "2026-12-10T04:46:57+00:00",
+      "content_checked": "2026-12-10T11:02:14+00:00",
       "kw_sig": "4f53cda18c2b|8780205feb8a65abc61a68939e8cd5cf95afebbb3822d2491b93330f0f264b96|Belastingmaatregelen Enkhuizen 2027 aangepast - raadsVOORSTEL|Commissie Sociaal Domein Financien Bedrijfsvoering SFB 9 december 2026 20:00 · agendapunt 7 Belastingverordeningen 2027 · Raadsvoorstel · ook in 3 andere vergadering(en)"
-    },
-    "121e1c0feb9020f845f761c37b3e0e653201f0d6abc0ff984c9bdeee5df91ad4": {
-      "title": "8.1 Tarieventabel haven- en liggelden Enkhuizen 2027 aangepast",
-      "url": "https://gemeenteraad.enkhuizen.nl/Vergaderingen/Commissie-Sociaal-Domein-Financien-Bedrijfsvoering-SFB/2026/09-december/20:00/Belastingverordeningen-2027/8-1-Tarieventabel-haven-en-liggelden-Enkhuizen-2027-aangepast.pdf",
-      "source": "Raadsstukken",
-      "gemeente": "enkhuizen",
-      "first_seen": "2026-12-08T15:31:07+00:00",
-      "updated": "2026-12-08T15:31:07+00:00",
-      "last_change": null,
-      "hash": "",
-      "revisions": 1,
-      "kind": "raadsdocument",
-      "meetings": [
-        {
-          "date": "2026-12-09",
-          "meeting": "Commissie Sociaal Domein Financien Bedrijfsvoering SFB 9 december 2026 20:00",
-          "agendapunt": "7 Belastingverordeningen 2027"
-        },
-        {
-          "date": "2026-12-15",
-          "meeting": "Raadsvergadering 15 december 2026 20:00",
-          "agendapunt": "12 Belastingverordeningen 2027"
-        },
-        {
-          "date": "2026-12-15",
-          "meeting": "Raadsvergadering 15 december 2026 20:00",
-          "agendapunt": "11 Belastingverordeningen 2027"
-        },
-        {
-          "date": "2026-12-15",
-          "meeting": "Raadsvergadering 15 december 2026 20:00",
-          "agendapunt": "13 Belastingverordeningen 2027"
-        }
-      ],
-      "file_url": "https://gemeenteraad.enkhuizen.nl/Vergaderingen/Commissie-Sociaal-Domein-Financien-Bedrijfsvoering-SFB/2026/09-december/20:00/Belastingverordeningen-2027/8-1-Tarieventabel-haven-en-liggelden-Enkhuizen-2027-aangepast.pdf",
-      "rapport": "Raadsbesluit",
-      "doc_date": "2026-12-09",
-      "doc_date_label": "vergaderdatum",
-      "meeting_title": "Commissie Sociaal Domein Financien Bedrijfsvoering SFB 9 december 2026 20:00",
-      "agendapunt": "7 Belastingverordeningen 2027",
-      "last_seen": "2026-12-10",
-      "excerpt": "Commissie Sociaal Domein Financien Bedrijfsvoering SFB 9 december 2026 20:00 · agendapunt 7 Belastingverordeningen 2027 · Raadsbesluit · ook in 3 andere vergadering(en)",
-      "missing_count": 0,
-      "text_hash": "c625024842b82e875a07d3f24507ce13cbc67a23905d2c8edbe07f42e9151c40",
-      "content_checked": "2026-12-10T04:46:58+00:00",
-      "kw_sig": "4f53cda18c2b|c625024842b82e875a07d3f24507ce13cbc67a23905d2c8edbe07f42e9151c40|8.1 Tarieventabel haven- en liggelden Enkhuizen 2027 aangepast|Commissie Sociaal Domein Financien Bedrijfsvoering SFB 9 december 2026 20:00 · agendapunt 7 Belastingverordeningen 2027 · Raadsbesluit · ook in 3 andere vergadering(en)"
     },
     "a355a241adb3678e54d0c4b0230866212fb6e0cbdf10e407bfb1f45de2a935b1": {
       "title": "12. Verordening toeristenbelasting Enkhuizen 2027 aangepast",
@@ -3712,7 +3730,7 @@
       "excerpt": "Commissie Sociaal Domein Financien Bedrijfsvoering SFB 9 december 2026 20:00 · agendapunt 7 Belastingverordeningen 2027 · Raadsbesluit · ook in 3 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "84f7c7ab992c0bc814ae9c7cc40a9a1a790237b43858848a985f1c0c28ef6533",
-      "content_checked": "2026-12-10T04:46:59+00:00",
+      "content_checked": "2026-12-10T11:02:16+00:00",
       "kw_sig": "4f53cda18c2b|84f7c7ab992c0bc814ae9c7cc40a9a1a790237b43858848a985f1c0c28ef6533|12. Verordening toeristenbelasting Enkhuizen 2027 aangepast|Commissie Sociaal Domein Financien Bedrijfsvoering SFB 9 december 2026 20:00 · agendapunt 7 Belastingverordeningen 2027 · Raadsbesluit · ook in 3 andere vergadering(en)"
     },
     "4aefa9f3cfeda3e072fbdf1ac213c0a5e3b1bbae199139494e0729403b649ecb": {
@@ -21764,7 +21782,7 @@
       "go_seen": true,
       "missing_count": 0,
       "text_hash": "213e8367a0ee6de69f05db8e6763ae7e03c69b08d04b3d90ab69d483a58eeaee",
-      "content_checked": "2026-12-10T05:02:00+00:00",
+      "content_checked": "2026-12-10T11:02:20+00:00",
       "kw_sig": "4f53cda18c2b|213e8367a0ee6de69f05db8e6763ae7e03c69b08d04b3d90ab69d483a58eeaee|21. Brief cvdK aan gemeenten regio Noord-Holland Noord inzake provinciaal verslag asielopvang NH - tweede cyclus spreidingswet|Ingekomen stukken · afgedaan 2026-12-15",
       "changes": [
         {
@@ -21800,7 +21818,7 @@
       "go_seen": true,
       "missing_count": 0,
       "text_hash": "26f11f486212cf35147158911cf61896edbf94d8032a4eb5523a1dc23a1bf3b6",
-      "content_checked": "2026-12-10T05:01:58+00:00",
+      "content_checked": "2026-12-10T11:02:19+00:00",
       "kw_sig": "4f53cda18c2b|26f11f486212cf35147158911cf61896edbf94d8032a4eb5523a1dc23a1bf3b6|Technische vragen SPD - Nota grondbeleid|Technische vragen · portefeuillehouder M.H. Have · planning 2026-11-30",
       "changes": [
         {
@@ -27208,7 +27226,7 @@
       "go_seen": true,
       "missing_count": 0,
       "text_hash": "015b42afdeaa57d148df7622510d6b25cf40474d5913adae556c36ea9feebfa0",
-      "content_checked": "2026-12-10T05:02:00+00:00",
+      "content_checked": "2026-12-10T11:02:20+00:00",
       "kw_sig": "4f53cda18c2b|015b42afdeaa57d148df7622510d6b25cf40474d5913adae556c36ea9feebfa0|Nieuwsbrief Oorlogsmuseum Medemblik - november 2026|Ingekomen stukken"
     },
     "06c807d1d9d4d6e8fa1671e19b563eda34be4788385444d405cf5d54c284574a": {
@@ -101899,14 +101917,14 @@
   "status": {
     "stedebroec": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-10T10:45:43+00:00",
+        "checked": "2026-12-10T11:01:11+00:00",
         "ok": true,
         "count": 35,
         "new": 0,
         "note": "Laatste 30 dagen: 35 van 35 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Nieuws": {
-        "checked": "2026-12-10T10:45:45+00:00",
+        "checked": "2026-12-10T11:01:13+00:00",
         "ok": true,
         "count": 62,
         "new": 0,
@@ -101914,7 +101932,7 @@
         "error": null
       },
       "In de media": {
-        "checked": "2026-12-10T10:45:46+00:00",
+        "checked": "2026-12-10T11:01:15+00:00",
         "ok": true,
         "count": 13,
         "new": 0,
@@ -101923,22 +101941,20 @@
     },
     "enkhuizen": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-10T10:45:51+00:00",
-        "ok": true,
-        "count": 110,
-        "new": 0,
-        "note": "Laatste 30 dagen: 110 van 110 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
+        "checked": "2026-12-10T11:01:15+00:00",
+        "ok": false,
+        "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
       },
       "Raadsstukken": {
-        "checked": "2026-12-10T10:45:51+00:00",
+        "checked": "2026-12-10T11:01:35+00:00",
         "ok": true,
-        "count": 0,
+        "count": 2,
         "new": 0,
         "error": null,
-        "note": "gemeenteraad.enkhuizen.nl (GO. vergaderen). 0 vergaderpagina's bijgewerkt, 12 vergaderingen tussen 2026-10-11 en 2027-01-24, 112 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
+        "note": "gemeenteraad.enkhuizen.nl (GO. vergaderen). 2 vergaderpagina's bijgewerkt, 12 vergaderingen tussen 2026-10-11 en 2027-01-24, 112 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
       },
       "Nieuws": {
-        "checked": "2026-12-10T10:46:00+00:00",
+        "checked": "2026-12-10T11:01:44+00:00",
         "ok": true,
         "count": 64,
         "new": 0,
@@ -101946,14 +101962,14 @@
         "error": null
       },
       "In de media": {
-        "checked": "2026-12-10T10:46:01+00:00",
+        "checked": "2026-12-10T11:01:45+00:00",
         "ok": true,
         "count": 28,
         "new": 0,
         "note": "Google Nieuws, artikelen van de laatste 3 dagen over Enkhuizen. Telt mee als de plaats in de kop staat, of als een regionaal medium hem in de tekst noemt."
       },
       "Raadsinstrumenten": {
-        "checked": "2026-12-10T10:45:58+00:00",
+        "checked": "2026-12-10T11:01:42+00:00",
         "ok": true,
         "count": 55,
         "new": 0,
@@ -101963,22 +101979,22 @@
     },
     "drechterland": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-10T10:46:02+00:00",
+        "checked": "2026-12-10T11:01:47+00:00",
         "ok": true,
         "count": 50,
         "new": 0,
         "note": "Laatste 30 dagen: 50 van 50 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Raadsstukken": {
-        "checked": "2026-12-10T10:46:02+00:00",
+        "checked": "2026-12-10T11:02:02+00:00",
         "ok": true,
-        "count": 0,
+        "count": 1,
         "new": 0,
         "error": null,
-        "note": "gemeenteraad.drechterland.nl (GO. vergaderen). 0 vergaderpagina's bijgewerkt, 14 vergaderingen tussen 2026-10-11 en 2027-01-24, 159 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
+        "note": "gemeenteraad.drechterland.nl (GO. vergaderen). 1 vergaderpagina's bijgewerkt, 14 vergaderingen tussen 2026-10-11 en 2027-01-24, 159 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
       },
       "Nieuws": {
-        "checked": "2026-12-10T10:46:09+00:00",
+        "checked": "2026-12-10T11:02:09+00:00",
         "ok": true,
         "count": 62,
         "new": 0,
@@ -101986,14 +102002,12 @@
         "error": null
       },
       "In de media": {
-        "checked": "2026-12-10T10:46:12+00:00",
-        "ok": true,
-        "count": 17,
-        "new": 1,
-        "note": "Google Nieuws, artikelen van de laatste 3 dagen over Drechterland, Hem, Hoogkarspel, Oosterblokker, Oosterleek, Schellinkhout, Venhuizen, Westwoud, Wijdenes. Telt mee als de plaats in de kop staat, of als een regionaal medium hem in de tekst noemt."
+        "checked": "2026-12-10T11:02:11+00:00",
+        "ok": false,
+        "error": "Google Nieuws gaf HTTP 429; 2 uur pauze"
       },
       "Raadsinstrumenten": {
-        "checked": "2026-12-10T10:46:07+00:00",
+        "checked": "2026-12-10T11:02:07+00:00",
         "ok": true,
         "count": 54,
         "new": 0,
@@ -102011,25 +102025,25 @@
         "note": "open.overheid.nl (Woo-publicaties, laatste 45 dagen): alles wat de drie gemeenten openbaar maken, plus documenten van andere overheden met een van de plaatsen in titel of omschrijving. Eén keer per uur."
       },
       "Termijn raadsvragen": {
-        "checked": "2026-12-10T10:46:12+00:00",
+        "checked": "2026-12-10T11:02:11+00:00",
         "ok": true,
         "count": 0,
         "note": "0 raadsvragen staan langer open dan de termijn uit het reglement van orde (Medemblik en Opmeer: 30 dagen). Een uitstelbericht aan de vragensteller is in het portaal niet te zien."
       },
       "Documentcontrole": {
-        "checked": "2026-12-10T10:46:14+00:00",
+        "checked": "2026-12-10T11:02:20+00:00",
         "ok": true,
-        "count": 2,
+        "count": 10,
         "errors": 0,
-        "note": "2 documenten gecontroleerd (1 pdf), 717 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
+        "note": "10 documenten gecontroleerd (5 pdf), 717 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
       },
       "Trefwoorden": {
-        "checked": "2026-12-10T10:46:14+00:00",
+        "checked": "2026-12-10T11:02:21+00:00",
         "ok": true,
         "note": "Nog geen trefwoorden ingesteld (trefwoorden.txt). Deze run 0 stukken doorzocht, 0 nieuwe treffer(s). Gezocht wordt in titel, omschrijving en de volledige tekst van pdf’s, pagina’s en bijlagen."
       },
       "Meldingen": {
-        "checked": "2026-12-10T10:46:14+00:00",
+        "checked": "2026-12-10T11:02:21+00:00",
         "ok": true,
         "note": "Pushmeldingen niet ingesteld (geheim NTFY_TOPIC ontbreekt). Dagelijkse e-mail niet ingesteld (geheimen MAIL_USER en MAIL_APP_PASSWORD ontbreken).",
         "error": null
@@ -102053,7 +102067,7 @@
       }
     },
     "media": {
-      "pause_until": "2026-12-10T10:01:47+00:00"
+      "pause_until": "2026-12-10T13:02:09+00:00"
     },
     "go_meetings": {
       "/Vergaderingen/Raadsvergadering/2026/23-juni/20:00": {
@@ -102064,7 +102078,7 @@
         "tijd": "20:00"
       },
       "/Vergaderingen/Raadsvergadering/2026/15-december/20:00": {
-        "checked": "2026-12-10T10:31:05+00:00",
+        "checked": "2026-12-10T11:01:34+00:00",
         "gemeente": "enkhuizen",
         "type": "Raadsvergadering",
         "date": "2026-12-15",
@@ -102292,7 +102306,7 @@
         "tijd": "20:00"
       },
       "/Vergaderingen/Commissie-Sociaal-Domein-Financien-Bedrijfsvoering-SFB/2026/01-december/20:00": {
-        "checked": "2026-12-10T05:01:18+00:00",
+        "checked": "2026-12-10T11:01:35+00:00",
         "gemeente": "enkhuizen",
         "type": "Commissie Sociaal Domein Financien Bedrijfsvoering SFB",
         "date": "2026-12-01",
@@ -102597,7 +102611,7 @@
         "tijd": "20:00"
       },
       "/Vergaderingen/Raadsvergadering/2026/14-december/20:00": {
-        "checked": "2026-12-10T10:31:32+00:00",
+        "checked": "2026-12-10T11:02:02+00:00",
         "gemeente": "drechterland",
         "type": "Raadsvergadering",
         "date": "2026-12-14",
@@ -102804,8 +102818,8 @@
       }
     },
     "go_listed": {
-      "enkhuizen": "2026-12-10T10:31:04+00:00",
-      "drechterland": "2026-12-10T10:31:31+00:00"
+      "enkhuizen": "2026-12-10T11:01:31+00:00",
+      "drechterland": "2026-12-10T11:02:01+00:00"
     },
     "elders": {
       "woo": "2026-12-10T10:16:07+00:00"
