@@ -5,6 +5,73 @@
     "stedebroec"
   ],
   "items": {
+    "e85f35d673466c0b423142706159d70f37701776a087de57220ed8087b882d82": {
+      "title": "Platform31 Nieuwsbrief | 10 december 2026",
+      "url": "https://gemeenteraad.drechterland.nl/Documenten/raadsinstrumenten/Platform31-Nieuwsbrief-10-december-2026/",
+      "source": "Raadsstukken",
+      "gemeente": "drechterland",
+      "first_seen": "2026-12-10T16:46:01+00:00",
+      "updated": "2026-12-10T16:46:01+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "excerpt": "Ingekomen stukken",
+      "kind": "raadsinstrument",
+      "afgedaan": false,
+      "rapport": "Ingekomen stukken",
+      "doc_date": "2026-12-10",
+      "doc_date_label": "bijgewerkt",
+      "last_seen": "2026-12-10",
+      "go_seen": true,
+      "missing_count": 0,
+      "text_hash": "8aab7938e217de6091ecc23affce8461fe8ccbb17ba08ba1e19a54ace56ae75f",
+      "content_checked": "2026-12-10T16:46:05+00:00",
+      "kw_sig": "4f53cda18c2b|8aab7938e217de6091ecc23affce8461fe8ccbb17ba08ba1e19a54ace56ae75f|Platform31 Nieuwsbrief | 10 december 2026|Ingekomen stukken"
+    },
+    "921a973116d277388e116af05b25744014158baf2d10551b61e94de2227a406a": {
+      "title": "Technische vragen PDL Najaarsnota",
+      "url": "https://gemeenteraad.drechterland.nl/Documenten/raadsinstrumenten/Technische-vragen-PDL-Najaarsnota/",
+      "source": "Raadsstukken",
+      "gemeente": "drechterland",
+      "first_seen": "2026-12-04T16:45:48+00:00",
+      "updated": "2026-12-10T16:45:58+00:00",
+      "last_change": "2026-12-10T16:45:58+00:00",
+      "hash": "",
+      "revisions": 3,
+      "excerpt": "Technische vragen · portefeuillehouder Idso Brouwer · afgedaan 2026-12-10",
+      "kind": "raadsinstrument",
+      "rapport": "Technische vragen",
+      "doc_date": "2026-12-10",
+      "doc_date_label": "bijgewerkt",
+      "last_seen": "2026-12-10",
+      "go_seen": true,
+      "missing_count": 0,
+      "text_hash": "4a0e5e262ffd3e867f35670bca29e144b4c1dc1a5836f62ec18c481ebc050d64",
+      "content_checked": "2026-12-10T15:31:56+00:00",
+      "kw_sig": "4f53cda18c2b|4a0e5e262ffd3e867f35670bca29e144b4c1dc1a5836f62ec18c481ebc050d64|Technische vragen PDL Najaarsnota|Technische vragen · portefeuillehouder Idso Brouwer · afgedaan 2026-12-10",
+      "changes": [
+        {
+          "at": "2026-12-04T22:46:20+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "7 zin(nen) toegevoegd of aangepast, 0 verwijderd of vervangen",
+          "added": [
+            "Documenten",
+            "Technische vragen Najaarsnota 2026 (2026-58)",
+            "(Ongelezen)"
+          ],
+          "removed": []
+        },
+        {
+          "at": "2026-12-10T16:45:58+00:00",
+          "type": "Beantwoord",
+          "summary": "afgedaan 2026-12-10",
+          "added": [],
+          "removed": []
+        }
+      ],
+      "change_type": "Beantwoord",
+      "antwoord_datum": "2026-12-10"
+    },
     "e2c1068a6bb700851a5f10364eae792f6f85bb2e7e1a25cc30e69ceb5face4f2": {
       "title": "De schop de grond in voor de plant-estafette",
       "url": "https://www.stedebroec.nl/actueel/de-schop-de-grond-in-voor-de-plant-estafette",
@@ -7147,7 +7214,7 @@
       "excerpt": "Raadsvergadering 14 december 2026 20:00 · agendapunt 7 Vaststellen belastingverordeningen 2026 (2026-55) · Amendement",
       "missing_count": 0,
       "text_hash": "8413c537dcef22c78ba2ca229a1b0c2b42ba69d4b4df5f6423252f81d06d18be",
-      "content_checked": "2026-12-10T10:31:42+00:00",
+      "content_checked": "2026-12-10T16:46:06+00:00",
       "kw_sig": "4f53cda18c2b|8413c537dcef22c78ba2ca229a1b0c2b42ba69d4b4df5f6423252f81d06d18be|Amendement SPD belastingmaatregelen|Raadsvergadering 14 december 2026 20:00 · agendapunt 7 Vaststellen belastingverordeningen 2026 (2026-55) · Amendement"
     },
     "19b2ec19d610f5183c9e2b1f8753b9b9dd5d3cb3d1973bbd1bd368fba8ef80d6": {
@@ -7178,7 +7245,7 @@
       "excerpt": "Raadsvergadering 14 december 2026 20:00 · agendapunt 8 Moties vreemd aan de orde van de dag · Motie",
       "missing_count": 0,
       "text_hash": "c9136b8b51dcefbcb0703a96732ba537d497c392975545075a32005faf0d9894",
-      "content_checked": "2026-12-10T10:31:43+00:00",
+      "content_checked": "2026-12-10T16:46:07+00:00",
       "kw_sig": "4f53cda18c2b|c9136b8b51dcefbcb0703a96732ba537d497c392975545075a32005faf0d9894|motie 30km zone CDA|Raadsvergadering 14 december 2026 20:00 · agendapunt 8 Moties vreemd aan de orde van de dag · Motie"
     },
     "9b007f172c7e2c4eceb30b5e69eaaddb9f3c01d7bbd278698291fcc81dc25dc5": {
@@ -17798,42 +17865,6 @@
             "18 november 2026",
             "Voorkom een woninginbraak: maak het inbrekers niet te makkelijk"
           ]
-        }
-      ],
-      "change_type": "Tekst gewijzigd"
-    },
-    "921a973116d277388e116af05b25744014158baf2d10551b61e94de2227a406a": {
-      "title": "Technische vragen PDL Najaarsnota",
-      "url": "https://gemeenteraad.drechterland.nl/Documenten/raadsinstrumenten/Technische-vragen-PDL-Najaarsnota/",
-      "source": "Raadsstukken",
-      "gemeente": "drechterland",
-      "first_seen": "2026-12-04T16:45:48+00:00",
-      "updated": "2026-12-04T22:46:20+00:00",
-      "last_change": "2026-12-04T22:46:20+00:00",
-      "hash": "",
-      "revisions": 2,
-      "excerpt": "Technische vragen · portefeuillehouder Idso Brouwer",
-      "kind": "raadsinstrument",
-      "rapport": "Technische vragen",
-      "doc_date": "2026-12-04",
-      "doc_date_label": "bijgewerkt",
-      "last_seen": "2026-12-10",
-      "go_seen": true,
-      "missing_count": 0,
-      "text_hash": "4a0e5e262ffd3e867f35670bca29e144b4c1dc1a5836f62ec18c481ebc050d64",
-      "content_checked": "2026-12-10T15:31:56+00:00",
-      "kw_sig": "4f53cda18c2b|4a0e5e262ffd3e867f35670bca29e144b4c1dc1a5836f62ec18c481ebc050d64|Technische vragen PDL Najaarsnota|Technische vragen · portefeuillehouder Idso Brouwer",
-      "changes": [
-        {
-          "at": "2026-12-04T22:46:20+00:00",
-          "type": "Tekst gewijzigd",
-          "summary": "7 zin(nen) toegevoegd of aangepast, 0 verwijderd of vervangen",
-          "added": [
-            "Documenten",
-            "Technische vragen Najaarsnota 2026 (2026-58)",
-            "(Ongelezen)"
-          ],
-          "removed": []
         }
       ],
       "change_type": "Tekst gewijzigd"
@@ -103449,14 +103480,14 @@
   "status": {
     "stedebroec": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-10T16:30:46+00:00",
+        "checked": "2026-12-10T16:45:41+00:00",
         "ok": true,
         "count": 35,
         "new": 0,
         "note": "Laatste 30 dagen: 35 van 35 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Nieuws": {
-        "checked": "2026-12-10T16:30:49+00:00",
+        "checked": "2026-12-10T16:45:43+00:00",
         "ok": true,
         "count": 63,
         "new": 0,
@@ -103464,29 +103495,29 @@
         "error": null
       },
       "In de media": {
-        "checked": "2026-12-10T16:30:49+00:00",
+        "checked": "2026-12-10T16:45:43+00:00",
         "ok": true,
         "note": "Google Nieuws even overgeslagen (te veel verzoeken); straks weer."
       }
     },
     "enkhuizen": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-10T16:30:50+00:00",
+        "checked": "2026-12-10T16:45:45+00:00",
         "ok": true,
         "count": 110,
         "new": 0,
         "note": "Laatste 30 dagen: 110 van 110 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Raadsstukken": {
-        "checked": "2026-12-10T16:31:07+00:00",
+        "checked": "2026-12-10T16:45:45+00:00",
         "ok": true,
-        "count": 1,
+        "count": 0,
         "new": 0,
         "error": null,
-        "note": "gemeenteraad.enkhuizen.nl (GO. vergaderen). 1 vergaderpagina's bijgewerkt, 12 vergaderingen tussen 2026-10-11 en 2027-01-24, 112 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
+        "note": "gemeenteraad.enkhuizen.nl (GO. vergaderen). 0 vergaderpagina's bijgewerkt, 12 vergaderingen tussen 2026-10-11 en 2027-01-24, 112 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
       },
       "Nieuws": {
-        "checked": "2026-12-10T16:31:16+00:00",
+        "checked": "2026-12-10T16:45:55+00:00",
         "ok": true,
         "count": 64,
         "new": 0,
@@ -103494,12 +103525,12 @@
         "error": null
       },
       "In de media": {
-        "checked": "2026-12-10T16:31:16+00:00",
+        "checked": "2026-12-10T16:45:55+00:00",
         "ok": true,
         "note": "Google Nieuws even overgeslagen (te veel verzoeken); straks weer."
       },
       "Raadsinstrumenten": {
-        "checked": "2026-12-10T16:31:14+00:00",
+        "checked": "2026-12-10T16:45:52+00:00",
         "ok": true,
         "count": 55,
         "new": 0,
@@ -103509,22 +103540,22 @@
     },
     "drechterland": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-10T16:31:16+00:00",
+        "checked": "2026-12-10T16:45:55+00:00",
         "ok": true,
         "count": 50,
         "new": 0,
         "note": "Laatste 30 dagen: 50 van 50 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Raadsstukken": {
-        "checked": "2026-12-10T16:31:31+00:00",
+        "checked": "2026-12-10T16:45:55+00:00",
         "ok": true,
-        "count": 1,
+        "count": 0,
         "new": 0,
         "error": null,
-        "note": "gemeenteraad.drechterland.nl (GO. vergaderen). 1 vergaderpagina's bijgewerkt, 14 vergaderingen tussen 2026-10-11 en 2027-01-24, 159 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
+        "note": "gemeenteraad.drechterland.nl (GO. vergaderen). 0 vergaderpagina's bijgewerkt, 14 vergaderingen tussen 2026-10-11 en 2027-01-24, 159 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
       },
       "Nieuws": {
-        "checked": "2026-12-10T16:31:38+00:00",
+        "checked": "2026-12-10T16:46:04+00:00",
         "ok": true,
         "count": 63,
         "new": 0,
@@ -103532,15 +103563,15 @@
         "error": null
       },
       "In de media": {
-        "checked": "2026-12-10T16:31:38+00:00",
+        "checked": "2026-12-10T16:46:04+00:00",
         "ok": true,
         "note": "Google Nieuws even overgeslagen (te veel verzoeken); straks weer."
       },
       "Raadsinstrumenten": {
-        "checked": "2026-12-10T16:31:36+00:00",
+        "checked": "2026-12-10T16:46:01+00:00",
         "ok": true,
         "count": 54,
-        "new": 0,
+        "new": 1,
         "error": null,
         "note": "Overzichten op gemeenteraad.drechterland.nl: raadsbrieven (in de kolom College), schriftelijke en technische vragen, moties, amendementen, toezeggingen en ingekomen stukken. Steeds de 10 laatst bijgewerkte per overzicht."
       }
@@ -103555,25 +103586,25 @@
         "note": "open.overheid.nl (Woo-publicaties, laatste 45 dagen): alles wat de drie gemeenten openbaar maken, plus documenten van andere overheden met een van de plaatsen in titel of omschrijving. Eén keer per uur."
       },
       "Termijn raadsvragen": {
-        "checked": "2026-12-10T16:31:38+00:00",
+        "checked": "2026-12-10T16:46:04+00:00",
         "ok": true,
         "count": 0,
         "note": "0 raadsvragen staan langer open dan de termijn uit het reglement van orde (Medemblik en Opmeer: 30 dagen). Een uitstelbericht aan de vragensteller is in het portaal niet te zien."
       },
       "Documentcontrole": {
-        "checked": "2026-12-10T16:31:40+00:00",
+        "checked": "2026-12-10T16:46:07+00:00",
         "ok": true,
-        "count": 2,
+        "count": 3,
         "errors": 0,
-        "note": "2 documenten gecontroleerd (1 pdf), 727 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
+        "note": "3 documenten gecontroleerd (2 pdf), 728 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
       },
       "Trefwoorden": {
-        "checked": "2026-12-10T16:31:40+00:00",
+        "checked": "2026-12-10T16:46:07+00:00",
         "ok": true,
         "note": "Nog geen trefwoorden ingesteld (trefwoorden.txt). Deze run 0 stukken doorzocht, 0 nieuwe treffer(s). Gezocht wordt in titel, omschrijving en de volledige tekst van pdf’s, pagina’s en bijlagen."
       },
       "Meldingen": {
-        "checked": "2026-12-10T16:31:40+00:00",
+        "checked": "2026-12-10T16:46:07+00:00",
         "ok": true,
         "note": "Pushmeldingen niet ingesteld (geheim NTFY_TOPIC ontbreekt). Dagelijkse e-mail niet ingesteld (geheimen MAIL_USER en MAIL_APP_PASSWORD ontbreken).",
         "error": null
