@@ -5,6 +5,26 @@
     "stedebroec"
   ],
   "items": {
+    "cbbe37e2444d47f52d19facb244a8c0c1ae47e88dc4a2a19b0ce64497fdeb8b7": {
+      "title": "Vergunning verleend voor Westfries Bierfestival aan Dr. Nuijensstraat 14b in Westwoud",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOWUM5WkNLM2ZmeU9zS2wxdGpoZ1V6RE82WnctMzctMmRmMEJ2WXpxTnZBZm40OElrNTFFb0ZTZ3g5UmV6eFZyOVNfTzJYbGVNdkhSNGp6SlljbGU3TVJ3cnZWc2MzaVpTMHppM0prYUFiTFgwS1dFNUMtQkpUOXpIYU9LeEpMX3pOVlNaVjNpaGIwT19DMkQxLWF1OE1YZVB6RzRZaGdyODNERkw1S3RtNFBaeGZZdU5RUF93bGxNYU5vaWdoMmhtQU9tWkNKV1ZPRzI3Tw?oc=5",
+      "source": "In de media",
+      "gemeente": "drechterland",
+      "first_seen": "2026-12-10T10:46:10+00:00",
+      "updated": "2026-12-10T10:46:10+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "kind": "media",
+      "media_bron": "OnsWestfriesland",
+      "media_match": "kop",
+      "last_seen": "2026-12-10",
+      "doc_date": "2026-12-10",
+      "doc_date_label": "publicatiedatum",
+      "published_at": "2026-12-10T00:00+01:00",
+      "published_at_source": "Google Nieuws",
+      "kw_sig": "4f53cda18c2b||Vergunning verleend voor Westfries Bierfestival aan Dr. Nuijensstraat 14b in Westwoud|"
+    },
     "420ba012dfbeaaa8927e1f35dd5c6f27af5fd8a8f451194844e50ea1aa6cdc3f": {
       "title": "De krant van deze week staat online!",
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQZ3MzQi0wLTFxRFpLZ2lOY1R6THVjQjZoNHowY25hNjZpVC1ydld5bVd0TGlVQTRhcnFSOEZWMWZrTHFQRTRZbmRWa09HX1lnUDJwN2UzNjV4eXJmX3NvUmpzdE5namM2MURBUnlDWEtxYXUxcmllZkpfRFgyU3ppcnBiQnQ1b1pLeFI2TldTWFBIQ1E?oc=5",
@@ -3462,7 +3482,7 @@
       "excerpt": "Commissie Sociaal Domein Financien Bedrijfsvoering SFB 9 december 2026 20:00 · agendapunt 6 Najaarsnota 2026 · Raadsvoorstel · ook in 3 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "065075ff47c6973737f1e4e8e33904488d1d12fff9648399fb6b6b3538e41c57",
-      "content_checked": "2026-12-10T04:31:52+00:00",
+      "content_checked": "2026-12-10T10:46:14+00:00",
       "kw_sig": "4f53cda18c2b|065075ff47c6973737f1e4e8e33904488d1d12fff9648399fb6b6b3538e41c57|Najaarsnota 2026 aangepast - raadsVOORSTEL|Commissie Sociaal Domein Financien Bedrijfsvoering SFB 9 december 2026 20:00 · agendapunt 6 Najaarsnota 2026 · Raadsvoorstel · ook in 3 andere vergadering(en)"
     },
     "cbadb622e81944ff9c8b8be252cbf2022fe3a451a990bd74c47ce564e23debdb": {
@@ -28093,7 +28113,7 @@
       "go_seen": true,
       "missing_count": 0,
       "text_hash": "542871a562f721ad9a48e27bb702bd772294c3ef0c2e849bcdaf686e539d9c11",
-      "content_checked": "2026-12-10T04:31:51+00:00",
+      "content_checked": "2026-12-10T10:46:13+00:00",
       "kw_sig": "4f53cda18c2b|542871a562f721ad9a48e27bb702bd772294c3ef0c2e849bcdaf686e539d9c11|Schriftelijke vragen SPD toekomst en gemeentelijke betrokkenheid bij de buurtbus|Schriftelijke vragen · portefeuillehouder M.H. Have",
       "changes": [
         {
@@ -101879,14 +101899,14 @@
   "status": {
     "stedebroec": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-10T10:30:43+00:00",
+        "checked": "2026-12-10T10:45:43+00:00",
         "ok": true,
         "count": 35,
         "new": 0,
         "note": "Laatste 30 dagen: 35 van 35 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Nieuws": {
-        "checked": "2026-12-10T10:30:45+00:00",
+        "checked": "2026-12-10T10:45:45+00:00",
         "ok": true,
         "count": 62,
         "new": 0,
@@ -101894,31 +101914,31 @@
         "error": null
       },
       "In de media": {
-        "checked": "2026-12-10T10:30:47+00:00",
+        "checked": "2026-12-10T10:45:46+00:00",
         "ok": true,
         "count": 13,
-        "new": 1,
+        "new": 0,
         "note": "Google Nieuws, artikelen van de laatste 3 dagen over Stede Broec, Bovenkarspel, Grootebroek, Lutjebroek. Telt mee als de plaats in de kop staat, of als een regionaal medium hem in de tekst noemt."
       }
     },
     "enkhuizen": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-10T10:30:47+00:00",
+        "checked": "2026-12-10T10:45:51+00:00",
         "ok": true,
         "count": 110,
         "new": 0,
         "note": "Laatste 30 dagen: 110 van 110 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Raadsstukken": {
-        "checked": "2026-12-10T10:31:05+00:00",
+        "checked": "2026-12-10T10:45:51+00:00",
         "ok": true,
-        "count": 1,
+        "count": 0,
         "new": 0,
         "error": null,
-        "note": "gemeenteraad.enkhuizen.nl (GO. vergaderen). 1 vergaderpagina's bijgewerkt, 12 vergaderingen tussen 2026-10-11 en 2027-01-24, 112 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
+        "note": "gemeenteraad.enkhuizen.nl (GO. vergaderen). 0 vergaderpagina's bijgewerkt, 12 vergaderingen tussen 2026-10-11 en 2027-01-24, 112 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
       },
       "Nieuws": {
-        "checked": "2026-12-10T10:31:15+00:00",
+        "checked": "2026-12-10T10:46:00+00:00",
         "ok": true,
         "count": 64,
         "new": 0,
@@ -101926,14 +101946,14 @@
         "error": null
       },
       "In de media": {
-        "checked": "2026-12-10T10:31:16+00:00",
+        "checked": "2026-12-10T10:46:01+00:00",
         "ok": true,
         "count": 28,
         "new": 0,
         "note": "Google Nieuws, artikelen van de laatste 3 dagen over Enkhuizen. Telt mee als de plaats in de kop staat, of als een regionaal medium hem in de tekst noemt."
       },
       "Raadsinstrumenten": {
-        "checked": "2026-12-10T10:31:13+00:00",
+        "checked": "2026-12-10T10:45:58+00:00",
         "ok": true,
         "count": 55,
         "new": 0,
@@ -101943,22 +101963,22 @@
     },
     "drechterland": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-10T10:31:17+00:00",
+        "checked": "2026-12-10T10:46:02+00:00",
         "ok": true,
         "count": 50,
         "new": 0,
         "note": "Laatste 30 dagen: 50 van 50 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Raadsstukken": {
-        "checked": "2026-12-10T10:31:32+00:00",
+        "checked": "2026-12-10T10:46:02+00:00",
         "ok": true,
-        "count": 1,
-        "new": 2,
+        "count": 0,
+        "new": 0,
         "error": null,
-        "note": "gemeenteraad.drechterland.nl (GO. vergaderen). 1 vergaderpagina's bijgewerkt, 14 vergaderingen tussen 2026-10-11 en 2027-01-24, 159 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
+        "note": "gemeenteraad.drechterland.nl (GO. vergaderen). 0 vergaderpagina's bijgewerkt, 14 vergaderingen tussen 2026-10-11 en 2027-01-24, 159 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
       },
       "Nieuws": {
-        "checked": "2026-12-10T10:31:39+00:00",
+        "checked": "2026-12-10T10:46:09+00:00",
         "ok": true,
         "count": 62,
         "new": 0,
@@ -101966,14 +101986,14 @@
         "error": null
       },
       "In de media": {
-        "checked": "2026-12-10T10:31:42+00:00",
+        "checked": "2026-12-10T10:46:12+00:00",
         "ok": true,
         "count": 17,
         "new": 1,
         "note": "Google Nieuws, artikelen van de laatste 3 dagen over Drechterland, Hem, Hoogkarspel, Oosterblokker, Oosterleek, Schellinkhout, Venhuizen, Westwoud, Wijdenes. Telt mee als de plaats in de kop staat, of als een regionaal medium hem in de tekst noemt."
       },
       "Raadsinstrumenten": {
-        "checked": "2026-12-10T10:31:37+00:00",
+        "checked": "2026-12-10T10:46:07+00:00",
         "ok": true,
         "count": 54,
         "new": 0,
@@ -101991,25 +102011,25 @@
         "note": "open.overheid.nl (Woo-publicaties, laatste 45 dagen): alles wat de drie gemeenten openbaar maken, plus documenten van andere overheden met een van de plaatsen in titel of omschrijving. Eén keer per uur."
       },
       "Termijn raadsvragen": {
-        "checked": "2026-12-10T10:31:42+00:00",
+        "checked": "2026-12-10T10:46:12+00:00",
         "ok": true,
         "count": 0,
         "note": "0 raadsvragen staan langer open dan de termijn uit het reglement van orde (Medemblik en Opmeer: 30 dagen). Een uitstelbericht aan de vragensteller is in het portaal niet te zien."
       },
       "Documentcontrole": {
-        "checked": "2026-12-10T10:31:43+00:00",
+        "checked": "2026-12-10T10:46:14+00:00",
         "ok": true,
         "count": 2,
         "errors": 0,
-        "note": "2 documenten gecontroleerd (2 pdf), 717 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
+        "note": "2 documenten gecontroleerd (1 pdf), 717 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
       },
       "Trefwoorden": {
-        "checked": "2026-12-10T10:31:43+00:00",
+        "checked": "2026-12-10T10:46:14+00:00",
         "ok": true,
         "note": "Nog geen trefwoorden ingesteld (trefwoorden.txt). Deze run 0 stukken doorzocht, 0 nieuwe treffer(s). Gezocht wordt in titel, omschrijving en de volledige tekst van pdf’s, pagina’s en bijlagen."
       },
       "Meldingen": {
-        "checked": "2026-12-10T10:31:43+00:00",
+        "checked": "2026-12-10T10:46:14+00:00",
         "ok": true,
         "note": "Pushmeldingen niet ingesteld (geheim NTFY_TOPIC ontbreekt). Dagelijkse e-mail niet ingesteld (geheimen MAIL_USER en MAIL_APP_PASSWORD ontbreken).",
         "error": null
