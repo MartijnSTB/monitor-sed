@@ -45943,7 +45943,7 @@
       "excerpt": "Raadsvergadering 24 november 2026 20:00 · agendapunt 11* Rekenkameronderzoek “Huisvesting van arbeidsmigranten in de SED-gemeenten” · Raadsbesluit",
       "missing_count": 0,
       "text_hash": "64cc44ca6596599e58bb0b85b65e5e81c85d5aa3a485fd68eb12fe4dc19346b9",
-      "content_checked": "2026-12-09T19:03:23+00:00",
+      "content_checked": "2026-12-10T19:16:15+00:00",
       "kw_sig": "4f53cda18c2b|64cc44ca6596599e58bb0b85b65e5e81c85d5aa3a485fd68eb12fe4dc19346b9|Rekenkameronderzoek arbeidsmigranten - raadsBESLUIT|Raadsvergadering 24 november 2026 20:00 · agendapunt 11* Rekenkameronderzoek “Huisvesting van arbeidsmigranten in de SED-gemeenten” · Raadsbesluit",
       "changes": [
         {
@@ -97103,7 +97103,7 @@
       "excerpt": "Raadsvergadering 24 november 2026 20:00 · agendapunt 10 Actualisatie Bodemkwaliteitskaart en Handreiking bodembeheer · Raadsstukken",
       "missing_count": 0,
       "file_hash": "groot|inline; filename=\"Bijlage-1-Bodemkwaliteitskaart-Regio-Noord-Holland-incl.-BFKK-compressed.pdf\"|6c1398a815d6b4e908f41db7eccce95703a8e22b62414c228a6b3a7dc655f04d",
-      "content_checked": "2026-12-09T19:03:19+00:00",
+      "content_checked": "2026-12-10T19:16:09+00:00",
       "kw_sig": "4f53cda18c2b||Bijlage 1 Bodemkwaliteitskaart Regio Noord-Holland (incl. BFKK)|Raadsvergadering 24 november 2026 20:00 · agendapunt 10 Actualisatie Bodemkwaliteitskaart en Handreiking bodembeheer · Raadsstukken"
     },
     "5a0abec4998b5f10314dfe1352c0f360f399f027a11b7be34cbdd917f7e2bc00": {
@@ -97134,7 +97134,7 @@
       "excerpt": "Raadsvergadering 24 november 2026 20:00 · agendapunt 10 Actualisatie Bodemkwaliteitskaart en Handreiking bodembeheer · Raadsstukken",
       "missing_count": 0,
       "file_hash": "groot|inline; filename=\"Bijlage-2-Handreiking-bodembeheer-regio-Noord-Holland.pdf\"|8f6413e45f18e1ba70bbff0990a5f7ce16cff454ec9cf895ac84d24f5736d766",
-      "content_checked": "2026-12-09T19:03:22+00:00",
+      "content_checked": "2026-12-10T19:16:13+00:00",
       "kw_sig": "4f53cda18c2b||Bijlage 2 Handreiking bodembeheer regio Noord-Holland|Raadsvergadering 24 november 2026 20:00 · agendapunt 10 Actualisatie Bodemkwaliteitskaart en Handreiking bodembeheer · Raadsstukken"
     },
     "53c94442492e06e6054d486af987f0f4614c7d12054144b809360aea4e7fab1c": {
@@ -97165,7 +97165,7 @@
       "excerpt": "Raadsvergadering 24 november 2026 20:00 · agendapunt 11* Rekenkameronderzoek “Huisvesting van arbeidsmigranten in de SED-gemeenten” · Raadsstukken",
       "missing_count": 0,
       "text_hash": "0d3ca56efe1d37693064825fe265a4b8c4bc51ef22b98951f99e14e7f9c81a66",
-      "content_checked": "2026-12-09T19:03:26+00:00",
+      "content_checked": "2026-12-10T19:16:18+00:00",
       "kw_sig": "4f53cda18c2b|0d3ca56efe1d37693064825fe265a4b8c4bc51ef22b98951f99e14e7f9c81a66|Rekenkameronderzoek arbeidsmigranten Enkhuizen|Raadsvergadering 24 november 2026 20:00 · agendapunt 11* Rekenkameronderzoek “Huisvesting van arbeidsmigranten in de SED-gemeenten” · Raadsstukken"
     },
     "eae3d138204acad4e9180dde29ddb66513ff170ef6acbe141c5bcb166ea9918f": {
@@ -103932,14 +103932,14 @@
   "status": {
     "stedebroec": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-10T19:01:50+00:00",
+        "checked": "2026-12-10T19:15:35+00:00",
         "ok": true,
         "count": 35,
         "new": 0,
         "note": "Laatste 30 dagen: 35 van 35 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Nieuws": {
-        "checked": "2026-12-10T19:01:52+00:00",
+        "checked": "2026-12-10T19:15:37+00:00",
         "ok": true,
         "count": 63,
         "new": 0,
@@ -103947,29 +103947,29 @@
         "error": null
       },
       "In de media": {
-        "checked": "2026-12-10T19:01:52+00:00",
+        "checked": "2026-12-10T19:15:37+00:00",
         "ok": true,
         "note": "Google Nieuws even overgeslagen (te veel verzoeken); straks weer."
       }
     },
     "enkhuizen": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-10T19:02:15+00:00",
+        "checked": "2026-12-10T19:15:38+00:00",
         "ok": true,
         "count": 110,
         "new": 0,
         "note": "Laatste 30 dagen: 110 van 110 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Raadsstukken": {
-        "checked": "2026-12-10T19:02:37+00:00",
+        "checked": "2026-12-10T19:15:38+00:00",
         "ok": true,
-        "count": 3,
+        "count": 0,
         "new": 0,
         "error": null,
-        "note": "gemeenteraad.enkhuizen.nl (GO. vergaderen). 3 vergaderpagina's bijgewerkt, 12 vergaderingen tussen 2026-10-11 en 2027-01-24, 112 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
+        "note": "gemeenteraad.enkhuizen.nl (GO. vergaderen). 0 vergaderpagina's bijgewerkt, 12 vergaderingen tussen 2026-10-11 en 2027-01-24, 112 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
       },
       "Nieuws": {
-        "checked": "2026-12-10T19:02:48+00:00",
+        "checked": "2026-12-10T19:15:50+00:00",
         "ok": true,
         "count": 64,
         "new": 0,
@@ -103977,12 +103977,12 @@
         "error": null
       },
       "In de media": {
-        "checked": "2026-12-10T19:02:48+00:00",
+        "checked": "2026-12-10T19:15:50+00:00",
         "ok": true,
         "note": "Google Nieuws even overgeslagen (te veel verzoeken); straks weer."
       },
       "Raadsinstrumenten": {
-        "checked": "2026-12-10T19:02:46+00:00",
+        "checked": "2026-12-10T19:15:48+00:00",
         "ok": true,
         "count": 55,
         "new": 0,
@@ -103992,22 +103992,22 @@
     },
     "drechterland": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-10T19:02:49+00:00",
+        "checked": "2026-12-10T19:15:50+00:00",
         "ok": true,
         "count": 50,
         "new": 0,
         "note": "Laatste 30 dagen: 50 van 50 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Raadsstukken": {
-        "checked": "2026-12-10T19:03:07+00:00",
+        "checked": "2026-12-10T19:15:50+00:00",
         "ok": true,
-        "count": 1,
+        "count": 0,
         "new": 0,
         "error": null,
-        "note": "gemeenteraad.drechterland.nl (GO. vergaderen). 1 vergaderpagina's bijgewerkt, 14 vergaderingen tussen 2026-10-11 en 2027-01-24, 159 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
+        "note": "gemeenteraad.drechterland.nl (GO. vergaderen). 0 vergaderpagina's bijgewerkt, 14 vergaderingen tussen 2026-10-11 en 2027-01-24, 159 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
       },
       "Nieuws": {
-        "checked": "2026-12-10T19:03:15+00:00",
+        "checked": "2026-12-10T19:15:58+00:00",
         "ok": true,
         "count": 63,
         "new": 0,
@@ -104015,12 +104015,12 @@
         "error": null
       },
       "In de media": {
-        "checked": "2026-12-10T19:03:15+00:00",
+        "checked": "2026-12-10T19:15:58+00:00",
         "ok": true,
         "note": "Google Nieuws even overgeslagen (te veel verzoeken); straks weer."
       },
       "Raadsinstrumenten": {
-        "checked": "2026-12-10T19:03:13+00:00",
+        "checked": "2026-12-10T19:15:56+00:00",
         "ok": true,
         "count": 54,
         "new": 0,
@@ -104030,7 +104030,7 @@
     },
     "algemeen": {
       "Woo-publicaties": {
-        "checked": "2026-12-10T18:16:04+00:00",
+        "checked": "2026-12-10T19:16:06+00:00",
         "ok": true,
         "count": 0,
         "new": 0,
@@ -104038,25 +104038,25 @@
         "note": "open.overheid.nl (Woo-publicaties, laatste 45 dagen): alles wat de drie gemeenten openbaar maken, plus documenten van andere overheden met een van de plaatsen in titel of omschrijving. Eén keer per uur."
       },
       "Termijn raadsvragen": {
-        "checked": "2026-12-10T19:03:15+00:00",
+        "checked": "2026-12-10T19:16:06+00:00",
         "ok": true,
         "count": 0,
         "note": "0 raadsvragen staan langer open dan de termijn uit het reglement van orde (Medemblik en Opmeer: 30 dagen). Een uitstelbericht aan de vragensteller is in het portaal niet te zien."
       },
       "Documentcontrole": {
-        "checked": "2026-12-10T19:03:40+00:00",
+        "checked": "2026-12-10T19:16:18+00:00",
         "ok": true,
-        "count": 18,
+        "count": 4,
         "errors": 0,
-        "note": "18 documenten gecontroleerd (7 pdf), 728 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer. 3 pdf zonder tekst deze run."
+        "note": "4 documenten gecontroleerd (1 pdf), 728 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
       },
       "Trefwoorden": {
-        "checked": "2026-12-10T19:03:40+00:00",
+        "checked": "2026-12-10T19:16:18+00:00",
         "ok": true,
         "note": "Nog geen trefwoorden ingesteld (trefwoorden.txt). Deze run 0 stukken doorzocht, 0 nieuwe treffer(s). Gezocht wordt in titel, omschrijving en de volledige tekst van pdf’s, pagina’s en bijlagen."
       },
       "Meldingen": {
-        "checked": "2026-12-10T19:03:40+00:00",
+        "checked": "2026-12-10T19:16:18+00:00",
         "ok": true,
         "note": "Pushmeldingen niet ingesteld (geheim NTFY_TOPIC ontbreekt). Dagelijkse e-mail niet ingesteld (geheimen MAIL_USER en MAIL_APP_PASSWORD ontbreken).",
         "error": null
@@ -104836,7 +104836,7 @@
       "drechterland": "2026-12-10T19:03:05+00:00"
     },
     "elders": {
-      "woo": "2026-12-10T18:15:56+00:00"
+      "woo": "2026-12-10T19:15:58+00:00"
     },
     "termijn_v1": true,
     "keywords": {
