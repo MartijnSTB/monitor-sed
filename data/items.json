@@ -5,6 +5,99 @@
     "stedebroec"
   ],
   "items": {
+    "f75117bcf6376447a40efb1e4590791da78da53231909a07e96fc51444fb4025": {
+      "title": "Koninklijke onderscheiding voor molenaar Freek Kalf tijdens 50-jarig jubileum",
+      "url": "https://www.drechterland.nl/actueel/koninklijke-onderscheiding-voor-molenaar-freek-kalf-tijdens-50-jarig-jubileum",
+      "source": "Nieuws",
+      "gemeente": "drechterland",
+      "first_seen": "2026-11-17T17:53:55+00:00",
+      "updated": "2026-12-11T05:45:57+00:00",
+      "last_change": "2026-12-11T05:45:57+00:00",
+      "hash": "",
+      "revisions": 6,
+      "excerpt": "Een feestelijke én bijzondere mijlpaal voor de Stofmolen in Wijdenes. Tijdens de viering van zijn 50-jarig jubileum als molenaar ontving Freek Kalf een Koninklijke Onderscheiding als blijk van waardering voor zijn uitzonderlijke inzet voor het behoud van de historische Stofmolen en het West-Friese erfgoed. Burgemeester Diepstraten spelde hem de versierselen…",
+      "doc_date": "2026-10-05",
+      "doc_date_label": "publicatiedatum",
+      "published_at": "2026-10-05T10:02:40+00:00",
+      "last_seen": "2026-12-11",
+      "kw_sig": "4f53cda18c2b|1528d8b393fc36f8565011e6d567e286f538fccb2d16eab73558a57a60046dcf|Koninklijke onderscheiding voor molenaar Freek Kalf tijdens 50-jarig jubileum|Een feestelijke én bijzondere mijlpaal voor de Stofmolen in Wijdenes. Tijdens de viering van zijn 50-jarig jubileum als molenaar ontving Freek Kalf een Koninklijke Onderscheiding als blijk van waardering voor zijn uitzonderlijke inzet voor het behoud van de historische Stofmolen en het West-Friese erfgoed. Burgemeester Diepstraten spelde hem de versierselen…",
+      "missing_count": 0,
+      "text_hash": "1528d8b393fc36f8565011e6d567e286f538fccb2d16eab73558a57a60046dcf",
+      "content_checked": "2026-12-11T05:45:57+00:00",
+      "changes": [
+        {
+          "at": "2026-11-21T08:10:40+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "2 zin(nen) toegevoegd of aangepast, 2 verwijderd of vervangen",
+          "added": [
+            "Beheer voormalige vuilstort Westwoud overgedragen",
+            "20 november 2026"
+          ],
+          "removed": [
+            "Gratis kennismakingsclinic Frame Schaatsen in Hoorn",
+            "9 november 2026"
+          ]
+        },
+        {
+          "at": "2026-11-26T04:16:31+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "2 zin(nen) toegevoegd of aangepast, 2 verwijderd of vervangen",
+          "added": [
+            "Het college bezoekt Bouw '85",
+            "25 november 2026"
+          ],
+          "removed": [
+            "Gratis woningcheck van de brandweer voor een veiliger thuis",
+            "10 november 2026"
+          ]
+        },
+        {
+          "at": "2026-11-28T04:31:14+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "4 zin(nen) toegevoegd of aangepast, 4 verwijderd of vervangen",
+          "added": [
+            "Wegafsluiting Dorpsweg Schellinkhout",
+            "27 november 2026",
+            "Vier Little Local regelingen van start"
+          ],
+          "removed": [
+            "Voorkom een woninginbraak: maak het inbrekers niet te makkelijk",
+            "13 november 2026",
+            "COA vraagt vergunning aan voor asielopvanglocatie"
+          ]
+        },
+        {
+          "at": "2026-12-02T05:16:04+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "3 zin(nen) toegevoegd of aangepast, 2 verwijderd of vervangen",
+          "added": [
+            "Op de koffie bij….",
+            "Molen de Krijgsman in Oosterblokker",
+            "1 december 2026"
+          ],
+          "removed": [
+            "Veel belangstelling voor slim omgaan met eigen opgewekte energie",
+            "13 november 2026"
+          ]
+        },
+        {
+          "at": "2026-12-11T05:45:57+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "8 zin(nen) toegevoegd of aangepast, 9 verwijderd of vervangen",
+          "added": [
+            "Begroting 2027: blijven investeren in Drechterland",
+            "10 december 2026",
+            "Openingstijden gemeentehuis in december"
+          ],
+          "removed": [
+            "Anonieme tips cruciaal bij aanpak illegale vuurwerkhandel",
+            "18 november 2026",
+            "Leerlingen blij met vernieuwde schoolzone bij mr."
+          ]
+        }
+      ],
+      "change_type": "Tekst gewijzigd"
+    },
     "4098d270d88f6ef927a23af75776877788d97da5f5cbc280a0a520f9e8a36dd7": {
       "title": "Free Your Mindz",
       "url": "https://www.drechterland.nl/actueel/free-your-mintz",
@@ -9111,7 +9204,7 @@
       "go_seen": true,
       "missing_count": 0,
       "text_hash": "22ffa9efccc5405db35edecad2e90254bb7d0ff7de3b1f93844b856ef30cd2bc",
-      "content_checked": "2026-12-10T23:32:06+00:00",
+      "content_checked": "2026-12-11T05:46:10+00:00",
       "kw_sig": "4f53cda18c2b|22ffa9efccc5405db35edecad2e90254bb7d0ff7de3b1f93844b856ef30cd2bc|Technische vragen SPD - Nota grondbeleid|Technische vragen · portefeuillehouder M.H. Have · afgedaan 2026-12-10",
       "changes": [
         {
@@ -15941,7 +16034,7 @@
       "excerpt": "Commissie Sociaal Domein Financien Bedrijfsvoering SFB 9 december 2026 20:00 · agendapunt 7 Belastingverordeningen 2027 · Raadsbesluit · ook in 3 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "847cede0fa69a5843c9ac1b230179cb95af25f9e370bfbca7a3f6c3e69a7cf83",
-      "content_checked": "2026-12-10T23:32:02+00:00",
+      "content_checked": "2026-12-11T05:46:06+00:00",
       "kw_sig": "4f53cda18c2b|847cede0fa69a5843c9ac1b230179cb95af25f9e370bfbca7a3f6c3e69a7cf83|8.1 Tarieventabel haven- en liggelden Enkhuizen 2027 aangepast|Commissie Sociaal Domein Financien Bedrijfsvoering SFB 9 december 2026 20:00 · agendapunt 7 Belastingverordeningen 2027 · Raadsbesluit · ook in 3 andere vergadering(en)",
       "changes": [
         {
@@ -18090,7 +18183,7 @@
       "go_seen": true,
       "missing_count": 0,
       "text_hash": "a5e8f28f9e982541dbd76a9d8da4ee43f24b8d41ebacdd29ae51aff5679d6af5",
-      "content_checked": "2026-12-10T23:32:03+00:00",
+      "content_checked": "2026-12-11T05:46:07+00:00",
       "kw_sig": "4f53cda18c2b|a5e8f28f9e982541dbd76a9d8da4ee43f24b8d41ebacdd29ae51aff5679d6af5|Raadsbrief beantwoording schriftelijke vragen VVD m.b.t. lekkage De Westwijzer Westwoud|Raadsbrief · afgedaan 2026-12-09"
     },
     "88a7cadf4fdede7d9c4b6ed4b9aaf24fa7baae4f979d7814d81991c46c644709": {
@@ -18113,7 +18206,7 @@
       "go_seen": true,
       "missing_count": 0,
       "text_hash": "df106e3bfa0a9fd2fdb7e24c435267a67f74673de5066981e711847e6593da59",
-      "content_checked": "2026-12-10T23:32:05+00:00",
+      "content_checked": "2026-12-11T05:46:09+00:00",
       "kw_sig": "4f53cda18c2b|df106e3bfa0a9fd2fdb7e24c435267a67f74673de5066981e711847e6593da59|Raadsinformatiebrief Meerjarenagenda 2026-2030 Arbeidsmarktregio Noord-Holland Noord|Raadsbrief · afgedaan 2026-12-09"
     },
     "fddc457b513bd0c1a7945132c0b7e3c7e544e898cc18ca23f269fe07106219f9": {
@@ -19071,7 +19164,7 @@
       "excerpt": "Commissie Sociaal Domein Financien Bedrijfsvoering SFB 9 december 2026 20:00 · agendapunt 6 Najaarsnota 2026 · Raadsbesluit · ook in 3 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "6527dec22e0f112ebf9fb37faf84dad7acafe4a6584f0ac424b9b01328d11cef",
-      "content_checked": "2026-12-10T23:31:58+00:00",
+      "content_checked": "2026-12-11T05:46:03+00:00",
       "kw_sig": "4f53cda18c2b|6527dec22e0f112ebf9fb37faf84dad7acafe4a6584f0ac424b9b01328d11cef|Najaarsnota 2026 aangepast - raadsBESLUIT|Commissie Sociaal Domein Financien Bedrijfsvoering SFB 9 december 2026 20:00 · agendapunt 6 Najaarsnota 2026 · Raadsbesluit · ook in 3 andere vergadering(en)"
     },
     "481ae1d65feec5db342c08bd6549cbe86d51f26e7e970627fe388b2627b75f24": {
@@ -19117,7 +19210,7 @@
       "excerpt": "Commissie Sociaal Domein Financien Bedrijfsvoering SFB 9 december 2026 20:00 · agendapunt 7 Belastingverordeningen 2027 · Raadsstukken · ook in 3 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "ea5f33526c2ff069d68ab4865bece55c28e0e5b7694e67d2abbc73fe778202b4",
-      "content_checked": "2026-12-10T23:31:59+00:00",
+      "content_checked": "2026-12-11T05:46:04+00:00",
       "kw_sig": "4f53cda18c2b|ea5f33526c2ff069d68ab4865bece55c28e0e5b7694e67d2abbc73fe778202b4|Addendum voor raadsvergadering van 15 december 2026|Commissie Sociaal Domein Financien Bedrijfsvoering SFB 9 december 2026 20:00 · agendapunt 7 Belastingverordeningen 2027 · Raadsstukken · ook in 3 andere vergadering(en)"
     },
     "a961f1da9d9ce0c8d98af46fd9283fb4d75bb1269eba6b57a151b9b5abd20efc": {
@@ -19163,7 +19256,7 @@
       "excerpt": "Commissie Sociaal Domein Financien Bedrijfsvoering SFB 9 december 2026 20:00 · agendapunt 7 Belastingverordeningen 2027 · Raadsvoorstel · ook in 3 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "8780205feb8a65abc61a68939e8cd5cf95afebbb3822d2491b93330f0f264b96",
-      "content_checked": "2026-12-10T23:32:00+00:00",
+      "content_checked": "2026-12-11T05:46:05+00:00",
       "kw_sig": "4f53cda18c2b|8780205feb8a65abc61a68939e8cd5cf95afebbb3822d2491b93330f0f264b96|Belastingmaatregelen Enkhuizen 2027 aangepast - raadsVOORSTEL|Commissie Sociaal Domein Financien Bedrijfsvoering SFB 9 december 2026 20:00 · agendapunt 7 Belastingverordeningen 2027 · Raadsvoorstel · ook in 3 andere vergadering(en)"
     },
     "a355a241adb3678e54d0c4b0230866212fb6e0cbdf10e407bfb1f45de2a935b1": {
@@ -19209,7 +19302,7 @@
       "excerpt": "Commissie Sociaal Domein Financien Bedrijfsvoering SFB 9 december 2026 20:00 · agendapunt 7 Belastingverordeningen 2027 · Raadsbesluit · ook in 3 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "84f7c7ab992c0bc814ae9c7cc40a9a1a790237b43858848a985f1c0c28ef6533",
-      "content_checked": "2026-12-10T23:32:04+00:00",
+      "content_checked": "2026-12-11T05:46:08+00:00",
       "kw_sig": "4f53cda18c2b|84f7c7ab992c0bc814ae9c7cc40a9a1a790237b43858848a985f1c0c28ef6533|12. Verordening toeristenbelasting Enkhuizen 2027 aangepast|Commissie Sociaal Domein Financien Bedrijfsvoering SFB 9 december 2026 20:00 · agendapunt 7 Belastingverordeningen 2027 · Raadsbesluit · ook in 3 andere vergadering(en)"
     },
     "4aefa9f3cfeda3e072fbdf1ac213c0a5e3b1bbae199139494e0729403b649ecb": {
@@ -27683,7 +27776,7 @@
       "go_seen": true,
       "missing_count": 0,
       "text_hash": "213e8367a0ee6de69f05db8e6763ae7e03c69b08d04b3d90ab69d483a58eeaee",
-      "content_checked": "2026-12-10T23:32:08+00:00",
+      "content_checked": "2026-12-11T05:46:11+00:00",
       "kw_sig": "4f53cda18c2b|213e8367a0ee6de69f05db8e6763ae7e03c69b08d04b3d90ab69d483a58eeaee|21. Brief cvdK aan gemeenten regio Noord-Holland Noord inzake provinciaal verslag asielopvang NH - tweede cyclus spreidingswet|Ingekomen stukken · afgedaan 2026-12-15",
       "changes": [
         {
@@ -30761,84 +30854,6 @@
       "plaats": "Enkhuizen",
       "kw_sig": "4f53cda18c2b||Kennisgeving ontvangst aanvraag Omgevingsvergunning, Exterpad 33, 1601RB Enkhuizen|Betreft: Aanvraag op locatie Exterpad 33, 1601RB Enkhuizen"
     },
-    "f75117bcf6376447a40efb1e4590791da78da53231909a07e96fc51444fb4025": {
-      "title": "Koninklijke onderscheiding voor molenaar Freek Kalf tijdens 50-jarig jubileum",
-      "url": "https://www.drechterland.nl/actueel/koninklijke-onderscheiding-voor-molenaar-freek-kalf-tijdens-50-jarig-jubileum",
-      "source": "Nieuws",
-      "gemeente": "drechterland",
-      "first_seen": "2026-11-17T17:53:55+00:00",
-      "updated": "2026-12-02T05:16:04+00:00",
-      "last_change": "2026-12-02T05:16:04+00:00",
-      "hash": "",
-      "revisions": 5,
-      "excerpt": "Een feestelijke én bijzondere mijlpaal voor de Stofmolen in Wijdenes. Tijdens de viering van zijn 50-jarig jubileum als molenaar ontving Freek Kalf een Koninklijke Onderscheiding als blijk van waardering voor zijn uitzonderlijke inzet voor het behoud van de historische Stofmolen en het West-Friese erfgoed. Burgemeester Diepstraten spelde hem de versierselen…",
-      "doc_date": "2026-10-05",
-      "doc_date_label": "publicatiedatum",
-      "published_at": "2026-10-05T10:02:40+00:00",
-      "last_seen": "2026-12-11",
-      "kw_sig": "4f53cda18c2b|121d4da5191f50f13e81bbe0afd53837bcf54ee12bd53d7ef2074fe7e98a233b|Koninklijke onderscheiding voor molenaar Freek Kalf tijdens 50-jarig jubileum|Een feestelijke én bijzondere mijlpaal voor de Stofmolen in Wijdenes. Tijdens de viering van zijn 50-jarig jubileum als molenaar ontving Freek Kalf een Koninklijke Onderscheiding als blijk van waardering voor zijn uitzonderlijke inzet voor het behoud van de historische Stofmolen en het West-Friese erfgoed. Burgemeester Diepstraten spelde hem de versierselen…",
-      "missing_count": 0,
-      "text_hash": "121d4da5191f50f13e81bbe0afd53837bcf54ee12bd53d7ef2074fe7e98a233b",
-      "content_checked": "2026-12-04T05:32:01+00:00",
-      "changes": [
-        {
-          "at": "2026-11-21T08:10:40+00:00",
-          "type": "Tekst gewijzigd",
-          "summary": "2 zin(nen) toegevoegd of aangepast, 2 verwijderd of vervangen",
-          "added": [
-            "Beheer voormalige vuilstort Westwoud overgedragen",
-            "20 november 2026"
-          ],
-          "removed": [
-            "Gratis kennismakingsclinic Frame Schaatsen in Hoorn",
-            "9 november 2026"
-          ]
-        },
-        {
-          "at": "2026-11-26T04:16:31+00:00",
-          "type": "Tekst gewijzigd",
-          "summary": "2 zin(nen) toegevoegd of aangepast, 2 verwijderd of vervangen",
-          "added": [
-            "Het college bezoekt Bouw '85",
-            "25 november 2026"
-          ],
-          "removed": [
-            "Gratis woningcheck van de brandweer voor een veiliger thuis",
-            "10 november 2026"
-          ]
-        },
-        {
-          "at": "2026-11-28T04:31:14+00:00",
-          "type": "Tekst gewijzigd",
-          "summary": "4 zin(nen) toegevoegd of aangepast, 4 verwijderd of vervangen",
-          "added": [
-            "Wegafsluiting Dorpsweg Schellinkhout",
-            "27 november 2026",
-            "Vier Little Local regelingen van start"
-          ],
-          "removed": [
-            "Voorkom een woninginbraak: maak het inbrekers niet te makkelijk",
-            "13 november 2026",
-            "COA vraagt vergunning aan voor asielopvanglocatie"
-          ]
-        },
-        {
-          "at": "2026-12-02T05:16:04+00:00",
-          "type": "Tekst gewijzigd",
-          "summary": "3 zin(nen) toegevoegd of aangepast, 2 verwijderd of vervangen",
-          "added": [
-            "Op de koffie bij….",
-            "Molen de Krijgsman in Oosterblokker",
-            "1 december 2026"
-          ],
-          "removed": [
-            "Veel belangstelling voor slim omgaan met eigen opgewekte energie",
-            "13 november 2026"
-          ]
-        }
-      ],
-      "change_type": "Tekst gewijzigd"
-    },
     "678b489d69946669ad81c9d3441ca269e2365b3ee2e1a7277c29b30605fcd6ee": {
       "title": "Hybride warmtepomp mogelijk verplicht vanaf 2029: tienduizenden ketels in Noord-Holland aan vervanging toe",
       "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPXzh2M0s3MFd2Zk9pRzJoWUdvZWZUdWNQZGxobmFwZ2Z5VFVEaGpmVUlic2dNOE1MVXNEYVU4WTY4ZGlLMG03U2M4QUZIc0VkOHlvSUVPLXduTXRhZHNIcWJRLU9fTEljZXlpVjVGZGFob0xTVXlRRUUyZ0xPeGxKYUNMVElLMy1aMnZsdm1TTmFJcjNycWJ4NmhpMXgwTjRzTVpNZnNUQzVSRjJuU0ZFcUZ1UnZxUVh6V29xTWdmc3pWMjNGSDd0cm44dWlCRGNOWWM3X203N1dVZC02RHNjSWZ1dDVNQTlvTEhR?oc=5",
@@ -31308,7 +31323,7 @@
       "go_seen": true,
       "missing_count": 0,
       "text_hash": "015b42afdeaa57d148df7622510d6b25cf40474d5913adae556c36ea9feebfa0",
-      "content_checked": "2026-12-10T23:32:09+00:00",
+      "content_checked": "2026-12-11T05:46:12+00:00",
       "kw_sig": "4f53cda18c2b|015b42afdeaa57d148df7622510d6b25cf40474d5913adae556c36ea9feebfa0|Nieuwsbrief Oorlogsmuseum Medemblik - november 2026|Ingekomen stukken"
     },
     "06c807d1d9d4d6e8fa1671e19b563eda34be4788385444d405cf5d54c284574a": {
@@ -52723,7 +52738,7 @@
       "kind": "vergadering",
       "doc_date": "2026-12-01",
       "doc_date_label": "vergaderdatum",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "kw_sig": "4f53cda18c2b||Commissie Sociaal Domein Financien Bedrijfsvoering SFB 1 december 2026 20:00|",
       "changes": [
         {
@@ -92774,7 +92789,7 @@
       "kw_sig": "4f53cda18c2b|af3e4a147a0db1ce19fcc7400aeacf8db92315e8da2a9c2071cb7d83b5e68a84|RV TAM-IMRO afwaardering bedrijventerrein de Wijzend (2026-41)|Rondetafelgesprekken 5 oktober 2026 20:00 · agendapunt 1 Vaststelling TAM-IMRO Omgevingsplan afwaardering bedrijventerrein De Wijzend (2026-41) · Raadsvoorstel · ook in 1 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "af3e4a147a0db1ce19fcc7400aeacf8db92315e8da2a9c2071cb7d83b5e68a84",
-      "content_checked": "2026-12-04T05:32:02+00:00"
+      "content_checked": "2026-12-11T05:45:59+00:00"
     },
     "5bd5602b92505ff5e6b69e05f9404ec63a5906b8983398aeaf2060983ac4d1ff": {
       "title": "RB TAM-IMRO afwaardering bedrijventerrein de Wijzend (2026-41)",
@@ -92810,7 +92825,7 @@
       "kw_sig": "4f53cda18c2b|9dc0564211df04045daefdf60e954d4eddb54e72a3bddb1fcbcb7356d81fdf22|RB TAM-IMRO afwaardering bedrijventerrein de Wijzend (2026-41)|Rondetafelgesprekken 5 oktober 2026 20:00 · agendapunt 1 Vaststelling TAM-IMRO Omgevingsplan afwaardering bedrijventerrein De Wijzend (2026-41) · Raadsbesluit · ook in 1 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "9dc0564211df04045daefdf60e954d4eddb54e72a3bddb1fcbcb7356d81fdf22",
-      "content_checked": "2026-12-04T05:32:03+00:00"
+      "content_checked": "2026-12-11T05:46:00+00:00"
     },
     "80f06d6d9dfff1788ca50e991d3036df4605241dd5d5f8991eba10b164b31b46": {
       "title": "B1 Plankaart TAM-IMRO Omgevingsplan De Wijzend",
@@ -92846,7 +92861,7 @@
       "kw_sig": "4f53cda18c2b|96cb13b07b7d6671fd9bf09715f55de57f93cab3747f8787bcbb0d42acf23ef1|B1 Plankaart TAM-IMRO Omgevingsplan De Wijzend|Rondetafelgesprekken 5 oktober 2026 20:00 · agendapunt 1 Vaststelling TAM-IMRO Omgevingsplan afwaardering bedrijventerrein De Wijzend (2026-41) · Overige bijlagen · ook in 1 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "96cb13b07b7d6671fd9bf09715f55de57f93cab3747f8787bcbb0d42acf23ef1",
-      "content_checked": "2026-12-04T05:32:05+00:00"
+      "content_checked": "2026-12-11T05:46:02+00:00"
     },
     "be6119a157793aaab14a5f58979550bd6601687387dfea0432da5483f59d9f59": {
       "title": "B2 Toelichting-regels TAM-Omgevingsplan De Wijzend",
@@ -105396,14 +105411,14 @@
   "status": {
     "stedebroec": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-11T05:30:44+00:00",
+        "checked": "2026-12-11T05:45:34+00:00",
         "ok": true,
         "count": 33,
         "new": 0,
         "note": "Laatste 30 dagen: 33 van 33 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Nieuws": {
-        "checked": "2026-12-11T05:30:47+00:00",
+        "checked": "2026-12-11T05:45:36+00:00",
         "ok": true,
         "count": 63,
         "new": 0,
@@ -105411,21 +105426,21 @@
         "error": null
       },
       "In de media": {
-        "checked": "2026-12-11T05:30:47+00:00",
+        "checked": "2026-12-11T05:45:36+00:00",
         "ok": true,
         "note": "Google Nieuws even overgeslagen (te veel verzoeken); straks weer."
       }
     },
     "enkhuizen": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-11T05:30:48+00:00",
+        "checked": "2026-12-11T05:45:37+00:00",
         "ok": true,
         "count": 106,
         "new": 0,
         "note": "Laatste 30 dagen: 106 van 106 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Raadsstukken": {
-        "checked": "2026-12-11T05:31:05+00:00",
+        "checked": "2026-12-11T05:45:38+00:00",
         "ok": true,
         "count": 1,
         "new": 0,
@@ -105433,7 +105448,7 @@
         "note": "gemeenteraad.enkhuizen.nl (GO. vergaderen). 1 vergaderpagina's bijgewerkt, 12 vergaderingen tussen 2026-10-12 en 2027-01-25, 112 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
       },
       "Nieuws": {
-        "checked": "2026-12-11T05:31:14+00:00",
+        "checked": "2026-12-11T05:45:47+00:00",
         "ok": true,
         "count": 64,
         "new": 0,
@@ -105441,12 +105456,12 @@
         "error": null
       },
       "In de media": {
-        "checked": "2026-12-11T05:31:14+00:00",
+        "checked": "2026-12-11T05:45:47+00:00",
         "ok": true,
         "note": "Google Nieuws even overgeslagen (te veel verzoeken); straks weer."
       },
       "Raadsinstrumenten": {
-        "checked": "2026-12-11T05:31:12+00:00",
+        "checked": "2026-12-11T05:45:45+00:00",
         "ok": true,
         "count": 55,
         "new": 0,
@@ -105456,22 +105471,22 @@
     },
     "drechterland": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-11T05:31:15+00:00",
+        "checked": "2026-12-11T05:45:47+00:00",
         "ok": true,
         "count": 47,
         "new": 0,
         "note": "Laatste 30 dagen: 47 van 47 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Raadsstukken": {
-        "checked": "2026-12-11T05:31:31+00:00",
+        "checked": "2026-12-11T05:45:47+00:00",
         "ok": true,
-        "count": 1,
+        "count": 0,
         "new": 0,
         "error": null,
-        "note": "gemeenteraad.drechterland.nl (GO. vergaderen). 1 vergaderpagina's bijgewerkt, 15 vergaderingen tussen 2026-10-12 en 2027-01-25, 159 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
+        "note": "gemeenteraad.drechterland.nl (GO. vergaderen). 0 vergaderpagina's bijgewerkt, 15 vergaderingen tussen 2026-10-12 en 2027-01-25, 159 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
       },
       "Nieuws": {
-        "checked": "2026-12-11T05:31:39+00:00",
+        "checked": "2026-12-11T05:45:55+00:00",
         "ok": true,
         "count": 63,
         "new": 0,
@@ -105479,12 +105494,12 @@
         "error": null
       },
       "In de media": {
-        "checked": "2026-12-11T05:31:39+00:00",
+        "checked": "2026-12-11T05:45:55+00:00",
         "ok": true,
         "note": "Google Nieuws even overgeslagen (te veel verzoeken); straks weer."
       },
       "Raadsinstrumenten": {
-        "checked": "2026-12-11T05:31:37+00:00",
+        "checked": "2026-12-11T05:45:53+00:00",
         "ok": true,
         "count": 54,
         "new": 0,
@@ -105502,25 +105517,25 @@
         "note": "open.overheid.nl (Woo-publicaties, laatste 45 dagen): alles wat de drie gemeenten openbaar maken, plus documenten van andere overheden met een van de plaatsen in titel of omschrijving. Eén keer per uur."
       },
       "Termijn raadsvragen": {
-        "checked": "2026-12-11T05:31:39+00:00",
+        "checked": "2026-12-11T05:45:55+00:00",
         "ok": true,
         "count": 0,
         "note": "0 raadsvragen staan langer open dan de termijn uit het reglement van orde (Medemblik en Opmeer: 30 dagen). Een uitstelbericht aan de vragensteller is in het portaal niet te zien."
       },
       "Documentcontrole": {
-        "checked": "2026-12-11T05:31:39+00:00",
+        "checked": "2026-12-11T05:46:12+00:00",
         "ok": true,
-        "count": 0,
+        "count": 14,
         "errors": 0,
-        "note": "0 documenten gecontroleerd (0 pdf), 728 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
+        "note": "14 documenten gecontroleerd (8 pdf), 728 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
       },
       "Trefwoorden": {
-        "checked": "2026-12-11T05:31:39+00:00",
+        "checked": "2026-12-11T05:46:12+00:00",
         "ok": true,
         "note": "Nog geen trefwoorden ingesteld (trefwoorden.txt). Deze run 0 stukken doorzocht, 0 nieuwe treffer(s). Gezocht wordt in titel, omschrijving en de volledige tekst van pdf’s, pagina’s en bijlagen."
       },
       "Meldingen": {
-        "checked": "2026-12-11T05:31:39+00:00",
+        "checked": "2026-12-11T05:46:12+00:00",
         "ok": true,
         "note": "Pushmeldingen niet ingesteld (geheim NTFY_TOPIC ontbreekt). Dagelijkse e-mail niet ingesteld (geheimen MAIL_USER en MAIL_APP_PASSWORD ontbreken).",
         "error": null
@@ -105784,7 +105799,7 @@
         "tijd": "20:00"
       },
       "/Vergaderingen/Commissie-Sociaal-Domein-Financien-Bedrijfsvoering-SFB/2026/01-december/20:00": {
-        "checked": "2026-12-10T23:31:13+00:00",
+        "checked": "2026-12-11T05:45:38+00:00",
         "gemeente": "enkhuizen",
         "type": "Commissie Sociaal Domein Financien Bedrijfsvoering SFB",
         "date": "2026-12-01",
