@@ -5,6 +5,87 @@
     "stedebroec"
   ],
   "items": {
+    "fe02bbf21cb90192fad1161f0e959fa591c1470973b11cd76f0cdb235a7f6887": {
+      "title": "Nieuwe mogelijkheden voor zonnepanelen",
+      "url": "https://www.enkhuizen.nl/actueel/nieuwe-mogelijkheden-voor-zonnepanelen",
+      "source": "Nieuws",
+      "gemeente": "enkhuizen",
+      "first_seen": "2026-11-17T17:53:30+00:00",
+      "updated": "2026-12-11T04:46:03+00:00",
+      "last_change": "2026-12-11T04:46:03+00:00",
+      "hash": "",
+      "revisions": 5,
+      "excerpt": "Inwoners van de binnenstad van Enkhuizen krijgen nieuwe mogelijkheden om zonnepanelen te plaatsen. De gemeente heeft enkele maanden geleden het zonnepanelenbeleid voor het beschermde stadsgezicht versoepeld. Nieuwe regels voor de binnenstad De binnenstad van Enkhuizen is een beschermd stadsgezicht. Daarom gelden hier speciale regels voor veranderingen aan woningen en gebouwen.…",
+      "doc_date": "2026-09-28",
+      "doc_date_label": "publicatiedatum",
+      "published_at": "2026-09-28T12:15:07+00:00",
+      "last_seen": "2026-12-11",
+      "kw_sig": "4f53cda18c2b|557b5d3cf014f88dda4b9a7562b6fcfd8a8d891c122abbe0625c8a4868ec49d4|Nieuwe mogelijkheden voor zonnepanelen|Inwoners van de binnenstad van Enkhuizen krijgen nieuwe mogelijkheden om zonnepanelen te plaatsen. De gemeente heeft enkele maanden geleden het zonnepanelenbeleid voor het beschermde stadsgezicht versoepeld. Nieuwe regels voor de binnenstad De binnenstad van Enkhuizen is een beschermd stadsgezicht. Daarom gelden hier speciale regels voor veranderingen aan woningen en gebouwen.…",
+      "missing_count": 0,
+      "text_hash": "557b5d3cf014f88dda4b9a7562b6fcfd8a8d891c122abbe0625c8a4868ec49d4",
+      "content_checked": "2026-12-11T04:46:03+00:00",
+      "changes": [
+        {
+          "at": "2026-11-21T16:21:36+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "4 zin(nen) toegevoegd of aangepast, 4 verwijderd of vervangen",
+          "added": [
+            "Parkeergebieden voor betaald parkeren vastgesteld",
+            "20 november 2026",
+            "Werkzaamheden Zuider Kadijk: weg tijdelijk afgesloten"
+          ],
+          "removed": [
+            "Gezocht: stembureauleden en stemmentellers",
+            "5 november 2026",
+            "Groot feest tijdens de Sinterklaasintocht in Enkhuizen"
+          ]
+        },
+        {
+          "at": "2026-11-27T04:31:33+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "2 zin(nen) toegevoegd of aangepast, 2 verwijderd of vervangen",
+          "added": [
+            "Vaste aanbiedplaatsen oud papier en karton",
+            "26 november 2026"
+          ],
+          "removed": [
+            "Gratis kennismakingsclinic Frame Schaatsen in Hoorn",
+            "9 november 2026"
+          ]
+        },
+        {
+          "at": "2026-12-04T04:31:52+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "4 zin(nen) toegevoegd of aangepast, 4 verwijderd of vervangen",
+          "added": [
+            "Nieuwe wintermelodieën op de carillons",
+            "3 december 2026",
+            "Vier Little Local regelingen van start"
+          ],
+          "removed": [
+            "Gratis woningcheck van de brandweer voor een veiliger thuis",
+            "10 november 2026",
+            "Enkhuizen verlicht tijdens Lichtjesloop"
+          ]
+        },
+        {
+          "at": "2026-12-11T04:46:03+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "4 zin(nen) toegevoegd of aangepast, 4 verwijderd of vervangen",
+          "added": [
+            "Openingstijden stadhuis in december",
+            "10 december 2026",
+            "Storing openbare verlichting omgeving Meeuwenlaan en Tureluurstraat"
+          ],
+          "removed": [
+            "Voorkom een woninginbraak: maak het inbrekers niet te makkelijk",
+            "13 november 2026",
+            "Onderhoud kanon achterzijde stadhuis"
+          ]
+        }
+      ],
+      "change_type": "Tekst gewijzigd"
+    },
     "2d33e93c6cfaaaa6bb7062ff38c12a9bcba5f9e8d6df43af761bcfefcbc5c0f5": {
       "title": "Aanvullende Technische vragen commissie SFB",
       "url": "https://gemeenteraad.enkhuizen.nl/Overzichten/stukken/Aanvullende-Technische-vragen-commissie-SFB/",
@@ -19066,7 +19147,7 @@
       "excerpt": "Commissie Sociaal Domein Financien Bedrijfsvoering SFB 9 december 2026 20:00 · agendapunt 6 Najaarsnota 2026 · Raadsstukken",
       "missing_count": 0,
       "text_hash": "ea5f33526c2ff069d68ab4865bece55c28e0e5b7694e67d2abbc73fe778202b4",
-      "content_checked": "2026-12-10T22:32:21+00:00",
+      "content_checked": "2026-12-11T04:46:04+00:00",
       "kw_sig": "4f53cda18c2b|ea5f33526c2ff069d68ab4865bece55c28e0e5b7694e67d2abbc73fe778202b4|Addendum voor raadsvergadering van 15 december 2026|Commissie Sociaal Domein Financien Bedrijfsvoering SFB 9 december 2026 20:00 · agendapunt 6 Najaarsnota 2026 · Raadsstukken"
     },
     "ae6db956a976275dfcc7570a4b36ee7d026fc2d10b31b4a362f141fff9edc709": {
@@ -26102,72 +26183,6 @@
       ],
       "change_type": "Tekst gewijzigd"
     },
-    "fe02bbf21cb90192fad1161f0e959fa591c1470973b11cd76f0cdb235a7f6887": {
-      "title": "Nieuwe mogelijkheden voor zonnepanelen",
-      "url": "https://www.enkhuizen.nl/actueel/nieuwe-mogelijkheden-voor-zonnepanelen",
-      "source": "Nieuws",
-      "gemeente": "enkhuizen",
-      "first_seen": "2026-11-17T17:53:30+00:00",
-      "updated": "2026-12-04T04:31:52+00:00",
-      "last_change": "2026-12-04T04:31:52+00:00",
-      "hash": "",
-      "revisions": 4,
-      "excerpt": "Inwoners van de binnenstad van Enkhuizen krijgen nieuwe mogelijkheden om zonnepanelen te plaatsen. De gemeente heeft enkele maanden geleden het zonnepanelenbeleid voor het beschermde stadsgezicht versoepeld. Nieuwe regels voor de binnenstad De binnenstad van Enkhuizen is een beschermd stadsgezicht. Daarom gelden hier speciale regels voor veranderingen aan woningen en gebouwen.…",
-      "doc_date": "2026-09-28",
-      "doc_date_label": "publicatiedatum",
-      "published_at": "2026-09-28T12:15:07+00:00",
-      "last_seen": "2026-12-11",
-      "kw_sig": "4f53cda18c2b|7d7626060ff2a448914262fbcc524a5dbb076868d1d7a60af413ea55ca49e8d6|Nieuwe mogelijkheden voor zonnepanelen|Inwoners van de binnenstad van Enkhuizen krijgen nieuwe mogelijkheden om zonnepanelen te plaatsen. De gemeente heeft enkele maanden geleden het zonnepanelenbeleid voor het beschermde stadsgezicht versoepeld. Nieuwe regels voor de binnenstad De binnenstad van Enkhuizen is een beschermd stadsgezicht. Daarom gelden hier speciale regels voor veranderingen aan woningen en gebouwen.…",
-      "missing_count": 0,
-      "text_hash": "7d7626060ff2a448914262fbcc524a5dbb076868d1d7a60af413ea55ca49e8d6",
-      "content_checked": "2026-12-04T04:31:52+00:00",
-      "changes": [
-        {
-          "at": "2026-11-21T16:21:36+00:00",
-          "type": "Tekst gewijzigd",
-          "summary": "4 zin(nen) toegevoegd of aangepast, 4 verwijderd of vervangen",
-          "added": [
-            "Parkeergebieden voor betaald parkeren vastgesteld",
-            "20 november 2026",
-            "Werkzaamheden Zuider Kadijk: weg tijdelijk afgesloten"
-          ],
-          "removed": [
-            "Gezocht: stembureauleden en stemmentellers",
-            "5 november 2026",
-            "Groot feest tijdens de Sinterklaasintocht in Enkhuizen"
-          ]
-        },
-        {
-          "at": "2026-11-27T04:31:33+00:00",
-          "type": "Tekst gewijzigd",
-          "summary": "2 zin(nen) toegevoegd of aangepast, 2 verwijderd of vervangen",
-          "added": [
-            "Vaste aanbiedplaatsen oud papier en karton",
-            "26 november 2026"
-          ],
-          "removed": [
-            "Gratis kennismakingsclinic Frame Schaatsen in Hoorn",
-            "9 november 2026"
-          ]
-        },
-        {
-          "at": "2026-12-04T04:31:52+00:00",
-          "type": "Tekst gewijzigd",
-          "summary": "4 zin(nen) toegevoegd of aangepast, 4 verwijderd of vervangen",
-          "added": [
-            "Nieuwe wintermelodieën op de carillons",
-            "3 december 2026",
-            "Vier Little Local regelingen van start"
-          ],
-          "removed": [
-            "Gratis woningcheck van de brandweer voor een veiliger thuis",
-            "10 november 2026",
-            "Enkhuizen verlicht tijdens Lichtjesloop"
-          ]
-        }
-      ],
-      "change_type": "Tekst gewijzigd"
-    },
     "6336592f7eb9c7eb710dfe8f2749a6aa4538ec3a477b7b42fa1293674eb125ff": {
       "title": "Melding ontvangen voor gesloten bodemenergiesysteem aan Dr. Wijtemalaan 31 M te Westwoud",
       "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOVlpwODlTZTcxa1JmVGZibElRN0xfRURuOHpkODVlUmRkYzVieEJqVjhhWk12LXJ3SHdRLXNJUTRfbWJNTnZic05SS01MakgtWmVnUjBYQVFfRHlINm1hUzJtTkxpaGRSOFFINkNPQXpOZ0VrWjdHR1NMaGVMdmRzeDJGRU9ZbE9nVkZsS3JtOVZnM0d4Mk1sVUlGSWNDOXJKdTQzbDlZWWg4U0plcnVYblZLTl9vSXhOc1Fpb3JDRXhxX1YyMmJIUzdGMklmeGlfbzdETkVyMHI?oc=5",
@@ -31026,9 +31041,9 @@
       "doc_date_label": "bijgewerkt",
       "last_seen": "2026-12-01",
       "go_seen": true,
-      "missing_count": 38,
+      "missing_count": 39,
       "text_hash": "56eaf1562a38c4d01406aa0e7425e349410fc3a6c2ed164145a2e58f557110ac",
-      "content_checked": "2026-12-10T22:32:22+00:00",
+      "content_checked": "2026-12-11T04:46:05+00:00",
       "kw_sig": "4f53cda18c2b|56eaf1562a38c4d01406aa0e7425e349410fc3a6c2ed164145a2e58f557110ac|2026-11-27 Technische vragen SP - Najaarsnota 2026|Technische vragen · portefeuillehouder H.P.F. Nederpelt · planning 2026-12-01",
       "changes": [
         {
@@ -105366,14 +105381,14 @@
   "status": {
     "stedebroec": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-11T04:30:49+00:00",
+        "checked": "2026-12-11T04:45:39+00:00",
         "ok": true,
         "count": 33,
         "new": 0,
         "note": "Laatste 30 dagen: 33 van 33 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Nieuws": {
-        "checked": "2026-12-11T04:30:51+00:00",
+        "checked": "2026-12-11T04:45:42+00:00",
         "ok": true,
         "count": 63,
         "new": 0,
@@ -105381,29 +105396,29 @@
         "error": null
       },
       "In de media": {
-        "checked": "2026-12-11T04:30:51+00:00",
+        "checked": "2026-12-11T04:45:42+00:00",
         "ok": true,
         "note": "Google Nieuws even overgeslagen (te veel verzoeken); straks weer."
       }
     },
     "enkhuizen": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-11T04:30:52+00:00",
+        "checked": "2026-12-11T04:45:43+00:00",
         "ok": true,
         "count": 106,
         "new": 0,
         "note": "Laatste 30 dagen: 106 van 106 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Raadsstukken": {
-        "checked": "2026-12-11T04:31:10+00:00",
+        "checked": "2026-12-11T04:45:43+00:00",
         "ok": true,
-        "count": 1,
+        "count": 0,
         "new": 0,
         "error": null,
-        "note": "gemeenteraad.enkhuizen.nl (GO. vergaderen). 1 vergaderpagina's bijgewerkt, 12 vergaderingen tussen 2026-10-12 en 2027-01-25, 112 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
+        "note": "gemeenteraad.enkhuizen.nl (GO. vergaderen). 0 vergaderpagina's bijgewerkt, 12 vergaderingen tussen 2026-10-12 en 2027-01-25, 112 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
       },
       "Nieuws": {
-        "checked": "2026-12-11T04:31:19+00:00",
+        "checked": "2026-12-11T04:45:52+00:00",
         "ok": true,
         "count": 64,
         "new": 0,
@@ -105411,12 +105426,12 @@
         "error": null
       },
       "In de media": {
-        "checked": "2026-12-11T04:31:19+00:00",
+        "checked": "2026-12-11T04:45:52+00:00",
         "ok": true,
         "note": "Google Nieuws even overgeslagen (te veel verzoeken); straks weer."
       },
       "Raadsinstrumenten": {
-        "checked": "2026-12-11T04:31:17+00:00",
+        "checked": "2026-12-11T04:45:50+00:00",
         "ok": true,
         "count": 55,
         "new": 0,
@@ -105426,22 +105441,22 @@
     },
     "drechterland": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-11T04:31:20+00:00",
+        "checked": "2026-12-11T04:45:52+00:00",
         "ok": true,
         "count": 47,
         "new": 0,
         "note": "Laatste 30 dagen: 47 van 47 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Raadsstukken": {
-        "checked": "2026-12-11T04:31:42+00:00",
+        "checked": "2026-12-11T04:45:52+00:00",
         "ok": true,
-        "count": 3,
+        "count": 0,
         "new": 0,
         "error": null,
-        "note": "gemeenteraad.drechterland.nl (GO. vergaderen). 3 vergaderpagina's bijgewerkt, 15 vergaderingen tussen 2026-10-12 en 2027-01-25, 159 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
+        "note": "gemeenteraad.drechterland.nl (GO. vergaderen). 0 vergaderpagina's bijgewerkt, 15 vergaderingen tussen 2026-10-12 en 2027-01-25, 159 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
       },
       "Nieuws": {
-        "checked": "2026-12-11T04:31:51+00:00",
+        "checked": "2026-12-11T04:46:01+00:00",
         "ok": true,
         "count": 63,
         "new": 0,
@@ -105449,12 +105464,12 @@
         "error": null
       },
       "In de media": {
-        "checked": "2026-12-11T04:31:51+00:00",
+        "checked": "2026-12-11T04:46:01+00:00",
         "ok": true,
         "note": "Google Nieuws even overgeslagen (te veel verzoeken); straks weer."
       },
       "Raadsinstrumenten": {
-        "checked": "2026-12-11T04:31:48+00:00",
+        "checked": "2026-12-11T04:45:59+00:00",
         "ok": true,
         "count": 54,
         "new": 0,
@@ -105472,25 +105487,25 @@
         "note": "open.overheid.nl (Woo-publicaties, laatste 45 dagen): alles wat de drie gemeenten openbaar maken, plus documenten van andere overheden met een van de plaatsen in titel of omschrijving. Eén keer per uur."
       },
       "Termijn raadsvragen": {
-        "checked": "2026-12-11T04:31:51+00:00",
+        "checked": "2026-12-11T04:46:01+00:00",
         "ok": true,
         "count": 0,
         "note": "0 raadsvragen staan langer open dan de termijn uit het reglement van orde (Medemblik en Opmeer: 30 dagen). Een uitstelbericht aan de vragensteller is in het portaal niet te zien."
       },
       "Documentcontrole": {
-        "checked": "2026-12-11T04:32:01+00:00",
+        "checked": "2026-12-11T04:46:05+00:00",
         "ok": true,
-        "count": 9,
+        "count": 3,
         "errors": 0,
-        "note": "9 documenten gecontroleerd (5 pdf), 728 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
+        "note": "3 documenten gecontroleerd (1 pdf), 728 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
       },
       "Trefwoorden": {
-        "checked": "2026-12-11T04:32:01+00:00",
+        "checked": "2026-12-11T04:46:05+00:00",
         "ok": true,
         "note": "Nog geen trefwoorden ingesteld (trefwoorden.txt). Deze run 0 stukken doorzocht, 0 nieuwe treffer(s). Gezocht wordt in titel, omschrijving en de volledige tekst van pdf’s, pagina’s en bijlagen."
       },
       "Meldingen": {
-        "checked": "2026-12-11T04:32:01+00:00",
+        "checked": "2026-12-11T04:46:05+00:00",
         "ok": true,
         "note": "Pushmeldingen niet ingesteld (geheim NTFY_TOPIC ontbreekt). Dagelijkse e-mail niet ingesteld (geheimen MAIL_USER en MAIL_APP_PASSWORD ontbreken).",
         "error": null
