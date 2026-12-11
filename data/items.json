@@ -5,6 +5,302 @@
     "stedebroec"
   ],
   "items": {
+    "bbf5b017fa7b143337084245b077dc14b4fae55e32d28fad6b40c87581a83107": {
+      "title": "Kennisgeving besluit op aanvraag, Tuinstraat 4, 1606BX Venhuizen",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-578802.html",
+      "source": "Officiele bekendmakingen (KOOP)",
+      "gemeente": "drechterland",
+      "first_seen": "2026-12-11T08:31:21+00:00",
+      "updated": "2026-12-11T08:31:21+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "koop_version": "1|2026-12-11",
+      "koop_dates": {
+        "available": "2026-12-11",
+        "issued": null,
+        "date": "2026-12-11"
+      },
+      "doc_date": "2026-12-11",
+      "doc_date_label": "publicatiedatum (KOOP)",
+      "publication_date": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "koop_type": "omgevingsvergunning",
+      "locatie": "Tuinstraat 4, 1606BX Venhuizen",
+      "publicatie": "Gemeenteblad",
+      "excerpt": "Betreft: Beschikking op aanvraag op locatie Tuinstraat 4, 1606BX Venhuizen",
+      "published_at_tried": true,
+      "published_at": "2026-12-11T09:00+01:00",
+      "published_at_source": "officielebekendmakingen.nl",
+      "geo_tried": true,
+      "geo": [
+        52.66294,
+        5.201091
+      ],
+      "geo_src": "PDOK",
+      "plaats": "Venhuizen",
+      "kw_sig": "4f53cda18c2b||Kennisgeving besluit op aanvraag, Tuinstraat 4, 1606BX Venhuizen|Betreft: Beschikking op aanvraag op locatie Tuinstraat 4, 1606BX Venhuizen"
+    },
+    "bc3bb0b0089ef5bdf84fa0187f3917584effb55b87bd6536f0df245fea7ea125": {
+      "title": "VERKEERSBESLUIT opheffen gehandicaptenparkeerplaats op kenteken Hoekstraat te Oosterblokker",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-578891.html",
+      "source": "Officiele bekendmakingen (KOOP)",
+      "gemeente": "drechterland",
+      "first_seen": "2026-12-11T08:31:21+00:00",
+      "updated": "2026-12-11T08:31:21+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "koop_version": "1|2026-12-11",
+      "geo": [
+        52.668045,
+        5.114234
+      ],
+      "geo_src": "KOOP",
+      "koop_dates": {
+        "available": "2026-12-11",
+        "issued": null,
+        "date": "2026-12-11"
+      },
+      "doc_date": "2026-12-11",
+      "doc_date_label": "publicatiedatum (KOOP)",
+      "publication_date": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "koop_type": "verkeersbesluit of -mededeling",
+      "locatie": "Punt 1",
+      "publicatie": "Gemeenteblad",
+      "excerpt": "Officiele bekendmaking; publicatiedatum (KOOP): 2026-12-11",
+      "published_at_tried": true,
+      "published_at": "2026-12-11T09:00+01:00",
+      "published_at_source": "officielebekendmakingen.nl",
+      "kw_sig": "4f53cda18c2b||VERKEERSBESLUIT opheffen gehandicaptenparkeerplaats op kenteken Hoekstraat te Oosterblokker|Officiele bekendmaking; publicatiedatum (KOOP): 2026-12-11"
+    },
+    "70af21ae5593dd59b47b5ea795127e7049a463cb6495d2fedb8948467f06a466": {
+      "title": "Kennisgeving besluit op aanvraag, St.Laurentiusstraat 14, 1616CB Hoogkarspel",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-577881.html",
+      "source": "Officiele bekendmakingen (KOOP)",
+      "gemeente": "drechterland",
+      "first_seen": "2026-12-11T08:31:21+00:00",
+      "updated": "2026-12-11T08:31:21+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "koop_version": "1|2026-12-11",
+      "koop_dates": {
+        "available": "2026-12-11",
+        "issued": null,
+        "date": "2026-12-11"
+      },
+      "doc_date": "2026-12-11",
+      "doc_date_label": "publicatiedatum (KOOP)",
+      "publication_date": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "koop_type": "omgevingsvergunning",
+      "locatie": "St.Laurentiusstraat 14, 1616CB Hoogkarspel",
+      "publicatie": "Gemeenteblad",
+      "excerpt": "Betreft: Beschikking op aanvraag op locatie St.Laurentiusstraat 14, 1616CB Hoogkarspel",
+      "published_at_tried": true,
+      "published_at": "2026-12-11T09:00+01:00",
+      "published_at_source": "officielebekendmakingen.nl",
+      "geo_tried": true,
+      "geo": [
+        52.692712,
+        5.178652
+      ],
+      "geo_src": "PDOK",
+      "plaats": "Hoogkarspel",
+      "kw_sig": "4f53cda18c2b||Kennisgeving besluit op aanvraag, St.Laurentiusstraat 14, 1616CB Hoogkarspel|Betreft: Beschikking op aanvraag op locatie St.Laurentiusstraat 14, 1616CB Hoogkarspel"
+    },
+    "df576e2d559a7ce57db6c7f737f1e24c6c50bc2200dfb63fef0bcf8841676a59": {
+      "title": "Kerstconcert Hoorns Vocaal Ensemble: carols en meezingen in Martinuskerk",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZzF0UVhNZFVWVHo0bjNKZkpwZVhGbEE5c2x2YnFNYlp4c0NkRmZvT3BuM1FUWjNaX0VDOU1nM1Y1ZUVxMWRfcjZIUEwtWHBPZzE4QUY5ZFNXM0c2cjBBQXBSYXBDX2s3bUpWOXJzdVl0Sk10ZUJGOW80SXVkUnF1M3pSczdrMTVlbmYtQ3Y3YmFPVXpjVW5xQXd6MVJPM29EdU52M2dsWDc3SFN0b0lpdndB?oc=5",
+      "source": "In de media",
+      "gemeente": "enkhuizen",
+      "first_seen": "2026-12-11T08:31:18+00:00",
+      "updated": "2026-12-11T08:31:18+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "kind": "media",
+      "media_bron": "www.rodi.nl",
+      "media_match": "tekst",
+      "last_seen": "2026-12-11",
+      "doc_date": "2026-12-11",
+      "doc_date_label": "publicatiedatum",
+      "published_at": "2026-12-11T09:00+01:00",
+      "published_at_source": "Google Nieuws",
+      "kw_sig": "4f53cda18c2b||Kerstconcert Hoorns Vocaal Ensemble: carols en meezingen in Martinuskerk|"
+    },
+    "ec5e8f9d7135a7434f36c62926cb0ae80d692d5c3dc0b537bc81b8302ce0e03e": {
+      "title": "Kennisgeving ontvangst aanvraag Omgevingsvergunning, Noorder Boerenvaart 58, 1601SN Enkhuizen",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-578116.html",
+      "source": "Officiele bekendmakingen (KOOP)",
+      "gemeente": "enkhuizen",
+      "first_seen": "2026-12-11T08:30:50+00:00",
+      "updated": "2026-12-11T08:30:50+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "koop_version": "1|2026-12-11",
+      "koop_dates": {
+        "available": "2026-12-11",
+        "issued": null,
+        "date": "2026-12-11"
+      },
+      "doc_date": "2026-12-11",
+      "doc_date_label": "publicatiedatum (KOOP)",
+      "publication_date": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "koop_type": "omgevingsvergunning",
+      "locatie": "Noorder Boerenvaart 58, 1601SN Enkhuizen",
+      "publicatie": "Gemeenteblad",
+      "excerpt": "Betreft: Aanvraag op locatie Noorder Boerenvaart 58, 1601SN Enkhuizen",
+      "published_at_tried": true,
+      "published_at": "2026-12-11T09:00+01:00",
+      "published_at_source": "officielebekendmakingen.nl",
+      "geo_tried": true,
+      "geo": [
+        52.703985,
+        5.280782
+      ],
+      "geo_src": "PDOK",
+      "plaats": "Enkhuizen",
+      "kw_sig": "4f53cda18c2b||Kennisgeving ontvangst aanvraag Omgevingsvergunning, Noorder Boerenvaart 58, 1601SN Enkhuizen|Betreft: Aanvraag op locatie Noorder Boerenvaart 58, 1601SN Enkhuizen"
+    },
+    "4bc6834e75296ed5ce8fd40fc756d975196156b72fbae4ba72d4d89272759b63": {
+      "title": "Kennisgeving ontvangst aanvraag Omgevingsvergunning, Oosterhavenstraat 51, Enkhuizen",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-578351.html",
+      "source": "Officiele bekendmakingen (KOOP)",
+      "gemeente": "enkhuizen",
+      "first_seen": "2026-12-11T08:30:50+00:00",
+      "updated": "2026-12-11T08:30:50+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "koop_version": "1|2026-12-11",
+      "koop_dates": {
+        "available": "2026-12-11",
+        "issued": null,
+        "date": "2026-12-11"
+      },
+      "doc_date": "2026-12-11",
+      "doc_date_label": "publicatiedatum (KOOP)",
+      "publication_date": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "koop_type": "omgevingsvergunning",
+      "locatie": "Oosterhavenstraat 51, Enkhuizen",
+      "publicatie": "Gemeenteblad",
+      "excerpt": "Betreft: Aanvraag op locatie Oosterhavenstraat 51, Enkhuizen",
+      "published_at_tried": true,
+      "published_at": "2026-12-11T09:00+01:00",
+      "published_at_source": "officielebekendmakingen.nl",
+      "geo_tried": true,
+      "kw_sig": "4f53cda18c2b||Kennisgeving ontvangst aanvraag Omgevingsvergunning, Oosterhavenstraat 51, Enkhuizen|Betreft: Aanvraag op locatie Oosterhavenstraat 51, Enkhuizen"
+    },
+    "49818d8a3c4edb86992764003dea87ce5d4d908cc69b3790742ac7e53ca9f771": {
+      "title": "Kennisgeving ontvangst aanvraag Omgevingsvergunning, Sijbrandsplein 9, 1601NG Enkhuizen",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-578404.html",
+      "source": "Officiele bekendmakingen (KOOP)",
+      "gemeente": "enkhuizen",
+      "first_seen": "2026-12-11T08:30:50+00:00",
+      "updated": "2026-12-11T08:30:50+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "koop_version": "1|2026-12-11",
+      "koop_dates": {
+        "available": "2026-12-11",
+        "issued": null,
+        "date": "2026-12-11"
+      },
+      "doc_date": "2026-12-11",
+      "doc_date_label": "publicatiedatum (KOOP)",
+      "publication_date": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "koop_type": "omgevingsvergunning",
+      "locatie": "Sijbrandsplein 9, 1601NG Enkhuizen",
+      "publicatie": "Gemeenteblad",
+      "excerpt": "Betreft: Aanvraag op locatie Sijbrandsplein 9, 1601NG Enkhuizen",
+      "published_at_tried": true,
+      "published_at": "2026-12-11T09:00+01:00",
+      "published_at_source": "officielebekendmakingen.nl",
+      "geo_tried": true,
+      "geo": [
+        52.706404,
+        5.288891
+      ],
+      "geo_src": "PDOK",
+      "plaats": "Enkhuizen",
+      "kw_sig": "4f53cda18c2b||Kennisgeving ontvangst aanvraag Omgevingsvergunning, Sijbrandsplein 9, 1601NG Enkhuizen|Betreft: Aanvraag op locatie Sijbrandsplein 9, 1601NG Enkhuizen"
+    },
+    "cadb6ecfde0f67727670b5b9e9e373a27c6648f91bc466dc6a2cc69a47cc64d6": {
+      "title": "Voorgenomen verkoop strook gemeentegrond bij Sluisdeur 73 Grootebroek",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-579056.html",
+      "source": "Officiele bekendmakingen (KOOP)",
+      "gemeente": "stedebroec",
+      "first_seen": "2026-12-11T08:30:45+00:00",
+      "updated": "2026-12-11T08:30:45+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "koop_version": "1|2026-12-11",
+      "geo": [
+        52.692085,
+        5.226949
+      ],
+      "geo_src": "KOOP",
+      "koop_dates": {
+        "available": "2026-12-11",
+        "issued": null,
+        "date": "2026-12-11"
+      },
+      "doc_date": "2026-12-11",
+      "doc_date_label": "publicatiedatum (KOOP)",
+      "publication_date": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "koop_type": "overige overheidsinformatie",
+      "locatie": null,
+      "publicatie": "Gemeenteblad",
+      "excerpt": "Verkoop grond achter Sluisdeur 73 Grootebroek",
+      "published_at_tried": true,
+      "published_at": "2026-12-11T09:00+01:00",
+      "published_at_source": "officielebekendmakingen.nl",
+      "kw_sig": "4f53cda18c2b||Voorgenomen verkoop strook gemeentegrond bij Sluisdeur 73 Grootebroek|Verkoop grond achter Sluisdeur 73 Grootebroek"
+    },
+    "ef93def645a2234dd88de1a23c1bda7d46551027cde562e103d375bc196b919f": {
+      "title": "VERKEERSBESLUIT Hark te Bovenkarspel, aanwijzen van twee parkeervakken voor het opladen van een elektrisch voertuig",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-578417.html",
+      "source": "Officiele bekendmakingen (KOOP)",
+      "gemeente": "stedebroec",
+      "first_seen": "2026-12-11T08:30:45+00:00",
+      "updated": "2026-12-11T08:30:45+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "koop_version": "1|2026-12-11",
+      "geo": [
+        52.700434,
+        5.247205
+      ],
+      "geo_src": "KOOP",
+      "koop_dates": {
+        "available": "2026-12-11",
+        "issued": null,
+        "date": "2026-12-11"
+      },
+      "doc_date": "2026-12-11",
+      "doc_date_label": "publicatiedatum (KOOP)",
+      "publication_date": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "koop_type": "verkeersbesluit of -mededeling",
+      "locatie": "Punt 1",
+      "publicatie": "Gemeenteblad",
+      "excerpt": "Officiele bekendmaking; publicatiedatum (KOOP): 2026-12-11",
+      "published_at_tried": true,
+      "published_at": "2026-12-11T09:00+01:00",
+      "published_at_source": "officielebekendmakingen.nl",
+      "kw_sig": "4f53cda18c2b||VERKEERSBESLUIT Hark te Bovenkarspel, aanwijzen van twee parkeervakken voor het opladen van een elektrisch voertuig|Officiele bekendmaking; publicatiedatum (KOOP): 2026-12-11"
+    },
     "e415177102e8054bf857be41426e2aaf727ae0b1477da2d2714f55d97c2d00c9": {
       "title": "Kennisgeving ontvangst aanvraag Omgevingsvergunning, Dijk 74, 1601GK Enkhuizen",
       "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-577184.html",
@@ -105673,14 +105969,14 @@
   "status": {
     "stedebroec": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-11T08:15:37+00:00",
+        "checked": "2026-12-11T08:30:45+00:00",
         "ok": true,
-        "count": 33,
-        "new": 0,
-        "note": "Laatste 30 dagen: 33 van 33 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
+        "count": 35,
+        "new": 2,
+        "note": "Laatste 30 dagen: 35 van 35 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Nieuws": {
-        "checked": "2026-12-11T08:15:40+00:00",
+        "checked": "2026-12-11T08:30:47+00:00",
         "ok": true,
         "count": 63,
         "new": 0,
@@ -105688,7 +105984,7 @@
         "error": null
       },
       "In de media": {
-        "checked": "2026-12-11T08:15:41+00:00",
+        "checked": "2026-12-11T08:30:49+00:00",
         "ok": true,
         "count": 24,
         "new": 0,
@@ -105697,22 +105993,22 @@
     },
     "enkhuizen": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-11T08:15:43+00:00",
+        "checked": "2026-12-11T08:30:50+00:00",
         "ok": true,
-        "count": 107,
-        "new": 1,
-        "note": "Laatste 30 dagen: 107 van 107 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
+        "count": 110,
+        "new": 3,
+        "note": "Laatste 30 dagen: 110 van 110 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Raadsstukken": {
-        "checked": "2026-12-11T08:15:43+00:00",
+        "checked": "2026-12-11T08:31:08+00:00",
         "ok": true,
-        "count": 0,
+        "count": 1,
         "new": 0,
         "error": null,
-        "note": "gemeenteraad.enkhuizen.nl (GO. vergaderen). 0 vergaderpagina's bijgewerkt, 12 vergaderingen tussen 2026-10-12 en 2027-01-25, 112 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
+        "note": "gemeenteraad.enkhuizen.nl (GO. vergaderen). 1 vergaderpagina's bijgewerkt, 12 vergaderingen tussen 2026-10-12 en 2027-01-25, 112 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
       },
       "Nieuws": {
-        "checked": "2026-12-11T08:15:53+00:00",
+        "checked": "2026-12-11T08:31:18+00:00",
         "ok": true,
         "count": 64,
         "new": 0,
@@ -105720,14 +106016,14 @@
         "error": null
       },
       "In de media": {
-        "checked": "2026-12-11T08:15:55+00:00",
+        "checked": "2026-12-11T08:31:19+00:00",
         "ok": true,
-        "count": 27,
-        "new": 0,
+        "count": 29,
+        "new": 1,
         "note": "Google Nieuws, artikelen van de laatste 3 dagen over Enkhuizen. Telt mee als de plaats in de kop staat, of als een regionaal medium hem in de tekst noemt."
       },
       "Raadsinstrumenten": {
-        "checked": "2026-12-11T08:15:51+00:00",
+        "checked": "2026-12-11T08:31:16+00:00",
         "ok": true,
         "count": 55,
         "new": 0,
@@ -105737,22 +106033,22 @@
     },
     "drechterland": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-11T08:15:55+00:00",
+        "checked": "2026-12-11T08:31:21+00:00",
         "ok": true,
-        "count": 47,
-        "new": 0,
-        "note": "Laatste 30 dagen: 47 van 47 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
+        "count": 50,
+        "new": 3,
+        "note": "Laatste 30 dagen: 50 van 50 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Raadsstukken": {
-        "checked": "2026-12-11T08:16:03+00:00",
+        "checked": "2026-12-11T08:31:38+00:00",
         "ok": true,
-        "count": 5,
+        "count": 1,
         "new": 0,
         "error": null,
-        "note": "gemeenteraad.drechterland.nl (GO. vergaderen). 5 vergaderpagina's bijgewerkt, 15 vergaderingen tussen 2026-10-12 en 2027-01-25, 159 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
+        "note": "gemeenteraad.drechterland.nl (GO. vergaderen). 1 vergaderpagina's bijgewerkt, 15 vergaderingen tussen 2026-10-12 en 2027-01-25, 159 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
       },
       "Nieuws": {
-        "checked": "2026-12-11T08:16:12+00:00",
+        "checked": "2026-12-11T08:31:47+00:00",
         "ok": true,
         "count": 63,
         "new": 0,
@@ -105760,14 +106056,14 @@
         "error": null
       },
       "In de media": {
-        "checked": "2026-12-11T08:16:14+00:00",
+        "checked": "2026-12-11T08:31:49+00:00",
         "ok": true,
         "count": 19,
         "new": 0,
         "note": "Google Nieuws, artikelen van de laatste 3 dagen over Drechterland, Hem, Hoogkarspel, Oosterblokker, Oosterleek, Schellinkhout, Venhuizen, Westwoud, Wijdenes. Telt mee als de plaats in de kop staat, of als een regionaal medium hem in de tekst noemt."
       },
       "Raadsinstrumenten": {
-        "checked": "2026-12-11T08:16:10+00:00",
+        "checked": "2026-12-11T08:31:44+00:00",
         "ok": true,
         "count": 54,
         "new": 0,
@@ -105785,25 +106081,25 @@
         "note": "open.overheid.nl (Woo-publicaties, laatste 45 dagen): alles wat de drie gemeenten openbaar maken, plus documenten van andere overheden met een van de plaatsen in titel of omschrijving. Eén keer per uur."
       },
       "Termijn raadsvragen": {
-        "checked": "2026-12-11T08:16:25+00:00",
+        "checked": "2026-12-11T08:31:49+00:00",
         "ok": true,
         "count": 0,
         "note": "0 raadsvragen staan langer open dan de termijn uit het reglement van orde (Medemblik en Opmeer: 30 dagen). Een uitstelbericht aan de vragensteller is in het portaal niet te zien."
       },
       "Documentcontrole": {
-        "checked": "2026-12-11T08:16:46+00:00",
+        "checked": "2026-12-11T08:31:58+00:00",
         "ok": true,
-        "count": 13,
+        "count": 0,
         "errors": 0,
-        "note": "13 documenten gecontroleerd (5 pdf), 735 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
+        "note": "0 documenten gecontroleerd (0 pdf), 735 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
       },
       "Trefwoorden": {
-        "checked": "2026-12-11T08:16:46+00:00",
+        "checked": "2026-12-11T08:31:58+00:00",
         "ok": true,
         "note": "Nog geen trefwoorden ingesteld (trefwoorden.txt). Deze run 0 stukken doorzocht, 0 nieuwe treffer(s). Gezocht wordt in titel, omschrijving en de volledige tekst van pdf’s, pagina’s en bijlagen."
       },
       "Meldingen": {
-        "checked": "2026-12-11T08:16:46+00:00",
+        "checked": "2026-12-11T08:31:58+00:00",
         "ok": true,
         "note": "Pushmeldingen niet ingesteld (geheim NTFY_TOPIC ontbreekt). Dagelijkse e-mail niet ingesteld (geheimen MAIL_USER en MAIL_APP_PASSWORD ontbreken).",
         "error": null
@@ -105838,7 +106134,7 @@
         "tijd": "20:00"
       },
       "/Vergaderingen/Raadsvergadering/2026/15-december/20:00": {
-        "checked": "2026-12-11T08:01:18+00:00",
+        "checked": "2026-12-11T08:31:08+00:00",
         "gemeente": "enkhuizen",
         "type": "Raadsvergadering",
         "date": "2026-12-15",
@@ -106372,7 +106668,7 @@
         "tijd": "20:00"
       },
       "/Vergaderingen/Raadsvergadering/2026/14-december/20:00": {
-        "checked": "2026-12-11T08:01:48+00:00",
+        "checked": "2026-12-11T08:31:38+00:00",
         "gemeente": "drechterland",
         "type": "Raadsvergadering",
         "date": "2026-12-14",
@@ -106581,8 +106877,8 @@
       }
     },
     "go_listed": {
-      "enkhuizen": "2026-12-11T08:01:17+00:00",
-      "drechterland": "2026-12-11T08:01:46+00:00"
+      "enkhuizen": "2026-12-11T08:31:06+00:00",
+      "drechterland": "2026-12-11T08:31:36+00:00"
     },
     "elders": {
       "woo": "2026-12-11T08:16:14+00:00"
