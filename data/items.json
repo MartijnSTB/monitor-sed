@@ -5,6 +5,140 @@
     "stedebroec"
   ],
   "items": {
+    "0224770207759c4c1ca3f7fdc691a42d3214734eb001d580d1e3b8e3af778823": {
+      "title": "Raadsvergadering 14 december 2026 20:00",
+      "url": "https://gemeenteraad.drechterland.nl/Vergaderingen/Raadsvergadering/2026/14-december/20:00",
+      "source": "Raadsportaal",
+      "gemeente": "drechterland",
+      "first_seen": "2026-11-18T00:51:06+00:00",
+      "updated": "2026-12-11T10:01:41+00:00",
+      "last_change": "2026-12-11T10:01:41+00:00",
+      "hash": "",
+      "revisions": 4,
+      "excerpt": "",
+      "kind": "vergadering",
+      "doc_date": "2026-12-14",
+      "doc_date_label": "vergaderdatum",
+      "last_seen": "2026-12-11",
+      "kw_sig": "4f53cda18c2b||Raadsvergadering 14 december 2026 20:00|",
+      "changes": [
+        {
+          "at": "2026-12-03T23:01:42+00:00",
+          "type": "Agenda gepubliceerd",
+          "summary": "agenda online met 12 punten",
+          "added": [
+            "1 Opening & vaststelling agenda",
+            "2 Benoeming en beëdiging verlenging tijdelijke vervanging raadslid B.F. de Vos-Janssen (2026-61)",
+            "3 Vragenkwartiertje raadsleden; uiterlijk om 10.00 uur op de dag van de vergadering melden bij de griffier"
+          ],
+          "removed": []
+        },
+        {
+          "at": "2026-12-10T09:57:29+00:00",
+          "type": "Agenda gewijzigd",
+          "summary": "1 punt(en) erbij",
+          "added": [
+            "8 Moties vreemd aan de orde van de dag"
+          ],
+          "removed": []
+        },
+        {
+          "at": "2026-12-11T10:01:41+00:00",
+          "type": "Agenda gewijzigd",
+          "summary": "1 punt(en) erbij",
+          "added": [
+            "3 Benoeming en beëdiging fractievertegenwoordiger (2026-62)"
+          ],
+          "removed": []
+        }
+      ],
+      "change_type": "Agenda gewijzigd"
+    },
+    "8db690ba336c1b41ada066bdaf142c4416013c7d0ff4a15e479a674992f60552": {
+      "title": "Raadsvoorstel benoeming fractievertegenwoordiger SPD (2026-62)",
+      "url": "https://gemeenteraad.drechterland.nl/Vergaderingen/Raadsvergadering/2026/14-december/20:00/Benoeming-en-beediging-fractievertegenwoordiger-2026-62/Raadsvoorstel-benoeming-fractievertegenwoordiger-SPD-2026-62.pdf",
+      "source": "Raadsstukken",
+      "gemeente": "drechterland",
+      "first_seen": "2026-12-11T10:01:41+00:00",
+      "updated": "2026-12-11T10:01:41+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "kind": "raadsdocument",
+      "meetings": [
+        {
+          "date": "2026-12-14",
+          "meeting": "Raadsvergadering 14 december 2026 20:00",
+          "agendapunt": "3 Benoeming en beëdiging fractievertegenwoordiger (2026-62)"
+        }
+      ],
+      "file_url": "https://gemeenteraad.drechterland.nl/Vergaderingen/Raadsvergadering/2026/14-december/20:00/Benoeming-en-beediging-fractievertegenwoordiger-2026-62/Raadsvoorstel-benoeming-fractievertegenwoordiger-SPD-2026-62.pdf",
+      "rapport": "Raadsvoorstel",
+      "doc_date": "2026-12-14",
+      "doc_date_label": "vergaderdatum",
+      "meeting_title": "Raadsvergadering 14 december 2026 20:00",
+      "agendapunt": "3 Benoeming en beëdiging fractievertegenwoordiger (2026-62)",
+      "last_seen": "2026-12-11",
+      "excerpt": "Raadsvergadering 14 december 2026 20:00 · agendapunt 3 Benoeming en beëdiging fractievertegenwoordiger (2026-62) · Raadsvoorstel",
+      "missing_count": 0,
+      "text_hash": "2508f92c98b1ea3cf15017944543cf86b1b693cfcd2a25e5de7e5262ae4b8e99",
+      "content_checked": "2026-12-11T10:01:50+00:00",
+      "kw_sig": "4f53cda18c2b|2508f92c98b1ea3cf15017944543cf86b1b693cfcd2a25e5de7e5262ae4b8e99|Raadsvoorstel benoeming fractievertegenwoordiger SPD (2026-62)|Raadsvergadering 14 december 2026 20:00 · agendapunt 3 Benoeming en beëdiging fractievertegenwoordiger (2026-62) · Raadsvoorstel"
+    },
+    "264104d44fbc999f5a8ef5bab7415c91e68929f8fd864d52b69e083ec284e744": {
+      "title": "Raadsbesluit benoeming fractievertegenwoordiger SPD (2026-62)",
+      "url": "https://gemeenteraad.drechterland.nl/Vergaderingen/Raadsvergadering/2026/14-december/20:00/Benoeming-en-beediging-fractievertegenwoordiger-2026-62/Raadsbesluit-benoeming-fractievertegenwoordiger-SPD-2026-62.pdf",
+      "source": "Raadsstukken",
+      "gemeente": "drechterland",
+      "first_seen": "2026-12-11T10:01:41+00:00",
+      "updated": "2026-12-11T10:01:41+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "kind": "raadsdocument",
+      "meetings": [
+        {
+          "date": "2026-12-14",
+          "meeting": "Raadsvergadering 14 december 2026 20:00",
+          "agendapunt": "3 Benoeming en beëdiging fractievertegenwoordiger (2026-62)"
+        }
+      ],
+      "file_url": "https://gemeenteraad.drechterland.nl/Vergaderingen/Raadsvergadering/2026/14-december/20:00/Benoeming-en-beediging-fractievertegenwoordiger-2026-62/Raadsbesluit-benoeming-fractievertegenwoordiger-SPD-2026-62.pdf",
+      "rapport": "Raadsbesluit",
+      "doc_date": "2026-12-14",
+      "doc_date_label": "vergaderdatum",
+      "meeting_title": "Raadsvergadering 14 december 2026 20:00",
+      "agendapunt": "3 Benoeming en beëdiging fractievertegenwoordiger (2026-62)",
+      "last_seen": "2026-12-11",
+      "excerpt": "Raadsvergadering 14 december 2026 20:00 · agendapunt 3 Benoeming en beëdiging fractievertegenwoordiger (2026-62) · Raadsbesluit",
+      "missing_count": 0,
+      "text_hash": "91579ea5a0a29493351e8de5c9f7e05854bedbfa83eed504a083a2b27ea3ef09",
+      "content_checked": "2026-12-11T10:01:51+00:00",
+      "kw_sig": "4f53cda18c2b|91579ea5a0a29493351e8de5c9f7e05854bedbfa83eed504a083a2b27ea3ef09|Raadsbesluit benoeming fractievertegenwoordiger SPD (2026-62)|Raadsvergadering 14 december 2026 20:00 · agendapunt 3 Benoeming en beëdiging fractievertegenwoordiger (2026-62) · Raadsbesluit"
+    },
+    "9f2f1467f71607de1212963eaafc6aa15d53a0bbd703210d8a89a90c21c6998c": {
+      "title": "Raadsbrief communicatie financieel toezicht",
+      "url": "https://gemeenteraad.enkhuizen.nl/Overzichten/stukken/Raadsbrief-communicatie-financieel-toezicht/",
+      "source": "Collegebesluiten",
+      "gemeente": "enkhuizen",
+      "first_seen": "2026-12-11T10:01:15+00:00",
+      "updated": "2026-12-11T10:01:15+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "excerpt": "Raadsbrief · portefeuillehouder H.P.F. Nederpelt · planning 2026-12-15",
+      "kind": "raadsbrief",
+      "afgedaan": false,
+      "rapport": "Raadsbrief",
+      "doc_date": "2026-12-11",
+      "doc_date_label": "bijgewerkt",
+      "last_seen": "2026-12-11",
+      "go_seen": true,
+      "missing_count": 0,
+      "text_hash": "7e17dc813231bd302bf6de525c7c78636658a3a61cf9dcab6db2bb26b31c06ef",
+      "content_checked": "2026-12-11T10:01:52+00:00",
+      "kw_sig": "4f53cda18c2b|7e17dc813231bd302bf6de525c7c78636658a3a61cf9dcab6db2bb26b31c06ef|Raadsbrief communicatie financieel toezicht|Raadsbrief · portefeuillehouder H.P.F. Nederpelt · planning 2026-12-15"
+    },
     "1d6186fe582a72676bdc6e2c719c9e61f843ac0e2b5712b3af7e650bd95cc2e7": {
       "title": "Uitnodiging Energie Regio Noord Holland - Opgewekt naar de toekomst 22 april 2027",
       "url": "https://gemeenteraad.enkhuizen.nl/Overzichten/stukken/Uitnodiging-Energie-Regio-Noord-Holland-Opgewekt-naar-de-toekomst-22-april-2027/",
@@ -17281,6 +17415,11 @@
           "date": "2026-12-14",
           "meeting": "Raadsvergadering 14 december 2026 20:00",
           "agendapunt": "7 Vaststellen belastingverordeningen 2026 (2026-55)"
+        },
+        {
+          "date": "2026-12-14",
+          "meeting": "Raadsvergadering 14 december 2026 20:00",
+          "agendapunt": "8 Vaststellen belastingverordeningen 2026 (2026-55)"
         }
       ],
       "file_url": "https://gemeenteraad.drechterland.nl/Vergaderingen/Raadsvergadering/2026/14-december/20:00/Vaststellen-belastingverordeningen-2026-2026-55/Amendement-SPD-belastingmaatregelen.pdf",
@@ -17290,11 +17429,11 @@
       "meeting_title": "Raadsvergadering 14 december 2026 20:00",
       "agendapunt": "7 Vaststellen belastingverordeningen 2026 (2026-55)",
       "last_seen": "2026-12-11",
-      "excerpt": "Raadsvergadering 14 december 2026 20:00 · agendapunt 7 Vaststellen belastingverordeningen 2026 (2026-55) · Amendement",
+      "excerpt": "Raadsvergadering 14 december 2026 20:00 · agendapunt 7 Vaststellen belastingverordeningen 2026 (2026-55) · Amendement · ook in 1 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "8413c537dcef22c78ba2ca229a1b0c2b42ba69d4b4df5f6423252f81d06d18be",
       "content_checked": "2026-12-11T05:01:56+00:00",
-      "kw_sig": "4f53cda18c2b|8413c537dcef22c78ba2ca229a1b0c2b42ba69d4b4df5f6423252f81d06d18be|Amendement SPD belastingmaatregelen|Raadsvergadering 14 december 2026 20:00 · agendapunt 7 Vaststellen belastingverordeningen 2026 (2026-55) · Amendement"
+      "kw_sig": "4f53cda18c2b|8413c537dcef22c78ba2ca229a1b0c2b42ba69d4b4df5f6423252f81d06d18be|Amendement SPD belastingmaatregelen|Raadsvergadering 14 december 2026 20:00 · agendapunt 7 Vaststellen belastingverordeningen 2026 (2026-55) · Amendement · ook in 1 andere vergadering(en)"
     },
     "19b2ec19d610f5183c9e2b1f8753b9b9dd5d3cb3d1973bbd1bd368fba8ef80d6": {
       "title": "motie 30km zone CDA",
@@ -17312,6 +17451,11 @@
           "date": "2026-12-14",
           "meeting": "Raadsvergadering 14 december 2026 20:00",
           "agendapunt": "8 Moties vreemd aan de orde van de dag"
+        },
+        {
+          "date": "2026-12-14",
+          "meeting": "Raadsvergadering 14 december 2026 20:00",
+          "agendapunt": "9 Moties vreemd aan de orde van de dag"
         }
       ],
       "file_url": "https://gemeenteraad.drechterland.nl/Vergaderingen/Raadsvergadering/2026/14-december/20:00/Moties-vreemd-aan-de-orde-van-de-dag/motie-30km-zone-CDA.pdf",
@@ -17321,11 +17465,11 @@
       "meeting_title": "Raadsvergadering 14 december 2026 20:00",
       "agendapunt": "8 Moties vreemd aan de orde van de dag",
       "last_seen": "2026-12-11",
-      "excerpt": "Raadsvergadering 14 december 2026 20:00 · agendapunt 8 Moties vreemd aan de orde van de dag · Motie",
+      "excerpt": "Raadsvergadering 14 december 2026 20:00 · agendapunt 8 Moties vreemd aan de orde van de dag · Motie · ook in 1 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "c9136b8b51dcefbcb0703a96732ba537d497c392975545075a32005faf0d9894",
       "content_checked": "2026-12-11T05:01:57+00:00",
-      "kw_sig": "4f53cda18c2b|c9136b8b51dcefbcb0703a96732ba537d497c392975545075a32005faf0d9894|motie 30km zone CDA|Raadsvergadering 14 december 2026 20:00 · agendapunt 8 Moties vreemd aan de orde van de dag · Motie"
+      "kw_sig": "4f53cda18c2b|c9136b8b51dcefbcb0703a96732ba537d497c392975545075a32005faf0d9894|motie 30km zone CDA|Raadsvergadering 14 december 2026 20:00 · agendapunt 8 Moties vreemd aan de orde van de dag · Motie · ook in 1 andere vergadering(en)"
     },
     "9b007f172c7e2c4eceb30b5e69eaaddb9f3c01d7bbd278698291fcc81dc25dc5": {
       "title": "De krant van deze week staat online!",
@@ -17466,46 +17610,6 @@
       "published_at": "2026-12-10T10:04+01:00",
       "published_at_source": "Google Nieuws",
       "kw_sig": "4f53cda18c2b||Enkhuizer Koor brengt kerstsfeer naar Westerkerk met vijfde jaarlijkse kerstconcert|"
-    },
-    "0224770207759c4c1ca3f7fdc691a42d3214734eb001d580d1e3b8e3af778823": {
-      "title": "Raadsvergadering 14 december 2026 20:00",
-      "url": "https://gemeenteraad.drechterland.nl/Vergaderingen/Raadsvergadering/2026/14-december/20:00",
-      "source": "Raadsportaal",
-      "gemeente": "drechterland",
-      "first_seen": "2026-11-18T00:51:06+00:00",
-      "updated": "2026-12-10T09:57:29+00:00",
-      "last_change": "2026-12-10T09:57:29+00:00",
-      "hash": "",
-      "revisions": 3,
-      "excerpt": "",
-      "kind": "vergadering",
-      "doc_date": "2026-12-14",
-      "doc_date_label": "vergaderdatum",
-      "last_seen": "2026-12-11",
-      "kw_sig": "4f53cda18c2b||Raadsvergadering 14 december 2026 20:00|",
-      "changes": [
-        {
-          "at": "2026-12-03T23:01:42+00:00",
-          "type": "Agenda gepubliceerd",
-          "summary": "agenda online met 12 punten",
-          "added": [
-            "1 Opening & vaststelling agenda",
-            "2 Benoeming en beëdiging verlenging tijdelijke vervanging raadslid B.F. de Vos-Janssen (2026-61)",
-            "3 Vragenkwartiertje raadsleden; uiterlijk om 10.00 uur op de dag van de vergadering melden bij de griffier"
-          ],
-          "removed": []
-        },
-        {
-          "at": "2026-12-10T09:57:29+00:00",
-          "type": "Agenda gewijzigd",
-          "summary": "1 punt(en) erbij",
-          "added": [
-            "8 Moties vreemd aan de orde van de dag"
-          ],
-          "removed": []
-        }
-      ],
-      "change_type": "Agenda gewijzigd"
     },
     "731405c0e3d6ceee38ff4b33a9aca5811cb9d63fa36774c16f4d97728434c78c": {
       "title": "Nieuwe wintermelodieën op de carillons",
@@ -22014,6 +22118,11 @@
           "date": "2026-12-14",
           "meeting": "Raadsvergadering 14 december 2026 20:00",
           "agendapunt": "6 Nota grondbeleid (2026-57)"
+        },
+        {
+          "date": "2026-12-14",
+          "meeting": "Raadsvergadering 14 december 2026 20:00",
+          "agendapunt": "7 Nota grondbeleid (2026-57)"
         }
       ],
       "file_url": "https://gemeenteraad.drechterland.nl/Vergaderingen/Raadsvergadering/2026/14-december/20:00/Nota-grondbeleid-2026-57/2026-12-04-Beantwoording-RTG-vragen-PDL-grondbeleid-1.pdf",
@@ -22023,11 +22132,11 @@
       "meeting_title": "Raadsvergadering 14 december 2026 20:00",
       "agendapunt": "6 Nota grondbeleid (2026-57)",
       "last_seen": "2026-12-11",
-      "excerpt": "Raadsvergadering 14 december 2026 20:00 · agendapunt 6 Nota grondbeleid (2026-57) · Vragen van raadsleden",
+      "excerpt": "Raadsvergadering 14 december 2026 20:00 · agendapunt 6 Nota grondbeleid (2026-57) · Vragen van raadsleden · ook in 1 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "cd66ca4c0f5b1f2d5a3a7c1eb2d324b9f6b89946ec42f4e3b9420bf80904306e",
       "content_checked": "2026-12-11T07:16:23+00:00",
-      "kw_sig": "4f53cda18c2b|cd66ca4c0f5b1f2d5a3a7c1eb2d324b9f6b89946ec42f4e3b9420bf80904306e|Beantwoording RTG vragen PDL nota grondbeleid|Raadsvergadering 14 december 2026 20:00 · agendapunt 6 Nota grondbeleid (2026-57) · Vragen van raadsleden"
+      "kw_sig": "4f53cda18c2b|cd66ca4c0f5b1f2d5a3a7c1eb2d324b9f6b89946ec42f4e3b9420bf80904306e|Beantwoording RTG vragen PDL nota grondbeleid|Raadsvergadering 14 december 2026 20:00 · agendapunt 6 Nota grondbeleid (2026-57) · Vragen van raadsleden · ook in 1 andere vergadering(en)"
     },
     "78b47d5443ca2edd310b430004033b7d3dacb981f28f96ade49fd2d587a7e706": {
       "title": "Grote stroomstoring in Bovenkarspel, Enkhuizen en Grootebroek aan de gang",
@@ -22305,6 +22414,11 @@
           "date": "2026-12-14",
           "meeting": "Raadsvergadering 14 december 2026 20:00",
           "agendapunt": "4 Vaststelling besluitenlijst van de openbare raadsvergadering van 23 november 2026"
+        },
+        {
+          "date": "2026-12-14",
+          "meeting": "Raadsvergadering 14 december 2026 20:00",
+          "agendapunt": "5 Vaststelling besluitenlijst van de openbare raadsvergadering van 23 november 2026"
         }
       ],
       "file_url": "https://gemeenteraad.drechterland.nl/Vergaderingen/Raadsvergadering/2026/14-december/20:00/Vaststelling-besluitenlijst-van-de-openbare-raadsvergadering-van-23-november-2026/Besluitenlijst-openbare-raadsvergadering-23-november-2026-definitieft.pdf",
@@ -22314,11 +22428,11 @@
       "meeting_title": "Raadsvergadering 14 december 2026 20:00",
       "agendapunt": "4 Vaststelling besluitenlijst van de openbare raadsvergadering van 23 november 2026",
       "last_seen": "2026-12-11",
-      "excerpt": "Raadsvergadering 14 december 2026 20:00 · agendapunt 4 Vaststelling besluitenlijst van de openbare raadsvergadering van 23 november 2026 · Besluitenlijst",
+      "excerpt": "Raadsvergadering 14 december 2026 20:00 · agendapunt 4 Vaststelling besluitenlijst van de openbare raadsvergadering van 23 november 2026 · Besluitenlijst · ook in 1 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "3642c3a9b68790b1196977d4804f9dda6802ad0c99de549a05ab87d7426ff1cb",
       "content_checked": "2026-12-11T06:16:18+00:00",
-      "kw_sig": "4f53cda18c2b|3642c3a9b68790b1196977d4804f9dda6802ad0c99de549a05ab87d7426ff1cb|Besluitenlijst openbare raadsvergadering 23 november 2026 (definitieft)|Raadsvergadering 14 december 2026 20:00 · agendapunt 4 Vaststelling besluitenlijst van de openbare raadsvergadering van 23 november 2026 · Besluitenlijst"
+      "kw_sig": "4f53cda18c2b|3642c3a9b68790b1196977d4804f9dda6802ad0c99de549a05ab87d7426ff1cb|Besluitenlijst openbare raadsvergadering 23 november 2026 (definitieft)|Raadsvergadering 14 december 2026 20:00 · agendapunt 4 Vaststelling besluitenlijst van de openbare raadsvergadering van 23 november 2026 · Besluitenlijst · ook in 1 andere vergadering(en)"
     },
     "c94673bff8e75ef29fe80903268db4295a9de48928eedc3f08c76cf743a39ca7": {
       "title": "Beantwoording vragen RTG 30 november 2026 nota grondbeleid",
@@ -26970,6 +27084,11 @@
           "date": "2026-12-14",
           "meeting": "Raadsvergadering 14 december 2026 20:00",
           "agendapunt": "5 Vaststelling besluitenlijst Rondetafelgesprekken van 30 november 2026"
+        },
+        {
+          "date": "2026-12-14",
+          "meeting": "Raadsvergadering 14 december 2026 20:00",
+          "agendapunt": "6 Vaststelling besluitenlijst Rondetafelgesprekken van 30 november 2026"
         }
       ],
       "file_url": "https://gemeenteraad.drechterland.nl/Vergaderingen/Raadsvergadering/2026/14-december/20:00/Vaststelling-besluitenlijst-Rondetafelgesprekken-van-30-november-2026/Besluitenlijst-RTG-30-11-2026.pdf",
@@ -26979,11 +27098,11 @@
       "meeting_title": "Raadsvergadering 14 december 2026 20:00",
       "agendapunt": "5 Vaststelling besluitenlijst Rondetafelgesprekken van 30 november 2026",
       "last_seen": "2026-12-11",
-      "excerpt": "Raadsvergadering 14 december 2026 20:00 · agendapunt 5 Vaststelling besluitenlijst Rondetafelgesprekken van 30 november 2026 · Besluitenlijst",
+      "excerpt": "Raadsvergadering 14 december 2026 20:00 · agendapunt 5 Vaststelling besluitenlijst Rondetafelgesprekken van 30 november 2026 · Besluitenlijst · ook in 1 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "c3fa4d94768f0627ffef6612e417d1f712fdc3b56d4e71d598f4f8b555aed424",
       "content_checked": "2026-12-11T09:02:24+00:00",
-      "kw_sig": "4f53cda18c2b|c3fa4d94768f0627ffef6612e417d1f712fdc3b56d4e71d598f4f8b555aed424|Besluitenlijst RTG 30-11-2026|Raadsvergadering 14 december 2026 20:00 · agendapunt 5 Vaststelling besluitenlijst Rondetafelgesprekken van 30 november 2026 · Besluitenlijst"
+      "kw_sig": "4f53cda18c2b|c3fa4d94768f0627ffef6612e417d1f712fdc3b56d4e71d598f4f8b555aed424|Besluitenlijst RTG 30-11-2026|Raadsvergadering 14 december 2026 20:00 · agendapunt 5 Vaststelling besluitenlijst Rondetafelgesprekken van 30 november 2026 · Besluitenlijst · ook in 1 andere vergadering(en)"
     },
     "f7ee74e5d09c5ae1196dc75d7e3127d1dc4406c7dd66569e44a766882af31518": {
       "title": "Beantwoording Toezegging RTG 30-11-2026, cluster 1 Nota Grondbeleid",
@@ -27442,6 +27561,11 @@
           "date": "2026-12-14",
           "meeting": "Raadsvergadering 14 december 2026 20:00",
           "agendapunt": "9 Actualisatie Nota bodembeheer, bodemkwaliteitskaart en bodemfunctieklassekaart (2026-54)"
+        },
+        {
+          "date": "2026-12-14",
+          "meeting": "Raadsvergadering 14 december 2026 20:00",
+          "agendapunt": "10 Actualisatie Nota bodembeheer, bodemkwaliteitskaart en bodemfunctieklassekaart (2026-54)"
         }
       ],
       "file_url": "https://gemeenteraad.drechterland.nl/Vergaderingen/Raadsvergadering/2026/14-december/20:00/Actualisatie-Nota-bodembeheer-bodemkwaliteitskaart-en-bodemfunctieklassekaart-2026-54/RV-DTL-Actualisatie-Bodemkwaliteitskaart-en-Handreiking-bodembeheer-v3-1.pdf",
@@ -27451,11 +27575,11 @@
       "meeting_title": "Raadsvergadering 14 december 2026 20:00",
       "agendapunt": "6 Actualisatie Nota bodembeheer, bodemkwaliteitskaart en bodemfunctieklassekaart (2026-54)",
       "last_seen": "2026-12-11",
-      "excerpt": "Raadsvergadering 14 december 2026 20:00 · agendapunt 6 Actualisatie Nota bodembeheer, bodemkwaliteitskaart en bodemfunctieklassekaart (2026-54) · Raadsvoorstel · ook in 2 andere vergadering(en)",
+      "excerpt": "Raadsvergadering 14 december 2026 20:00 · agendapunt 6 Actualisatie Nota bodembeheer, bodemkwaliteitskaart en bodemfunctieklassekaart (2026-54) · Raadsvoorstel · ook in 3 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "e132a755d25de5b9adb4d6224583adf474b6f0b9dd363b8588438ed1c0b11e7f",
       "content_checked": "2026-12-11T04:16:32+00:00",
-      "kw_sig": "4f53cda18c2b|e132a755d25de5b9adb4d6224583adf474b6f0b9dd363b8588438ed1c0b11e7f|RV DTL Actualisatie Bodemkwaliteitskaart en Handreiking bodembeheer (2026-54)|Raadsvergadering 14 december 2026 20:00 · agendapunt 6 Actualisatie Nota bodembeheer, bodemkwaliteitskaart en bodemfunctieklassekaart (2026-54) · Raadsvoorstel · ook in 2 andere vergadering(en)"
+      "kw_sig": "4f53cda18c2b|e132a755d25de5b9adb4d6224583adf474b6f0b9dd363b8588438ed1c0b11e7f|RV DTL Actualisatie Bodemkwaliteitskaart en Handreiking bodembeheer (2026-54)|Raadsvergadering 14 december 2026 20:00 · agendapunt 6 Actualisatie Nota bodembeheer, bodemkwaliteitskaart en bodemfunctieklassekaart (2026-54) · Raadsvoorstel · ook in 3 andere vergadering(en)"
     },
     "ac2c473b7b79920aa9eba44cc4ef235c89e1a3e280f0a48df4b1d77ccbda9657": {
       "title": "RB DTL Actualisatie Bodemkwaliteitskaart en Handreiking bodembeheer (2026-54)",
@@ -27483,6 +27607,11 @@
           "date": "2026-12-14",
           "meeting": "Raadsvergadering 14 december 2026 20:00",
           "agendapunt": "9 Actualisatie Nota bodembeheer, bodemkwaliteitskaart en bodemfunctieklassekaart (2026-54)"
+        },
+        {
+          "date": "2026-12-14",
+          "meeting": "Raadsvergadering 14 december 2026 20:00",
+          "agendapunt": "10 Actualisatie Nota bodembeheer, bodemkwaliteitskaart en bodemfunctieklassekaart (2026-54)"
         }
       ],
       "file_url": "https://gemeenteraad.drechterland.nl/Vergaderingen/Raadsvergadering/2026/14-december/20:00/Actualisatie-Nota-bodembeheer-bodemkwaliteitskaart-en-bodemfunctieklassekaart-2026-54/RB-DTL-Actualisatie-Bodemkwaliteitskaart-en-Handreiking-bodembeheer-v3-1.pdf",
@@ -27492,11 +27621,11 @@
       "meeting_title": "Raadsvergadering 14 december 2026 20:00",
       "agendapunt": "6 Actualisatie Nota bodembeheer, bodemkwaliteitskaart en bodemfunctieklassekaart (2026-54)",
       "last_seen": "2026-12-11",
-      "excerpt": "Raadsvergadering 14 december 2026 20:00 · agendapunt 6 Actualisatie Nota bodembeheer, bodemkwaliteitskaart en bodemfunctieklassekaart (2026-54) · Raadsbesluit · ook in 2 andere vergadering(en)",
+      "excerpt": "Raadsvergadering 14 december 2026 20:00 · agendapunt 6 Actualisatie Nota bodembeheer, bodemkwaliteitskaart en bodemfunctieklassekaart (2026-54) · Raadsbesluit · ook in 3 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "9165d582bac73bb8f94efda59a18648413740ec540b29b07a3d792d62f2b8579",
       "content_checked": "2026-12-11T04:16:33+00:00",
-      "kw_sig": "4f53cda18c2b|9165d582bac73bb8f94efda59a18648413740ec540b29b07a3d792d62f2b8579|RB DTL Actualisatie Bodemkwaliteitskaart en Handreiking bodembeheer (2026-54)|Raadsvergadering 14 december 2026 20:00 · agendapunt 6 Actualisatie Nota bodembeheer, bodemkwaliteitskaart en bodemfunctieklassekaart (2026-54) · Raadsbesluit · ook in 2 andere vergadering(en)"
+      "kw_sig": "4f53cda18c2b|9165d582bac73bb8f94efda59a18648413740ec540b29b07a3d792d62f2b8579|RB DTL Actualisatie Bodemkwaliteitskaart en Handreiking bodembeheer (2026-54)|Raadsvergadering 14 december 2026 20:00 · agendapunt 6 Actualisatie Nota bodembeheer, bodemkwaliteitskaart en bodemfunctieklassekaart (2026-54) · Raadsbesluit · ook in 3 andere vergadering(en)"
     },
     "8c3aa9b084b3b730945f6f6d0c16d775d15ea9d2ab6868c8fe603028a629d51e": {
       "title": "B2 Handreiking bodembeheer regio Noord-Holland",
@@ -27524,6 +27653,11 @@
           "date": "2026-12-14",
           "meeting": "Raadsvergadering 14 december 2026 20:00",
           "agendapunt": "9 Actualisatie Nota bodembeheer, bodemkwaliteitskaart en bodemfunctieklassekaart (2026-54)"
+        },
+        {
+          "date": "2026-12-14",
+          "meeting": "Raadsvergadering 14 december 2026 20:00",
+          "agendapunt": "10 Actualisatie Nota bodembeheer, bodemkwaliteitskaart en bodemfunctieklassekaart (2026-54)"
         }
       ],
       "file_url": "https://gemeenteraad.drechterland.nl/Vergaderingen/Raadsvergadering/2026/14-december/20:00/Actualisatie-Nota-bodembeheer-bodemkwaliteitskaart-en-bodemfunctieklassekaart-2026-54/B2-Handreiking-bodembeheer-regio-Noord-Holland-2.pdf",
@@ -27533,11 +27667,11 @@
       "meeting_title": "Raadsvergadering 14 december 2026 20:00",
       "agendapunt": "6 Actualisatie Nota bodembeheer, bodemkwaliteitskaart en bodemfunctieklassekaart (2026-54)",
       "last_seen": "2026-12-11",
-      "excerpt": "Raadsvergadering 14 december 2026 20:00 · agendapunt 6 Actualisatie Nota bodembeheer, bodemkwaliteitskaart en bodemfunctieklassekaart (2026-54) · Overige bijlagen · ook in 2 andere vergadering(en)",
+      "excerpt": "Raadsvergadering 14 december 2026 20:00 · agendapunt 6 Actualisatie Nota bodembeheer, bodemkwaliteitskaart en bodemfunctieklassekaart (2026-54) · Overige bijlagen · ook in 3 andere vergadering(en)",
       "missing_count": 0,
       "file_hash": "groot|inline; filename=\"B2-Handreiking-bodembeheer-regio-Noord-Holland.pdf\"|6a5f12a2a81b45cb300af2ad3020400f17ae3c7a172c14634a3288727de01a5d",
       "content_checked": "2026-12-11T04:16:37+00:00",
-      "kw_sig": "4f53cda18c2b||B2 Handreiking bodembeheer regio Noord-Holland|Raadsvergadering 14 december 2026 20:00 · agendapunt 6 Actualisatie Nota bodembeheer, bodemkwaliteitskaart en bodemfunctieklassekaart (2026-54) · Overige bijlagen · ook in 2 andere vergadering(en)"
+      "kw_sig": "4f53cda18c2b||B2 Handreiking bodembeheer regio Noord-Holland|Raadsvergadering 14 december 2026 20:00 · agendapunt 6 Actualisatie Nota bodembeheer, bodemkwaliteitskaart en bodemfunctieklassekaart (2026-54) · Overige bijlagen · ook in 3 andere vergadering(en)"
     },
     "47dea18da14a1cce015522734c7cdc0d5f4da73683c788191a950e4c4c90f662": {
       "title": "Nota grondbeleid gemeente Drechterland 2026 tekst gecorrigeerd (2026-57)",
@@ -43936,6 +44070,11 @@
           "date": "2026-12-14",
           "meeting": "Raadsvergadering 14 december 2026 20:00",
           "agendapunt": "10 Vaststellen integraal veiligheidsplan 2027-2030 (2026-56)"
+        },
+        {
+          "date": "2026-12-14",
+          "meeting": "Raadsvergadering 14 december 2026 20:00",
+          "agendapunt": "11 Vaststellen integraal veiligheidsplan 2027-2030 (2026-56)"
         }
       ],
       "file_url": "https://gemeenteraad.drechterland.nl/Vergaderingen/Rondetafelgesprekken/2026/30-november/20:00/Vaststellen-integraal-veiligheidsplan-2027-2030-2026-56/Raadsvoorstel-aan-de-gemeenteraad-IVP-2027-2030-DL-2026-56-1.pdf",
@@ -43945,11 +44084,11 @@
       "meeting_title": "Rondetafelgesprekken 30 november 2026 20:00",
       "agendapunt": "1 Vaststellen integraal veiligheidsplan 2027-2030 (2026-56)",
       "last_seen": "2026-12-11",
-      "excerpt": "Rondetafelgesprekken 30 november 2026 20:00 · agendapunt 1 Vaststellen integraal veiligheidsplan 2027-2030 (2026-56) · Raadsvoorstel · ook in 2 andere vergadering(en)",
+      "excerpt": "Rondetafelgesprekken 30 november 2026 20:00 · agendapunt 1 Vaststellen integraal veiligheidsplan 2027-2030 (2026-56) · Raadsvoorstel · ook in 3 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "9092fced02aef515a5e4b4c7dd252b581588e03ef90e1f087cfa4dfb3a8498f8",
       "content_checked": "2026-12-11T08:16:46+00:00",
-      "kw_sig": "4f53cda18c2b|9092fced02aef515a5e4b4c7dd252b581588e03ef90e1f087cfa4dfb3a8498f8|Raadsvoorstel aan de gemeenteraad IVP 2027-2030 DL (2026-56)|Rondetafelgesprekken 30 november 2026 20:00 · agendapunt 1 Vaststellen integraal veiligheidsplan 2027-2030 (2026-56) · Raadsvoorstel · ook in 2 andere vergadering(en)"
+      "kw_sig": "4f53cda18c2b|9092fced02aef515a5e4b4c7dd252b581588e03ef90e1f087cfa4dfb3a8498f8|Raadsvoorstel aan de gemeenteraad IVP 2027-2030 DL (2026-56)|Rondetafelgesprekken 30 november 2026 20:00 · agendapunt 1 Vaststellen integraal veiligheidsplan 2027-2030 (2026-56) · Raadsvoorstel · ook in 3 andere vergadering(en)"
     },
     "ad298714dbc3dd64a7ba4608ef5f70a98fe42463a017858adc16911ef430e9f9": {
       "title": "Raadsbesluit van de gemeenteraad IVP 2027-2030 DL (2026-56)",
@@ -43977,6 +44116,11 @@
           "date": "2026-12-14",
           "meeting": "Raadsvergadering 14 december 2026 20:00",
           "agendapunt": "10 Vaststellen integraal veiligheidsplan 2027-2030 (2026-56)"
+        },
+        {
+          "date": "2026-12-14",
+          "meeting": "Raadsvergadering 14 december 2026 20:00",
+          "agendapunt": "11 Vaststellen integraal veiligheidsplan 2027-2030 (2026-56)"
         }
       ],
       "file_url": "https://gemeenteraad.drechterland.nl/Vergaderingen/Rondetafelgesprekken/2026/30-november/20:00/Vaststellen-integraal-veiligheidsplan-2027-2030-2026-56/Raadsbesluit-van-de-gemeenteraad-IVP-2027-2030-DL-2026-56-1.pdf",
@@ -43986,11 +44130,11 @@
       "meeting_title": "Rondetafelgesprekken 30 november 2026 20:00",
       "agendapunt": "1 Vaststellen integraal veiligheidsplan 2027-2030 (2026-56)",
       "last_seen": "2026-12-11",
-      "excerpt": "Rondetafelgesprekken 30 november 2026 20:00 · agendapunt 1 Vaststellen integraal veiligheidsplan 2027-2030 (2026-56) · Raadsbesluit · ook in 2 andere vergadering(en)",
+      "excerpt": "Rondetafelgesprekken 30 november 2026 20:00 · agendapunt 1 Vaststellen integraal veiligheidsplan 2027-2030 (2026-56) · Raadsbesluit · ook in 3 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "5b2201b63c8d76e74a5701ec7d329089d9bfe2cf518aba07a8df12843d67953c",
       "content_checked": "2026-12-11T08:46:17+00:00",
-      "kw_sig": "4f53cda18c2b|5b2201b63c8d76e74a5701ec7d329089d9bfe2cf518aba07a8df12843d67953c|Raadsbesluit van de gemeenteraad IVP 2027-2030 DL (2026-56)|Rondetafelgesprekken 30 november 2026 20:00 · agendapunt 1 Vaststellen integraal veiligheidsplan 2027-2030 (2026-56) · Raadsbesluit · ook in 2 andere vergadering(en)"
+      "kw_sig": "4f53cda18c2b|5b2201b63c8d76e74a5701ec7d329089d9bfe2cf518aba07a8df12843d67953c|Raadsbesluit van de gemeenteraad IVP 2027-2030 DL (2026-56)|Rondetafelgesprekken 30 november 2026 20:00 · agendapunt 1 Vaststellen integraal veiligheidsplan 2027-2030 (2026-56) · Raadsbesluit · ook in 3 andere vergadering(en)"
     },
     "ce15ef7d506867203b9a8a468a534a3a3bf72ecf3c270e68e69492ba4a5486a1": {
       "title": "Integraal veiligheidsplan Drechterland (2026-56)",
@@ -44018,6 +44162,11 @@
           "date": "2026-12-14",
           "meeting": "Raadsvergadering 14 december 2026 20:00",
           "agendapunt": "10 Vaststellen integraal veiligheidsplan 2027-2030 (2026-56)"
+        },
+        {
+          "date": "2026-12-14",
+          "meeting": "Raadsvergadering 14 december 2026 20:00",
+          "agendapunt": "11 Vaststellen integraal veiligheidsplan 2027-2030 (2026-56)"
         }
       ],
       "file_url": "https://gemeenteraad.drechterland.nl/Vergaderingen/Rondetafelgesprekken/2026/30-november/20:00/Vaststellen-integraal-veiligheidsplan-2027-2030-2026-56/Integraal-veiligheidsplan-Drechterland-2026-56-1.pdf",
@@ -44027,11 +44176,11 @@
       "meeting_title": "Rondetafelgesprekken 30 november 2026 20:00",
       "agendapunt": "1 Vaststellen integraal veiligheidsplan 2027-2030 (2026-56)",
       "last_seen": "2026-12-11",
-      "excerpt": "Rondetafelgesprekken 30 november 2026 20:00 · agendapunt 1 Vaststellen integraal veiligheidsplan 2027-2030 (2026-56) · Overige bijlagen · ook in 2 andere vergadering(en)",
+      "excerpt": "Rondetafelgesprekken 30 november 2026 20:00 · agendapunt 1 Vaststellen integraal veiligheidsplan 2027-2030 (2026-56) · Overige bijlagen · ook in 3 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "9af03a976882147d0b42a0bc6f2b96ff325c12adb0a94db9f6eedf481862e497",
       "content_checked": "2026-12-11T08:46:20+00:00",
-      "kw_sig": "4f53cda18c2b|9af03a976882147d0b42a0bc6f2b96ff325c12adb0a94db9f6eedf481862e497|Integraal veiligheidsplan Drechterland (2026-56)|Rondetafelgesprekken 30 november 2026 20:00 · agendapunt 1 Vaststellen integraal veiligheidsplan 2027-2030 (2026-56) · Overige bijlagen · ook in 2 andere vergadering(en)"
+      "kw_sig": "4f53cda18c2b|9af03a976882147d0b42a0bc6f2b96ff325c12adb0a94db9f6eedf481862e497|Integraal veiligheidsplan Drechterland (2026-56)|Rondetafelgesprekken 30 november 2026 20:00 · agendapunt 1 Vaststellen integraal veiligheidsplan 2027-2030 (2026-56) · Overige bijlagen · ook in 3 andere vergadering(en)"
     },
     "01c5e0789c5c76123a644fc60c93cc8261a28869ab004f67887cfa6e42e2ccbe": {
       "title": "RV wijziging Algemeen Plaatselijk Verordening Drechterland 2019 (2026-60)",
@@ -44059,6 +44208,11 @@
           "date": "2026-12-14",
           "meeting": "Raadsvergadering 14 december 2026 20:00",
           "agendapunt": "11 Actualisatie Algemene Plaatselijke Verordening (APV) (2026-60)"
+        },
+        {
+          "date": "2026-12-14",
+          "meeting": "Raadsvergadering 14 december 2026 20:00",
+          "agendapunt": "12 Actualisatie Algemene Plaatselijke Verordening (APV) (2026-60)"
         }
       ],
       "file_url": "https://gemeenteraad.drechterland.nl/Vergaderingen/Rondetafelgesprekken/2026/30-november/20:00/Actualisatie-Algemene-Plaatselijke-Verordening-APV-2026-60/RV-wijziging-Algemeen-Plaatselijk-Verordening-Drechterland-2019-2026-60.pdf",
@@ -44068,11 +44222,11 @@
       "meeting_title": "Rondetafelgesprekken 30 november 2026 20:00",
       "agendapunt": "2 Actualisatie Algemene Plaatselijke Verordening (APV) (2026-60)",
       "last_seen": "2026-12-11",
-      "excerpt": "Rondetafelgesprekken 30 november 2026 20:00 · agendapunt 2 Actualisatie Algemene Plaatselijke Verordening (APV) (2026-60) · Raadsvoorstel · ook in 2 andere vergadering(en)",
+      "excerpt": "Rondetafelgesprekken 30 november 2026 20:00 · agendapunt 2 Actualisatie Algemene Plaatselijke Verordening (APV) (2026-60) · Raadsvoorstel · ook in 3 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "f372f67bf348774b8fae688ed840a4eeb2b8ad01f1c0aaccf9139c00d051fb15",
       "content_checked": "2026-12-11T08:46:21+00:00",
-      "kw_sig": "4f53cda18c2b|f372f67bf348774b8fae688ed840a4eeb2b8ad01f1c0aaccf9139c00d051fb15|RV wijziging Algemeen Plaatselijk Verordening Drechterland 2019 (2026-60)|Rondetafelgesprekken 30 november 2026 20:00 · agendapunt 2 Actualisatie Algemene Plaatselijke Verordening (APV) (2026-60) · Raadsvoorstel · ook in 2 andere vergadering(en)"
+      "kw_sig": "4f53cda18c2b|f372f67bf348774b8fae688ed840a4eeb2b8ad01f1c0aaccf9139c00d051fb15|RV wijziging Algemeen Plaatselijk Verordening Drechterland 2019 (2026-60)|Rondetafelgesprekken 30 november 2026 20:00 · agendapunt 2 Actualisatie Algemene Plaatselijke Verordening (APV) (2026-60) · Raadsvoorstel · ook in 3 andere vergadering(en)"
     },
     "df71a5d09f3e49378e81f4e8bf6601419dd0bd686191c8df63b0baa07042f8ce": {
       "title": "RB wijziging Algemeen Plaatselijk Verordening Drechterland 2019 (2026-60)",
@@ -44100,6 +44254,11 @@
           "date": "2026-12-14",
           "meeting": "Raadsvergadering 14 december 2026 20:00",
           "agendapunt": "11 Actualisatie Algemene Plaatselijke Verordening (APV) (2026-60)"
+        },
+        {
+          "date": "2026-12-14",
+          "meeting": "Raadsvergadering 14 december 2026 20:00",
+          "agendapunt": "12 Actualisatie Algemene Plaatselijke Verordening (APV) (2026-60)"
         }
       ],
       "file_url": "https://gemeenteraad.drechterland.nl/Vergaderingen/Rondetafelgesprekken/2026/30-november/20:00/Actualisatie-Algemene-Plaatselijke-Verordening-APV-2026-60/RB-wijziging-Algemeen-Plaatselijk-Verordening-Drechterland-2019-2026-60.pdf",
@@ -44109,11 +44268,11 @@
       "meeting_title": "Rondetafelgesprekken 30 november 2026 20:00",
       "agendapunt": "2 Actualisatie Algemene Plaatselijke Verordening (APV) (2026-60)",
       "last_seen": "2026-12-11",
-      "excerpt": "Rondetafelgesprekken 30 november 2026 20:00 · agendapunt 2 Actualisatie Algemene Plaatselijke Verordening (APV) (2026-60) · Raadsbesluit · ook in 2 andere vergadering(en)",
+      "excerpt": "Rondetafelgesprekken 30 november 2026 20:00 · agendapunt 2 Actualisatie Algemene Plaatselijke Verordening (APV) (2026-60) · Raadsbesluit · ook in 3 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "02553fab147c3c7eb1b6115d39606f5aa41b8f0ed466e7bf3bca4c01afd4c05f",
       "content_checked": "2026-12-11T09:02:08+00:00",
-      "kw_sig": "4f53cda18c2b|02553fab147c3c7eb1b6115d39606f5aa41b8f0ed466e7bf3bca4c01afd4c05f|RB wijziging Algemeen Plaatselijk Verordening Drechterland 2019 (2026-60)|Rondetafelgesprekken 30 november 2026 20:00 · agendapunt 2 Actualisatie Algemene Plaatselijke Verordening (APV) (2026-60) · Raadsbesluit · ook in 2 andere vergadering(en)"
+      "kw_sig": "4f53cda18c2b|02553fab147c3c7eb1b6115d39606f5aa41b8f0ed466e7bf3bca4c01afd4c05f|RB wijziging Algemeen Plaatselijk Verordening Drechterland 2019 (2026-60)|Rondetafelgesprekken 30 november 2026 20:00 · agendapunt 2 Actualisatie Algemene Plaatselijke Verordening (APV) (2026-60) · Raadsbesluit · ook in 3 andere vergadering(en)"
     },
     "1279e5d1f7f5577d9cb0591b30a92b40b56246244090b7a74186671e91212d3a": {
       "title": "was-wordt tabel wijziging apv Drechterland 2019",
@@ -44141,6 +44300,11 @@
           "date": "2026-12-14",
           "meeting": "Raadsvergadering 14 december 2026 20:00",
           "agendapunt": "11 Actualisatie Algemene Plaatselijke Verordening (APV) (2026-60)"
+        },
+        {
+          "date": "2026-12-14",
+          "meeting": "Raadsvergadering 14 december 2026 20:00",
+          "agendapunt": "12 Actualisatie Algemene Plaatselijke Verordening (APV) (2026-60)"
         }
       ],
       "file_url": "https://gemeenteraad.drechterland.nl/Vergaderingen/Rondetafelgesprekken/2026/30-november/20:00/Actualisatie-Algemene-Plaatselijke-Verordening-APV-2026-60/was-wordt-tabel-wijziging-apv-Drechterland-2019.pdf",
@@ -44150,11 +44314,11 @@
       "meeting_title": "Rondetafelgesprekken 30 november 2026 20:00",
       "agendapunt": "2 Actualisatie Algemene Plaatselijke Verordening (APV) (2026-60)",
       "last_seen": "2026-12-11",
-      "excerpt": "Rondetafelgesprekken 30 november 2026 20:00 · agendapunt 2 Actualisatie Algemene Plaatselijke Verordening (APV) (2026-60) · Overige bijlagen · ook in 2 andere vergadering(en)",
+      "excerpt": "Rondetafelgesprekken 30 november 2026 20:00 · agendapunt 2 Actualisatie Algemene Plaatselijke Verordening (APV) (2026-60) · Overige bijlagen · ook in 3 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "54091da2a866d67f7723b640f94ac0cec6aaf564d6b1ca5fd3a1a673a16a35d0",
       "content_checked": "2026-12-11T09:02:10+00:00",
-      "kw_sig": "4f53cda18c2b|54091da2a866d67f7723b640f94ac0cec6aaf564d6b1ca5fd3a1a673a16a35d0|was-wordt tabel wijziging apv Drechterland 2019|Rondetafelgesprekken 30 november 2026 20:00 · agendapunt 2 Actualisatie Algemene Plaatselijke Verordening (APV) (2026-60) · Overige bijlagen · ook in 2 andere vergadering(en)"
+      "kw_sig": "4f53cda18c2b|54091da2a866d67f7723b640f94ac0cec6aaf564d6b1ca5fd3a1a673a16a35d0|was-wordt tabel wijziging apv Drechterland 2019|Rondetafelgesprekken 30 november 2026 20:00 · agendapunt 2 Actualisatie Algemene Plaatselijke Verordening (APV) (2026-60) · Overige bijlagen · ook in 3 andere vergadering(en)"
     },
     "5889749f127e1b191dc2829906068c6417ac738e57827ffa48d27f919c17a234": {
       "title": "Raadsvoorstel Nota Grondbeleid Drechterland (2026-57)",
@@ -44336,6 +44500,11 @@
           "date": "2026-12-14",
           "meeting": "Raadsvergadering 14 december 2026 20:00",
           "agendapunt": "12 Vaststellen najaarsnota 2026 (2026-58)"
+        },
+        {
+          "date": "2026-12-14",
+          "meeting": "Raadsvergadering 14 december 2026 20:00",
+          "agendapunt": "13 Vaststellen najaarsnota 2026 (2026-58)"
         }
       ],
       "file_url": "https://gemeenteraad.drechterland.nl/Vergaderingen/Rondetafelgesprekken/2026/30-november/20:00/Vaststellen-najaarsnota-2026-2026-58/RV-Najaarsnota-2026-Drechterland-2026-58-1.pdf",
@@ -44345,11 +44514,11 @@
       "meeting_title": "Rondetafelgesprekken 30 november 2026 20:00",
       "agendapunt": "1 Vaststellen najaarsnota 2026 (2026-58)",
       "last_seen": "2026-12-11",
-      "excerpt": "Rondetafelgesprekken 30 november 2026 20:00 · agendapunt 1 Vaststellen najaarsnota 2026 (2026-58) · Raadsvoorstel · ook in 2 andere vergadering(en)",
+      "excerpt": "Rondetafelgesprekken 30 november 2026 20:00 · agendapunt 1 Vaststellen najaarsnota 2026 (2026-58) · Raadsvoorstel · ook in 3 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "3b249bc15e44b73e5adf6660d81e950f3139ab231221e20ec834d1dabe25fd5c",
       "content_checked": "2026-12-11T09:02:17+00:00",
-      "kw_sig": "4f53cda18c2b|3b249bc15e44b73e5adf6660d81e950f3139ab231221e20ec834d1dabe25fd5c|RV Najaarsnota 2026 Drechterland (2026-58)|Rondetafelgesprekken 30 november 2026 20:00 · agendapunt 1 Vaststellen najaarsnota 2026 (2026-58) · Raadsvoorstel · ook in 2 andere vergadering(en)"
+      "kw_sig": "4f53cda18c2b|3b249bc15e44b73e5adf6660d81e950f3139ab231221e20ec834d1dabe25fd5c|RV Najaarsnota 2026 Drechterland (2026-58)|Rondetafelgesprekken 30 november 2026 20:00 · agendapunt 1 Vaststellen najaarsnota 2026 (2026-58) · Raadsvoorstel · ook in 3 andere vergadering(en)"
     },
     "8b652b0b4e7935a63e070bb9d5017e2e1b5ce1b5d360a8832c7e47327f12f98f": {
       "title": "RB Najaarsnota 2026 Drechterland (2026-58)",
@@ -44377,6 +44546,11 @@
           "date": "2026-12-14",
           "meeting": "Raadsvergadering 14 december 2026 20:00",
           "agendapunt": "12 Vaststellen najaarsnota 2026 (2026-58)"
+        },
+        {
+          "date": "2026-12-14",
+          "meeting": "Raadsvergadering 14 december 2026 20:00",
+          "agendapunt": "13 Vaststellen najaarsnota 2026 (2026-58)"
         }
       ],
       "file_url": "https://gemeenteraad.drechterland.nl/Vergaderingen/Rondetafelgesprekken/2026/30-november/20:00/Vaststellen-najaarsnota-2026-2026-58/RB-Najaarsnota-2026-Drechterland-2026-58.pdf",
@@ -44386,11 +44560,11 @@
       "meeting_title": "Rondetafelgesprekken 30 november 2026 20:00",
       "agendapunt": "1 Vaststellen najaarsnota 2026 (2026-58)",
       "last_seen": "2026-12-11",
-      "excerpt": "Rondetafelgesprekken 30 november 2026 20:00 · agendapunt 1 Vaststellen najaarsnota 2026 (2026-58) · Raadsbesluit · ook in 2 andere vergadering(en)",
+      "excerpt": "Rondetafelgesprekken 30 november 2026 20:00 · agendapunt 1 Vaststellen najaarsnota 2026 (2026-58) · Raadsbesluit · ook in 3 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "a34d3205e13c8b9aae9e3aee5ee4247233edc7d5eedd646bc9af2fe35050e524",
       "content_checked": "2026-12-11T09:02:22+00:00",
-      "kw_sig": "4f53cda18c2b|a34d3205e13c8b9aae9e3aee5ee4247233edc7d5eedd646bc9af2fe35050e524|RB Najaarsnota 2026 Drechterland (2026-58)|Rondetafelgesprekken 30 november 2026 20:00 · agendapunt 1 Vaststellen najaarsnota 2026 (2026-58) · Raadsbesluit · ook in 2 andere vergadering(en)"
+      "kw_sig": "4f53cda18c2b|a34d3205e13c8b9aae9e3aee5ee4247233edc7d5eedd646bc9af2fe35050e524|RB Najaarsnota 2026 Drechterland (2026-58)|Rondetafelgesprekken 30 november 2026 20:00 · agendapunt 1 Vaststellen najaarsnota 2026 (2026-58) · Raadsbesluit · ook in 3 andere vergadering(en)"
     },
     "be30b7e5a3d120e7a75b5ece8cdce3eb618d0ab3dfe0f999acf15e092b9c87c3": {
       "title": "Najaarsnota 2026 Drechterland definitief",
@@ -44418,6 +44592,11 @@
           "date": "2026-12-14",
           "meeting": "Raadsvergadering 14 december 2026 20:00",
           "agendapunt": "12 Vaststellen najaarsnota 2026 (2026-58)"
+        },
+        {
+          "date": "2026-12-14",
+          "meeting": "Raadsvergadering 14 december 2026 20:00",
+          "agendapunt": "13 Vaststellen najaarsnota 2026 (2026-58)"
         }
       ],
       "file_url": "https://gemeenteraad.drechterland.nl/Vergaderingen/Rondetafelgesprekken/2026/30-november/20:00/Vaststellen-najaarsnota-2026-2026-58/Najaarsnota-2026-Drechterland-definitief-1.pdf",
@@ -44427,11 +44606,11 @@
       "meeting_title": "Rondetafelgesprekken 30 november 2026 20:00",
       "agendapunt": "1 Vaststellen najaarsnota 2026 (2026-58)",
       "last_seen": "2026-12-11",
-      "excerpt": "Rondetafelgesprekken 30 november 2026 20:00 · agendapunt 1 Vaststellen najaarsnota 2026 (2026-58) · Nota · ook in 2 andere vergadering(en)",
+      "excerpt": "Rondetafelgesprekken 30 november 2026 20:00 · agendapunt 1 Vaststellen najaarsnota 2026 (2026-58) · Nota · ook in 3 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "4bb616d07a0dd1c771c64308faaa2b99a899327644f1adcc470a05ced57290d0",
       "content_checked": "2026-12-11T09:02:29+00:00",
-      "kw_sig": "4f53cda18c2b|4bb616d07a0dd1c771c64308faaa2b99a899327644f1adcc470a05ced57290d0|Najaarsnota 2026 Drechterland definitief|Rondetafelgesprekken 30 november 2026 20:00 · agendapunt 1 Vaststellen najaarsnota 2026 (2026-58) · Nota · ook in 2 andere vergadering(en)"
+      "kw_sig": "4f53cda18c2b|4bb616d07a0dd1c771c64308faaa2b99a899327644f1adcc470a05ced57290d0|Najaarsnota 2026 Drechterland definitief|Rondetafelgesprekken 30 november 2026 20:00 · agendapunt 1 Vaststellen najaarsnota 2026 (2026-58) · Nota · ook in 3 andere vergadering(en)"
     },
     "41049a638d5c29781612fe45b3d4b92621517ac87d76b1b74f48ef29d3f20bc7": {
       "title": "Raadsvoorstel belastingmaatregelen Drechterland 2027 (2026-55)",
@@ -95067,6 +95246,11 @@
           "date": "2026-12-14",
           "meeting": "Raadsvergadering 14 december 2026 20:00",
           "agendapunt": "9 Actualisatie Nota bodembeheer, bodemkwaliteitskaart en bodemfunctieklassekaart (2026-54)"
+        },
+        {
+          "date": "2026-12-14",
+          "meeting": "Raadsvergadering 14 december 2026 20:00",
+          "agendapunt": "10 Actualisatie Nota bodembeheer, bodemkwaliteitskaart en bodemfunctieklassekaart (2026-54)"
         }
       ],
       "file_url": "https://gemeenteraad.drechterland.nl/Vergaderingen/Rondetafelgesprekken/2026/09-november/20:00/Actualisatie-Nota-bodembeheer-bodemkwaliteitskaart-en-bodemfunctieklassekaart-2026-54/B1-Bodemkwaliteitskaart-Regio-Noord-Holland-incl-BFKK-1.pdf",
@@ -95076,11 +95260,11 @@
       "meeting_title": "Rondetafelgesprekken 9 november 2026 20:00",
       "agendapunt": "2 Actualisatie Nota bodembeheer, bodemkwaliteitskaart en bodemfunctieklassekaart (2026-54)",
       "last_seen": "2026-12-11",
-      "excerpt": "Rondetafelgesprekken 9 november 2026 20:00 · agendapunt 2 Actualisatie Nota bodembeheer, bodemkwaliteitskaart en bodemfunctieklassekaart (2026-54) · Overige bijlagen · ook in 5 andere vergadering(en)",
+      "excerpt": "Rondetafelgesprekken 9 november 2026 20:00 · agendapunt 2 Actualisatie Nota bodembeheer, bodemkwaliteitskaart en bodemfunctieklassekaart (2026-54) · Overige bijlagen · ook in 6 andere vergadering(en)",
       "missing_count": 0,
       "file_hash": "groot|inline; filename=\"B1-Bodemkwaliteitskaart-Regio-Noord-Holland-incl.-BFKK-.pdf\"|865284dae7cab2de128ff7a0ef8a1d32872a9bb1c2870db92c38209365dd1486",
       "content_checked": "2026-12-10T21:46:50+00:00",
-      "kw_sig": "4f53cda18c2b||B1 Bodemkwaliteitskaart Regio Noord-Holland (incl. BFKK)|Rondetafelgesprekken 9 november 2026 20:00 · agendapunt 2 Actualisatie Nota bodembeheer, bodemkwaliteitskaart en bodemfunctieklassekaart (2026-54) · Overige bijlagen · ook in 5 andere vergadering(en)"
+      "kw_sig": "4f53cda18c2b||B1 Bodemkwaliteitskaart Regio Noord-Holland (incl. BFKK)|Rondetafelgesprekken 9 november 2026 20:00 · agendapunt 2 Actualisatie Nota bodembeheer, bodemkwaliteitskaart en bodemfunctieklassekaart (2026-54) · Overige bijlagen · ook in 6 andere vergadering(en)"
     },
     "094da321c3a1217d5de1ddd1cf7f98e901f8159a1a22d3b79729790340b393ec": {
       "title": "B2 Handreiking bodembeheer regio Noord-Holland",
@@ -106303,14 +106487,14 @@
   "status": {
     "stedebroec": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-11T09:45:40+00:00",
+        "checked": "2026-12-11T10:00:53+00:00",
         "ok": true,
         "count": 35,
         "new": 0,
         "note": "Laatste 30 dagen: 35 van 35 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Nieuws": {
-        "checked": "2026-12-11T09:45:43+00:00",
+        "checked": "2026-12-11T10:00:55+00:00",
         "ok": true,
         "count": 64,
         "new": 0,
@@ -106318,29 +106502,29 @@
         "error": null
       },
       "In de media": {
-        "checked": "2026-12-11T09:45:43+00:00",
+        "checked": "2026-12-11T10:00:55+00:00",
         "ok": true,
         "note": "Google Nieuws even overgeslagen (te veel verzoeken); straks weer."
       }
     },
     "enkhuizen": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-11T09:45:44+00:00",
+        "checked": "2026-12-11T10:00:56+00:00",
         "ok": true,
         "count": 110,
         "new": 0,
         "note": "Laatste 30 dagen: 110 van 110 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Raadsstukken": {
-        "checked": "2026-12-11T09:45:44+00:00",
+        "checked": "2026-12-11T10:01:14+00:00",
         "ok": true,
-        "count": 0,
+        "count": 1,
         "new": 0,
         "error": null,
-        "note": "gemeenteraad.enkhuizen.nl (GO. vergaderen). 0 vergaderpagina's bijgewerkt, 12 vergaderingen tussen 2026-10-12 en 2027-01-25, 114 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
+        "note": "gemeenteraad.enkhuizen.nl (GO. vergaderen). 1 vergaderpagina's bijgewerkt, 12 vergaderingen tussen 2026-10-12 en 2027-01-25, 114 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
       },
       "Nieuws": {
-        "checked": "2026-12-11T09:45:53+00:00",
+        "checked": "2026-12-11T10:01:23+00:00",
         "ok": true,
         "count": 65,
         "new": 0,
@@ -106348,37 +106532,37 @@
         "error": null
       },
       "In de media": {
-        "checked": "2026-12-11T09:45:53+00:00",
+        "checked": "2026-12-11T10:01:23+00:00",
         "ok": true,
         "note": "Google Nieuws even overgeslagen (te veel verzoeken); straks weer."
       },
       "Raadsinstrumenten": {
-        "checked": "2026-12-11T09:45:51+00:00",
+        "checked": "2026-12-11T10:01:21+00:00",
         "ok": true,
         "count": 55,
-        "new": 7,
+        "new": 1,
         "error": null,
         "note": "Overzichten op gemeenteraad.enkhuizen.nl: raadsbrieven (in de kolom College), schriftelijke en technische vragen, moties, amendementen, toezeggingen en ingekomen stukken. Steeds de 10 laatst bijgewerkte per overzicht."
       }
     },
     "drechterland": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-11T09:45:54+00:00",
+        "checked": "2026-12-11T10:01:24+00:00",
         "ok": true,
         "count": 50,
         "new": 0,
         "note": "Laatste 30 dagen: 50 van 50 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Raadsstukken": {
-        "checked": "2026-12-11T09:45:54+00:00",
+        "checked": "2026-12-11T10:01:41+00:00",
         "ok": true,
-        "count": 0,
-        "new": 0,
+        "count": 1,
+        "new": 2,
         "error": null,
-        "note": "gemeenteraad.drechterland.nl (GO. vergaderen). 0 vergaderpagina's bijgewerkt, 15 vergaderingen tussen 2026-10-12 en 2027-01-25, 159 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
+        "note": "gemeenteraad.drechterland.nl (GO. vergaderen). 1 vergaderpagina's bijgewerkt, 15 vergaderingen tussen 2026-10-12 en 2027-01-25, 161 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
       },
       "Nieuws": {
-        "checked": "2026-12-11T09:46:03+00:00",
+        "checked": "2026-12-11T10:01:49+00:00",
         "ok": true,
         "count": 64,
         "new": 0,
@@ -106386,12 +106570,12 @@
         "error": null
       },
       "In de media": {
-        "checked": "2026-12-11T09:46:03+00:00",
+        "checked": "2026-12-11T10:01:49+00:00",
         "ok": true,
         "note": "Google Nieuws even overgeslagen (te veel verzoeken); straks weer."
       },
       "Raadsinstrumenten": {
-        "checked": "2026-12-11T09:46:00+00:00",
+        "checked": "2026-12-11T10:01:47+00:00",
         "ok": true,
         "count": 54,
         "new": 0,
@@ -106409,25 +106593,25 @@
         "note": "open.overheid.nl (Woo-publicaties, laatste 45 dagen): alles wat de drie gemeenten openbaar maken, plus documenten van andere overheden met een van de plaatsen in titel of omschrijving. Eén keer per uur."
       },
       "Termijn raadsvragen": {
-        "checked": "2026-12-11T09:46:03+00:00",
+        "checked": "2026-12-11T10:01:49+00:00",
         "ok": true,
         "count": 0,
         "note": "0 raadsvragen staan langer open dan de termijn uit het reglement van orde (Medemblik en Opmeer: 30 dagen). Een uitstelbericht aan de vragensteller is in het portaal niet te zien."
       },
       "Documentcontrole": {
-        "checked": "2026-12-11T09:46:11+00:00",
+        "checked": "2026-12-11T10:01:52+00:00",
         "ok": true,
-        "count": 8,
+        "count": 3,
         "errors": 0,
-        "note": "8 documenten gecontroleerd (0 pdf), 747 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
+        "note": "3 documenten gecontroleerd (2 pdf), 750 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
       },
       "Trefwoorden": {
-        "checked": "2026-12-11T09:46:11+00:00",
+        "checked": "2026-12-11T10:01:52+00:00",
         "ok": true,
         "note": "Nog geen trefwoorden ingesteld (trefwoorden.txt). Deze run 0 stukken doorzocht, 0 nieuwe treffer(s). Gezocht wordt in titel, omschrijving en de volledige tekst van pdf’s, pagina’s en bijlagen."
       },
       "Meldingen": {
-        "checked": "2026-12-11T09:46:11+00:00",
+        "checked": "2026-12-11T10:01:52+00:00",
         "ok": true,
         "note": "Pushmeldingen niet ingesteld (geheim NTFY_TOPIC ontbreekt). Dagelijkse e-mail niet ingesteld (geheimen MAIL_USER en MAIL_APP_PASSWORD ontbreken).",
         "error": null
@@ -106462,7 +106646,7 @@
         "tijd": "20:00"
       },
       "/Vergaderingen/Raadsvergadering/2026/15-december/20:00": {
-        "checked": "2026-12-11T09:31:12+00:00",
+        "checked": "2026-12-11T10:01:14+00:00",
         "gemeente": "enkhuizen",
         "type": "Raadsvergadering",
         "date": "2026-12-15",
@@ -106995,26 +107179,27 @@
         "tijd": "20:00"
       },
       "/Vergaderingen/Raadsvergadering/2026/14-december/20:00": {
-        "checked": "2026-12-11T09:31:42+00:00",
+        "checked": "2026-12-11T10:01:40+00:00",
         "gemeente": "drechterland",
         "type": "Raadsvergadering",
         "date": "2026-12-14",
         "tijd": "20:00",
-        "documents": 40,
+        "documents": 42,
         "agenda": [
           "1 Opening & vaststelling agenda",
           "2 Benoeming en beëdiging verlenging tijdelijke vervanging raadslid B.F. de Vos-Janssen (2026-61)",
-          "3 Vragenkwartiertje raadsleden; uiterlijk om 10.00 uur op de dag van de vergadering melden bij de griffier",
-          "4 Vaststelling besluitenlijst van de openbare raadsvergadering van 23 november 2026",
-          "5 Vaststelling besluitenlijst Rondetafelgesprekken van 30 november 2026",
-          "6 Nota grondbeleid (2026-57)",
-          "7 Vaststellen belastingverordeningen 2026 (2026-55)",
-          "8 Moties vreemd aan de orde van de dag",
-          "9 Actualisatie Nota bodembeheer, bodemkwaliteitskaart en bodemfunctieklassekaart (2026-54)",
-          "10 Vaststellen integraal veiligheidsplan 2027-2030 (2026-56)",
-          "11 Actualisatie Algemene Plaatselijke Verordening (APV) (2026-60)",
-          "12 Vaststellen najaarsnota 2026 (2026-58)",
-          "13 Sluiting"
+          "3 Benoeming en beëdiging fractievertegenwoordiger (2026-62)",
+          "4 Vragenkwartiertje raadsleden; uiterlijk om 10.00 uur op de dag van de vergadering melden bij de griffier",
+          "5 Vaststelling besluitenlijst van de openbare raadsvergadering van 23 november 2026",
+          "6 Vaststelling besluitenlijst Rondetafelgesprekken van 30 november 2026",
+          "7 Nota grondbeleid (2026-57)",
+          "8 Vaststellen belastingverordeningen 2026 (2026-55)",
+          "9 Moties vreemd aan de orde van de dag",
+          "10 Actualisatie Nota bodembeheer, bodemkwaliteitskaart en bodemfunctieklassekaart (2026-54)",
+          "11 Vaststellen integraal veiligheidsplan 2027-2030 (2026-56)",
+          "12 Actualisatie Algemene Plaatselijke Verordening (APV) (2026-60)",
+          "13 Vaststellen najaarsnota 2026 (2026-58)",
+          "14 Sluiting"
         ]
       },
       "/Vergaderingen/Themabijeenkomst/2026/03-december/20:00": {
@@ -107204,8 +107389,8 @@
       }
     },
     "go_listed": {
-      "enkhuizen": "2026-12-11T09:31:11+00:00",
-      "drechterland": "2026-12-11T09:31:41+00:00"
+      "enkhuizen": "2026-12-11T10:01:12+00:00",
+      "drechterland": "2026-12-11T10:01:39+00:00"
     },
     "elders": {
       "woo": "2026-12-11T09:31:52+00:00"
