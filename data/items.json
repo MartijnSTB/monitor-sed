@@ -5,6 +5,46 @@
     "stedebroec"
   ],
   "items": {
+    "32e72799782a6e584da2e3b62925d25581efc968800b47543a91b9a5a5d721fd": {
+      "title": "Gaslekkage op Raadhuisplein in Hoogkarspel",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNeW5MSkZvTTdDa2czSGdQRGw2X0tsZXdBOUdaaHF0bExZaGNtLUQ0U05raFJxYWpoSHJzQ19iUVZMV3hjZUpXYkxHTnlEOTNCREZ3enh6X3V6Vm1iWU9yQUd0WFYxaUVlZ3ZudUlxdFRLek84aGpkaENSb0RlRVJackVScXhBNTZGc3JSbDB4a3hxVmhFMnh0RGhB?oc=5",
+      "source": "In de media",
+      "gemeente": "drechterland",
+      "first_seen": "2026-12-12T12:01:54+00:00",
+      "updated": "2026-12-12T12:01:54+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "kind": "media",
+      "media_bron": "AD.nl",
+      "media_match": "kop",
+      "last_seen": "2026-12-12",
+      "doc_date": "2026-12-12",
+      "doc_date_label": "publicatiedatum",
+      "published_at": "2026-12-12T12:38+01:00",
+      "published_at_source": "Google Nieuws",
+      "kw_sig": "4f53cda18c2b||Gaslekkage op Raadhuisplein in Hoogkarspel|"
+    },
+    "48ea989b8b78091d4637204625111ba42f3bd1540eb77c76df4eeeee09794ba3": {
+      "title": "Pianiste Maria Nemtsova en saxofonist Vitaly Vatulya treden samen op tijdens ‘Klassiek op zondag’",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQR2k5ZkdhN3Zod1o0U0N0dENYWjFUSnlFaXJTbFhaeUMtaXNKZS1sUWVRTHRwMHVNcmZvWVVCUVZFY1FZZFZPbXlOZ0QxN1VCZVJoc1J3UXUybXJ4MzdyRjNXSGYwYjM5aTAtaGxCYjIwd1VvbkprczZzQ0NHeENQVjBLaWFNR2RScWpHVlJ4SWtodHhRQVVucDNTdlFzSHl6MHQ2UFBLcS1RTjB5RTZPWG1CaXhOMjZuWjBrTkZ4dXhRSXp4ZmNVYURGc1pWNDBHX2h3?oc=5",
+      "source": "In de media",
+      "gemeente": "stedebroec",
+      "first_seen": "2026-12-12T12:00:58+00:00",
+      "updated": "2026-12-12T12:00:58+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "kind": "media",
+      "media_bron": "Rodi.nl",
+      "media_match": "tekst",
+      "last_seen": "2026-12-12",
+      "doc_date": "2026-12-11",
+      "doc_date_label": "publicatiedatum",
+      "published_at": "2026-12-11T16:16+01:00",
+      "published_at_source": "Google Nieuws",
+      "kw_sig": "4f53cda18c2b||Pianiste Maria Nemtsova en saxofonist Vitaly Vatulya treden samen op tijdens ‘Klassiek op zondag’|"
+    },
     "a24c1db8b85d32f4a56e15506276bf9505eca484d40190f0bf32f753e7d409e3": {
       "title": "Gezond Westfriesland: samen aan de slag met de Cirkel van Invloed",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWERtNmtrSzB1UEdOdy1qT0d0cFRKZHo1UjNiV3JGdEdpcmcyQkItSWtMRjNjaXlPazhUeGRxZ1lxQVFsWUN6M1VBTEZtd1h3TDJqMzJGQ2NxSE1IVGtoR2d3YVFka2ZKM1pyNWwxbjdmYTlWTkhWUEZMY1BJampmQ3VCVDRPVUVmN19pZWNBMTlabWE0eFhVRjM3OWZocl9wRlFMVjFLeFdlSlU?oc=5",
@@ -16,7 +56,7 @@
       "hash": "",
       "revisions": 1,
       "kind": "media",
-      "media_bron": "www.rodi.nl",
+      "media_bron": "Rodi.nl",
       "media_match": "tekst",
       "last_seen": "2026-12-12",
       "doc_date": "2026-12-12",
@@ -17146,7 +17186,7 @@
       "kind": "media",
       "media_bron": "Rodi.nl",
       "media_match": "tekst",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "doc_date": "2026-12-10",
       "doc_date_label": "publicatiedatum",
       "published_at": "2026-12-10T16:30+01:00",
@@ -20520,7 +20560,7 @@
       "last_seen": "2026-12-12",
       "doc_date": "2026-12-10",
       "doc_date_label": "publicatiedatum",
-      "published_at": "2026-12-10T10:04+01:00",
+      "published_at": "2026-12-10T09:00+01:00",
       "published_at_source": "Google Nieuws",
       "kw_sig": "4f53cda18c2b||De krant van deze week staat online!|"
     },
@@ -108642,14 +108682,14 @@
   "status": {
     "stedebroec": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-12T11:45:33+00:00",
+        "checked": "2026-12-12T12:00:56+00:00",
         "ok": true,
         "count": 33,
         "new": 0,
         "note": "Laatste 30 dagen: 33 van 33 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Nieuws": {
-        "checked": "2026-12-12T11:45:36+00:00",
+        "checked": "2026-12-12T12:00:58+00:00",
         "ok": true,
         "count": 62,
         "new": 0,
@@ -108657,29 +108697,31 @@
         "error": null
       },
       "In de media": {
-        "checked": "2026-12-12T11:45:36+00:00",
+        "checked": "2026-12-12T12:00:59+00:00",
         "ok": true,
-        "note": "Google Nieuws even overgeslagen (te veel verzoeken); straks weer."
+        "count": 21,
+        "new": 1,
+        "note": "Google Nieuws, artikelen van de laatste 3 dagen over Stede Broec, Bovenkarspel, Grootebroek, Lutjebroek. Telt mee als de plaats in de kop staat, of als een regionaal medium hem in de tekst noemt."
       }
     },
     "enkhuizen": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-12T11:45:37+00:00",
+        "checked": "2026-12-12T12:01:00+00:00",
         "ok": true,
         "count": 103,
         "new": 0,
         "note": "Laatste 30 dagen: 103 van 103 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Raadsstukken": {
-        "checked": "2026-12-12T11:45:37+00:00",
+        "checked": "2026-12-12T12:01:17+00:00",
         "ok": true,
-        "count": 0,
+        "count": 1,
         "new": 0,
         "error": null,
-        "note": "gemeenteraad.enkhuizen.nl (GO. vergaderen). 0 vergaderpagina's bijgewerkt, 13 vergaderingen tussen 2026-10-13 en 2027-01-26, 114 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
+        "note": "gemeenteraad.enkhuizen.nl (GO. vergaderen). 1 vergaderpagina's bijgewerkt, 13 vergaderingen tussen 2026-10-13 en 2027-01-26, 114 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
       },
       "Nieuws": {
-        "checked": "2026-12-12T11:45:46+00:00",
+        "checked": "2026-12-12T12:01:27+00:00",
         "ok": true,
         "count": 63,
         "new": 0,
@@ -108687,12 +108729,14 @@
         "error": null
       },
       "In de media": {
-        "checked": "2026-12-12T11:45:46+00:00",
+        "checked": "2026-12-12T12:01:28+00:00",
         "ok": true,
-        "note": "Google Nieuws even overgeslagen (te veel verzoeken); straks weer."
+        "count": 31,
+        "new": 0,
+        "note": "Google Nieuws, artikelen van de laatste 3 dagen over Enkhuizen. Telt mee als de plaats in de kop staat, of als een regionaal medium hem in de tekst noemt."
       },
       "Raadsinstrumenten": {
-        "checked": "2026-12-12T11:45:44+00:00",
+        "checked": "2026-12-12T12:01:24+00:00",
         "ok": true,
         "count": 55,
         "new": 0,
@@ -108702,22 +108746,22 @@
     },
     "drechterland": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-12T11:45:47+00:00",
+        "checked": "2026-12-12T12:01:29+00:00",
         "ok": true,
         "count": 48,
         "new": 0,
         "note": "Laatste 30 dagen: 48 van 48 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Raadsstukken": {
-        "checked": "2026-12-12T11:45:47+00:00",
+        "checked": "2026-12-12T12:01:45+00:00",
         "ok": true,
-        "count": 0,
+        "count": 1,
         "new": 0,
         "error": null,
-        "note": "gemeenteraad.drechterland.nl (GO. vergaderen). 0 vergaderpagina's bijgewerkt, 15 vergaderingen tussen 2026-10-13 en 2027-01-26, 164 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
+        "note": "gemeenteraad.drechterland.nl (GO. vergaderen). 1 vergaderpagina's bijgewerkt, 15 vergaderingen tussen 2026-10-13 en 2027-01-26, 164 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
       },
       "Nieuws": {
-        "checked": "2026-12-12T11:45:56+00:00",
+        "checked": "2026-12-12T12:01:54+00:00",
         "ok": true,
         "count": 64,
         "new": 0,
@@ -108725,12 +108769,12 @@
         "error": null
       },
       "In de media": {
-        "checked": "2026-12-12T11:45:56+00:00",
-        "ok": true,
-        "note": "Google Nieuws even overgeslagen (te veel verzoeken); straks weer."
+        "checked": "2026-12-12T12:01:55+00:00",
+        "ok": false,
+        "error": "Google Nieuws gaf HTTP 429; 2 uur pauze"
       },
       "Raadsinstrumenten": {
-        "checked": "2026-12-12T11:45:53+00:00",
+        "checked": "2026-12-12T12:01:51+00:00",
         "ok": true,
         "count": 54,
         "new": 0,
@@ -108748,25 +108792,25 @@
         "note": "open.overheid.nl (Woo-publicaties, laatste 45 dagen): alles wat de drie gemeenten openbaar maken, plus documenten van andere overheden met een van de plaatsen in titel of omschrijving. Eén keer per uur."
       },
       "Termijn raadsvragen": {
-        "checked": "2026-12-12T11:45:56+00:00",
+        "checked": "2026-12-12T12:01:55+00:00",
         "ok": true,
         "count": 0,
         "note": "0 raadsvragen staan langer open dan de termijn uit het reglement van orde (Medemblik en Opmeer: 30 dagen). Een uitstelbericht aan de vragensteller is in het portaal niet te zien."
       },
       "Documentcontrole": {
-        "checked": "2026-12-12T11:45:59+00:00",
+        "checked": "2026-12-12T12:01:55+00:00",
         "ok": true,
-        "count": 3,
+        "count": 0,
         "errors": 0,
-        "note": "3 documenten gecontroleerd (2 pdf), 754 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
+        "note": "0 documenten gecontroleerd (0 pdf), 754 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
       },
       "Trefwoorden": {
-        "checked": "2026-12-12T11:45:59+00:00",
+        "checked": "2026-12-12T12:01:55+00:00",
         "ok": true,
         "note": "Nog geen trefwoorden ingesteld (trefwoorden.txt). Deze run 0 stukken doorzocht, 0 nieuwe treffer(s). Gezocht wordt in titel, omschrijving en de volledige tekst van pdf’s, pagina’s en bijlagen."
       },
       "Meldingen": {
-        "checked": "2026-12-12T11:45:59+00:00",
+        "checked": "2026-12-12T12:01:55+00:00",
         "ok": true,
         "note": "Pushmeldingen niet ingesteld (geheim NTFY_TOPIC ontbreekt). Dagelijkse e-mail niet ingesteld (geheimen MAIL_USER en MAIL_APP_PASSWORD ontbreken).",
         "error": null
@@ -108790,7 +108834,7 @@
       }
     },
     "media": {
-      "pause_until": "2026-12-12T11:46:10+00:00"
+      "pause_until": "2026-12-12T14:01:54+00:00"
     },
     "go_meetings": {
       "/Vergaderingen/Raadsvergadering/2026/23-juni/20:00": {
@@ -108801,7 +108845,7 @@
         "tijd": "20:00"
       },
       "/Vergaderingen/Raadsvergadering/2026/15-december/20:00": {
-        "checked": "2026-12-12T11:31:04+00:00",
+        "checked": "2026-12-12T12:01:17+00:00",
         "gemeente": "enkhuizen",
         "type": "Raadsvergadering",
         "date": "2026-12-15",
@@ -109334,7 +109378,7 @@
         "tijd": "20:00"
       },
       "/Vergaderingen/Raadsvergadering/2026/14-december/20:00": {
-        "checked": "2026-12-12T11:31:31+00:00",
+        "checked": "2026-12-12T12:01:45+00:00",
         "gemeente": "drechterland",
         "type": "Raadsvergadering",
         "date": "2026-12-14",
@@ -109546,8 +109590,8 @@
       }
     },
     "go_listed": {
-      "enkhuizen": "2026-12-12T11:31:02+00:00",
-      "drechterland": "2026-12-12T11:31:30+00:00"
+      "enkhuizen": "2026-12-12T12:01:16+00:00",
+      "drechterland": "2026-12-12T12:01:44+00:00"
     },
     "elders": {
       "woo": "2026-12-12T11:02:05+00:00"
