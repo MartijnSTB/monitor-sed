@@ -48098,7 +48098,7 @@
       "excerpt": "Rondetafelgesprekken 30 november 2026 20:00 · agendapunt 2 Vaststellen belastingverordeningen 2026 (2026-55) · Verordening · ook in 2 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "cc90f129dcf19230c485223c41bdb2ad2e0db28e1be59111afb49dc44e47ad37",
-      "content_checked": "2026-12-13T23:16:32+00:00",
+      "content_checked": "2026-12-14T05:31:27+00:00",
       "kw_sig": "4f53cda18c2b|cc90f129dcf19230c485223c41bdb2ad2e0db28e1be59111afb49dc44e47ad37|3. Verordening rioolheffing Drechterland 2027|Rondetafelgesprekken 30 november 2026 20:00 · agendapunt 2 Vaststellen belastingverordeningen 2026 (2026-55) · Verordening · ook in 2 andere vergadering(en)"
     },
     "b5338cf9a3acec25673febfe49afb771fe3ea4a44ec0dfb2f0c153cb61815e67": {
@@ -48139,7 +48139,7 @@
       "excerpt": "Rondetafelgesprekken 30 november 2026 20:00 · agendapunt 2 Vaststellen belastingverordeningen 2026 (2026-55) · Verordening · ook in 2 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "38373024b9405e0bac9c31510cbf1f1c5ef4128a5eb2b99c2119adbb3880a2ee",
-      "content_checked": "2026-12-13T23:16:33+00:00",
+      "content_checked": "2026-12-14T05:31:28+00:00",
       "kw_sig": "4f53cda18c2b|38373024b9405e0bac9c31510cbf1f1c5ef4128a5eb2b99c2119adbb3880a2ee|4. Verordening begraaf- en grafrechten Drechterland 2027|Rondetafelgesprekken 30 november 2026 20:00 · agendapunt 2 Vaststellen belastingverordeningen 2026 (2026-55) · Verordening · ook in 2 andere vergadering(en)"
     },
     "ed9f67f9fc223e9db7b0c510db58e133c71349c5e12eeac33f3530af16565662": {
@@ -48180,7 +48180,7 @@
       "excerpt": "Rondetafelgesprekken 30 november 2026 20:00 · agendapunt 2 Vaststellen belastingverordeningen 2026 (2026-55) · Verordening · ook in 2 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "3104f227e019d98cf6afe7d561d19cd462ad99838b5db23593129ca83c825ccf",
-      "content_checked": "2026-12-13T23:16:34+00:00",
+      "content_checked": "2026-12-14T05:31:29+00:00",
       "kw_sig": "4f53cda18c2b|3104f227e019d98cf6afe7d561d19cd462ad99838b5db23593129ca83c825ccf|4.1 Tarieventabel behorende bij de Verordening begraaf- en grafrechten Drechterland 2027|Rondetafelgesprekken 30 november 2026 20:00 · agendapunt 2 Vaststellen belastingverordeningen 2026 (2026-55) · Verordening · ook in 2 andere vergadering(en)"
     },
     "64ce80ec47a4e227b9900d88f38036aa77d1df465a90f0e78de9946448878876": {
@@ -109771,14 +109771,14 @@
   "status": {
     "stedebroec": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-14T05:15:33+00:00",
+        "checked": "2026-12-14T05:30:53+00:00",
         "ok": true,
         "count": 31,
         "new": 0,
         "note": "Laatste 30 dagen: 31 van 31 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Nieuws": {
-        "checked": "2026-12-14T05:15:36+00:00",
+        "checked": "2026-12-14T05:30:55+00:00",
         "ok": true,
         "count": 60,
         "new": 0,
@@ -109786,29 +109786,29 @@
         "error": null
       },
       "In de media": {
-        "checked": "2026-12-14T05:15:36+00:00",
+        "checked": "2026-12-14T05:30:55+00:00",
         "ok": true,
         "note": "Google Nieuws even overgeslagen (te veel verzoeken); straks weer."
       }
     },
     "enkhuizen": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-14T05:15:36+00:00",
+        "checked": "2026-12-14T05:30:57+00:00",
         "ok": true,
         "count": 92,
         "new": 0,
         "note": "Laatste 30 dagen: 92 van 92 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Raadsstukken": {
-        "checked": "2026-12-14T05:15:52+00:00",
+        "checked": "2026-12-14T05:30:57+00:00",
         "ok": true,
-        "count": 1,
+        "count": 0,
         "new": 0,
         "error": null,
-        "note": "gemeenteraad.enkhuizen.nl (GO. vergaderen). 1 vergaderpagina's bijgewerkt, 13 vergaderingen tussen 2026-10-15 en 2027-01-28, 114 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
+        "note": "gemeenteraad.enkhuizen.nl (GO. vergaderen). 0 vergaderpagina's bijgewerkt, 13 vergaderingen tussen 2026-10-15 en 2027-01-28, 114 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
       },
       "Nieuws": {
-        "checked": "2026-12-14T05:16:02+00:00",
+        "checked": "2026-12-14T05:31:06+00:00",
         "ok": true,
         "count": 62,
         "new": 0,
@@ -109816,12 +109816,12 @@
         "error": null
       },
       "In de media": {
-        "checked": "2026-12-14T05:16:02+00:00",
+        "checked": "2026-12-14T05:31:06+00:00",
         "ok": true,
         "note": "Google Nieuws even overgeslagen (te veel verzoeken); straks weer."
       },
       "Raadsinstrumenten": {
-        "checked": "2026-12-14T05:15:59+00:00",
+        "checked": "2026-12-14T05:31:03+00:00",
         "ok": true,
         "count": 55,
         "new": 0,
@@ -109831,22 +109831,22 @@
     },
     "drechterland": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-14T05:16:03+00:00",
+        "checked": "2026-12-14T05:31:06+00:00",
         "ok": true,
         "count": 45,
         "new": 0,
         "note": "Laatste 30 dagen: 45 van 45 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Raadsstukken": {
-        "checked": "2026-12-14T05:16:21+00:00",
+        "checked": "2026-12-14T05:31:06+00:00",
         "ok": true,
-        "count": 1,
+        "count": 0,
         "new": 0,
         "error": null,
-        "note": "gemeenteraad.drechterland.nl (GO. vergaderen). 1 vergaderpagina's bijgewerkt, 15 vergaderingen tussen 2026-10-15 en 2027-01-28, 164 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
+        "note": "gemeenteraad.drechterland.nl (GO. vergaderen). 0 vergaderpagina's bijgewerkt, 15 vergaderingen tussen 2026-10-15 en 2027-01-28, 164 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
       },
       "Nieuws": {
-        "checked": "2026-12-14T05:16:31+00:00",
+        "checked": "2026-12-14T05:31:16+00:00",
         "ok": true,
         "count": 64,
         "new": 0,
@@ -109854,12 +109854,12 @@
         "error": null
       },
       "In de media": {
-        "checked": "2026-12-14T05:16:31+00:00",
+        "checked": "2026-12-14T05:31:16+00:00",
         "ok": true,
         "note": "Google Nieuws even overgeslagen (te veel verzoeken); straks weer."
       },
       "Raadsinstrumenten": {
-        "checked": "2026-12-14T05:16:28+00:00",
+        "checked": "2026-12-14T05:31:13+00:00",
         "ok": true,
         "count": 54,
         "new": 0,
@@ -109869,7 +109869,7 @@
     },
     "algemeen": {
       "Woo-publicaties": {
-        "checked": "2026-12-14T04:16:45+00:00",
+        "checked": "2026-12-14T05:31:25+00:00",
         "ok": true,
         "count": 0,
         "new": 0,
@@ -109877,25 +109877,25 @@
         "note": "open.overheid.nl (Woo-publicaties, laatste 45 dagen): alles wat de drie gemeenten openbaar maken, plus documenten van andere overheden met een van de plaatsen in titel of omschrijving. Eén keer per uur."
       },
       "Termijn raadsvragen": {
-        "checked": "2026-12-14T05:16:31+00:00",
+        "checked": "2026-12-14T05:31:25+00:00",
         "ok": true,
         "count": 0,
         "note": "0 raadsvragen staan langer open dan de termijn uit het reglement van orde (Medemblik en Opmeer: 30 dagen). Een uitstelbericht aan de vragensteller is in het portaal niet te zien."
       },
       "Documentcontrole": {
-        "checked": "2026-12-14T05:16:59+00:00",
+        "checked": "2026-12-14T05:31:29+00:00",
         "ok": true,
-        "count": 22,
+        "count": 3,
         "errors": 0,
-        "note": "22 documenten gecontroleerd (19 pdf), 754 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer. 1 pdf zonder tekst deze run."
+        "note": "3 documenten gecontroleerd (3 pdf), 754 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
       },
       "Trefwoorden": {
-        "checked": "2026-12-14T05:16:59+00:00",
+        "checked": "2026-12-14T05:31:29+00:00",
         "ok": true,
         "note": "Nog geen trefwoorden ingesteld (trefwoorden.txt). Deze run 0 stukken doorzocht, 0 nieuwe treffer(s). Gezocht wordt in titel, omschrijving en de volledige tekst van pdf’s, pagina’s en bijlagen."
       },
       "Meldingen": {
-        "checked": "2026-12-14T05:16:59+00:00",
+        "checked": "2026-12-14T05:31:29+00:00",
         "ok": true,
         "note": "Pushmeldingen niet ingesteld (geheim NTFY_TOPIC ontbreekt). Dagelijkse e-mail niet ingesteld (geheimen MAIL_USER en MAIL_APP_PASSWORD ontbreken).",
         "error": null
@@ -110679,7 +110679,7 @@
       "drechterland": "2026-12-14T05:16:20+00:00"
     },
     "elders": {
-      "woo": "2026-12-14T04:16:35+00:00"
+      "woo": "2026-12-14T05:31:16+00:00"
     },
     "termijn_v1": true,
     "keywords": {
