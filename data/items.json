@@ -5,6 +5,128 @@
     "stedebroec"
   ],
   "items": {
+    "7d0d8d96b74e81d26e9a033354c0fb37765b66b6fcd901e730ca3e3c2143f976": {
+      "title": "Het college bezoekt Bouw '85",
+      "url": "https://www.drechterland.nl/actueel/het-college-bezoekt-bouw-85",
+      "source": "Nieuws",
+      "gemeente": "drechterland",
+      "first_seen": "2026-11-25T08:31:07+00:00",
+      "updated": "2026-12-14T21:46:39+00:00",
+      "last_change": "2026-12-14T21:46:39+00:00",
+      "hash": "",
+      "revisions": 8,
+      "excerpt": "Het college van Drechterland bezoekt regelmatig bedrijven in de gemeente. Dit keer bracht het college een bezoek aan Bouw ‘85 BV in Hem. Deze bedrijfsbezoeken bieden een mooie gelegenheid om kennis te maken met ondernemers en hun verhaal te horen. Bouw ’85 Na een hartelijke en gastvrije ontvangst vertelde directeur…",
+      "doc_date": "2026-11-25",
+      "doc_date_label": "publicatiedatum",
+      "published_at": "2026-11-25T09:22:01+00:00",
+      "last_seen": "2026-12-14",
+      "missing_count": 0,
+      "text_hash": "694562da5fd02f3e298488cb8dd6fbd3d4bc918c98f244b58ec869fab7124f8c",
+      "content_checked": "2026-12-14T21:46:39+00:00",
+      "kw_sig": "4f53cda18c2b|694562da5fd02f3e298488cb8dd6fbd3d4bc918c98f244b58ec869fab7124f8c|Het college bezoekt Bouw '85|Het college van Drechterland bezoekt regelmatig bedrijven in de gemeente. Dit keer bracht het college een bezoek aan Bouw ‘85 BV in Hem. Deze bedrijfsbezoeken bieden een mooie gelegenheid om kennis te maken met ondernemers en hun verhaal te horen. Bouw ’85 Na een hartelijke en gastvrije ontvangst vertelde directeur…",
+      "changes": [
+        {
+          "at": "2026-11-27T16:17:27+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "4 zin(nen) toegevoegd of aangepast, 4 verwijderd of vervangen",
+          "added": [
+            "Wegafsluiting Dorpsweg Schellinkhout",
+            "27 november 2026",
+            "Vier Little Local regelingen van start"
+          ],
+          "removed": [
+            "COA vraagt vergunning aan voor asielopvanglocatie",
+            "12 november 2026",
+            "Gratis woningcheck van de brandweer voor een veiliger thuis"
+          ]
+        },
+        {
+          "at": "2026-12-01T20:16:00+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "3 zin(nen) toegevoegd of aangepast, 2 verwijderd of vervangen",
+          "added": [
+            "Op de koffie bij….",
+            "Molen de Krijgsman in Oosterblokker",
+            "1 december 2026"
+          ],
+          "removed": [
+            "Voorkom een woninginbraak: maak het inbrekers niet te makkelijk",
+            "13 november 2026"
+          ]
+        },
+        {
+          "at": "2026-12-04T10:31:53+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "2 zin(nen) toegevoegd of aangepast, 2 verwijderd of vervangen",
+          "added": [
+            "Integrale controle in Westwoud leidt tot aantreffen goederen voor drugsproductie",
+            "4 december 2026"
+          ],
+          "removed": [
+            "Veel belangstelling voor slim omgaan met eigen opgewekte energie",
+            "13 november 2026"
+          ]
+        },
+        {
+          "at": "2026-12-04T16:32:11+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "2 zin(nen) toegevoegd of aangepast, 2 verwijderd of vervangen",
+          "added": [
+            "Veiligheid is van ons allemaal: veiligheidsplan 2027-2030",
+            "4 december 2026"
+          ],
+          "removed": [
+            "Kruising Binnenwijzend en Wijtemalaan in Westwoud vernieuwd",
+            "13 november 2026"
+          ]
+        },
+        {
+          "at": "2026-12-10T21:02:23+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "4 zin(nen) toegevoegd of aangepast, 5 verwijderd of vervangen",
+          "added": [
+            "Begroting 2027: blijven investeren in Drechterland",
+            "10 december 2026",
+            "Openingstijden gemeentehuis in december"
+          ],
+          "removed": [
+            "Leerlingen blij met vernieuwde schoolzone bij mr.",
+            "Spigtschool",
+            "17 november 2026"
+          ]
+        },
+        {
+          "at": "2026-12-11T21:16:21+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "4 zin(nen) toegevoegd of aangepast, 4 verwijderd of vervangen",
+          "added": [
+            "Adviesraad samenleving op bezoek bij MFA Schellinkhout",
+            "11 december 2026",
+            "Noodfonds energie"
+          ],
+          "removed": [
+            "Onderhoud systeem burgerzaken op 1 en 2 december",
+            "18 november 2026",
+            "Anonieme tips cruciaal bij aanpak illegale vuurwerkhandel"
+          ]
+        },
+        {
+          "at": "2026-12-14T21:46:39+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "3 zin(nen) toegevoegd of aangepast, 2 verwijderd of vervangen",
+          "added": [
+            "Stop vuurwerkoverlast.",
+            "Samen houden we Drechterland veilig.",
+            "14 december 2026"
+          ],
+          "removed": [
+            "Beheer voormalige vuilstort Westwoud overgedragen",
+            "20 november 2026"
+          ]
+        }
+      ],
+      "change_type": "Tekst gewijzigd"
+    },
     "5570d52a9a42384f642d5f841ad8f9fa8f8f73468234bbfadde79054245059d3": {
       "title": "Begroting 2027: blijven investeren in Drechterland",
       "url": "https://www.drechterland.nl/actueel/begroting-2027-blijven-investeren-in-drechterland",
@@ -15781,114 +15903,6 @@
           "removed": [
             "Veel belangstelling voor slim omgaan met eigen opgewekte energie",
             "13 november 2026"
-          ]
-        }
-      ],
-      "change_type": "Tekst gewijzigd"
-    },
-    "7d0d8d96b74e81d26e9a033354c0fb37765b66b6fcd901e730ca3e3c2143f976": {
-      "title": "Het college bezoekt Bouw '85",
-      "url": "https://www.drechterland.nl/actueel/het-college-bezoekt-bouw-85",
-      "source": "Nieuws",
-      "gemeente": "drechterland",
-      "first_seen": "2026-11-25T08:31:07+00:00",
-      "updated": "2026-12-11T21:16:21+00:00",
-      "last_change": "2026-12-11T21:16:21+00:00",
-      "hash": "",
-      "revisions": 7,
-      "excerpt": "Het college van Drechterland bezoekt regelmatig bedrijven in de gemeente. Dit keer bracht het college een bezoek aan Bouw ‘85 BV in Hem. Deze bedrijfsbezoeken bieden een mooie gelegenheid om kennis te maken met ondernemers en hun verhaal te horen. Bouw ’85 Na een hartelijke en gastvrije ontvangst vertelde directeur…",
-      "doc_date": "2026-11-25",
-      "doc_date_label": "publicatiedatum",
-      "published_at": "2026-11-25T09:22:01+00:00",
-      "last_seen": "2026-12-14",
-      "missing_count": 0,
-      "text_hash": "37be0e1642f3889d4507ee27cd13bef65de69d2a09544b6e507cba5115949639",
-      "content_checked": "2026-12-13T21:46:06+00:00",
-      "kw_sig": "4f53cda18c2b|37be0e1642f3889d4507ee27cd13bef65de69d2a09544b6e507cba5115949639|Het college bezoekt Bouw '85|Het college van Drechterland bezoekt regelmatig bedrijven in de gemeente. Dit keer bracht het college een bezoek aan Bouw ‘85 BV in Hem. Deze bedrijfsbezoeken bieden een mooie gelegenheid om kennis te maken met ondernemers en hun verhaal te horen. Bouw ’85 Na een hartelijke en gastvrije ontvangst vertelde directeur…",
-      "changes": [
-        {
-          "at": "2026-11-27T16:17:27+00:00",
-          "type": "Tekst gewijzigd",
-          "summary": "4 zin(nen) toegevoegd of aangepast, 4 verwijderd of vervangen",
-          "added": [
-            "Wegafsluiting Dorpsweg Schellinkhout",
-            "27 november 2026",
-            "Vier Little Local regelingen van start"
-          ],
-          "removed": [
-            "COA vraagt vergunning aan voor asielopvanglocatie",
-            "12 november 2026",
-            "Gratis woningcheck van de brandweer voor een veiliger thuis"
-          ]
-        },
-        {
-          "at": "2026-12-01T20:16:00+00:00",
-          "type": "Tekst gewijzigd",
-          "summary": "3 zin(nen) toegevoegd of aangepast, 2 verwijderd of vervangen",
-          "added": [
-            "Op de koffie bij….",
-            "Molen de Krijgsman in Oosterblokker",
-            "1 december 2026"
-          ],
-          "removed": [
-            "Voorkom een woninginbraak: maak het inbrekers niet te makkelijk",
-            "13 november 2026"
-          ]
-        },
-        {
-          "at": "2026-12-04T10:31:53+00:00",
-          "type": "Tekst gewijzigd",
-          "summary": "2 zin(nen) toegevoegd of aangepast, 2 verwijderd of vervangen",
-          "added": [
-            "Integrale controle in Westwoud leidt tot aantreffen goederen voor drugsproductie",
-            "4 december 2026"
-          ],
-          "removed": [
-            "Veel belangstelling voor slim omgaan met eigen opgewekte energie",
-            "13 november 2026"
-          ]
-        },
-        {
-          "at": "2026-12-04T16:32:11+00:00",
-          "type": "Tekst gewijzigd",
-          "summary": "2 zin(nen) toegevoegd of aangepast, 2 verwijderd of vervangen",
-          "added": [
-            "Veiligheid is van ons allemaal: veiligheidsplan 2027-2030",
-            "4 december 2026"
-          ],
-          "removed": [
-            "Kruising Binnenwijzend en Wijtemalaan in Westwoud vernieuwd",
-            "13 november 2026"
-          ]
-        },
-        {
-          "at": "2026-12-10T21:02:23+00:00",
-          "type": "Tekst gewijzigd",
-          "summary": "4 zin(nen) toegevoegd of aangepast, 5 verwijderd of vervangen",
-          "added": [
-            "Begroting 2027: blijven investeren in Drechterland",
-            "10 december 2026",
-            "Openingstijden gemeentehuis in december"
-          ],
-          "removed": [
-            "Leerlingen blij met vernieuwde schoolzone bij mr.",
-            "Spigtschool",
-            "17 november 2026"
-          ]
-        },
-        {
-          "at": "2026-12-11T21:16:21+00:00",
-          "type": "Tekst gewijzigd",
-          "summary": "4 zin(nen) toegevoegd of aangepast, 4 verwijderd of vervangen",
-          "added": [
-            "Adviesraad samenleving op bezoek bij MFA Schellinkhout",
-            "11 december 2026",
-            "Noodfonds energie"
-          ],
-          "removed": [
-            "Onderhoud systeem burgerzaken op 1 en 2 december",
-            "18 november 2026",
-            "Anonieme tips cruciaal bij aanpak illegale vuurwerkhandel"
           ]
         }
       ],
@@ -42230,7 +42244,7 @@
       "go_seen": true,
       "missing_count": 0,
       "text_hash": "050f373e8c40f0c5d47e0e161da776cf2aed858b78aea8446699963c5671a9e5",
-      "content_checked": "2026-12-13T21:46:07+00:00",
+      "content_checked": "2026-12-14T21:46:41+00:00",
       "kw_sig": "4f53cda18c2b|050f373e8c40f0c5d47e0e161da776cf2aed858b78aea8446699963c5671a9e5|2026-11-25 Schriftelijke vragen SP - Stalling scootmobielen|Schriftelijke vragen · portefeuillehouder M. Ven · planning 2026-12-23",
       "changes": [
         {
@@ -42793,7 +42807,7 @@
       "go_seen": true,
       "missing_count": 0,
       "text_hash": "6e82584c58b2635c5693416c6cdea052688ff7edde499127d3c1f9b62691d8c3",
-      "content_checked": "2026-12-13T21:46:08+00:00",
+      "content_checked": "2026-12-14T21:46:41+00:00",
       "kw_sig": "4f53cda18c2b|6e82584c58b2635c5693416c6cdea052688ff7edde499127d3c1f9b62691d8c3|Raadsbrief overname sporthal de Banne Venhuizen|Raadsbrief · afgedaan 2026-11-25"
     },
     "3c01772069e610e31237bcee1e98dc6aaa19e42577bc73aeb76bdce83fc141b4": {
@@ -43796,9 +43810,9 @@
       "doc_date_label": "bijgewerkt",
       "last_seen": "2026-11-24",
       "go_seen": true,
-      "missing_count": 61,
+      "missing_count": 62,
       "text_hash": "c2b23a6393f3d12eb1a772314dcebdd502f89655d958b126809b546481064147",
-      "content_checked": "2026-12-13T21:46:21+00:00",
+      "content_checked": "2026-12-14T21:46:56+00:00",
       "kw_sig": "4f53cda18c2b|c2b23a6393f3d12eb1a772314dcebdd502f89655d958b126809b546481064147|18. Brief Regionale werkgroep van raadsleden in Noord Holland-Noord - aanmelden werkgroep|Ingekomen stukken · afgedaan 2026-12-15",
       "removed": "2026-11-24T22:01:35+00:00",
       "changes": [
@@ -43830,9 +43844,9 @@
       "doc_date_label": "bijgewerkt",
       "last_seen": "2026-11-24",
       "go_seen": true,
-      "missing_count": 61,
+      "missing_count": 62,
       "text_hash": "287bcec90c7f4299665b463efa34c8a4f92e61dccd6891e6090809ffc95de2d7",
-      "content_checked": "2026-12-13T21:46:19+00:00",
+      "content_checked": "2026-12-14T21:46:53+00:00",
       "kw_sig": "4f53cda18c2b|287bcec90c7f4299665b463efa34c8a4f92e61dccd6891e6090809ffc95de2d7|17. Brief inwoner Enkhuizen - Komst kinderspeelplaats|Ingekomen stukken · afgedaan 2026-12-15",
       "removed": "2026-11-24T21:46:42+00:00",
       "changes": [
@@ -44824,7 +44838,7 @@
       "go_seen": true,
       "missing_count": 0,
       "text_hash": "033f3b8533319048531b5a8f7d0e3e338f2cf8557754be5f15440ae10c2fe628",
-      "content_checked": "2026-12-13T21:46:20+00:00",
+      "content_checked": "2026-12-14T21:46:55+00:00",
       "kw_sig": "4f53cda18c2b|033f3b8533319048531b5a8f7d0e3e338f2cf8557754be5f15440ae10c2fe628|Brief inzake voorgenomen verkeersbeperkende maatregelen op de Dorpsweg te Schellinkhout.|Ingekomen stukken"
     },
     "6a19920d545395e9961c636156c005a93bd642b3c18effa555628a08e9833f25": {
@@ -44847,7 +44861,7 @@
       "go_seen": true,
       "missing_count": 0,
       "text_hash": "d88ca1d00ad2cff0f3a964c36089c4b710effd9e908d7b41fbd4ce6f1506b214",
-      "content_checked": "2026-12-13T21:46:22+00:00",
+      "content_checked": "2026-12-14T21:46:56+00:00",
       "kw_sig": "4f53cda18c2b|d88ca1d00ad2cff0f3a964c36089c4b710effd9e908d7b41fbd4ce6f1506b214|Mail inzake Woningbouwontwikkeling Zuiderdracht|Ingekomen stukken"
     },
     "2c67c7c9ba6d03ca3ca51499d923818926466c7037d0fecaf416735ec7bf6506": {
@@ -44870,7 +44884,7 @@
       "go_seen": true,
       "missing_count": 0,
       "text_hash": "7f6be0b02bc9a258ba81bed4505044bbd5358227b65e283f3c3a8763ef1b7b4d",
-      "content_checked": "2026-12-13T21:46:23+00:00",
+      "content_checked": "2026-12-14T21:46:57+00:00",
       "kw_sig": "4f53cda18c2b|7f6be0b02bc9a258ba81bed4505044bbd5358227b65e283f3c3a8763ef1b7b4d|De Politieke schoolkrant, editie december|Ingekomen stukken"
     },
     "32bb47c8afd3da9a6a1377e95d699945b525ec0684e9583574c4d8fcda0ab706": {
@@ -44893,7 +44907,7 @@
       "go_seen": true,
       "missing_count": 0,
       "text_hash": "88f1c0254bb3697388f92adb1acc3e856934f6d002a3e593f9560e7e85b3f89c",
-      "content_checked": "2026-12-13T21:46:23+00:00",
+      "content_checked": "2026-12-14T21:46:58+00:00",
       "kw_sig": "4f53cda18c2b|88f1c0254bb3697388f92adb1acc3e856934f6d002a3e593f9560e7e85b3f89c|Toekomst van de zorg - lezing met Tommie Niessen op 11 december 2026|Ingekomen stukken"
     },
     "b01857f7c44333891243f89b70885773727537628590507f2433aaa5a0479270": {
@@ -45370,7 +45384,7 @@
       "go_seen": true,
       "missing_count": 0,
       "text_hash": "2fc0c2d0c757b36760cef2bfa0ffd3be659c20871c435204fa59a779503bb1f8",
-      "content_checked": "2026-12-13T21:46:24+00:00",
+      "content_checked": "2026-12-14T21:46:59+00:00",
       "kw_sig": "4f53cda18c2b|2fc0c2d0c757b36760cef2bfa0ffd3be659c20871c435204fa59a779503bb1f8|Schriftelijke vragen EV! - Aanvullende vragen woonwagenbewoners|Schriftelijke vragen · portefeuillehouder H.P.F. Nederpelt · planning 2026-12-22",
       "afgedaan": false
     },
@@ -46089,7 +46103,7 @@
       "excerpt": "Raadsvergadering 24 november 2026 20:00 · agendapunt 5 Toelating raadslid CDA · Raadsvoorstel",
       "missing_count": 0,
       "text_hash": "50a396d80832947fd8e4711506d48712c9ca3f8271fcd3efa2c16419cc1b7456",
-      "content_checked": "2026-12-13T21:46:25+00:00",
+      "content_checked": "2026-12-14T21:47:00+00:00",
       "kw_sig": "4f53cda18c2b|50a396d80832947fd8e4711506d48712c9ca3f8271fcd3efa2c16419cc1b7456|Toelating raadslid N. Bakker - raadsVOORSTEL|Raadsvergadering 24 november 2026 20:00 · agendapunt 5 Toelating raadslid CDA · Raadsvoorstel"
     },
     "743d89a6a861951e49bc6951368318ebcf01c655e69670c98c121da112a60463": {
@@ -99004,7 +99018,7 @@
       "kw_sig": "4f53cda18c2b|d79568ae2173182d8d35b1bba3d3f19c684e8184220056964f3280c6b3af414b|Besluitenlijst openbare raadsvergadering 21 september 2026|Raadsvergadering 26 oktober 2026 20:00 · agendapunt 3 Vaststelling besluitenlijst van de openbare raadsvergadering van 21 september 2026 · Besluitenlijst",
       "missing_count": 0,
       "text_hash": "d79568ae2173182d8d35b1bba3d3f19c684e8184220056964f3280c6b3af414b",
-      "content_checked": "2026-12-13T21:45:58+00:00"
+      "content_checked": "2026-12-14T21:46:32+00:00"
     },
     "06339aaee0daee52e6991ba55296e57acae56e284a357b30c7a683fa53cb9f6d": {
       "title": "Besluitenlijst Cluster 1 RTG 5 oktober 2026",
@@ -99035,7 +99049,7 @@
       "kw_sig": "4f53cda18c2b|11920958bed5ff605a509d340849ca6c84bf53697a4699983a49b0dc7a936de6|Besluitenlijst Cluster 1 RTG 5 oktober 2026|Raadsvergadering 26 oktober 2026 20:00 · agendapunt 4 Vaststelling besluitenlijst Rondetafelgesprekken van 5 oktober 2026 · Besluitenlijst",
       "missing_count": 0,
       "text_hash": "11920958bed5ff605a509d340849ca6c84bf53697a4699983a49b0dc7a936de6",
-      "content_checked": "2026-12-13T21:45:59+00:00"
+      "content_checked": "2026-12-14T21:46:33+00:00"
     },
     "2f03bd07240b7001445b94337f408f6941e1ff8bce520fb35d30d78e7605c763": {
       "title": "Raadsvoorstel JGZ-huisvesting GGD HN Drechterland (2026-39)",
@@ -99066,7 +99080,7 @@
       "kw_sig": "4f53cda18c2b|a290790e785b4c4247b15e82329a2b34679626d2a439a0727940482e82bd7e8e|Raadsvoorstel JGZ-huisvesting GGD HN Drechterland (2026-39)|Raadsvergadering 26 oktober 2026 20:00 · agendapunt 5 Herhuisvesting JGZ locaties Drechterland (2026-39) · Raadsvoorstel",
       "missing_count": 0,
       "text_hash": "a290790e785b4c4247b15e82329a2b34679626d2a439a0727940482e82bd7e8e",
-      "content_checked": "2026-12-13T21:46:00+00:00"
+      "content_checked": "2026-12-14T21:46:34+00:00"
     },
     "dbf7de11edf7d28495fd13abcd3ee24f9d63d1673391bea6ff5f2a8679301924": {
       "title": "Raadsbesluit Herhuisvesting GGD-locaties Drechterland (2026-39)",
@@ -99097,7 +99111,7 @@
       "kw_sig": "4f53cda18c2b|607a6af45cbeef87c64cd283293596c316c233cd4c6ae8637a03a30d5fa3010c|Raadsbesluit Herhuisvesting GGD-locaties Drechterland (2026-39)|Raadsvergadering 26 oktober 2026 20:00 · agendapunt 5 Herhuisvesting JGZ locaties Drechterland (2026-39) · Raadsbesluit",
       "missing_count": 0,
       "text_hash": "607a6af45cbeef87c64cd283293596c316c233cd4c6ae8637a03a30d5fa3010c",
-      "content_checked": "2026-12-13T21:46:01+00:00"
+      "content_checked": "2026-12-14T21:46:35+00:00"
     },
     "82b498f1c69471ea74e352c50114ccd8caa34aac3453d52ab0a9dc2d1dfe991f": {
       "title": "2. Advies Adviesraad Samenleving Drechterland",
@@ -99128,7 +99142,7 @@
       "kw_sig": "4f53cda18c2b|6b17c53c9a40c1798e01a5ccb9f77df55e7b84d6ceeda4e92faec943bf59b306|2. Advies Adviesraad Samenleving Drechterland|Raadsvergadering 26 oktober 2026 20:00 · agendapunt 5 Herhuisvesting JGZ locaties Drechterland (2026-39) · Overige bijlagen",
       "missing_count": 0,
       "text_hash": "6b17c53c9a40c1798e01a5ccb9f77df55e7b84d6ceeda4e92faec943bf59b306",
-      "content_checked": "2026-12-13T21:46:02+00:00"
+      "content_checked": "2026-12-14T21:46:36+00:00"
     },
     "99ee70b1a6ac9d41fce89796c7decd3d837894303b5ee2954072bb44bd9765b9": {
       "title": "3. Reactie op Advies van de Adviesraad Samenleving Drechterland",
@@ -99159,7 +99173,7 @@
       "kw_sig": "4f53cda18c2b|3ad5fc706bcf67e745b84e17b06d11f757fa06d2384856d7a02ecd4c05fa8b66|3. Reactie op Advies van de Adviesraad Samenleving Drechterland|Raadsvergadering 26 oktober 2026 20:00 · agendapunt 5 Herhuisvesting JGZ locaties Drechterland (2026-39) · Overige bijlagen",
       "missing_count": 0,
       "text_hash": "3ad5fc706bcf67e745b84e17b06d11f757fa06d2384856d7a02ecd4c05fa8b66",
-      "content_checked": "2026-12-13T21:46:03+00:00"
+      "content_checked": "2026-12-14T21:46:37+00:00"
     },
     "b87cd1666df6771229abbdc6e33511c8b2662a98f7958b8f118141254dec4ab7": {
       "title": "4. Rapport peiling inwoners herhuisvesting Drechterland",
@@ -99190,7 +99204,7 @@
       "kw_sig": "4f53cda18c2b|a0dc050624b934642a4128e6d977a94439ce64c3f0763811ef451ecffd14ff52|4. Rapport peiling inwoners herhuisvesting Drechterland|Raadsvergadering 26 oktober 2026 20:00 · agendapunt 5 Herhuisvesting JGZ locaties Drechterland (2026-39) · Overige bijlagen",
       "missing_count": 0,
       "text_hash": "a0dc050624b934642a4128e6d977a94439ce64c3f0763811ef451ecffd14ff52",
-      "content_checked": "2026-12-13T21:46:04+00:00"
+      "content_checked": "2026-12-14T21:46:38+00:00"
     },
     "b32c8b52f271c8c1da89cfaee2831f7a5bb81cf5a3a70da1714b703c4610d786": {
       "title": "5. Programma van Eisen (PvE) GGD HN",
@@ -99221,7 +99235,7 @@
       "kw_sig": "4f53cda18c2b|0da84baaa10fdc855b7f6043d3abc30b3fb45913c6b44fe7b324476105f9c7ef|5. Programma van Eisen (PvE) GGD HN|Raadsvergadering 26 oktober 2026 20:00 · agendapunt 5 Herhuisvesting JGZ locaties Drechterland (2026-39) · Overige bijlagen",
       "missing_count": 0,
       "text_hash": "0da84baaa10fdc855b7f6043d3abc30b3fb45913c6b44fe7b324476105f9c7ef",
-      "content_checked": "2026-12-13T21:46:10+00:00"
+      "content_checked": "2026-12-14T21:46:44+00:00"
     },
     "5e9415a122319246f754ae826b302c8f9f103a8eb706ecddd66404dafc4b5f7e": {
       "title": "6. Memo GGD HN JGZ-Huivesting Vastgoed",
@@ -99252,7 +99266,7 @@
       "kw_sig": "4f53cda18c2b|bb86055d149959855f1e41d5617101db397d51f0db671f6aea990684423eb548|6. Memo GGD HN JGZ-Huivesting Vastgoed|Raadsvergadering 26 oktober 2026 20:00 · agendapunt 5 Herhuisvesting JGZ locaties Drechterland (2026-39) · Overige bijlagen",
       "missing_count": 0,
       "text_hash": "bb86055d149959855f1e41d5617101db397d51f0db671f6aea990684423eb548",
-      "content_checked": "2026-12-13T21:46:11+00:00"
+      "content_checked": "2026-12-14T21:46:45+00:00"
     },
     "49c973ffc722c4a02ddbd2c0d58d0712baaf69a3aba99bbe665680a9d922f599": {
       "title": "7. 20260420 JGZ relatieschema",
@@ -99283,7 +99297,7 @@
       "kw_sig": "4f53cda18c2b|6ebd4197814a833ad57c89939f19735f8534ba4e1740d28301a8cd0cd1ee1c03|7. 20260420 JGZ relatieschema|Raadsvergadering 26 oktober 2026 20:00 · agendapunt 5 Herhuisvesting JGZ locaties Drechterland (2026-39) · Overige bijlagen",
       "missing_count": 0,
       "text_hash": "6ebd4197814a833ad57c89939f19735f8534ba4e1740d28301a8cd0cd1ee1c03",
-      "content_checked": "2026-12-13T21:46:12+00:00"
+      "content_checked": "2026-12-14T21:46:46+00:00"
     },
     "2fe18dcc3d1950edebc11f546f461e00b4dbd66df12d4799eef3af06c9a607ec": {
       "title": "8. Strategisch vastgoedplan",
@@ -99314,7 +99328,7 @@
       "kw_sig": "4f53cda18c2b|7429237133be365b2dd6542124930e2fede45fe62a30453839a032573e48990f|8. Strategisch vastgoedplan|Raadsvergadering 26 oktober 2026 20:00 · agendapunt 5 Herhuisvesting JGZ locaties Drechterland (2026-39) · Overige bijlagen",
       "missing_count": 0,
       "text_hash": "7429237133be365b2dd6542124930e2fede45fe62a30453839a032573e48990f",
-      "content_checked": "2026-12-13T21:46:15+00:00"
+      "content_checked": "2026-12-14T21:46:49+00:00"
     },
     "6a0a905f49625703617c351debf200155eeadd84f18866367607bde3ed668871": {
       "title": "Amendement CDA - behoud JGZ binnen Drechterland (VERWORPEN)",
@@ -99346,7 +99360,7 @@
       "kw_sig": "4f53cda18c2b||Amendement CDA - behoud JGZ binnen Drechterland (VERWORPEN)|Raadsvergadering 26 oktober 2026 20:00 · agendapunt 5 Herhuisvesting JGZ locaties Drechterland (2026-39) · Amendement",
       "missing_count": 0,
       "file_hash": "fa569628d4ae2ae57ea4fd9a3c2364e05a85157d743fb13871a7de4708344066",
-      "content_checked": "2026-12-13T21:46:16+00:00"
+      "content_checked": "2026-12-14T21:46:51+00:00"
     },
     "aae9569a1ed5b2ea8d445050c82b518366529d4ed0f8cc2e40b6f3925701b491": {
       "title": "Amendement VVD PDL SPD - JGZ locaties (AANGENOMEN)",
@@ -99378,7 +99392,7 @@
       "kw_sig": "4f53cda18c2b||Amendement VVD PDL SPD - JGZ locaties (AANGENOMEN)|Raadsvergadering 26 oktober 2026 20:00 · agendapunt 5 Herhuisvesting JGZ locaties Drechterland (2026-39) · Amendement",
       "missing_count": 0,
       "file_hash": "6e9f9400dbad00dfb730c7d229b6d7ee5f48b92d305a6425f76dd9e05460b209",
-      "content_checked": "2026-12-13T21:46:17+00:00"
+      "content_checked": "2026-12-14T21:46:52+00:00"
     },
     "7e70246dcd173775b753bacccbe38f7526abc726d7b12773bf26be81c86418d1": {
       "title": "Motie VVD PDL SPD - JGZ locaties (AANGENOMEN)",
@@ -99410,7 +99424,7 @@
       "kw_sig": "4f53cda18c2b||Motie VVD PDL SPD - JGZ locaties (AANGENOMEN)|Raadsvergadering 26 oktober 2026 20:00 · agendapunt 5 Herhuisvesting JGZ locaties Drechterland (2026-39) · Motie",
       "missing_count": 0,
       "file_hash": "5602eb7d51ca3c5501c114e24dad2e1bd6e95a5157c3dac59df538056899e242",
-      "content_checked": "2026-12-13T21:46:19+00:00"
+      "content_checked": "2026-12-14T21:46:54+00:00"
     },
     "f7c4dac7542e40f7b56e0c5e4b73f399054600fc797f1615fa377d437d2aa03a": {
       "title": "Motie GBD - JGZ locaties (VERWORPEN)",
@@ -112183,14 +112197,14 @@
   "status": {
     "stedebroec": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-14T21:30:47+00:00",
+        "checked": "2026-12-14T21:45:35+00:00",
         "ok": true,
         "count": 33,
         "new": 0,
         "note": "Laatste 30 dagen: 33 van 33 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Nieuws": {
-        "checked": "2026-12-14T21:30:49+00:00",
+        "checked": "2026-12-14T21:45:36+00:00",
         "ok": true,
         "count": 60,
         "new": 0,
@@ -112198,29 +112212,29 @@
         "error": null
       },
       "In de media": {
-        "checked": "2026-12-14T21:30:49+00:00",
+        "checked": "2026-12-14T21:45:36+00:00",
         "ok": true,
         "note": "Google Nieuws even overgeslagen (te veel verzoeken); straks weer."
       }
     },
     "enkhuizen": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-14T21:30:50+00:00",
+        "checked": "2026-12-14T21:45:37+00:00",
         "ok": true,
         "count": 101,
         "new": 0,
         "note": "Laatste 30 dagen: 101 van 101 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Raadsstukken": {
-        "checked": "2026-12-14T21:30:50+00:00",
+        "checked": "2026-12-14T21:45:55+00:00",
         "ok": true,
-        "count": 0,
+        "count": 1,
         "new": 0,
         "error": null,
-        "note": "gemeenteraad.enkhuizen.nl (GO. vergaderen). 0 vergaderpagina's bijgewerkt, 13 vergaderingen tussen 2026-10-15 en 2027-01-28, 114 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
+        "note": "gemeenteraad.enkhuizen.nl (GO. vergaderen). 1 vergaderpagina's bijgewerkt, 13 vergaderingen tussen 2026-10-15 en 2027-01-28, 114 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
       },
       "Nieuws": {
-        "checked": "2026-12-14T21:30:59+00:00",
+        "checked": "2026-12-14T21:46:04+00:00",
         "ok": true,
         "count": 62,
         "new": 0,
@@ -112228,12 +112242,12 @@
         "error": null
       },
       "In de media": {
-        "checked": "2026-12-14T21:30:59+00:00",
+        "checked": "2026-12-14T21:46:04+00:00",
         "ok": true,
         "note": "Google Nieuws even overgeslagen (te veel verzoeken); straks weer."
       },
       "Raadsinstrumenten": {
-        "checked": "2026-12-14T21:30:57+00:00",
+        "checked": "2026-12-14T21:46:02+00:00",
         "ok": true,
         "count": 56,
         "new": 0,
@@ -112243,22 +112257,22 @@
     },
     "drechterland": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-14T21:30:59+00:00",
+        "checked": "2026-12-14T21:46:05+00:00",
         "ok": true,
         "count": 46,
         "new": 0,
         "note": "Laatste 30 dagen: 46 van 46 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Raadsstukken": {
-        "checked": "2026-12-14T21:30:59+00:00",
+        "checked": "2026-12-14T21:46:24+00:00",
         "ok": true,
-        "count": 0,
+        "count": 2,
         "new": 0,
         "error": null,
-        "note": "gemeenteraad.drechterland.nl (GO. vergaderen). 0 vergaderpagina's bijgewerkt, 16 vergaderingen tussen 2026-10-15 en 2027-01-28, 180 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
+        "note": "gemeenteraad.drechterland.nl (GO. vergaderen). 2 vergaderpagina's bijgewerkt, 16 vergaderingen tussen 2026-10-15 en 2027-01-28, 180 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
       },
       "Nieuws": {
-        "checked": "2026-12-14T21:31:07+00:00",
+        "checked": "2026-12-14T21:46:31+00:00",
         "ok": true,
         "count": 65,
         "new": 0,
@@ -112266,12 +112280,12 @@
         "error": null
       },
       "In de media": {
-        "checked": "2026-12-14T21:31:07+00:00",
+        "checked": "2026-12-14T21:46:31+00:00",
         "ok": true,
         "note": "Google Nieuws even overgeslagen (te veel verzoeken); straks weer."
       },
       "Raadsinstrumenten": {
-        "checked": "2026-12-14T21:31:05+00:00",
+        "checked": "2026-12-14T21:46:29+00:00",
         "ok": true,
         "count": 54,
         "new": 0,
@@ -112289,25 +112303,25 @@
         "note": "open.overheid.nl (Woo-publicaties, laatste 45 dagen): alles wat de drie gemeenten openbaar maken, plus documenten van andere overheden met een van de plaatsen in titel of omschrijving. Eén keer per uur."
       },
       "Termijn raadsvragen": {
-        "checked": "2026-12-14T21:31:15+00:00",
+        "checked": "2026-12-14T21:46:31+00:00",
         "ok": true,
         "count": 0,
         "note": "0 raadsvragen staan langer open dan de termijn uit het reglement van orde (Medemblik en Opmeer: 30 dagen). Een uitstelbericht aan de vragensteller is in het portaal niet te zien."
       },
       "Documentcontrole": {
-        "checked": "2026-12-14T21:31:15+00:00",
+        "checked": "2026-12-14T21:47:00+00:00",
         "ok": true,
-        "count": 0,
+        "count": 25,
         "errors": 0,
-        "note": "0 documenten gecontroleerd (0 pdf), 779 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
+        "note": "25 documenten gecontroleerd (15 pdf), 779 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer. 3 pdf zonder tekst deze run."
       },
       "Trefwoorden": {
-        "checked": "2026-12-14T21:31:15+00:00",
+        "checked": "2026-12-14T21:47:00+00:00",
         "ok": true,
         "note": "Nog geen trefwoorden ingesteld (trefwoorden.txt). Deze run 0 stukken doorzocht, 0 nieuwe treffer(s). Gezocht wordt in titel, omschrijving en de volledige tekst van pdf’s, pagina’s en bijlagen."
       },
       "Meldingen": {
-        "checked": "2026-12-14T21:31:15+00:00",
+        "checked": "2026-12-14T21:47:00+00:00",
         "ok": true,
         "note": "Pushmeldingen niet ingesteld (geheim NTFY_TOPIC ontbreekt). Dagelijkse e-mail niet ingesteld (geheimen MAIL_USER en MAIL_APP_PASSWORD ontbreken).",
         "error": null
@@ -112342,7 +112356,7 @@
         "tijd": "20:00"
       },
       "/Vergaderingen/Raadsvergadering/2026/15-december/20:00": {
-        "checked": "2026-12-14T21:16:04+00:00",
+        "checked": "2026-12-14T21:45:55+00:00",
         "gemeente": "enkhuizen",
         "type": "Raadsvergadering",
         "date": "2026-12-15",
@@ -112875,7 +112889,7 @@
         "tijd": "20:00"
       },
       "/Vergaderingen/Raadsvergadering/2026/14-december/20:00": {
-        "checked": "2026-12-14T21:16:36+00:00",
+        "checked": "2026-12-14T21:46:23+00:00",
         "gemeente": "drechterland",
         "type": "Raadsvergadering",
         "date": "2026-12-14",
@@ -113089,7 +113103,7 @@
         "agenda": []
       },
       "/Vergaderingen/Raadsvergadering/2026/14-december/15:02": {
-        "checked": "2026-12-14T21:16:35+00:00",
+        "checked": "2026-12-14T21:46:22+00:00",
         "gemeente": "drechterland",
         "type": "Raadsvergadering",
         "date": "2026-12-14",
@@ -113099,8 +113113,8 @@
       }
     },
     "go_listed": {
-      "enkhuizen": "2026-12-14T21:16:02+00:00",
-      "drechterland": "2026-12-14T21:16:31+00:00"
+      "enkhuizen": "2026-12-14T21:45:53+00:00",
+      "drechterland": "2026-12-14T21:46:19+00:00"
     },
     "elders": {
       "woo": "2026-12-14T21:31:07+00:00"
