@@ -29401,7 +29401,7 @@
       "kw_sig": "4f53cda18c2b|ee89c456f6ffc767c8db2b433cbf04b0863e4c8b09dd06e39111fde6590dbb3c|Schriftelijke vragen D66 - Kostendeling|Schriftelijke vragen · planning 2026-12-01",
       "missing_count": 0,
       "text_hash": "ee89c456f6ffc767c8db2b433cbf04b0863e4c8b09dd06e39111fde6590dbb3c",
-      "content_checked": "2026-12-16T00:02:20+00:00",
+      "content_checked": "2026-12-16T06:17:00+00:00",
       "changes": [
         {
           "at": "2026-12-10T13:31:11+00:00",
@@ -29444,7 +29444,7 @@
       "go_seen": true,
       "missing_count": 0,
       "text_hash": "958ade3729bd6f7c91b6e01eaa3520a4ca9ee10eac42fa695fe12a1c085b6180",
-      "content_checked": "2026-12-16T00:02:19+00:00",
+      "content_checked": "2026-12-16T06:16:59+00:00",
       "kw_sig": "4f53cda18c2b|958ade3729bd6f7c91b6e01eaa3520a4ca9ee10eac42fa695fe12a1c085b6180|5. Raadsbrief Meerjarenagenda 2026-2030 Arbeidsmarktregio Noord-Holland Noord|Raadsbrief · afgedaan 2027-01-26"
     },
     "b375292ecd823d03ae051602fb8c66a317ae5e86f8aa146f2c8132358d94e913": {
@@ -31254,7 +31254,7 @@
       "go_seen": true,
       "missing_count": 0,
       "text_hash": "0618b7b1be8416b162d90222b9752d5d01644943d0d714ddf9847d63f6050dc0",
-      "content_checked": "2026-12-16T00:02:21+00:00",
+      "content_checked": "2026-12-16T06:17:02+00:00",
       "kw_sig": "4f53cda18c2b|0618b7b1be8416b162d90222b9752d5d01644943d0d714ddf9847d63f6050dc0|Schriftelijke vragen VVD lekkage Westwijzer|Schriftelijke vragen · portefeuillehouder Idso Brouwer, Sjon Wagenaar · afgedaan 2026-12-09",
       "changes": [
         {
@@ -32770,7 +32770,7 @@
       "go_seen": true,
       "missing_count": 0,
       "text_hash": "59f0b78c00286dab472c6bdc935912dc1009eb74af4209cd19aeab5fe0f10aff",
-      "content_checked": "2026-12-16T00:02:18+00:00",
+      "content_checked": "2026-12-16T06:16:59+00:00",
       "kw_sig": "4f53cda18c2b|59f0b78c00286dab472c6bdc935912dc1009eb74af4209cd19aeab5fe0f10aff|2. Ledenbrief VNG - Lbr. 26/054 - Derde nazending Najaars ALV: amendement en twee moties met preadviezen|Ingekomen stukken · afgedaan 2027-01-26"
     },
     "d4ba84b20ed39e7ff6b72b25c59b9a36e8f7de058fda0447d3dd900177db4bef": {
@@ -39780,7 +39780,7 @@
       "kw_sig": "4f53cda18c2b|bdb5a1f8a0eddcbd0cdf26810e37bc23e3f239675184a89bff6266e4036a9a75|Schriftelijke vragen CDA – Overlast en vernielingen Hoogkarspel|Schriftelijke vragen · portefeuillehouder Bram Diepstraten · afgedaan 2026-12-02",
       "missing_count": 0,
       "text_hash": "bdb5a1f8a0eddcbd0cdf26810e37bc23e3f239675184a89bff6266e4036a9a75",
-      "content_checked": "2026-12-16T00:02:22+00:00",
+      "content_checked": "2026-12-16T06:17:03+00:00",
       "changes": [
         {
           "at": "2026-12-02T15:45:47+00:00",
@@ -115402,14 +115402,14 @@
   "status": {
     "stedebroec": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-16T06:00:56+00:00",
+        "checked": "2026-12-16T06:15:47+00:00",
         "ok": true,
         "count": 33,
         "new": 0,
         "note": "Laatste 30 dagen: 33 van 33 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Nieuws": {
-        "checked": "2026-12-16T06:00:57+00:00",
+        "checked": "2026-12-16T06:15:50+00:00",
         "ok": true,
         "count": 62,
         "new": 0,
@@ -115417,21 +115417,21 @@
         "error": null
       },
       "In de media": {
-        "checked": "2026-12-16T06:00:57+00:00",
+        "checked": "2026-12-16T06:15:50+00:00",
         "ok": true,
         "note": "Google Nieuws even overgeslagen (te veel verzoeken); straks weer."
       }
     },
     "enkhuizen": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-16T06:00:58+00:00",
+        "checked": "2026-12-16T06:15:51+00:00",
         "ok": true,
         "count": 105,
         "new": 0,
         "note": "Laatste 30 dagen: 105 van 105 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Raadsstukken": {
-        "checked": "2026-12-16T06:00:58+00:00",
+        "checked": "2026-12-16T06:16:06+00:00",
         "ok": true,
         "count": 0,
         "new": 0,
@@ -115439,7 +115439,7 @@
         "note": "gemeenteraad.enkhuizen.nl (GO. vergaderen). 0 vergaderpagina's bijgewerkt, 13 vergaderingen tussen 2026-10-17 en 2027-01-30, 114 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
       },
       "Nieuws": {
-        "checked": "2026-12-16T06:01:06+00:00",
+        "checked": "2026-12-16T06:16:15+00:00",
         "ok": true,
         "count": 64,
         "new": 0,
@@ -115447,12 +115447,12 @@
         "error": null
       },
       "In de media": {
-        "checked": "2026-12-16T06:01:06+00:00",
+        "checked": "2026-12-16T06:16:15+00:00",
         "ok": true,
         "note": "Google Nieuws even overgeslagen (te veel verzoeken); straks weer."
       },
       "Raadsinstrumenten": {
-        "checked": "2026-12-16T06:01:04+00:00",
+        "checked": "2026-12-16T06:16:12+00:00",
         "ok": true,
         "count": 60,
         "new": 0,
@@ -115462,22 +115462,22 @@
     },
     "drechterland": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-16T06:01:07+00:00",
+        "checked": "2026-12-16T06:16:15+00:00",
         "ok": true,
         "count": 46,
         "new": 0,
         "note": "Laatste 30 dagen: 46 van 46 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Raadsstukken": {
-        "checked": "2026-12-16T06:01:08+00:00",
+        "checked": "2026-12-16T06:16:37+00:00",
         "ok": true,
-        "count": 1,
+        "count": 3,
         "new": 0,
         "error": null,
-        "note": "gemeenteraad.drechterland.nl (GO. vergaderen). 1 vergaderpagina's bijgewerkt, 16 vergaderingen tussen 2026-10-17 en 2027-01-30, 180 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
+        "note": "gemeenteraad.drechterland.nl (GO. vergaderen). 3 vergaderpagina's bijgewerkt, 16 vergaderingen tussen 2026-10-17 en 2027-01-30, 180 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
       },
       "Nieuws": {
-        "checked": "2026-12-16T06:01:16+00:00",
+        "checked": "2026-12-16T06:16:46+00:00",
         "ok": true,
         "count": 67,
         "new": 0,
@@ -115485,12 +115485,12 @@
         "error": null
       },
       "In de media": {
-        "checked": "2026-12-16T06:01:16+00:00",
+        "checked": "2026-12-16T06:16:46+00:00",
         "ok": true,
         "note": "Google Nieuws even overgeslagen (te veel verzoeken); straks weer."
       },
       "Raadsinstrumenten": {
-        "checked": "2026-12-16T06:01:14+00:00",
+        "checked": "2026-12-16T06:16:44+00:00",
         "ok": true,
         "count": 54,
         "new": 0,
@@ -115500,7 +115500,7 @@
     },
     "algemeen": {
       "Woo-publicaties": {
-        "checked": "2026-12-16T05:01:28+00:00",
+        "checked": "2026-12-16T06:16:57+00:00",
         "ok": true,
         "count": 0,
         "new": 0,
@@ -115508,25 +115508,25 @@
         "note": "open.overheid.nl (Woo-publicaties, laatste 45 dagen): alles wat de drie gemeenten openbaar maken, plus documenten van andere overheden met een van de plaatsen in titel of omschrijving. Eén keer per uur."
       },
       "Termijn raadsvragen": {
-        "checked": "2026-12-16T06:01:16+00:00",
+        "checked": "2026-12-16T06:16:57+00:00",
         "ok": true,
         "count": 0,
         "note": "0 raadsvragen staan langer open dan de termijn uit het reglement van orde (Medemblik en Opmeer: 30 dagen). Een uitstelbericht aan de vragensteller is in het portaal niet te zien."
       },
       "Documentcontrole": {
-        "checked": "2026-12-16T06:01:16+00:00",
+        "checked": "2026-12-16T06:17:03+00:00",
         "ok": true,
-        "count": 0,
+        "count": 5,
         "errors": 0,
-        "note": "0 documenten gecontroleerd (0 pdf), 807 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
+        "note": "5 documenten gecontroleerd (0 pdf), 807 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
       },
       "Trefwoorden": {
-        "checked": "2026-12-16T06:01:16+00:00",
+        "checked": "2026-12-16T06:17:03+00:00",
         "ok": true,
         "note": "Nog geen trefwoorden ingesteld (trefwoorden.txt). Deze run 0 stukken doorzocht, 0 nieuwe treffer(s). Gezocht wordt in titel, omschrijving en de volledige tekst van pdf’s, pagina’s en bijlagen."
       },
       "Meldingen": {
-        "checked": "2026-12-16T06:01:16+00:00",
+        "checked": "2026-12-16T06:17:03+00:00",
         "ok": true,
         "note": "Pushmeldingen niet ingesteld (geheim NTFY_TOPIC ontbreekt). Dagelijkse e-mail niet ingesteld (geheimen MAIL_USER en MAIL_APP_PASSWORD ontbreken).",
         "error": null
@@ -116026,7 +116026,7 @@
         ]
       },
       "/Vergaderingen/Raadsvergadering/2026/02-november/16:30": {
-        "checked": "2026-12-16T00:01:20+00:00",
+        "checked": "2026-12-16T06:16:36+00:00",
         "gemeente": "drechterland",
         "type": "Raadsvergadering",
         "date": "2026-11-02",
@@ -116054,7 +116054,7 @@
         "tijd": "20:00"
       },
       "/Vergaderingen/Rondetafelgesprekken/2026/30-november/20:00": {
-        "checked": "2026-12-16T00:01:18+00:00",
+        "checked": "2026-12-16T06:16:34+00:00",
         "gemeente": "drechterland",
         "type": "Rondetafelgesprekken",
         "date": "2026-11-30",
@@ -116076,7 +116076,7 @@
         "tijd": "20:00"
       },
       "/Vergaderingen/Rondetafelgesprekken/2026/19-oktober/20:00": {
-        "checked": "2026-12-16T00:01:21+00:00",
+        "checked": "2026-12-16T06:16:37+00:00",
         "gemeente": "drechterland",
         "type": "Rondetafelgesprekken",
         "date": "2026-10-19",
@@ -116332,11 +116332,11 @@
       }
     },
     "go_listed": {
-      "enkhuizen": "2026-12-16T05:46:03+00:00",
-      "drechterland": "2026-12-16T05:46:32+00:00"
+      "enkhuizen": "2026-12-16T06:16:06+00:00",
+      "drechterland": "2026-12-16T06:16:33+00:00"
     },
     "elders": {
-      "woo": "2026-12-16T05:01:20+00:00"
+      "woo": "2026-12-16T06:16:46+00:00"
     },
     "termijn_v1": true,
     "keywords": {
