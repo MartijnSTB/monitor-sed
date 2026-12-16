@@ -5,6 +5,46 @@
     "stedebroec"
   ],
   "items": {
+    "f75cdc35e012325b1a3de97d4bcb0acc4369d3a60f73dd5010aeae1c7c462947": {
+      "title": "Eerste steen gelegd voor appartementen de Bloemenbuurt",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZzNySFJQdU13YzBXZGJ2VWdWTkxObDYzQW9NelBlTXZIX1BiTV9faXFmVVIteEJrUzQxRkxQNHhlLUdqbWJaSk10a2hjMGo3dHZ4OTJBWjV4QjhDeVRscGlJek9mNWJDR2gwei1KdHVvU2hBQTJnVFVhNkJSbW1wQXA3NmdZNzhkOHlBc21R?oc=5",
+      "source": "In de media",
+      "gemeente": "enkhuizen",
+      "first_seen": "2026-12-16T11:46:09+00:00",
+      "updated": "2026-12-16T11:46:09+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "kind": "media",
+      "media_bron": "Westfriesland Praat",
+      "media_match": "tekst",
+      "last_seen": "2026-12-16",
+      "doc_date": "2026-12-16",
+      "doc_date_label": "publicatiedatum",
+      "published_at": "2026-12-16T12:42+01:00",
+      "published_at_source": "Google Nieuws",
+      "kw_sig": "4f53cda18c2b||Eerste steen gelegd voor appartementen de Bloemenbuurt|"
+    },
+    "404ff4f39abd1aa3cb3c4a8390a16dcbcdc3007f2d13b098581472bdc4a0cd01": {
+      "title": "Gemeente Stede Broec nodigt inwoners uit voor nieuwjaarsreceptie",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSG94WEZOeU9jaVhPem1WSFJ5NWpQaTJwU0lsek5XOHh6NnBTazlvN1hyTmdHaE5MTklDOG9MaVhnZnZaSlRLQ2VWUWJyN2NTR3ExYzJ4N3VkRC1CZWktWmFTSzBSQXVZWVdPcnBQVXA2WElJVlpGQmRhWnV0aXcxcHA2eVJUZlNDdC03SDlpMi1YaDdaSUgwQlZPR2h0Q3dOWjAxWjBzdw?oc=5",
+      "source": "In de media",
+      "gemeente": "stedebroec",
+      "first_seen": "2026-12-16T11:45:44+00:00",
+      "updated": "2026-12-16T11:45:44+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "kind": "media",
+      "media_bron": "AD.nl",
+      "media_match": "kop",
+      "last_seen": "2026-12-16",
+      "doc_date": "2026-12-16",
+      "doc_date_label": "publicatiedatum",
+      "published_at": "2026-12-16T10:51+01:00",
+      "published_at_source": "Google Nieuws",
+      "kw_sig": "4f53cda18c2b||Gemeente Stede Broec nodigt inwoners uit voor nieuwjaarsreceptie|"
+    },
     "3db465b45617f4ef17408cf2e0f624ed064e2a01fe329e3224e9525dd1f2f2c2": {
       "title": "Veiligheid is van ons allemaal: veiligheidsplan 2027-2030",
       "url": "https://www.stedebroec.nl/actueel/veiligheid-is-van-ons-allemaal-veiligheidsplan-2027-2030",
@@ -116196,14 +116236,14 @@
   "status": {
     "stedebroec": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-16T11:31:41+00:00",
+        "checked": "2026-12-16T11:45:42+00:00",
         "ok": true,
         "count": 36,
         "new": 0,
         "note": "Laatste 30 dagen: 36 van 36 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Nieuws": {
-        "checked": "2026-12-16T11:31:43+00:00",
+        "checked": "2026-12-16T11:45:44+00:00",
         "ok": true,
         "count": 63,
         "new": 0,
@@ -116211,23 +116251,23 @@
         "error": null
       },
       "In de media": {
-        "checked": "2026-12-16T11:31:44+00:00",
+        "checked": "2026-12-16T11:45:45+00:00",
         "ok": true,
         "count": 18,
-        "new": 4,
+        "new": 1,
         "note": "Google Nieuws, artikelen van de laatste 3 dagen over Stede Broec, Bovenkarspel, Grootebroek, Lutjebroek. Telt mee als de plaats in de kop staat, of als een regionaal medium hem in de tekst noemt."
       }
     },
     "enkhuizen": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-16T11:31:45+00:00",
+        "checked": "2026-12-16T11:45:46+00:00",
         "ok": true,
         "count": 110,
         "new": 0,
         "note": "Laatste 30 dagen: 110 van 110 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Raadsstukken": {
-        "checked": "2026-12-16T11:31:45+00:00",
+        "checked": "2026-12-16T11:46:01+00:00",
         "ok": true,
         "count": 0,
         "new": 0,
@@ -116235,7 +116275,7 @@
         "note": "gemeenteraad.enkhuizen.nl (GO. vergaderen). 0 vergaderpagina's bijgewerkt, 13 vergaderingen tussen 2026-10-17 en 2027-01-30, 114 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
       },
       "Nieuws": {
-        "checked": "2026-12-16T11:31:54+00:00",
+        "checked": "2026-12-16T11:46:09+00:00",
         "ok": true,
         "count": 64,
         "new": 0,
@@ -116243,14 +116283,14 @@
         "error": null
       },
       "In de media": {
-        "checked": "2026-12-16T11:31:55+00:00",
+        "checked": "2026-12-16T11:46:10+00:00",
         "ok": true,
         "count": 27,
         "new": 1,
         "note": "Google Nieuws, artikelen van de laatste 3 dagen over Enkhuizen. Telt mee als de plaats in de kop staat, of als een regionaal medium hem in de tekst noemt."
       },
       "Raadsinstrumenten": {
-        "checked": "2026-12-16T11:31:52+00:00",
+        "checked": "2026-12-16T11:46:07+00:00",
         "ok": true,
         "count": 60,
         "new": 0,
@@ -116260,22 +116300,22 @@
     },
     "drechterland": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-16T11:31:56+00:00",
+        "checked": "2026-12-16T11:46:11+00:00",
         "ok": true,
         "count": 50,
         "new": 0,
         "note": "Laatste 30 dagen: 50 van 50 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Raadsstukken": {
-        "checked": "2026-12-16T11:32:02+00:00",
+        "checked": "2026-12-16T11:46:27+00:00",
         "ok": true,
-        "count": 2,
+        "count": 0,
         "new": 0,
         "error": null,
-        "note": "gemeenteraad.drechterland.nl (GO. vergaderen). 2 vergaderpagina's bijgewerkt, 16 vergaderingen tussen 2026-10-17 en 2027-01-30, 180 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
+        "note": "gemeenteraad.drechterland.nl (GO. vergaderen). 0 vergaderpagina's bijgewerkt, 16 vergaderingen tussen 2026-10-17 en 2027-01-30, 180 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
       },
       "Nieuws": {
-        "checked": "2026-12-16T11:32:11+00:00",
+        "checked": "2026-12-16T11:46:35+00:00",
         "ok": true,
         "count": 67,
         "new": 0,
@@ -116283,14 +116323,14 @@
         "error": null
       },
       "In de media": {
-        "checked": "2026-12-16T11:32:14+00:00",
+        "checked": "2026-12-16T11:46:38+00:00",
         "ok": true,
         "count": 16,
         "new": 0,
         "note": "Google Nieuws, artikelen van de laatste 3 dagen over Drechterland, Hem, Hoogkarspel, Oosterblokker, Oosterleek, Schellinkhout, Venhuizen, Westwoud, Wijdenes. Telt mee als de plaats in de kop staat, of als een regionaal medium hem in de tekst noemt."
       },
       "Raadsinstrumenten": {
-        "checked": "2026-12-16T11:32:09+00:00",
+        "checked": "2026-12-16T11:46:33+00:00",
         "ok": true,
         "count": 54,
         "new": 0,
@@ -116308,25 +116348,25 @@
         "note": "open.overheid.nl (Woo-publicaties, laatste 45 dagen): alles wat de drie gemeenten openbaar maken, plus documenten van andere overheden met een van de plaatsen in titel of omschrijving. Eén keer per uur."
       },
       "Termijn raadsvragen": {
-        "checked": "2026-12-16T11:32:14+00:00",
+        "checked": "2026-12-16T11:46:38+00:00",
         "ok": true,
         "count": 0,
         "note": "0 raadsvragen staan langer open dan de termijn uit het reglement van orde (Medemblik en Opmeer: 30 dagen). Een uitstelbericht aan de vragensteller is in het portaal niet te zien."
       },
       "Documentcontrole": {
-        "checked": "2026-12-16T11:32:33+00:00",
+        "checked": "2026-12-16T11:46:38+00:00",
         "ok": true,
-        "count": 16,
+        "count": 0,
         "errors": 0,
-        "note": "16 documenten gecontroleerd (1 pdf), 811 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
+        "note": "0 documenten gecontroleerd (0 pdf), 811 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
       },
       "Trefwoorden": {
-        "checked": "2026-12-16T11:32:33+00:00",
+        "checked": "2026-12-16T11:46:38+00:00",
         "ok": true,
         "note": "Nog geen trefwoorden ingesteld (trefwoorden.txt). Deze run 0 stukken doorzocht, 0 nieuwe treffer(s). Gezocht wordt in titel, omschrijving en de volledige tekst van pdf’s, pagina’s en bijlagen."
       },
       "Meldingen": {
-        "checked": "2026-12-16T11:32:33+00:00",
+        "checked": "2026-12-16T11:46:38+00:00",
         "ok": true,
         "note": "Pushmeldingen niet ingesteld (geheim NTFY_TOPIC ontbreekt). Dagelijkse e-mail niet ingesteld (geheimen MAIL_USER en MAIL_APP_PASSWORD ontbreken).",
         "error": null
@@ -117132,8 +117172,8 @@
       }
     },
     "go_listed": {
-      "enkhuizen": "2026-12-16T11:15:55+00:00",
-      "drechterland": "2026-12-16T11:16:24+00:00"
+      "enkhuizen": "2026-12-16T11:46:01+00:00",
+      "drechterland": "2026-12-16T11:46:27+00:00"
     },
     "elders": {
       "woo": "2026-12-16T11:16:34+00:00"
