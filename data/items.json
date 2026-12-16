@@ -5,6 +5,138 @@
     "stedebroec"
   ],
   "items": {
+    "57445247cf7bf278204363e8dc39a3596cb07e15a9aa37422fe04a4837da4822": {
+      "title": "Instellen 30km zone te Schellinkhout",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-584920.html",
+      "source": "Officiele bekendmakingen (KOOP)",
+      "gemeente": "drechterland",
+      "first_seen": "2026-12-16T08:30:57+00:00",
+      "updated": "2026-12-16T08:30:57+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "koop_version": "1|2026-12-16",
+      "koop_dates": {
+        "available": "2026-12-16",
+        "issued": null,
+        "date": "2026-12-16"
+      },
+      "doc_date": "2026-12-16",
+      "doc_date_label": "publicatiedatum (KOOP)",
+      "publication_date": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "koop_type": "verkeersbesluit of -mededeling",
+      "locatie": "Vlak 1",
+      "publicatie": "Gemeenteblad",
+      "excerpt": "Officiele bekendmaking; publicatiedatum (KOOP): 2026-12-16",
+      "published_at_tried": true,
+      "published_at": "2026-12-16T09:00+01:00",
+      "published_at_source": "officielebekendmakingen.nl",
+      "geo_tried": true,
+      "kw_sig": "4f53cda18c2b||Instellen 30km zone te Schellinkhout|Officiele bekendmaking; publicatiedatum (KOOP): 2026-12-16"
+    },
+    "756633ca1868862302069f1854cfc377edd22e538e762771a16f369b892c6ca1": {
+      "title": "Kennisgeving ontvangst aanvraag Omgevingsvergunning, Krijgsmanpad te Oosterblokker",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-585387.html",
+      "source": "Officiele bekendmakingen (KOOP)",
+      "gemeente": "drechterland",
+      "first_seen": "2026-12-16T08:30:57+00:00",
+      "updated": "2026-12-16T08:30:57+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "koop_version": "1|2026-12-16",
+      "koop_dates": {
+        "available": "2026-12-16",
+        "issued": null,
+        "date": "2026-12-16"
+      },
+      "doc_date": "2026-12-16",
+      "doc_date_label": "publicatiedatum (KOOP)",
+      "publication_date": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "koop_type": "omgevingsvergunning",
+      "locatie": "Krijgsmanpad te Oosterblokker",
+      "publicatie": "Gemeenteblad",
+      "excerpt": "Betreft: Aanvraag op locatie Krijgsmanpad te Oosterblokker",
+      "published_at_tried": true,
+      "published_at": "2026-12-16T09:00+01:00",
+      "published_at_source": "officielebekendmakingen.nl",
+      "geo_tried": true,
+      "kw_sig": "4f53cda18c2b||Kennisgeving ontvangst aanvraag Omgevingsvergunning, Krijgsmanpad te Oosterblokker|Betreft: Aanvraag op locatie Krijgsmanpad te Oosterblokker"
+    },
+    "330c472d5f16d8b1ec166845f72f2f28ad14fb7305ef057cd51d8df1eac16910": {
+      "title": "Kennisgeving besluit op aanvraag, Sebastiaan Centenweg 169, 1602EH Enkhuizen",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-584558.html",
+      "source": "Officiele bekendmakingen (KOOP)",
+      "gemeente": "enkhuizen",
+      "first_seen": "2026-12-16T08:30:49+00:00",
+      "updated": "2026-12-16T08:30:49+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "koop_version": "1|2026-12-16",
+      "koop_dates": {
+        "available": "2026-12-16",
+        "issued": null,
+        "date": "2026-12-16"
+      },
+      "doc_date": "2026-12-16",
+      "doc_date_label": "publicatiedatum (KOOP)",
+      "publication_date": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "koop_type": "omgevingsvergunning",
+      "locatie": "Sebastiaan Centenweg 169, 1602EH Enkhuizen",
+      "publicatie": "Gemeenteblad",
+      "excerpt": "Betreft: Beschikking verlenging beslistermijn op locatie Sebastiaan Centenweg 169, 1602EH Enkhuizen",
+      "published_at_tried": true,
+      "published_at": "2026-12-16T09:00+01:00",
+      "published_at_source": "officielebekendmakingen.nl",
+      "geo_tried": true,
+      "geo": [
+        52.712366,
+        5.264799
+      ],
+      "geo_src": "PDOK",
+      "plaats": "Enkhuizen",
+      "kw_sig": "4f53cda18c2b||Kennisgeving besluit op aanvraag, Sebastiaan Centenweg 169, 1602EH Enkhuizen|Betreft: Beschikking verlenging beslistermijn op locatie Sebastiaan Centenweg 169, 1602EH Enkhuizen"
+    },
+    "923d93d1d617dc1086b5ea2f47dbc70e68fe198933e6a0018b8a1bb093a48a99": {
+      "title": "Kennisgeving besluit op aanvraag, Eergetouw 20, 1613GD Grootebroek",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-584628.html",
+      "source": "Officiele bekendmakingen (KOOP)",
+      "gemeente": "stedebroec",
+      "first_seen": "2026-12-16T08:30:46+00:00",
+      "updated": "2026-12-16T08:30:46+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "koop_version": "1|2026-12-16",
+      "koop_dates": {
+        "available": "2026-12-16",
+        "issued": null,
+        "date": "2026-12-16"
+      },
+      "doc_date": "2026-12-16",
+      "doc_date_label": "publicatiedatum (KOOP)",
+      "publication_date": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "koop_type": "omgevingsvergunning",
+      "locatie": "Eergetouw 20, 1613GD Grootebroek",
+      "publicatie": "Gemeenteblad",
+      "excerpt": "Betreft: Beschikking op aanvraag op locatie Eergetouw 20, 1613GD Grootebroek",
+      "published_at_tried": true,
+      "published_at": "2026-12-16T09:00+01:00",
+      "published_at_source": "officielebekendmakingen.nl",
+      "geo_tried": true,
+      "geo": [
+        52.687717,
+        5.216623
+      ],
+      "geo_src": "PDOK",
+      "plaats": "Grootebroek",
+      "kw_sig": "4f53cda18c2b||Kennisgeving besluit op aanvraag, Eergetouw 20, 1613GD Grootebroek|Betreft: Beschikking op aanvraag op locatie Eergetouw 20, 1613GD Grootebroek"
+    },
     "d497ac9617f8f20384e06979700f4fa49769dc113af355fb4a25636d87bfe2ee": {
       "title": "Kennisgeving ontvangst aanvraag Omgevingsvergunning, Dorpsweg 2, 1697KA Schellinkhout",
       "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-584398.html",
@@ -115696,14 +115828,14 @@
   "status": {
     "stedebroec": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-16T08:15:37+00:00",
+        "checked": "2026-12-16T08:30:46+00:00",
         "ok": true,
-        "count": 34,
+        "count": 35,
         "new": 1,
-        "note": "Laatste 30 dagen: 34 van 34 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
+        "note": "Laatste 30 dagen: 35 van 35 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Nieuws": {
-        "checked": "2026-12-16T08:15:39+00:00",
+        "checked": "2026-12-16T08:30:48+00:00",
         "ok": true,
         "count": 62,
         "new": 0,
@@ -115711,21 +115843,21 @@
         "error": null
       },
       "In de media": {
-        "checked": "2026-12-16T08:15:39+00:00",
+        "checked": "2026-12-16T08:30:48+00:00",
         "ok": true,
         "note": "Google Nieuws even overgeslagen (te veel verzoeken); straks weer."
       }
     },
     "enkhuizen": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-16T08:15:41+00:00",
+        "checked": "2026-12-16T08:30:49+00:00",
         "ok": true,
-        "count": 107,
-        "new": 2,
-        "note": "Laatste 30 dagen: 107 van 107 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
+        "count": 108,
+        "new": 1,
+        "note": "Laatste 30 dagen: 108 van 108 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Raadsstukken": {
-        "checked": "2026-12-16T08:15:56+00:00",
+        "checked": "2026-12-16T08:30:49+00:00",
         "ok": true,
         "count": 0,
         "new": 0,
@@ -115733,7 +115865,7 @@
         "note": "gemeenteraad.enkhuizen.nl (GO. vergaderen). 0 vergaderpagina's bijgewerkt, 13 vergaderingen tussen 2026-10-17 en 2027-01-30, 114 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
       },
       "Nieuws": {
-        "checked": "2026-12-16T08:16:05+00:00",
+        "checked": "2026-12-16T08:30:56+00:00",
         "ok": true,
         "count": 64,
         "new": 0,
@@ -115741,12 +115873,12 @@
         "error": null
       },
       "In de media": {
-        "checked": "2026-12-16T08:16:05+00:00",
+        "checked": "2026-12-16T08:30:56+00:00",
         "ok": true,
         "note": "Google Nieuws even overgeslagen (te veel verzoeken); straks weer."
       },
       "Raadsinstrumenten": {
-        "checked": "2026-12-16T08:16:02+00:00",
+        "checked": "2026-12-16T08:30:55+00:00",
         "ok": true,
         "count": 60,
         "new": 0,
@@ -115756,14 +115888,14 @@
     },
     "drechterland": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-16T08:16:06+00:00",
+        "checked": "2026-12-16T08:30:57+00:00",
         "ok": true,
-        "count": 48,
+        "count": 50,
         "new": 2,
-        "note": "Laatste 30 dagen: 48 van 48 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
+        "note": "Laatste 30 dagen: 50 van 50 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Raadsstukken": {
-        "checked": "2026-12-16T08:16:28+00:00",
+        "checked": "2026-12-16T08:30:58+00:00",
         "ok": true,
         "count": 1,
         "new": 0,
@@ -115771,7 +115903,7 @@
         "note": "gemeenteraad.drechterland.nl (GO. vergaderen). 1 vergaderpagina's bijgewerkt, 16 vergaderingen tussen 2026-10-17 en 2027-01-30, 180 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
       },
       "Nieuws": {
-        "checked": "2026-12-16T08:16:37+00:00",
+        "checked": "2026-12-16T08:31:06+00:00",
         "ok": true,
         "count": 67,
         "new": 0,
@@ -115779,12 +115911,12 @@
         "error": null
       },
       "In de media": {
-        "checked": "2026-12-16T08:16:37+00:00",
+        "checked": "2026-12-16T08:31:06+00:00",
         "ok": true,
         "note": "Google Nieuws even overgeslagen (te veel verzoeken); straks weer."
       },
       "Raadsinstrumenten": {
-        "checked": "2026-12-16T08:16:35+00:00",
+        "checked": "2026-12-16T08:31:04+00:00",
         "ok": true,
         "count": 54,
         "new": 0,
@@ -115802,25 +115934,25 @@
         "note": "open.overheid.nl (Woo-publicaties, laatste 45 dagen): alles wat de drie gemeenten openbaar maken, plus documenten van andere overheden met een van de plaatsen in titel of omschrijving. Eén keer per uur."
       },
       "Termijn raadsvragen": {
-        "checked": "2026-12-16T08:16:37+00:00",
+        "checked": "2026-12-16T08:31:06+00:00",
         "ok": true,
         "count": 0,
         "note": "0 raadsvragen staan langer open dan de termijn uit het reglement van orde (Medemblik en Opmeer: 30 dagen). Een uitstelbericht aan de vragensteller is in het portaal niet te zien."
       },
       "Documentcontrole": {
-        "checked": "2026-12-16T08:17:16+00:00",
+        "checked": "2026-12-16T08:31:10+00:00",
         "ok": true,
-        "count": 27,
+        "count": 0,
         "errors": 0,
-        "note": "27 documenten gecontroleerd (6 pdf), 807 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
+        "note": "0 documenten gecontroleerd (0 pdf), 807 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
       },
       "Trefwoorden": {
-        "checked": "2026-12-16T08:17:16+00:00",
+        "checked": "2026-12-16T08:31:10+00:00",
         "ok": true,
         "note": "Nog geen trefwoorden ingesteld (trefwoorden.txt). Deze run 0 stukken doorzocht, 0 nieuwe treffer(s). Gezocht wordt in titel, omschrijving en de volledige tekst van pdf’s, pagina’s en bijlagen."
       },
       "Meldingen": {
-        "checked": "2026-12-16T08:17:16+00:00",
+        "checked": "2026-12-16T08:31:10+00:00",
         "ok": true,
         "note": "Pushmeldingen niet ingesteld (geheim NTFY_TOPIC ontbreekt). Dagelijkse e-mail niet ingesteld (geheimen MAIL_USER en MAIL_APP_PASSWORD ontbreken).",
         "error": null
@@ -116171,7 +116303,7 @@
         "tijd": "20:00"
       },
       "/Vergaderingen/Overige-evenementen/2027/05-januari/20:00": {
-        "checked": "2026-12-16T08:01:22+00:00",
+        "checked": "2026-12-16T08:30:58+00:00",
         "gemeente": "drechterland",
         "type": "Overige evenementen",
         "date": "2027-01-05",
