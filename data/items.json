@@ -5032,9 +5032,9 @@
       "doc_date_label": "bijgewerkt",
       "last_seen": "2026-12-16",
       "go_seen": true,
-      "missing_count": 2,
+      "missing_count": 3,
       "text_hash": "5f17fca9281d6ef9ae3169764d64011e19636abd5a4aa59edeb4f871805a4aa2",
-      "content_checked": "2026-12-16T22:31:19+00:00",
+      "content_checked": "2026-12-17T04:47:02+00:00",
       "kw_sig": "4f53cda18c2b|5f17fca9281d6ef9ae3169764d64011e19636abd5a4aa59edeb4f871805a4aa2|Nieuwsbrief Recreatieschap - Afsluiting van het jaar en op naar 2027!|Ingekomen stukken · afgedaan 2026-12-16",
       "removed": "2026-12-16T22:31:19+00:00",
       "changes": [
@@ -9879,7 +9879,7 @@
       "go_seen": true,
       "missing_count": 0,
       "text_hash": "300a2ea4802edbc1877d5aa8bd56cf9a8e1a554aca447331172c73158384fce4",
-      "content_checked": "2026-12-16T22:31:19+00:00",
+      "content_checked": "2026-12-17T04:47:03+00:00",
       "kw_sig": "4f53cda18c2b|300a2ea4802edbc1877d5aa8bd56cf9a8e1a554aca447331172c73158384fce4|Bestuurlijke Nieuwsbrief Recreatieschap Westfriesland|Ingekomen stukken"
     },
     "6d067ab66aefb62b4dc03e706c216cae489940697f9162011d1f32a81d002ba4": {
@@ -9902,7 +9902,7 @@
       "go_seen": true,
       "missing_count": 0,
       "text_hash": "dd0722d423b69cdc8d80452dc7bd4062a288d4b92596632de93071840d21597b",
-      "content_checked": "2026-12-16T22:31:20+00:00",
+      "content_checked": "2026-12-17T04:47:04+00:00",
       "kw_sig": "4f53cda18c2b|dd0722d423b69cdc8d80452dc7bd4062a288d4b92596632de93071840d21597b|Aanbieding kadernota SED 2028|Ingekomen stukken"
     },
     "7e3dbbd57609ce3ca8d123a5a0d1cc17b225ad91d56d3282e922a7593624ecae": {
@@ -12618,7 +12618,7 @@
       "go_seen": true,
       "missing_count": 0,
       "text_hash": "4445614cb09c0ceb0ee12facf6baf32b660d939d98a1398c8a65d5bcb1f93dcd",
-      "content_checked": "2026-12-16T22:31:25+00:00",
+      "content_checked": "2026-12-17T04:47:09+00:00",
       "kw_sig": "4f53cda18c2b|4445614cb09c0ceb0ee12facf6baf32b660d939d98a1398c8a65d5bcb1f93dcd|Amendement SP - Buslijnen|Amendement · portefeuillehouder H.P.F. Nederpelt",
       "changes": [
         {
@@ -12794,7 +12794,7 @@
       "go_seen": true,
       "missing_count": 0,
       "text_hash": "71a34daf06f6cdb18d73a45af2972427935f3801f172d0c9e7efbded2b7463e8",
-      "content_checked": "2026-12-16T22:31:23+00:00",
+      "content_checked": "2026-12-17T04:47:07+00:00",
       "kw_sig": "4f53cda18c2b|71a34daf06f6cdb18d73a45af2972427935f3801f172d0c9e7efbded2b7463e8|DeSom, Kaderbrief 2028|Ingekomen stukken",
       "changes": [
         {
@@ -16015,7 +16015,7 @@
       "go_seen": true,
       "missing_count": 0,
       "text_hash": "2cfa8a2c818248eddeb90a09dfc216d97e50e5356105e8b7fe8874d98b32d360",
-      "content_checked": "2026-12-16T22:31:24+00:00",
+      "content_checked": "2026-12-17T04:47:07+00:00",
       "kw_sig": "4f53cda18c2b|2cfa8a2c818248eddeb90a09dfc216d97e50e5356105e8b7fe8874d98b32d360|Aanbieding Kadernota 2028 Recreatieschap Westfriesland|Ingekomen stukken"
     },
     "6b01801ef3e572931a432487dfb34bc8f3ad667392c676bbfa1d86e7e5b7be0d": {
@@ -16038,7 +16038,7 @@
       "go_seen": true,
       "missing_count": 0,
       "text_hash": "fac622542e7964f4055758df5ad406cab80cd8fcb5e07d03a60eeea826ed4655",
-      "content_checked": "2026-12-16T22:31:21+00:00",
+      "content_checked": "2026-12-17T04:47:05+00:00",
       "kw_sig": "4f53cda18c2b|fac622542e7964f4055758df5ad406cab80cd8fcb5e07d03a60eeea826ed4655|Raadsbrief Uitvoeringsprogramma 2027 Omgevingsdienst Noord-Holland Noord|Raadsbrief"
     },
     "098205b6898a4b1b0a0e72306395667ccabfb3efbb4c31eee3c1fc9d1b1e7ed5": {
@@ -16061,7 +16061,7 @@
       "go_seen": true,
       "missing_count": 0,
       "text_hash": "0e982105d37939f5d470fc9136b851799e98fddd93d909a0738813bb830e7ac8",
-      "content_checked": "2026-12-16T22:31:22+00:00",
+      "content_checked": "2026-12-17T04:47:06+00:00",
       "kw_sig": "4f53cda18c2b|0e982105d37939f5d470fc9136b851799e98fddd93d909a0738813bb830e7ac8|Raadsbrief voortgang herhuisvesting JGZ-locaties|Raadsbrief"
     },
     "41ec27044ac012a49b9587d59488d6cb47ff6cf299d079620732383dcc1ad3d4": {
@@ -16647,7 +16647,7 @@
       "go_seen": true,
       "missing_count": 0,
       "text_hash": "448369d25001c486ff3292bbabc5a985b0f177b689d8bec11c06082b1ec17445",
-      "content_checked": "2026-12-16T22:31:28+00:00",
+      "content_checked": "2026-12-17T04:47:12+00:00",
       "kw_sig": "4f53cda18c2b|448369d25001c486ff3292bbabc5a985b0f177b689d8bec11c06082b1ec17445|30. Aanbiedingsbrief Kadernota RSW 2028|Ingekomen stukken · afgedaan 2027-01-26"
     },
     "a6e44c86d1ef541898b75e42ef24fb9a6e6048545ed3ef2cf7cf06d4c5df1750": {
@@ -16670,7 +16670,7 @@
       "go_seen": true,
       "missing_count": 0,
       "text_hash": "34c5078e95b44aa18a1f06830744740d306484f59c7cea746cd1a0aef2e0c456",
-      "content_checked": "2026-12-16T22:31:28+00:00",
+      "content_checked": "2026-12-17T04:47:13+00:00",
       "kw_sig": "4f53cda18c2b|34c5078e95b44aa18a1f06830744740d306484f59c7cea746cd1a0aef2e0c456|29. Aanbiedingsbrief Kadernota WerkSaam 2028|Ingekomen stukken · afgedaan 2027-01-26"
     },
     "f41bca1394e8b2aa1ab61ff3458cb2644bcf2796a89abe34212a8b2f89984521": {
@@ -16693,7 +16693,7 @@
       "go_seen": true,
       "missing_count": 0,
       "text_hash": "67f7613d487a5537bc70f3528c9a41c2450e71be78591f2c2f46784870b97c31",
-      "content_checked": "2026-12-16T22:31:26+00:00",
+      "content_checked": "2026-12-17T04:47:10+00:00",
       "kw_sig": "4f53cda18c2b|67f7613d487a5537bc70f3528c9a41c2450e71be78591f2c2f46784870b97c31|Amendement HEA - Regionale aansluiting Ontwikkelperspectief NHN|Amendement · portefeuillehouder H.P.F. Nederpelt"
     },
     "4157cf3df4969d9814ead348f0c23fcb143aeae8b2ab577beff0afda098e3d29": {
@@ -16716,7 +16716,7 @@
       "go_seen": true,
       "missing_count": 0,
       "text_hash": "6369f066dee9b5f9ed97d428279f98100db952f5f931bbe6c8f936423030a8b5",
-      "content_checked": "2026-12-16T22:31:27+00:00",
+      "content_checked": "2026-12-17T04:47:11+00:00",
       "kw_sig": "4f53cda18c2b|6369f066dee9b5f9ed97d428279f98100db952f5f931bbe6c8f936423030a8b5|Amendement SP - Datacenters|Amendement · portefeuillehouder H.P.F. Nederpelt"
     },
     "64ec0f9075336b5cc47e81bc283eca68163e4149739850b35f8a0e5da73e068b": {
@@ -16739,7 +16739,7 @@
       "go_seen": true,
       "missing_count": 0,
       "text_hash": "f8f1569ed2ad728d6900f982a8fb1a6023320308e921d5da2c8eef8518b6eaa7",
-      "content_checked": "2026-12-16T22:31:29+00:00",
+      "content_checked": "2026-12-17T04:47:14+00:00",
       "kw_sig": "4f53cda18c2b|f8f1569ed2ad728d6900f982a8fb1a6023320308e921d5da2c8eef8518b6eaa7|Amendement SP - 40% sociale huur|Amendement · portefeuillehouder H.P.F. Nederpelt"
     },
     "6b778359a4e5ec1ca3d042b933b42eab11d76f01b90f97992da0dd179ba663d4": {
@@ -29042,7 +29042,7 @@
       "go_seen": true,
       "missing_count": 0,
       "text_hash": "6554410c7f6a9ba58777981e63b6a8d593290a66f4394ff9523d5cd7af27a647",
-      "content_checked": "2026-12-16T22:31:31+00:00",
+      "content_checked": "2026-12-17T04:47:16+00:00",
       "kw_sig": "4f53cda18c2b|6554410c7f6a9ba58777981e63b6a8d593290a66f4394ff9523d5cd7af27a647|24. Raadsbrief Aanstraalverlichting Stadhuis|Raadsbrief · afgedaan 2026-12-15",
       "changes": [
         {
@@ -31886,7 +31886,7 @@
       "doc_date_label": "bijgewerkt",
       "last_seen": "2026-12-14",
       "go_seen": true,
-      "content_checked": "2026-12-16T22:31:30+00:00",
+      "content_checked": "2026-12-17T04:47:15+00:00",
       "kw_sig": "4f53cda18c2b|f1c3ce08b4bed667f979b16e414431f27fdafe8bd6292ebb579d479d362442be|De Woonschakel, kwartaalmagazine De Koppeling (winter 2026)|Ingekomen stukken",
       "missing_count": 0,
       "text_hash": "f1c3ce08b4bed667f979b16e414431f27fdafe8bd6292ebb579d479d362442be"
@@ -36086,7 +36086,7 @@
       "go_seen": true,
       "missing_count": 0,
       "text_hash": "7935c004f04fefcd0a71ca547c0263c2351e4980820d31ef3e91e694a32940b3",
-      "content_checked": "2026-12-16T22:31:32+00:00",
+      "content_checked": "2026-12-17T04:47:17+00:00",
       "kw_sig": "4f53cda18c2b|7935c004f04fefcd0a71ca547c0263c2351e4980820d31ef3e91e694a32940b3|Technische vragen grondbeleid PDL|Technische vragen · portefeuillehouder M.H. Have · afgedaan 2026-12-04",
       "changes": [
         {
@@ -39890,7 +39890,7 @@
       "go_seen": true,
       "missing_count": 0,
       "text_hash": "488d0a82dd2c6b1e5382aa17b9481a3b08ab3ac07bd2372432847a605dbfbe4b",
-      "content_checked": "2026-12-16T22:31:33+00:00",
+      "content_checked": "2026-12-17T04:47:18+00:00",
       "kw_sig": "4f53cda18c2b|488d0a82dd2c6b1e5382aa17b9481a3b08ab3ac07bd2372432847a605dbfbe4b|26. Brief Ouderennetwerk West-Friesland - overlast bewoner|Ingekomen stukken · afgedaan 2026-12-15",
       "changes": [
         {
@@ -66022,7 +66022,7 @@
       "kind": "vergadering",
       "doc_date": "2026-11-30",
       "doc_date_label": "vergaderdatum",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "kw_sig": "4f53cda18c2b||Commissie Bestuur Openbare Orde en Veiligheid Erfgoed Grondgebied BOEG 30 november 2026 20:00|",
       "changes": [
         {
@@ -97211,7 +97211,7 @@
       "kw_sig": "4f53cda18c2b|6de9b775e0c7b6d87df6e9c28bcf77c81e7647624940d7832def57e28bc8c19f|Raadsvoorstel Verlenging tijdelijke vervanging B.F. de Vos-Janssen (2026-43)|Raadsvergadering 21 september 2026 20:00 · agendapunt 2 Benoeming en beëdiging verlening tijdelijke vervanging raadslid B.F. de Vos-Jansen · Raadsvoorstel",
       "missing_count": 0,
       "text_hash": "6de9b775e0c7b6d87df6e9c28bcf77c81e7647624940d7832def57e28bc8c19f",
-      "content_checked": "2026-12-10T04:46:08+00:00"
+      "content_checked": "2026-12-17T04:46:34+00:00"
     },
     "a55b0eac4ec5d365fa84c60080c756fa7cad2639503f344e7a14e5b07b7ce207": {
       "title": "Raadsbesluit verlenging tijdelijke vervanging raadslid B.F. de Vos-Janssen wegens ziekte (2026-43)",
@@ -97242,7 +97242,7 @@
       "kw_sig": "4f53cda18c2b|d0c0af57748e231a2e6356eceebe5a11742304504fec6bf666453649cac622c4|Raadsbesluit verlenging tijdelijke vervanging raadslid B.F. de Vos-Janssen wegens ziekte (2026-43)|Raadsvergadering 21 september 2026 20:00 · agendapunt 2 Benoeming en beëdiging verlening tijdelijke vervanging raadslid B.F. de Vos-Jansen · Raadsbesluit",
       "missing_count": 0,
       "text_hash": "d0c0af57748e231a2e6356eceebe5a11742304504fec6bf666453649cac622c4",
-      "content_checked": "2026-12-10T04:46:08+00:00"
+      "content_checked": "2026-12-17T04:46:35+00:00"
     },
     "392b9cf086583e4542a896607631b515240aef9fa2f2c3f8214f53ca757f8817": {
       "title": "Brief tijdelijk ontslag B.F. de Vos-Janssen aan de raad",
@@ -97273,7 +97273,7 @@
       "kw_sig": "4f53cda18c2b||Brief tijdelijk ontslag B.F. de Vos-Janssen aan de raad|Raadsvergadering 21 september 2026 20:00 · agendapunt 2 Benoeming en beëdiging verlening tijdelijke vervanging raadslid B.F. de Vos-Jansen · Overig",
       "missing_count": 0,
       "file_hash": "420dcc268dac25e6fa5df293cca7084ece2d87e06027df757747f5fd7fdee45f",
-      "content_checked": "2026-12-10T04:46:09+00:00"
+      "content_checked": "2026-12-17T04:46:36+00:00"
     },
     "bae0e38f622289c22acfa2c990480f68148928736fad3a19e29a13cc3d7f09b4": {
       "title": "Raadsvoorstel tijdelijke vervanging raadslid M. Tros-van Diepen wegens ziekte (2026-42)",
@@ -97304,7 +97304,7 @@
       "kw_sig": "4f53cda18c2b|9f2e587cc37d959eec201df62303d361aa0c300ba936028ea417bf75ecb7347d|Raadsvoorstel tijdelijke vervanging raadslid M. Tros-van Diepen wegens ziekte (2026-42)|Raadsvergadering 21 september 2026 20:00 · agendapunt 3 Benoeming en beëdiging tijdelijke vervanging raadslid M.C. Tros-van Diepen · Raadsvoorstel",
       "missing_count": 0,
       "text_hash": "9f2e587cc37d959eec201df62303d361aa0c300ba936028ea417bf75ecb7347d",
-      "content_checked": "2026-12-10T04:46:10+00:00"
+      "content_checked": "2026-12-17T04:46:37+00:00"
     },
     "88bf820f8cedf49011f857e8ff774892fa2782eb9bfd5ab5bd39bacbebf1de80": {
       "title": "Raadsbesluit tijdelijke vervanging raadslid M. Tros-van Diepen wegens ziekte (2026-42)",
@@ -97335,7 +97335,7 @@
       "kw_sig": "4f53cda18c2b|915ee29ae28921264151e45d662979d621cc5048408d44423bf8b097cc1b2b67|Raadsbesluit tijdelijke vervanging raadslid M. Tros-van Diepen wegens ziekte (2026-42)|Raadsvergadering 21 september 2026 20:00 · agendapunt 3 Benoeming en beëdiging tijdelijke vervanging raadslid M.C. Tros-van Diepen · Raadsbesluit",
       "missing_count": 0,
       "text_hash": "915ee29ae28921264151e45d662979d621cc5048408d44423bf8b097cc1b2b67",
-      "content_checked": "2026-12-10T04:46:11+00:00"
+      "content_checked": "2026-12-17T04:46:38+00:00"
     },
     "12056843b655b99b7ef46393de3bdf93e6b615ff749b258f4bac52f9bacd1d96": {
       "title": "Brief voor raadsleden over besluit tijdelijk ontslag M. Tros-van Diepen",
@@ -97366,7 +97366,7 @@
       "kw_sig": "4f53cda18c2b||Brief voor raadsleden over besluit tijdelijk ontslag M. Tros-van Diepen|Raadsvergadering 21 september 2026 20:00 · agendapunt 3 Benoeming en beëdiging tijdelijke vervanging raadslid M.C. Tros-van Diepen · Overige bijlagen",
       "missing_count": 0,
       "file_hash": "1da8ac5d599bef11cf3376e60eefd48ec8744ecd90eb5839f9b1e0b181e2e5a2",
-      "content_checked": "2026-12-10T04:46:11+00:00"
+      "content_checked": "2026-12-17T04:46:39+00:00"
     },
     "bd470e1c041d9e4505c0205c022d2b524743946a88ddaddad15df563536e3e0f": {
       "title": "Vragenkwartier 21 september 2026 (def)",
@@ -97397,7 +97397,7 @@
       "kw_sig": "4f53cda18c2b|96f609bff6071c53ba129f0e55d495fc995117db7eb6ac67d0b54cb7290796f2|Vragenkwartier 21 september 2026 (def)|Raadsvergadering 21 september 2026 20:00 · agendapunt 4 Vragenkwartiertje · Vragen van raadsleden",
       "missing_count": 0,
       "text_hash": "96f609bff6071c53ba129f0e55d495fc995117db7eb6ac67d0b54cb7290796f2",
-      "content_checked": "2026-12-10T04:46:12+00:00"
+      "content_checked": "2026-12-17T04:46:39+00:00"
     },
     "441ed74f2e9a2dfd58ee5c41de18217d127a7c77330b46da480aa4a25282d9a4": {
       "title": "Besluitenlijst openbare raadsvergadering 25 juni 2026",
@@ -97428,7 +97428,7 @@
       "kw_sig": "4f53cda18c2b|1ae70ee6651f614fe8cdafc1937a8be8fe9a6822410fadb87620496161f7b5ba|Besluitenlijst openbare raadsvergadering 25 juni 2026|Raadsvergadering 21 september 2026 20:00 · agendapunt 5 Vaststelling besluitenlijsten van de openbare raadsvergaderingen van 25 juni 2026 en 2 juli 2026 · Besluitenlijst",
       "missing_count": 0,
       "text_hash": "1ae70ee6651f614fe8cdafc1937a8be8fe9a6822410fadb87620496161f7b5ba",
-      "content_checked": "2026-12-10T04:46:13+00:00"
+      "content_checked": "2026-12-17T04:46:40+00:00"
     },
     "7daed8325b48f0ea4d8e20ebd4dced118a2ce861297ac75f1f025c6742ffc124": {
       "title": "Besluitenlijst raadsvergadering 2 juli 2026 KN",
@@ -97459,7 +97459,7 @@
       "kw_sig": "4f53cda18c2b|76ed83e5a4b611445582ce57b3030f860a562e09d4eb63cf9a5aeccafcb3de59|Besluitenlijst raadsvergadering 2 juli 2026 KN|Raadsvergadering 21 september 2026 20:00 · agendapunt 5 Vaststelling besluitenlijsten van de openbare raadsvergaderingen van 25 juni 2026 en 2 juli 2026 · Besluitenlijst",
       "missing_count": 0,
       "text_hash": "76ed83e5a4b611445582ce57b3030f860a562e09d4eb63cf9a5aeccafcb3de59",
-      "content_checked": "2026-12-10T04:46:14+00:00"
+      "content_checked": "2026-12-17T04:46:41+00:00"
     },
     "8ba5da9d585ffb1757cce99cbf166c670dc29a09498b73f6906b0ebe79513660": {
       "title": "Besluitenlijst Cluster 1 RTG 7 september 2026",
@@ -97490,7 +97490,7 @@
       "kw_sig": "4f53cda18c2b|fc3e34d656b19099d32d7f5e03726905a520f26fad0f2b1bbe8def8c1ffe1987|Besluitenlijst Cluster 1 RTG 7 september 2026|Raadsvergadering 21 september 2026 20:00 · agendapunt 6 Vaststelling verslag van de Rondetafelgesprekken van 7 september 2026 · Besluitenlijst",
       "missing_count": 0,
       "text_hash": "fc3e34d656b19099d32d7f5e03726905a520f26fad0f2b1bbe8def8c1ffe1987",
-      "content_checked": "2026-12-10T04:46:15+00:00"
+      "content_checked": "2026-12-17T04:46:42+00:00"
     },
     "c6e6f7da6cd6ce02f7a9d8dec10acbe3898549af702fb9f5b71df437b492802c": {
       "title": "Raadsvoorstel JGZ-huisvesting GGD HN Drechterland (2026-39)",
@@ -97521,7 +97521,7 @@
       "kw_sig": "4f53cda18c2b|ba5285da510e3894206d9d809206aaf98fce47fc9d02bb76242eff99a71c1f8f|Raadsvoorstel JGZ-huisvesting GGD HN Drechterland (2026-39)|Raadsvergadering 21 september 2026 20:00 · agendapunt 7 Herhuisvesting JGZ locaties Drechterland (2026-39) NIET BEHANDELD · Raadsvoorstel",
       "missing_count": 0,
       "text_hash": "ba5285da510e3894206d9d809206aaf98fce47fc9d02bb76242eff99a71c1f8f",
-      "content_checked": "2026-12-10T04:46:16+00:00"
+      "content_checked": "2026-12-17T04:46:43+00:00"
     },
     "8216062de7c6dd4fc11ffcd2c448d21ad17b259a0db7118115a987ced59a7c89": {
       "title": "Raadsbesluit Herhuisvesting GGD-locaties Drechterland (2026-39)",
@@ -97552,7 +97552,7 @@
       "kw_sig": "4f53cda18c2b|df65cea9577792437c53148be56191ad2cfec38fe93545a73b69822af6ae53a9|Raadsbesluit Herhuisvesting GGD-locaties Drechterland (2026-39)|Raadsvergadering 21 september 2026 20:00 · agendapunt 7 Herhuisvesting JGZ locaties Drechterland (2026-39) NIET BEHANDELD · Raadsbesluit",
       "missing_count": 0,
       "text_hash": "df65cea9577792437c53148be56191ad2cfec38fe93545a73b69822af6ae53a9",
-      "content_checked": "2026-12-10T04:46:17+00:00"
+      "content_checked": "2026-12-17T04:46:44+00:00"
     },
     "1aaa17c391a12d1f1851f13c62b9a002ea3c3a236a97e0af331f873674dcce82": {
       "title": "2. Advies Adviesraad Samenleving Drechterland",
@@ -97583,7 +97583,7 @@
       "kw_sig": "4f53cda18c2b|6b17c53c9a40c1798e01a5ccb9f77df55e7b84d6ceeda4e92faec943bf59b306|2. Advies Adviesraad Samenleving Drechterland|Raadsvergadering 21 september 2026 20:00 · agendapunt 7 Herhuisvesting JGZ locaties Drechterland (2026-39) NIET BEHANDELD · Overige bijlagen",
       "missing_count": 0,
       "text_hash": "6b17c53c9a40c1798e01a5ccb9f77df55e7b84d6ceeda4e92faec943bf59b306",
-      "content_checked": "2026-12-10T04:46:17+00:00"
+      "content_checked": "2026-12-17T04:46:45+00:00"
     },
     "40fee811c671dbd83a5c1ae044fdc26a951c9f549ce45f30a8a265ba62bb6637": {
       "title": "3. Reactie op Advies van de Adviesraad Samenleving Drechterland",
@@ -97614,7 +97614,7 @@
       "kw_sig": "4f53cda18c2b|3ad5fc706bcf67e745b84e17b06d11f757fa06d2384856d7a02ecd4c05fa8b66|3. Reactie op Advies van de Adviesraad Samenleving Drechterland|Raadsvergadering 21 september 2026 20:00 · agendapunt 7 Herhuisvesting JGZ locaties Drechterland (2026-39) NIET BEHANDELD · Overige bijlagen",
       "missing_count": 0,
       "text_hash": "3ad5fc706bcf67e745b84e17b06d11f757fa06d2384856d7a02ecd4c05fa8b66",
-      "content_checked": "2026-12-10T04:46:18+00:00"
+      "content_checked": "2026-12-17T04:46:46+00:00"
     },
     "c36899a6a475f1ae3da43700ce324b496057555cc93bae75371c35a3990cb62a": {
       "title": "4. Rapport peiling inwoners herhuisvesting Drechterland",
@@ -97645,7 +97645,7 @@
       "kw_sig": "4f53cda18c2b|a0dc050624b934642a4128e6d977a94439ce64c3f0763811ef451ecffd14ff52|4. Rapport peiling inwoners herhuisvesting Drechterland|Raadsvergadering 21 september 2026 20:00 · agendapunt 7 Herhuisvesting JGZ locaties Drechterland (2026-39) NIET BEHANDELD · Overige bijlagen",
       "missing_count": 0,
       "text_hash": "a0dc050624b934642a4128e6d977a94439ce64c3f0763811ef451ecffd14ff52",
-      "content_checked": "2026-12-10T04:46:20+00:00"
+      "content_checked": "2026-12-17T04:46:48+00:00"
     },
     "c378e313492c30ee3bcf95944b28459f0753c0ffa40ad626704e1283f8418077": {
       "title": "5. Programma van Eisen (PvE) GGD HN",
@@ -97676,7 +97676,7 @@
       "kw_sig": "4f53cda18c2b|0da84baaa10fdc855b7f6043d3abc30b3fb45913c6b44fe7b324476105f9c7ef|5. Programma van Eisen (PvE) GGD HN|Raadsvergadering 21 september 2026 20:00 · agendapunt 7 Herhuisvesting JGZ locaties Drechterland (2026-39) NIET BEHANDELD · Overige bijlagen",
       "missing_count": 0,
       "text_hash": "0da84baaa10fdc855b7f6043d3abc30b3fb45913c6b44fe7b324476105f9c7ef",
-      "content_checked": "2026-12-10T04:46:22+00:00"
+      "content_checked": "2026-12-17T04:46:50+00:00"
     },
     "af486be7b1bdb7b4d1adb0c92c3a324b070e0eb623719d2f8b0aaab394f52abb": {
       "title": "6. Memo GGD HN JGZ-Huivesting Vastgoed",
@@ -97707,7 +97707,7 @@
       "kw_sig": "4f53cda18c2b|bb86055d149959855f1e41d5617101db397d51f0db671f6aea990684423eb548|6. Memo GGD HN JGZ-Huivesting Vastgoed|Raadsvergadering 21 september 2026 20:00 · agendapunt 7 Herhuisvesting JGZ locaties Drechterland (2026-39) NIET BEHANDELD · Overige bijlagen",
       "missing_count": 0,
       "text_hash": "bb86055d149959855f1e41d5617101db397d51f0db671f6aea990684423eb548",
-      "content_checked": "2026-12-10T04:46:23+00:00"
+      "content_checked": "2026-12-17T04:46:51+00:00"
     },
     "1ebfd6313cc1437ef15c5c6e8520a9f460d55ab2dad6827a22d9f0fc5884d9b9": {
       "title": "7. 20260420 JGZ relatieschema",
@@ -97738,7 +97738,7 @@
       "kw_sig": "4f53cda18c2b|6ebd4197814a833ad57c89939f19735f8534ba4e1740d28301a8cd0cd1ee1c03|7. 20260420 JGZ relatieschema|Raadsvergadering 21 september 2026 20:00 · agendapunt 7 Herhuisvesting JGZ locaties Drechterland (2026-39) NIET BEHANDELD · Overige bijlagen",
       "missing_count": 0,
       "text_hash": "6ebd4197814a833ad57c89939f19735f8534ba4e1740d28301a8cd0cd1ee1c03",
-      "content_checked": "2026-12-10T04:46:24+00:00"
+      "content_checked": "2026-12-17T04:46:53+00:00"
     },
     "267de44651fd8ab942a33bf1885181ffc75d25d82052cc8d11e17103d8d7b851": {
       "title": "8. Strategisch vastgoedplan",
@@ -97769,7 +97769,7 @@
       "kw_sig": "4f53cda18c2b|7429237133be365b2dd6542124930e2fede45fe62a30453839a032573e48990f|8. Strategisch vastgoedplan|Raadsvergadering 21 september 2026 20:00 · agendapunt 7 Herhuisvesting JGZ locaties Drechterland (2026-39) NIET BEHANDELD · Overige bijlagen",
       "missing_count": 0,
       "text_hash": "7429237133be365b2dd6542124930e2fede45fe62a30453839a032573e48990f",
-      "content_checked": "2026-12-10T04:46:27+00:00"
+      "content_checked": "2026-12-17T04:46:55+00:00"
     },
     "0fdce81c542a817bd7ec439be643492848793157b0cb8356f6c74c1549035479": {
       "title": "Amendement behoud Jeugsgezondheidszorg binnen Drechterland (CDA)",
@@ -97800,7 +97800,7 @@
       "kw_sig": "4f53cda18c2b|a89069eaac1fb6aa42cf172e6a8f3328e135be5ae0e877650d62a54d58cceb14|Amendement behoud Jeugsgezondheidszorg binnen Drechterland (CDA)|Raadsvergadering 21 september 2026 20:00 · agendapunt 7 Herhuisvesting JGZ locaties Drechterland (2026-39) NIET BEHANDELD · Amendement",
       "missing_count": 0,
       "text_hash": "a89069eaac1fb6aa42cf172e6a8f3328e135be5ae0e877650d62a54d58cceb14",
-      "content_checked": "2026-12-10T04:46:28+00:00"
+      "content_checked": "2026-12-17T04:46:56+00:00"
     },
     "c82de2b1a091b1379c6e016c21f6d636dfa672348708a2057d8d3e2a4a1d2c62": {
       "title": "Motie Vreemd CDA alternatieve huisvesting Jeugdgezondheidszorg binnen Drechterland (VERWORPEN)",
@@ -97832,7 +97832,7 @@
       "kw_sig": "4f53cda18c2b||Motie Vreemd CDA alternatieve huisvesting Jeugdgezondheidszorg binnen Drechterland (VERWORPEN)|Raadsvergadering 21 september 2026 20:00 · agendapunt 8 Moties vreemd aan de orde · Motie",
       "missing_count": 0,
       "file_hash": "2936fc4067f949a8eb9519ca6c93d82389390ef546d7b6f8314787fbf325a461",
-      "content_checked": "2026-12-10T04:46:29+00:00"
+      "content_checked": "2026-12-17T04:46:57+00:00"
     },
     "317eb88e7d4e6e86bc5e776477255de5cec15cf1eb05102362530077a404876f": {
       "title": "Motie Minder vrachtverkeer door het centrum van Venhuizen2 (PDL, CDA) (AANGENOMEN)",
@@ -97864,7 +97864,7 @@
       "kw_sig": "4f53cda18c2b||Motie Minder vrachtverkeer door het centrum van Venhuizen2 (PDL, CDA) (AANGENOMEN)|Raadsvergadering 21 september 2026 20:00 · agendapunt 8 Moties vreemd aan de orde · Motie",
       "missing_count": 0,
       "file_hash": "cfab2e07c2a5bfea3c71413c3cec4d741e6b90b2c00e36060f025872268cd78f",
-      "content_checked": "2026-12-10T04:46:29+00:00"
+      "content_checked": "2026-12-17T04:46:58+00:00"
     },
     "b7b4c68dd6f2c8cdc58bc4c285c335fc6e77c381a5d5487b47257f8412f4dc45": {
       "title": "Raadsvoorstel oprichting en deelname stichting Knooppunt Coördinatie Rijk-regio's (2026-40)",
@@ -97895,7 +97895,7 @@
       "kw_sig": "4f53cda18c2b|edf39e215d77131ce5b6a7a2254b8a6bf04319f36bf19b7ce27fbdfddd45ac56|Raadsvoorstel oprichting en deelname stichting Knooppunt Coördinatie Rijk-regio's (2026-40)|Raadsvergadering 21 september 2026 20:00 · agendapunt 9 Oprichting en deelname aan de stichting KCR2 door Veiligheidsregio NHN (2026-40) · Raadsvoorstel",
       "missing_count": 0,
       "text_hash": "edf39e215d77131ce5b6a7a2254b8a6bf04319f36bf19b7ce27fbdfddd45ac56",
-      "content_checked": "2026-12-10T04:46:30+00:00"
+      "content_checked": "2026-12-17T04:46:59+00:00"
     },
     "f7faf0a11f3ba892b783a7941f8b0c83f01344d2d527d4434701df19a39c4fb5": {
       "title": "Raadsbesluit oprichting en deelname stichting Knooppunt Coördinatie Rijk-regio's (2026-40)",
@@ -97926,7 +97926,7 @@
       "kw_sig": "4f53cda18c2b|8eda80c7a430c611889fc652833fcaca34d2eaf72c85260b5010f9057c159069|Raadsbesluit oprichting en deelname stichting Knooppunt Coördinatie Rijk-regio's (2026-40)|Raadsvergadering 21 september 2026 20:00 · agendapunt 9 Oprichting en deelname aan de stichting KCR2 door Veiligheidsregio NHN (2026-40) · Raadsbesluit",
       "missing_count": 0,
       "text_hash": "8eda80c7a430c611889fc652833fcaca34d2eaf72c85260b5010f9057c159069",
-      "content_checked": "2026-12-10T04:46:31+00:00"
+      "content_checked": "2026-12-17T04:47:00+00:00"
     },
     "1dd2f3830dae0297b449eb9a918eb3c6428d5cb212ba5f66b9e1634f07bc81d2": {
       "title": "Ontwerpbesluit oprichting stichting KCR2 vanuit de AB bundel",
@@ -97957,7 +97957,7 @@
       "kw_sig": "4f53cda18c2b||Ontwerpbesluit oprichting stichting KCR2 vanuit de AB bundel|Raadsvergadering 21 september 2026 20:00 · agendapunt 9 Oprichting en deelname aan de stichting KCR2 door Veiligheidsregio NHN (2026-40) · Overige bijlagen",
       "missing_count": 0,
       "file_hash": "f306808a4ee208bb4ad3a2cd14e8b7ccc1366fbed67f476fa017e12554e5543b",
-      "content_checked": "2026-12-10T04:46:32+00:00"
+      "content_checked": "2026-12-17T04:47:01+00:00"
     },
     "bda05098a09c489691afefad5f5bd8ac34435508f15fb065fb895e1f753d6434": {
       "title": "Brief aan gemeenteraden KCR2_VRNHN",
@@ -100887,7 +100887,7 @@
       "doc_date_label": "vergaderdatum",
       "meeting_title": "Raadsvergadering 10 november 2026 16:00",
       "agendapunt": "7 Begroting 2027 en meerjarenraming 2028-2030",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "excerpt": "Raadsvergadering 10 november 2026 16:00 · agendapunt 7 Begroting 2027 en meerjarenraming 2028-2030 · Raadsvoorstel",
       "missing_count": 0,
       "text_hash": "89ca2bedd80da5b4776e67a3b96f3606d3d64fb7e89a1f7d813fada973ac5015",
@@ -100918,7 +100918,7 @@
       "doc_date_label": "vergaderdatum",
       "meeting_title": "Raadsvergadering 10 november 2026 16:00",
       "agendapunt": "7 Begroting 2027 en meerjarenraming 2028-2030",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "excerpt": "Raadsvergadering 10 november 2026 16:00 · agendapunt 7 Begroting 2027 en meerjarenraming 2028-2030 · Raadsbesluit",
       "missing_count": 0,
       "text_hash": "83c2862b6a3be769fe8db5b3d6bdbb2b9bf029ee027cfe9c7c9fbb8bf8f25e23",
@@ -100949,7 +100949,7 @@
       "doc_date_label": "vergaderdatum",
       "meeting_title": "Raadsvergadering 10 november 2026 16:00",
       "agendapunt": "7 Begroting 2027 en meerjarenraming 2028-2030",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "excerpt": "Raadsvergadering 10 november 2026 16:00 · agendapunt 7 Begroting 2027 en meerjarenraming 2028-2030 · Bijlage",
       "missing_count": 0,
       "text_hash": "ce1046c36ea3a2d413c5d9d38cb554629b3f314fe468ddef1c337649a2a87698",
@@ -100980,7 +100980,7 @@
       "doc_date_label": "vergaderdatum",
       "meeting_title": "Raadsvergadering 10 november 2026 16:00",
       "agendapunt": "7 Begroting 2027 en meerjarenraming 2028-2030",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "excerpt": "Raadsvergadering 10 november 2026 16:00 · agendapunt 7 Begroting 2027 en meerjarenraming 2028-2030 · Raadsstukken",
       "missing_count": 0,
       "text_hash": "a30d30c4bb3fe37a26eeb329ba2c640b11936ea9b78715b98a95615eb0b1922b",
@@ -101011,7 +101011,7 @@
       "doc_date_label": "vergaderdatum",
       "meeting_title": "Raadsvergadering 10 november 2026 16:00",
       "agendapunt": "7 Begroting 2027 en meerjarenraming 2028-2030",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "excerpt": "Raadsvergadering 10 november 2026 16:00 · agendapunt 7 Begroting 2027 en meerjarenraming 2028-2030 · Amendement",
       "missing_count": 0,
       "text_hash": "7908e21c51d5ffdbde2fec1e8d5c142f880d85e8a90bf5f71ed9a12b2bebb724",
@@ -101042,7 +101042,7 @@
       "doc_date_label": "vergaderdatum",
       "meeting_title": "Raadsvergadering 10 november 2026 16:00",
       "agendapunt": "7 Begroting 2027 en meerjarenraming 2028-2030",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "excerpt": "Raadsvergadering 10 november 2026 16:00 · agendapunt 7 Begroting 2027 en meerjarenraming 2028-2030 · Motie",
       "missing_count": 0,
       "text_hash": "2fcd9ec3978d411991b69d60654f31d748c75595a1520c4070bf2d2977cdf6fe",
@@ -101073,7 +101073,7 @@
       "doc_date_label": "vergaderdatum",
       "meeting_title": "Raadsvergadering 10 november 2026 16:00",
       "agendapunt": "7 Begroting 2027 en meerjarenraming 2028-2030",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "excerpt": "Raadsvergadering 10 november 2026 16:00 · agendapunt 7 Begroting 2027 en meerjarenraming 2028-2030 · Motie",
       "missing_count": 0,
       "text_hash": "f859ec512e56956d4f8f1fa1417fc3a256d6a38581055f1ff6a56958a65f5fd4",
@@ -101094,7 +101094,7 @@
       "kind": "vergadering",
       "doc_date": "2026-11-10",
       "doc_date_label": "vergaderdatum",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "kw_sig": "4f53cda18c2b||Raadsvergadering 10 november 2026 16:00|"
     },
     "314d7e855af0735e371cc12ab6a05f2f102e076f28dcaecc33f905ef6a4cecad": {
@@ -109821,7 +109821,7 @@
       "kind": "vergadering",
       "doc_date": "2026-10-27",
       "doc_date_label": "vergaderdatum",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "kw_sig": "4f53cda18c2b||Raadsvergadering 27 oktober 2026 20:00|"
     },
     "081918731cd0e2ee86e7c06104717037940a5f9a4fb8ce59e5637db55b7e177f": {
@@ -109848,7 +109848,7 @@
       "doc_date_label": "vergaderdatum",
       "meeting_title": "Raadsvergadering 27 oktober 2026 20:00",
       "agendapunt": "4 Vaststelling van de besluitenlijst gemeenteraad 22 september 2026",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "excerpt": "Raadsvergadering 27 oktober 2026 20:00 · agendapunt 4 Vaststelling van de besluitenlijst gemeenteraad 22 september 2026 · Besluitenlijst",
       "kw_sig": "4f53cda18c2b|bfef49696c4bb14cb921f77700615fd6a05465c8bd07d6a8c5672a1fe88efe87|2026-09-22 Besluitenlijst raad|Raadsvergadering 27 oktober 2026 20:00 · agendapunt 4 Vaststelling van de besluitenlijst gemeenteraad 22 september 2026 · Besluitenlijst",
       "missing_count": 0,
@@ -109879,7 +109879,7 @@
       "doc_date_label": "vergaderdatum",
       "meeting_title": "Raadsvergadering 27 oktober 2026 20:00",
       "agendapunt": "5 Ingekomen stukken",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "excerpt": "Raadsvergadering 27 oktober 2026 20:00 · agendapunt 5 Ingekomen stukken · Raadsbesluit",
       "kw_sig": "4f53cda18c2b|0ec76b4bba03bcfb0c0144fcedcdd01912f189992abea31ed4929cb1e2fbc0a8|Ingekomen stukken 27 oktober 2026 - raadsBESLUIT|Raadsvergadering 27 oktober 2026 20:00 · agendapunt 5 Ingekomen stukken · Raadsbesluit",
       "missing_count": 0,
@@ -109915,7 +109915,7 @@
       "doc_date_label": "vergaderdatum",
       "meeting_title": "Commissie Sociaal Domein Financien Bedrijfsvoering SFB 6 oktober 2026 20:00",
       "agendapunt": "6 Woningbouwproject Stadskade",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "excerpt": "Commissie Sociaal Domein Financien Bedrijfsvoering SFB 6 oktober 2026 20:00 · agendapunt 6 Woningbouwproject Stadskade · Raadsvoorstel · ook in 1 andere vergadering(en)",
       "kw_sig": "4f53cda18c2b|1ed3167d7d750e74fb64b40c3039438e77873eb3119f70e4d8fab1a28b661f62|Woningbouwproject Stadskade Enkhuizen - raadsVOORSTEL.|Commissie Sociaal Domein Financien Bedrijfsvoering SFB 6 oktober 2026 20:00 · agendapunt 6 Woningbouwproject Stadskade · Raadsvoorstel · ook in 1 andere vergadering(en)",
       "missing_count": 0,
@@ -109951,7 +109951,7 @@
       "doc_date_label": "vergaderdatum",
       "meeting_title": "Commissie Sociaal Domein Financien Bedrijfsvoering SFB 6 oktober 2026 20:00",
       "agendapunt": "6 Woningbouwproject Stadskade",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "excerpt": "Commissie Sociaal Domein Financien Bedrijfsvoering SFB 6 oktober 2026 20:00 · agendapunt 6 Woningbouwproject Stadskade · Raadsbesluit · ook in 1 andere vergadering(en)",
       "kw_sig": "4f53cda18c2b|dbea06b4d08850254d4df2916087500dfbad99819dcde77866b4b4056571b482|Woningbouwproject Stadskade Enkhuizen - raadsBESLUIT|Commissie Sociaal Domein Financien Bedrijfsvoering SFB 6 oktober 2026 20:00 · agendapunt 6 Woningbouwproject Stadskade · Raadsbesluit · ook in 1 andere vergadering(en)",
       "missing_count": 0,
@@ -109987,7 +109987,7 @@
       "doc_date_label": "vergaderdatum",
       "meeting_title": "Commissie Sociaal Domein Financien Bedrijfsvoering SFB 6 oktober 2026 20:00",
       "agendapunt": "6 Woningbouwproject Stadskade",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "excerpt": "Commissie Sociaal Domein Financien Bedrijfsvoering SFB 6 oktober 2026 20:00 · agendapunt 6 Woningbouwproject Stadskade · Bijlage · ook in 1 andere vergadering(en)",
       "kw_sig": "4f53cda18c2b||Bijlage 1 TAM-omgevingsplan Hfdst 22a - De Stadskade_vaststelling_3|Commissie Sociaal Domein Financien Bedrijfsvoering SFB 6 oktober 2026 20:00 · agendapunt 6 Woningbouwproject Stadskade · Bijlage · ook in 1 andere vergadering(en)",
       "missing_count": 0,
@@ -110023,7 +110023,7 @@
       "doc_date_label": "vergaderdatum",
       "meeting_title": "Commissie Sociaal Domein Financien Bedrijfsvoering SFB 6 oktober 2026 20:00",
       "agendapunt": "6 Woningbouwproject Stadskade",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "excerpt": "Commissie Sociaal Domein Financien Bedrijfsvoering SFB 6 oktober 2026 20:00 · agendapunt 6 Woningbouwproject Stadskade · Bijlage · ook in 1 andere vergadering(en)",
       "kw_sig": "4f53cda18c2b|fc42f0ba1fb393c919e87d34c89d1eee4a99d2cb2c115749fd64316252c692ca|Bijlage 2 Zienswijzennota|Commissie Sociaal Domein Financien Bedrijfsvoering SFB 6 oktober 2026 20:00 · agendapunt 6 Woningbouwproject Stadskade · Bijlage · ook in 1 andere vergadering(en)",
       "missing_count": 0,
@@ -110059,7 +110059,7 @@
       "doc_date_label": "vergaderdatum",
       "meeting_title": "Commissie Sociaal Domein Financien Bedrijfsvoering SFB 6 oktober 2026 20:00",
       "agendapunt": "6 Woningbouwproject Stadskade",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "excerpt": "Commissie Sociaal Domein Financien Bedrijfsvoering SFB 6 oktober 2026 20:00 · agendapunt 6 Woningbouwproject Stadskade · Bijlage · ook in 1 andere vergadering(en)",
       "kw_sig": "4f53cda18c2b|16f23d14251f3948b2c1d49c4a04032c07cff6ea2c45d920e54c0acf5f4d7bd3|Bijlage 3 ambtshalve correcties tov ontwerp|Commissie Sociaal Domein Financien Bedrijfsvoering SFB 6 oktober 2026 20:00 · agendapunt 6 Woningbouwproject Stadskade · Bijlage · ook in 1 andere vergadering(en)",
       "missing_count": 0,
@@ -110095,7 +110095,7 @@
       "doc_date_label": "vergaderdatum",
       "meeting_title": "Commissie Sociaal Domein Financien Bedrijfsvoering SFB 6 oktober 2026 20:00",
       "agendapunt": "6 Woningbouwproject Stadskade",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "excerpt": "Commissie Sociaal Domein Financien Bedrijfsvoering SFB 6 oktober 2026 20:00 · agendapunt 6 Woningbouwproject Stadskade · Bijlage · ook in 1 andere vergadering(en)",
       "kw_sig": "4f53cda18c2b|ab9b64ce7a043a01efe1740bc687fa906890d2aebf21a3546812d78dce880cdd|Bijlage 4 Participatierapport|Commissie Sociaal Domein Financien Bedrijfsvoering SFB 6 oktober 2026 20:00 · agendapunt 6 Woningbouwproject Stadskade · Bijlage · ook in 1 andere vergadering(en)",
       "missing_count": 0,
@@ -110131,7 +110131,7 @@
       "doc_date_label": "vergaderdatum",
       "meeting_title": "Commissie Sociaal Domein Financien Bedrijfsvoering SFB 6 oktober 2026 20:00",
       "agendapunt": "6 Woningbouwproject Stadskade",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "excerpt": "Commissie Sociaal Domein Financien Bedrijfsvoering SFB 6 oktober 2026 20:00 · agendapunt 6 Woningbouwproject Stadskade · Bijlage · ook in 1 andere vergadering(en)",
       "kw_sig": "4f53cda18c2b|e73386d246d6ecb92b628a3ca4bf58b77099109d9c3c5b957dc9d35bee8435d2|Bijlage 5 Bezonningsstudie|Commissie Sociaal Domein Financien Bedrijfsvoering SFB 6 oktober 2026 20:00 · agendapunt 6 Woningbouwproject Stadskade · Bijlage · ook in 1 andere vergadering(en)",
       "missing_count": 0,
@@ -110162,7 +110162,7 @@
       "doc_date_label": "vergaderdatum",
       "meeting_title": "Raadsvergadering 27 oktober 2026 20:00",
       "agendapunt": "9 Woningbouwproject Stadskade",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "excerpt": "Raadsvergadering 27 oktober 2026 20:00 · agendapunt 9 Woningbouwproject Stadskade · Amendement",
       "kw_sig": "4f53cda18c2b|c2316148580c0f0de6023a21295cbde60ac246cdc82d9ff241c4474589903f82|2026-10-26 Amendement SP - Stadskade|Raadsvergadering 27 oktober 2026 20:00 · agendapunt 9 Woningbouwproject Stadskade · Amendement",
       "missing_count": 0,
@@ -110193,7 +110193,7 @@
       "doc_date_label": "vergaderdatum",
       "meeting_title": "Raadsvergadering 27 oktober 2026 20:00",
       "agendapunt": "10 Benoeming lid Raad van Toezicht Stichting Openbaar Onderwijs Present",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "excerpt": "Raadsvergadering 27 oktober 2026 20:00 · agendapunt 10 Benoeming lid Raad van Toezicht Stichting Openbaar Onderwijs Present · Raadsvoorstel",
       "kw_sig": "4f53cda18c2b|1358387867857b55c61a963384bdb533cd4516254baf6097a0d373d7a19dbbb3|Benoeming lid RvT Present - raadsVOORSTEL|Raadsvergadering 27 oktober 2026 20:00 · agendapunt 10 Benoeming lid Raad van Toezicht Stichting Openbaar Onderwijs Present · Raadsvoorstel",
       "missing_count": 0,
@@ -110224,7 +110224,7 @@
       "doc_date_label": "vergaderdatum",
       "meeting_title": "Raadsvergadering 27 oktober 2026 20:00",
       "agendapunt": "10 Benoeming lid Raad van Toezicht Stichting Openbaar Onderwijs Present",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "excerpt": "Raadsvergadering 27 oktober 2026 20:00 · agendapunt 10 Benoeming lid Raad van Toezicht Stichting Openbaar Onderwijs Present · Raadsbesluit",
       "kw_sig": "4f53cda18c2b|acea2bf04cd8b1b86da4224d87e4fd0e80f1e296a4aff7b35740cc9bd7b6b40c|Benoeming lid RvT Present - raadsBESLUIT|Raadsvergadering 27 oktober 2026 20:00 · agendapunt 10 Benoeming lid Raad van Toezicht Stichting Openbaar Onderwijs Present · Raadsbesluit",
       "missing_count": 0,
@@ -110255,7 +110255,7 @@
       "doc_date_label": "vergaderdatum",
       "meeting_title": "Raadsvergadering 27 oktober 2026 20:00",
       "agendapunt": "10 Benoeming lid Raad van Toezicht Stichting Openbaar Onderwijs Present",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "excerpt": "Raadsvergadering 27 oktober 2026 20:00 · agendapunt 10 Benoeming lid Raad van Toezicht Stichting Openbaar Onderwijs Present · Raadsstukken",
       "kw_sig": "4f53cda18c2b||Bijlage 1 Voordracht benoeming lid RvT Present|Raadsvergadering 27 oktober 2026 20:00 · agendapunt 10 Benoeming lid Raad van Toezicht Stichting Openbaar Onderwijs Present · Raadsstukken",
       "missing_count": 0,
@@ -110286,7 +110286,7 @@
       "doc_date_label": "vergaderdatum",
       "meeting_title": "Raadsvergadering 27 oktober 2026 20:00",
       "agendapunt": "10 Benoeming lid Raad van Toezicht Stichting Openbaar Onderwijs Present",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "excerpt": "Raadsvergadering 27 oktober 2026 20:00 · agendapunt 10 Benoeming lid Raad van Toezicht Stichting Openbaar Onderwijs Present · Raadsstukken",
       "kw_sig": "4f53cda18c2b|8221b46c62e0a394cc748a76b512916b1e7049f37cf0cbe5f9452c8edf6e69d4|Bijlage 2 Profiel lid Raad van Toezicht Stichting Openbaar Onderwijs Present|Raadsvergadering 27 oktober 2026 20:00 · agendapunt 10 Benoeming lid Raad van Toezicht Stichting Openbaar Onderwijs Present · Raadsstukken",
       "missing_count": 0,
@@ -110322,7 +110322,7 @@
       "doc_date_label": "vergaderdatum",
       "meeting_title": "Commissie Sociaal Domein Financien Bedrijfsvoering SFB 6 oktober 2026 20:00",
       "agendapunt": "7 Financiële verordening",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "excerpt": "Commissie Sociaal Domein Financien Bedrijfsvoering SFB 6 oktober 2026 20:00 · agendapunt 7 Financiële verordening · Raadsvoorstel · ook in 1 andere vergadering(en)",
       "kw_sig": "4f53cda18c2b|ec8896aeb22fa05750855d3ea9c289866d5352684b68ef22545dbb5045157821|Financiële verordening gemeente Enkhuizen 2026 - raadsVOORSTEL|Commissie Sociaal Domein Financien Bedrijfsvoering SFB 6 oktober 2026 20:00 · agendapunt 7 Financiële verordening · Raadsvoorstel · ook in 1 andere vergadering(en)",
       "missing_count": 0,
@@ -110358,7 +110358,7 @@
       "doc_date_label": "vergaderdatum",
       "meeting_title": "Commissie Sociaal Domein Financien Bedrijfsvoering SFB 6 oktober 2026 20:00",
       "agendapunt": "7 Financiële verordening",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "excerpt": "Commissie Sociaal Domein Financien Bedrijfsvoering SFB 6 oktober 2026 20:00 · agendapunt 7 Financiële verordening · Raadsbesluit · ook in 1 andere vergadering(en)",
       "kw_sig": "4f53cda18c2b|a171b7b19d81c7a6617d0b9fb8254fbb934f5bd97b79c978b02daa1147cb8065|Financiële verordening gemeente Enkhuizen 2026 - raadsBESLUIT|Commissie Sociaal Domein Financien Bedrijfsvoering SFB 6 oktober 2026 20:00 · agendapunt 7 Financiële verordening · Raadsbesluit · ook in 1 andere vergadering(en)",
       "missing_count": 0,
@@ -110394,7 +110394,7 @@
       "doc_date_label": "vergaderdatum",
       "meeting_title": "Commissie Sociaal Domein Financien Bedrijfsvoering SFB 6 oktober 2026 20:00",
       "agendapunt": "7 Financiële verordening",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "excerpt": "Commissie Sociaal Domein Financien Bedrijfsvoering SFB 6 oktober 2026 20:00 · agendapunt 7 Financiële verordening · Bijlage · ook in 1 andere vergadering(en)",
       "kw_sig": "4f53cda18c2b|61327ec31410fe2c1c0f6f23ad6960d0c669bced027efb108534ba81c310485c|Bijlage 1 Financiële verordening gemeente Enkhuizen 2026|Commissie Sociaal Domein Financien Bedrijfsvoering SFB 6 oktober 2026 20:00 · agendapunt 7 Financiële verordening · Bijlage · ook in 1 andere vergadering(en)",
       "missing_count": 0,
@@ -110430,7 +110430,7 @@
       "doc_date_label": "vergaderdatum",
       "meeting_title": "Commissie Sociaal Domein Financien Bedrijfsvoering SFB 6 oktober 2026 20:00",
       "agendapunt": "8 Activabeleid 2026",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "excerpt": "Commissie Sociaal Domein Financien Bedrijfsvoering SFB 6 oktober 2026 20:00 · agendapunt 8 Activabeleid 2026 · Raadsvoorstel · ook in 1 andere vergadering(en)",
       "kw_sig": "4f53cda18c2b|e4726185d6d02b8c38680ccc5076b20b4ad77d39162c03be3d00ff4e7098727d|Raadsvoorstel activabeleid 2026|Commissie Sociaal Domein Financien Bedrijfsvoering SFB 6 oktober 2026 20:00 · agendapunt 8 Activabeleid 2026 · Raadsvoorstel · ook in 1 andere vergadering(en)",
       "missing_count": 0,
@@ -110466,7 +110466,7 @@
       "doc_date_label": "vergaderdatum",
       "meeting_title": "Commissie Sociaal Domein Financien Bedrijfsvoering SFB 6 oktober 2026 20:00",
       "agendapunt": "8 Activabeleid 2026",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "excerpt": "Commissie Sociaal Domein Financien Bedrijfsvoering SFB 6 oktober 2026 20:00 · agendapunt 8 Activabeleid 2026 · Raadsbesluit · ook in 1 andere vergadering(en)",
       "kw_sig": "4f53cda18c2b|973cc8d2234f1e3f29cf82f1b366f873ec7e5744a7a7d3d670db9ca9682a5ead|Raadsbesluit Activabeleid 2026|Commissie Sociaal Domein Financien Bedrijfsvoering SFB 6 oktober 2026 20:00 · agendapunt 8 Activabeleid 2026 · Raadsbesluit · ook in 1 andere vergadering(en)",
       "missing_count": 0,
@@ -110502,7 +110502,7 @@
       "doc_date_label": "vergaderdatum",
       "meeting_title": "Commissie Sociaal Domein Financien Bedrijfsvoering SFB 6 oktober 2026 20:00",
       "agendapunt": "8 Activabeleid 2026",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "excerpt": "Commissie Sociaal Domein Financien Bedrijfsvoering SFB 6 oktober 2026 20:00 · agendapunt 8 Activabeleid 2026 · Bijlage · ook in 1 andere vergadering(en)",
       "kw_sig": "4f53cda18c2b|d544483898937ef80aebf5f0928dc19db736c6b204f65a6359228bdb9c77d386|Bijlage 1 Nota Activabeleid 2026 Enkhuizen|Commissie Sociaal Domein Financien Bedrijfsvoering SFB 6 oktober 2026 20:00 · agendapunt 8 Activabeleid 2026 · Bijlage · ook in 1 andere vergadering(en)",
       "missing_count": 0,
@@ -110538,7 +110538,7 @@
       "doc_date_label": "vergaderdatum",
       "meeting_title": "Commissie Sociaal Domein Financien Bedrijfsvoering SFB 6 oktober 2026 20:00",
       "agendapunt": "8 Activabeleid 2026",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "excerpt": "Commissie Sociaal Domein Financien Bedrijfsvoering SFB 6 oktober 2026 20:00 · agendapunt 8 Activabeleid 2026 · Bijlage · ook in 1 andere vergadering(en)",
       "kw_sig": "4f53cda18c2b|022b14b0620ab1909c40d776ceac83609ccb37f2901f4521b88e7fbce1f7b0b2|Bijlage 2 bij Activanota 2026|Commissie Sociaal Domein Financien Bedrijfsvoering SFB 6 oktober 2026 20:00 · agendapunt 8 Activabeleid 2026 · Bijlage · ook in 1 andere vergadering(en)",
       "missing_count": 0,
@@ -110574,7 +110574,7 @@
       "doc_date_label": "vergaderdatum",
       "meeting_title": "Commissie Sociaal Domein Financien Bedrijfsvoering SFB 6 oktober 2026 20:00",
       "agendapunt": "8 Activabeleid 2026",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "excerpt": "Commissie Sociaal Domein Financien Bedrijfsvoering SFB 6 oktober 2026 20:00 · agendapunt 8 Activabeleid 2026 · Raadsstukken · ook in 1 andere vergadering(en)",
       "kw_sig": "4f53cda18c2b|224716fba0ebbceb9565d8458bda09e24786135edf4857c9dd1b537c45c71906|Addendum activabeleid 2026 voor commissie en raadsvergadering 2026|Commissie Sociaal Domein Financien Bedrijfsvoering SFB 6 oktober 2026 20:00 · agendapunt 8 Activabeleid 2026 · Raadsstukken · ook in 1 andere vergadering(en)",
       "missing_count": 0,
@@ -110610,7 +110610,7 @@
       "doc_date_label": "vergaderdatum",
       "meeting_title": "Commissie Sociaal Domein Financien Bedrijfsvoering SFB 6 oktober 2026 20:00",
       "agendapunt": "8 Activabeleid 2026",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "excerpt": "Commissie Sociaal Domein Financien Bedrijfsvoering SFB 6 oktober 2026 20:00 · agendapunt 8 Activabeleid 2026 · Raadsstukken · ook in 1 andere vergadering(en)",
       "kw_sig": "4f53cda18c2b|a91a312860405a320322ed30725e1c1ac4199f5a4e5d60796e5f14f2e7c1fe79|Addendum Bijlage 2 bij Activanota 2026|Commissie Sociaal Domein Financien Bedrijfsvoering SFB 6 oktober 2026 20:00 · agendapunt 8 Activabeleid 2026 · Raadsstukken · ook in 1 andere vergadering(en)",
       "missing_count": 0,
@@ -110641,7 +110641,7 @@
       "doc_date_label": "vergaderdatum",
       "meeting_title": "Raadsvergadering 27 oktober 2026 20:00",
       "agendapunt": "13 Motie vreemd aan de orde van de dag",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "excerpt": "Raadsvergadering 27 oktober 2026 20:00 · agendapunt 13 Motie vreemd aan de orde van de dag · Motie",
       "kw_sig": "4f53cda18c2b|2b401d16069a5e274bb963803ef9c50fee6fdb87bed0593d944e52620b0d042a|2026-10-26 Motie Vreemd HEA - Herplanting bomen op de Vestingwal|Raadsvergadering 27 oktober 2026 20:00 · agendapunt 13 Motie vreemd aan de orde van de dag · Motie",
       "missing_count": 0,
@@ -110672,7 +110672,7 @@
       "doc_date_label": "vergaderdatum",
       "meeting_title": "Raadsvergadering 27 oktober 2026 20:00",
       "agendapunt": "13 Motie vreemd aan de orde van de dag",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "excerpt": "Raadsvergadering 27 oktober 2026 20:00 · agendapunt 13 Motie vreemd aan de orde van de dag · Motie",
       "kw_sig": "4f53cda18c2b|93c86ed0f9e4daed5bc165565b1627cc9c9742c0fa0fb7a5d1112d3daa7347cc|2026-10-26 Motie Vreemd SP - De toog geen parkeervergunning|Raadsvergadering 27 oktober 2026 20:00 · agendapunt 13 Motie vreemd aan de orde van de dag · Motie",
       "missing_count": 0,
@@ -110703,7 +110703,7 @@
       "doc_date_label": "vergaderdatum",
       "meeting_title": "Raadsvergadering 27 oktober 2026 20:00",
       "agendapunt": "13 Motie vreemd aan de orde van de dag",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "excerpt": "Raadsvergadering 27 oktober 2026 20:00 · agendapunt 13 Motie vreemd aan de orde van de dag · Motie",
       "kw_sig": "4f53cda18c2b|90e9d8407f3b1a6b388047805bfffc60bc812d2b6540312ce7154e6fd685271b|2026-10-27 Motie Vreemd SGP - Standpuntbepaling cao-inzet functiewaardering griffie|Raadsvergadering 27 oktober 2026 20:00 · agendapunt 13 Motie vreemd aan de orde van de dag · Motie",
       "missing_count": 0,
@@ -117660,14 +117660,14 @@
   "status": {
     "stedebroec": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-17T04:30:49+00:00",
+        "checked": "2026-12-17T04:45:38+00:00",
         "ok": true,
         "count": 35,
         "new": 0,
         "note": "Laatste 30 dagen: 35 van 35 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Nieuws": {
-        "checked": "2026-12-17T04:30:51+00:00",
+        "checked": "2026-12-17T04:45:40+00:00",
         "ok": true,
         "count": 62,
         "new": 0,
@@ -117675,29 +117675,29 @@
         "error": null
       },
       "In de media": {
-        "checked": "2026-12-17T04:30:51+00:00",
+        "checked": "2026-12-17T04:45:40+00:00",
         "ok": true,
         "note": "Google Nieuws even overgeslagen (te veel verzoeken); straks weer."
       }
     },
     "enkhuizen": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-17T04:30:52+00:00",
+        "checked": "2026-12-17T04:45:41+00:00",
         "ok": true,
         "count": 107,
         "new": 0,
         "note": "Laatste 30 dagen: 107 van 107 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Raadsstukken": {
-        "checked": "2026-12-17T04:30:54+00:00",
+        "checked": "2026-12-17T04:46:02+00:00",
         "ok": true,
-        "count": 1,
+        "count": 3,
         "new": 0,
         "error": null,
-        "note": "gemeenteraad.enkhuizen.nl (GO. vergaderen). 1 vergaderpagina's bijgewerkt, 13 vergaderingen tussen 2026-10-18 en 2027-01-31, 114 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
+        "note": "gemeenteraad.enkhuizen.nl (GO. vergaderen). 3 vergaderpagina's bijgewerkt, 13 vergaderingen tussen 2026-10-18 en 2027-01-31, 114 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
       },
       "Nieuws": {
-        "checked": "2026-12-17T04:31:05+00:00",
+        "checked": "2026-12-17T04:46:11+00:00",
         "ok": true,
         "count": 65,
         "new": 0,
@@ -117705,14 +117705,12 @@
         "error": null
       },
       "In de media": {
-        "checked": "2026-12-17T04:31:06+00:00",
+        "checked": "2026-12-17T04:46:11+00:00",
         "ok": true,
-        "count": 23,
-        "new": 0,
-        "note": "Google Nieuws, artikelen van de laatste 3 dagen over Enkhuizen. Telt mee als de plaats in de kop staat, of als een regionaal medium hem in de tekst noemt."
+        "note": "Google Nieuws even overgeslagen (te veel verzoeken); straks weer."
       },
       "Raadsinstrumenten": {
-        "checked": "2026-12-17T04:31:03+00:00",
+        "checked": "2026-12-17T04:46:09+00:00",
         "ok": true,
         "count": 60,
         "new": 0,
@@ -117722,22 +117720,22 @@
     },
     "drechterland": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-17T04:31:07+00:00",
+        "checked": "2026-12-17T04:46:12+00:00",
         "ok": true,
         "count": 48,
         "new": 0,
         "note": "Laatste 30 dagen: 48 van 48 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Raadsstukken": {
-        "checked": "2026-12-17T04:31:09+00:00",
+        "checked": "2026-12-17T04:46:26+00:00",
         "ok": true,
-        "count": 2,
+        "count": 0,
         "new": 0,
         "error": null,
-        "note": "gemeenteraad.drechterland.nl (GO. vergaderen). 2 vergaderpagina's bijgewerkt, 16 vergaderingen tussen 2026-10-18 en 2027-01-31, 180 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
+        "note": "gemeenteraad.drechterland.nl (GO. vergaderen). 0 vergaderpagina's bijgewerkt, 16 vergaderingen tussen 2026-10-18 en 2027-01-31, 180 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
       },
       "Nieuws": {
-        "checked": "2026-12-17T04:31:17+00:00",
+        "checked": "2026-12-17T04:46:33+00:00",
         "ok": true,
         "count": 67,
         "new": 0,
@@ -117745,12 +117743,12 @@
         "error": null
       },
       "In de media": {
-        "checked": "2026-12-17T04:31:17+00:00",
-        "ok": false,
-        "error": "Google Nieuws gaf HTTP 429; 2 uur pauze"
+        "checked": "2026-12-17T04:46:33+00:00",
+        "ok": true,
+        "note": "Google Nieuws even overgeslagen (te veel verzoeken); straks weer."
       },
       "Raadsinstrumenten": {
-        "checked": "2026-12-17T04:31:15+00:00",
+        "checked": "2026-12-17T04:46:31+00:00",
         "ok": true,
         "count": 58,
         "new": 0,
@@ -117768,25 +117766,25 @@
         "note": "open.overheid.nl (Woo-publicaties, laatste 45 dagen): alles wat de drie gemeenten openbaar maken, plus documenten van andere overheden met een van de plaatsen in titel of omschrijving. Eén keer per uur."
       },
       "Termijn raadsvragen": {
-        "checked": "2026-12-17T04:31:17+00:00",
+        "checked": "2026-12-17T04:46:33+00:00",
         "ok": true,
         "count": 0,
         "note": "0 raadsvragen staan langer open dan de termijn uit het reglement van orde (Medemblik en Opmeer: 30 dagen). Een uitstelbericht aan de vragensteller is in het portaal niet te zien."
       },
       "Documentcontrole": {
-        "checked": "2026-12-17T04:31:17+00:00",
+        "checked": "2026-12-17T04:47:18+00:00",
         "ok": true,
-        "count": 0,
+        "count": 42,
         "errors": 0,
-        "note": "0 documenten gecontroleerd (0 pdf), 818 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
+        "note": "42 documenten gecontroleerd (25 pdf), 818 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer. 5 pdf zonder tekst deze run."
       },
       "Trefwoorden": {
-        "checked": "2026-12-17T04:31:17+00:00",
+        "checked": "2026-12-17T04:47:18+00:00",
         "ok": true,
         "note": "Nog geen trefwoorden ingesteld (trefwoorden.txt). Deze run 0 stukken doorzocht, 0 nieuwe treffer(s). Gezocht wordt in titel, omschrijving en de volledige tekst van pdf’s, pagina’s en bijlagen."
       },
       "Meldingen": {
-        "checked": "2026-12-17T04:31:17+00:00",
+        "checked": "2026-12-17T04:47:18+00:00",
         "ok": true,
         "note": "Pushmeldingen niet ingesteld (geheim NTFY_TOPIC ontbreekt). Dagelijkse e-mail niet ingesteld (geheimen MAIL_USER en MAIL_APP_PASSWORD ontbreken).",
         "error": null
@@ -117868,7 +117866,7 @@
         "tijd": "20:00"
       },
       "/Vergaderingen/Raadsvergadering/2026/27-oktober/20:00": {
-        "checked": "2026-12-16T22:30:53+00:00",
+        "checked": "2026-12-17T04:46:00+00:00",
         "gemeente": "enkhuizen",
         "type": "Raadsvergadering",
         "date": "2026-10-27",
@@ -117939,7 +117937,7 @@
         ]
       },
       "/Vergaderingen/Raadsvergadering/2026/10-november/16:00": {
-        "checked": "2026-12-16T22:30:54+00:00",
+        "checked": "2026-12-17T04:46:02+00:00",
         "gemeente": "enkhuizen",
         "type": "Raadsvergadering",
         "date": "2026-11-10",
@@ -117978,7 +117976,7 @@
         ]
       },
       "/Vergaderingen/Commissie-Bestuur-Openbare-Orde-en-Veiligheid-Erfgoed-Grondgebied-BOEG/2026/30-november/20:00": {
-        "checked": "2026-12-16T22:30:52+00:00",
+        "checked": "2026-12-17T04:45:59+00:00",
         "gemeente": "enkhuizen",
         "type": "Commissie Bestuur Openbare Orde en Veiligheid Erfgoed Grondgebied BOEG",
         "date": "2026-11-30",
@@ -118592,8 +118590,8 @@
       }
     },
     "go_listed": {
-      "enkhuizen": "2026-12-17T04:16:01+00:00",
-      "drechterland": "2026-12-17T04:16:27+00:00"
+      "enkhuizen": "2026-12-17T04:45:57+00:00",
+      "drechterland": "2026-12-17T04:46:26+00:00"
     },
     "elders": {
       "woo": "2026-12-17T04:01:30+00:00"
