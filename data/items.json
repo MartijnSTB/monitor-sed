@@ -11184,9 +11184,9 @@
       "doc_date_label": "bijgewerkt",
       "last_seen": "2026-12-16",
       "go_seen": true,
-      "missing_count": 4,
+      "missing_count": 5,
       "text_hash": "5f17fca9281d6ef9ae3169764d64011e19636abd5a4aa59edeb4f871805a4aa2",
-      "content_checked": "2026-12-17T11:01:32+00:00",
+      "content_checked": "2026-12-17T17:16:49+00:00",
       "kw_sig": "4f53cda18c2b|5f17fca9281d6ef9ae3169764d64011e19636abd5a4aa59edeb4f871805a4aa2|Nieuwsbrief Recreatieschap - Afsluiting van het jaar en op naar 2027!|Ingekomen stukken · afgedaan 2026-12-16",
       "removed": "2026-12-16T22:31:19+00:00",
       "changes": [
@@ -14568,7 +14568,7 @@
       "go_seen": true,
       "missing_count": 0,
       "text_hash": "300a2ea4802edbc1877d5aa8bd56cf9a8e1a554aca447331172c73158384fce4",
-      "content_checked": "2026-12-17T11:01:33+00:00",
+      "content_checked": "2026-12-17T17:16:50+00:00",
       "kw_sig": "4f53cda18c2b|300a2ea4802edbc1877d5aa8bd56cf9a8e1a554aca447331172c73158384fce4|Bestuurlijke Nieuwsbrief Recreatieschap Westfriesland|Ingekomen stukken"
     },
     "6d067ab66aefb62b4dc03e706c216cae489940697f9162011d1f32a81d002ba4": {
@@ -14591,7 +14591,7 @@
       "go_seen": true,
       "missing_count": 0,
       "text_hash": "dd0722d423b69cdc8d80452dc7bd4062a288d4b92596632de93071840d21597b",
-      "content_checked": "2026-12-17T11:01:34+00:00",
+      "content_checked": "2026-12-17T17:16:51+00:00",
       "kw_sig": "4f53cda18c2b|dd0722d423b69cdc8d80452dc7bd4062a288d4b92596632de93071840d21597b|Aanbieding kadernota SED 2028|Ingekomen stukken"
     },
     "7e3dbbd57609ce3ca8d123a5a0d1cc17b225ad91d56d3282e922a7593624ecae": {
@@ -17307,7 +17307,7 @@
       "go_seen": true,
       "missing_count": 0,
       "text_hash": "4445614cb09c0ceb0ee12facf6baf32b660d939d98a1398c8a65d5bcb1f93dcd",
-      "content_checked": "2026-12-17T11:01:39+00:00",
+      "content_checked": "2026-12-17T17:16:56+00:00",
       "kw_sig": "4f53cda18c2b|4445614cb09c0ceb0ee12facf6baf32b660d939d98a1398c8a65d5bcb1f93dcd|Amendement SP - Buslijnen|Amendement · portefeuillehouder H.P.F. Nederpelt",
       "changes": [
         {
@@ -17483,7 +17483,7 @@
       "go_seen": true,
       "missing_count": 0,
       "text_hash": "71a34daf06f6cdb18d73a45af2972427935f3801f172d0c9e7efbded2b7463e8",
-      "content_checked": "2026-12-17T11:01:37+00:00",
+      "content_checked": "2026-12-17T17:16:54+00:00",
       "kw_sig": "4f53cda18c2b|71a34daf06f6cdb18d73a45af2972427935f3801f172d0c9e7efbded2b7463e8|DeSom, Kaderbrief 2028|Ingekomen stukken",
       "changes": [
         {
@@ -20704,7 +20704,7 @@
       "go_seen": true,
       "missing_count": 0,
       "text_hash": "2cfa8a2c818248eddeb90a09dfc216d97e50e5356105e8b7fe8874d98b32d360",
-      "content_checked": "2026-12-17T11:01:38+00:00",
+      "content_checked": "2026-12-17T17:16:55+00:00",
       "kw_sig": "4f53cda18c2b|2cfa8a2c818248eddeb90a09dfc216d97e50e5356105e8b7fe8874d98b32d360|Aanbieding Kadernota 2028 Recreatieschap Westfriesland|Ingekomen stukken"
     },
     "6b01801ef3e572931a432487dfb34bc8f3ad667392c676bbfa1d86e7e5b7be0d": {
@@ -20727,7 +20727,7 @@
       "go_seen": true,
       "missing_count": 0,
       "text_hash": "fac622542e7964f4055758df5ad406cab80cd8fcb5e07d03a60eeea826ed4655",
-      "content_checked": "2026-12-17T11:01:35+00:00",
+      "content_checked": "2026-12-17T17:16:52+00:00",
       "kw_sig": "4f53cda18c2b|fac622542e7964f4055758df5ad406cab80cd8fcb5e07d03a60eeea826ed4655|Raadsbrief Uitvoeringsprogramma 2027 Omgevingsdienst Noord-Holland Noord|Raadsbrief"
     },
     "098205b6898a4b1b0a0e72306395667ccabfb3efbb4c31eee3c1fc9d1b1e7ed5": {
@@ -20750,7 +20750,7 @@
       "go_seen": true,
       "missing_count": 0,
       "text_hash": "0e982105d37939f5d470fc9136b851799e98fddd93d909a0738813bb830e7ac8",
-      "content_checked": "2026-12-17T11:01:36+00:00",
+      "content_checked": "2026-12-17T17:16:53+00:00",
       "kw_sig": "4f53cda18c2b|0e982105d37939f5d470fc9136b851799e98fddd93d909a0738813bb830e7ac8|Raadsbrief voortgang herhuisvesting JGZ-locaties|Raadsbrief"
     },
     "41ec27044ac012a49b9587d59488d6cb47ff6cf299d079620732383dcc1ad3d4": {
@@ -21313,7 +21313,7 @@
       "go_seen": true,
       "missing_count": 0,
       "text_hash": "fd10093b001887da7e9a76c5c6917e86f89b6b27f932eab8a1e1cf8ce1d29d27",
-      "content_checked": "2026-12-17T11:16:41+00:00",
+      "content_checked": "2026-12-17T17:17:17+00:00",
       "kw_sig": "4f53cda18c2b|fd10093b001887da7e9a76c5c6917e86f89b6b27f932eab8a1e1cf8ce1d29d27|31. Aanbiedingsbrief Kadernota SSC DeSom 2028|Ingekomen stukken · afgedaan 2027-01-26"
     },
     "d9f60b8908f41caee79e2d05e6d434edfe5324df166f04fc4b2e65f2b1b698fc": {
@@ -21336,7 +21336,7 @@
       "go_seen": true,
       "missing_count": 0,
       "text_hash": "448369d25001c486ff3292bbabc5a985b0f177b689d8bec11c06082b1ec17445",
-      "content_checked": "2026-12-17T11:01:42+00:00",
+      "content_checked": "2026-12-17T17:16:59+00:00",
       "kw_sig": "4f53cda18c2b|448369d25001c486ff3292bbabc5a985b0f177b689d8bec11c06082b1ec17445|30. Aanbiedingsbrief Kadernota RSW 2028|Ingekomen stukken · afgedaan 2027-01-26"
     },
     "a6e44c86d1ef541898b75e42ef24fb9a6e6048545ed3ef2cf7cf06d4c5df1750": {
@@ -21359,7 +21359,7 @@
       "go_seen": true,
       "missing_count": 0,
       "text_hash": "34c5078e95b44aa18a1f06830744740d306484f59c7cea746cd1a0aef2e0c456",
-      "content_checked": "2026-12-17T11:01:43+00:00",
+      "content_checked": "2026-12-17T17:17:01+00:00",
       "kw_sig": "4f53cda18c2b|34c5078e95b44aa18a1f06830744740d306484f59c7cea746cd1a0aef2e0c456|29. Aanbiedingsbrief Kadernota WerkSaam 2028|Ingekomen stukken · afgedaan 2027-01-26"
     },
     "f41bca1394e8b2aa1ab61ff3458cb2644bcf2796a89abe34212a8b2f89984521": {
@@ -21382,7 +21382,7 @@
       "go_seen": true,
       "missing_count": 0,
       "text_hash": "67f7613d487a5537bc70f3528c9a41c2450e71be78591f2c2f46784870b97c31",
-      "content_checked": "2026-12-17T11:01:40+00:00",
+      "content_checked": "2026-12-17T17:16:57+00:00",
       "kw_sig": "4f53cda18c2b|67f7613d487a5537bc70f3528c9a41c2450e71be78591f2c2f46784870b97c31|Amendement HEA - Regionale aansluiting Ontwikkelperspectief NHN|Amendement · portefeuillehouder H.P.F. Nederpelt"
     },
     "4157cf3df4969d9814ead348f0c23fcb143aeae8b2ab577beff0afda098e3d29": {
@@ -21405,7 +21405,7 @@
       "go_seen": true,
       "missing_count": 0,
       "text_hash": "6369f066dee9b5f9ed97d428279f98100db952f5f931bbe6c8f936423030a8b5",
-      "content_checked": "2026-12-17T11:01:41+00:00",
+      "content_checked": "2026-12-17T17:16:58+00:00",
       "kw_sig": "4f53cda18c2b|6369f066dee9b5f9ed97d428279f98100db952f5f931bbe6c8f936423030a8b5|Amendement SP - Datacenters|Amendement · portefeuillehouder H.P.F. Nederpelt"
     },
     "64ec0f9075336b5cc47e81bc283eca68163e4149739850b35f8a0e5da73e068b": {
@@ -21428,7 +21428,7 @@
       "go_seen": true,
       "missing_count": 0,
       "text_hash": "f8f1569ed2ad728d6900f982a8fb1a6023320308e921d5da2c8eef8518b6eaa7",
-      "content_checked": "2026-12-17T11:01:44+00:00",
+      "content_checked": "2026-12-17T17:17:02+00:00",
       "kw_sig": "4f53cda18c2b|f8f1569ed2ad728d6900f982a8fb1a6023320308e921d5da2c8eef8518b6eaa7|Amendement SP - 40% sociale huur|Amendement · portefeuillehouder H.P.F. Nederpelt"
     },
     "6b778359a4e5ec1ca3d042b933b42eab11d76f01b90f97992da0dd179ba663d4": {
@@ -29808,7 +29808,7 @@
       "go_seen": true,
       "missing_count": 0,
       "text_hash": "c567efed87070a1d07625bf879e5096ce862000e399e04c7e6f2d2891af20115",
-      "content_checked": "2026-12-17T11:16:33+00:00",
+      "content_checked": "2026-12-17T17:17:09+00:00",
       "kw_sig": "4f53cda18c2b|c567efed87070a1d07625bf879e5096ce862000e399e04c7e6f2d2891af20115|Technische vragen HEA - Belastingverordeningen 2027|Technische vragen · portefeuillehouder H.P.F. Nederpelt · afgedaan 2026-12-09",
       "changes": [
         {
@@ -33596,7 +33596,7 @@
       "excerpt": "Raadsvergadering 15 december 2026 20:00 · agendapunt 4 Vaststelling van de besluitenlijst gemeenteraad · Besluitenlijst · ook in 1 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "3d94aa584a9afee8fc9c894e20fc993a3ca116a0d95c836c09616ffcbb734e17",
-      "content_checked": "2026-12-17T11:16:36+00:00",
+      "content_checked": "2026-12-17T17:17:11+00:00",
       "kw_sig": "4f53cda18c2b|3d94aa584a9afee8fc9c894e20fc993a3ca116a0d95c836c09616ffcbb734e17|2026-11-24 Besluitenlijst raadsvergadering|Raadsvergadering 15 december 2026 20:00 · agendapunt 4 Vaststelling van de besluitenlijst gemeenteraad · Besluitenlijst · ook in 1 andere vergadering(en)",
       "changes": [
         {
@@ -33648,7 +33648,7 @@
       "excerpt": "Raadsvergadering 15 december 2026 20:00 · agendapunt 4 Vaststelling van de besluitenlijst gemeenteraad · Besluitenlijst · ook in 1 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "1545af2915ca2458c7182e6cfa080d172a585741e0558e6617126adc88862865",
-      "content_checked": "2026-12-17T11:16:37+00:00",
+      "content_checked": "2026-12-17T17:17:12+00:00",
       "kw_sig": "4f53cda18c2b|1545af2915ca2458c7182e6cfa080d172a585741e0558e6617126adc88862865|2026-11-10 Besluitenlijst raadsvergadering|Raadsvergadering 15 december 2026 20:00 · agendapunt 4 Vaststelling van de besluitenlijst gemeenteraad · Besluitenlijst · ook in 1 andere vergadering(en)",
       "changes": [
         {
@@ -33685,7 +33685,7 @@
       "go_seen": true,
       "missing_count": 0,
       "text_hash": "6554410c7f6a9ba58777981e63b6a8d593290a66f4394ff9523d5cd7af27a647",
-      "content_checked": "2026-12-17T11:01:47+00:00",
+      "content_checked": "2026-12-17T17:17:04+00:00",
       "kw_sig": "4f53cda18c2b|6554410c7f6a9ba58777981e63b6a8d593290a66f4394ff9523d5cd7af27a647|24. Raadsbrief Aanstraalverlichting Stadhuis|Raadsbrief · afgedaan 2026-12-15",
       "changes": [
         {
@@ -35047,7 +35047,7 @@
       "doc_date_label": "bijgewerkt",
       "last_seen": "2026-12-14",
       "go_seen": true,
-      "content_checked": "2026-12-17T11:01:45+00:00",
+      "content_checked": "2026-12-17T17:17:03+00:00",
       "kw_sig": "4f53cda18c2b|f1c3ce08b4bed667f979b16e414431f27fdafe8bd6292ebb579d479d362442be|De Woonschakel, kwartaalmagazine De Koppeling (winter 2026)|Ingekomen stukken",
       "missing_count": 0,
       "text_hash": "f1c3ce08b4bed667f979b16e414431f27fdafe8bd6292ebb579d479d362442be"
@@ -36454,7 +36454,7 @@
       "excerpt": "Raadsvergadering 15 december 2026 20:00 · agendapunt 5 Ingekomen stukken · Raadsbesluit",
       "missing_count": 0,
       "text_hash": "7cfdfa9b3f9b552858dec7436ce29ebd306599fde90a6cd7a3852c44658fd45e",
-      "content_checked": "2026-12-17T11:16:38+00:00",
+      "content_checked": "2026-12-17T17:17:14+00:00",
       "kw_sig": "4f53cda18c2b|7cfdfa9b3f9b552858dec7436ce29ebd306599fde90a6cd7a3852c44658fd45e|Ingekomen stukken 15 december 2026 - raadsBESLUIT|Raadsvergadering 15 december 2026 20:00 · agendapunt 5 Ingekomen stukken · Raadsbesluit"
     },
     "b4d91abda32f8097bdea94089c64abaef298fb724e9682b96234aad4673633c8": {
@@ -37840,7 +37840,7 @@
       "excerpt": "Raadsvergadering 14 december 2026 20:00 · agendapunt 2 Benoeming en beëdiging verlenging tijdelijke vervanging raadslid B.F. de Vos-Janssen (2026-61) · Raadsbesluit",
       "missing_count": 0,
       "text_hash": "24a4166a7a9f762bc49ceb866a1f3256d8e3675ef07464be85d550596e9d3350",
-      "content_checked": "2026-12-17T11:16:40+00:00",
+      "content_checked": "2026-12-17T17:17:16+00:00",
       "kw_sig": "4f53cda18c2b|24a4166a7a9f762bc49ceb866a1f3256d8e3675ef07464be85d550596e9d3350|Raadsbesluit verlenging tijdelijke vervanging raadslid B.F. de Vos-Janssen wegens ziekte (2026-61)|Raadsvergadering 14 december 2026 20:00 · agendapunt 2 Benoeming en beëdiging verlenging tijdelijke vervanging raadslid B.F. de Vos-Janssen (2026-61) · Raadsbesluit"
     },
     "30246f1150c44d366a4f81e54c9d343f705db423a8bdd9f266b2ed9578e7c00e": {
@@ -38266,7 +38266,7 @@
       "go_seen": true,
       "missing_count": 0,
       "text_hash": "43a744b5e9c3dd2c1318331f21151c9e29a8a694eb6982802a1d3245d255277b",
-      "content_checked": "2026-12-17T11:16:34+00:00",
+      "content_checked": "2026-12-17T17:17:10+00:00",
       "kw_sig": "4f53cda18c2b|43a744b5e9c3dd2c1318331f21151c9e29a8a694eb6982802a1d3245d255277b|Technische vragen SP PRO - 1e begrotingswijziging|Technische vragen · portefeuillehouder H.P.F. Nederpelt · afgedaan 2026-12-07",
       "changes": [
         {
@@ -38313,7 +38313,7 @@
       "go_seen": true,
       "missing_count": 0,
       "text_hash": "be0279f7284e4c3ad3a19fa3a7626e6223428db584b914c8702e79f2e6ef8ea8",
-      "content_checked": "2026-12-17T11:16:39+00:00",
+      "content_checked": "2026-12-17T17:17:15+00:00",
       "kw_sig": "4f53cda18c2b|be0279f7284e4c3ad3a19fa3a7626e6223428db584b914c8702e79f2e6ef8ea8|Verhoging OZB ten behoeve van achterstallig groenonderhoud|Amendement · portefeuillehouder H.P.F. Nederpelt"
     },
     "03a7b60c52dea76b6f733cbdbeca128074e5340ce3c362f492d01a1b2a363d00": {
@@ -38771,7 +38771,7 @@
       "go_seen": true,
       "missing_count": 0,
       "text_hash": "7935c004f04fefcd0a71ca547c0263c2351e4980820d31ef3e91e694a32940b3",
-      "content_checked": "2026-12-17T11:01:47+00:00",
+      "content_checked": "2026-12-17T17:17:05+00:00",
       "kw_sig": "4f53cda18c2b|7935c004f04fefcd0a71ca547c0263c2351e4980820d31ef3e91e694a32940b3|Technische vragen grondbeleid PDL|Technische vragen · portefeuillehouder M.H. Have · afgedaan 2026-12-04",
       "changes": [
         {
@@ -42575,7 +42575,7 @@
       "go_seen": true,
       "missing_count": 0,
       "text_hash": "488d0a82dd2c6b1e5382aa17b9481a3b08ab3ac07bd2372432847a605dbfbe4b",
-      "content_checked": "2026-12-17T11:01:49+00:00",
+      "content_checked": "2026-12-17T17:17:06+00:00",
       "kw_sig": "4f53cda18c2b|488d0a82dd2c6b1e5382aa17b9481a3b08ab3ac07bd2372432847a605dbfbe4b|26. Brief Ouderennetwerk West-Friesland - overlast bewoner|Ingekomen stukken · afgedaan 2026-12-15",
       "changes": [
         {
@@ -42612,7 +42612,7 @@
       "go_seen": true,
       "missing_count": 0,
       "text_hash": "a61172e6488260162357e90e6fad5b6d619d848e2044028c243a1040981b60be",
-      "content_checked": "2026-12-17T11:16:31+00:00",
+      "content_checked": "2026-12-17T17:17:07+00:00",
       "kw_sig": "4f53cda18c2b|a61172e6488260162357e90e6fad5b6d619d848e2044028c243a1040981b60be|27. Brief inwoner Enkhuizen - Komst kinderspeelplaats|Ingekomen stukken · afgedaan 2026-12-15",
       "changes": [
         {
@@ -42649,7 +42649,7 @@
       "go_seen": true,
       "missing_count": 0,
       "text_hash": "3727fae47e5d5c0b910d42f8231c443f301846dcf125f3e5031963fd48e55cb4",
-      "content_checked": "2026-12-17T11:16:32+00:00",
+      "content_checked": "2026-12-17T17:17:08+00:00",
       "kw_sig": "4f53cda18c2b|3727fae47e5d5c0b910d42f8231c443f301846dcf125f3e5031963fd48e55cb4|25. Ledenbrief VNG - Lbr. 26/053 - Tweede nazending Najaars ALV: Samenwerkingsagenda en moties/amendementen|Ingekomen stukken · afgedaan 2026-12-15",
       "changes": [
         {
@@ -112199,7 +112199,7 @@
       "kw_sig": "4f53cda18c2b|c2316148580c0f0de6023a21295cbde60ac246cdc82d9ff241c4474589903f82|2026-10-26 Amendement SP - Stadskade|Raadsvergadering 27 oktober 2026 20:00 · agendapunt 9 Woningbouwproject Stadskade · Amendement",
       "missing_count": 0,
       "text_hash": "c2316148580c0f0de6023a21295cbde60ac246cdc82d9ff241c4474589903f82",
-      "content_checked": "2026-12-16T17:16:30+00:00"
+      "content_checked": "2026-12-17T17:16:42+00:00"
     },
     "8dc70c8a93cba13b3fecb78b3b89c906f5efe99c520f9f319e924dc25575d749": {
       "title": "Benoeming lid RvT Present - raadsVOORSTEL",
@@ -112230,7 +112230,7 @@
       "kw_sig": "4f53cda18c2b|1358387867857b55c61a963384bdb533cd4516254baf6097a0d373d7a19dbbb3|Benoeming lid RvT Present - raadsVOORSTEL|Raadsvergadering 27 oktober 2026 20:00 · agendapunt 10 Benoeming lid Raad van Toezicht Stichting Openbaar Onderwijs Present · Raadsvoorstel",
       "missing_count": 0,
       "text_hash": "1358387867857b55c61a963384bdb533cd4516254baf6097a0d373d7a19dbbb3",
-      "content_checked": "2026-12-16T17:16:31+00:00"
+      "content_checked": "2026-12-17T17:16:43+00:00"
     },
     "25b544408629a8ca7d144adcf25a397c079d1c5e0192b673ac80307ce17d9840": {
       "title": "Benoeming lid RvT Present - raadsBESLUIT",
@@ -112261,7 +112261,7 @@
       "kw_sig": "4f53cda18c2b|acea2bf04cd8b1b86da4224d87e4fd0e80f1e296a4aff7b35740cc9bd7b6b40c|Benoeming lid RvT Present - raadsBESLUIT|Raadsvergadering 27 oktober 2026 20:00 · agendapunt 10 Benoeming lid Raad van Toezicht Stichting Openbaar Onderwijs Present · Raadsbesluit",
       "missing_count": 0,
       "text_hash": "acea2bf04cd8b1b86da4224d87e4fd0e80f1e296a4aff7b35740cc9bd7b6b40c",
-      "content_checked": "2026-12-16T17:16:32+00:00"
+      "content_checked": "2026-12-17T17:16:44+00:00"
     },
     "464221709ee5755fccb76b05c5f9093319993a43e3415019ca5e65ca9a236a34": {
       "title": "Bijlage 1 Voordracht benoeming lid RvT Present",
@@ -112292,7 +112292,7 @@
       "kw_sig": "4f53cda18c2b||Bijlage 1 Voordracht benoeming lid RvT Present|Raadsvergadering 27 oktober 2026 20:00 · agendapunt 10 Benoeming lid Raad van Toezicht Stichting Openbaar Onderwijs Present · Raadsstukken",
       "missing_count": 0,
       "file_hash": "1283ec6f581bf173abc94232516b06f124a0acc24b14f559b175f10938694b8e",
-      "content_checked": "2026-12-16T17:16:32+00:00"
+      "content_checked": "2026-12-17T17:16:46+00:00"
     },
     "b349fc89cbb043951049adac533acdd2404168984695f72a246e105e5a63cbfc": {
       "title": "Bijlage 2 Profiel lid Raad van Toezicht Stichting Openbaar Onderwijs Present",
@@ -112323,7 +112323,7 @@
       "kw_sig": "4f53cda18c2b|8221b46c62e0a394cc748a76b512916b1e7049f37cf0cbe5f9452c8edf6e69d4|Bijlage 2 Profiel lid Raad van Toezicht Stichting Openbaar Onderwijs Present|Raadsvergadering 27 oktober 2026 20:00 · agendapunt 10 Benoeming lid Raad van Toezicht Stichting Openbaar Onderwijs Present · Raadsstukken",
       "missing_count": 0,
       "text_hash": "8221b46c62e0a394cc748a76b512916b1e7049f37cf0cbe5f9452c8edf6e69d4",
-      "content_checked": "2026-12-16T17:16:33+00:00"
+      "content_checked": "2026-12-17T17:16:47+00:00"
     },
     "e3736d3f08fe294626e263fde0c029a2d28db8037019b8f4420b6e5fbdc41e62": {
       "title": "Financiële verordening gemeente Enkhuizen 2026 - raadsVOORSTEL",
@@ -112678,7 +112678,7 @@
       "kw_sig": "4f53cda18c2b|2b401d16069a5e274bb963803ef9c50fee6fdb87bed0593d944e52620b0d042a|2026-10-26 Motie Vreemd HEA - Herplanting bomen op de Vestingwal|Raadsvergadering 27 oktober 2026 20:00 · agendapunt 13 Motie vreemd aan de orde van de dag · Motie",
       "missing_count": 0,
       "text_hash": "2b401d16069a5e274bb963803ef9c50fee6fdb87bed0593d944e52620b0d042a",
-      "content_checked": "2026-12-16T17:16:34+00:00"
+      "content_checked": "2026-12-17T17:16:48+00:00"
     },
     "ba1134dba880ca9f53f094e0d0402a2da6312e87c811ccfb9f40f6b0d24d36f4": {
       "title": "2026-10-26 Motie Vreemd SP - De toog geen parkeervergunning",
@@ -119692,14 +119692,14 @@
   "status": {
     "stedebroec": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-17T17:01:03+00:00",
+        "checked": "2026-12-17T17:15:43+00:00",
         "ok": true,
         "count": 35,
         "new": 0,
         "note": "Laatste 30 dagen: 35 van 35 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Nieuws": {
-        "checked": "2026-12-17T17:01:06+00:00",
+        "checked": "2026-12-17T17:15:45+00:00",
         "ok": true,
         "count": 62,
         "new": 0,
@@ -119707,29 +119707,29 @@
         "error": null
       },
       "In de media": {
-        "checked": "2026-12-17T17:01:06+00:00",
+        "checked": "2026-12-17T17:15:45+00:00",
         "ok": true,
         "note": "Google Nieuws even overgeslagen (te veel verzoeken); straks weer."
       }
     },
     "enkhuizen": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-17T17:01:07+00:00",
+        "checked": "2026-12-17T17:15:46+00:00",
         "ok": true,
         "count": 118,
         "new": 0,
         "note": "Laatste 30 dagen: 118 van 118 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Raadsstukken": {
-        "checked": "2026-12-17T17:01:07+00:00",
+        "checked": "2026-12-17T17:16:07+00:00",
         "ok": true,
-        "count": 0,
+        "count": 3,
         "new": 0,
         "error": null,
-        "note": "gemeenteraad.enkhuizen.nl (GO. vergaderen). 0 vergaderpagina's bijgewerkt, 13 vergaderingen tussen 2026-10-18 en 2027-01-31, 114 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
+        "note": "gemeenteraad.enkhuizen.nl (GO. vergaderen). 3 vergaderpagina's bijgewerkt, 13 vergaderingen tussen 2026-10-18 en 2027-01-31, 114 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
       },
       "Nieuws": {
-        "checked": "2026-12-17T17:01:17+00:00",
+        "checked": "2026-12-17T17:16:17+00:00",
         "ok": true,
         "count": 66,
         "new": 0,
@@ -119737,12 +119737,12 @@
         "error": null
       },
       "In de media": {
-        "checked": "2026-12-17T17:01:17+00:00",
+        "checked": "2026-12-17T17:16:17+00:00",
         "ok": true,
         "note": "Google Nieuws even overgeslagen (te veel verzoeken); straks weer."
       },
       "Raadsinstrumenten": {
-        "checked": "2026-12-17T17:01:15+00:00",
+        "checked": "2026-12-17T17:16:16+00:00",
         "ok": true,
         "count": 60,
         "new": 0,
@@ -119752,22 +119752,22 @@
     },
     "drechterland": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-17T17:01:18+00:00",
+        "checked": "2026-12-17T17:16:19+00:00",
         "ok": true,
         "count": 56,
         "new": 0,
         "note": "Laatste 30 dagen: 56 van 56 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Raadsstukken": {
-        "checked": "2026-12-17T17:01:20+00:00",
+        "checked": "2026-12-17T17:16:33+00:00",
         "ok": true,
-        "count": 1,
+        "count": 0,
         "new": 0,
         "error": null,
-        "note": "gemeenteraad.drechterland.nl (GO. vergaderen). 1 vergaderpagina's bijgewerkt, 16 vergaderingen tussen 2026-10-18 en 2027-01-31, 180 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
+        "note": "gemeenteraad.drechterland.nl (GO. vergaderen). 0 vergaderpagina's bijgewerkt, 16 vergaderingen tussen 2026-10-18 en 2027-01-31, 180 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
       },
       "Nieuws": {
-        "checked": "2026-12-17T17:01:28+00:00",
+        "checked": "2026-12-17T17:16:41+00:00",
         "ok": true,
         "count": 67,
         "new": 0,
@@ -119775,12 +119775,12 @@
         "error": null
       },
       "In de media": {
-        "checked": "2026-12-17T17:01:28+00:00",
+        "checked": "2026-12-17T17:16:41+00:00",
         "ok": true,
         "note": "Google Nieuws even overgeslagen (te veel verzoeken); straks weer."
       },
       "Raadsinstrumenten": {
-        "checked": "2026-12-17T17:01:26+00:00",
+        "checked": "2026-12-17T17:16:39+00:00",
         "ok": true,
         "count": 58,
         "new": 0,
@@ -119798,25 +119798,25 @@
         "note": "open.overheid.nl (Woo-publicaties, laatste 45 dagen): alles wat de drie gemeenten openbaar maken, plus documenten van andere overheden met een van de plaatsen in titel of omschrijving. Eén keer per uur."
       },
       "Termijn raadsvragen": {
-        "checked": "2026-12-17T17:01:28+00:00",
+        "checked": "2026-12-17T17:16:41+00:00",
         "ok": true,
         "count": 0,
         "note": "0 raadsvragen staan langer open dan de termijn uit het reglement van orde (Medemblik en Opmeer: 30 dagen). Een uitstelbericht aan de vragensteller is in het portaal niet te zien."
       },
       "Documentcontrole": {
-        "checked": "2026-12-17T17:01:49+00:00",
+        "checked": "2026-12-17T17:17:17+00:00",
         "ok": true,
-        "count": 11,
+        "count": 33,
         "errors": 0,
-        "note": "11 documenten gecontroleerd (2 pdf), 838 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
+        "note": "33 documenten gecontroleerd (10 pdf), 838 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer. 1 pdf zonder tekst deze run."
       },
       "Trefwoorden": {
-        "checked": "2026-12-17T17:01:49+00:00",
+        "checked": "2026-12-17T17:17:17+00:00",
         "ok": true,
         "note": "Nog geen trefwoorden ingesteld (trefwoorden.txt). Deze run 0 stukken doorzocht, 0 nieuwe treffer(s). Gezocht wordt in titel, omschrijving en de volledige tekst van pdf’s, pagina’s en bijlagen."
       },
       "Meldingen": {
-        "checked": "2026-12-17T17:01:49+00:00",
+        "checked": "2026-12-17T17:17:17+00:00",
         "ok": true,
         "note": "Pushmeldingen niet ingesteld (geheim NTFY_TOPIC ontbreekt). Dagelijkse e-mail niet ingesteld (geheimen MAIL_USER en MAIL_APP_PASSWORD ontbreken).",
         "error": null
@@ -119898,7 +119898,7 @@
         "tijd": "20:00"
       },
       "/Vergaderingen/Raadsvergadering/2026/27-oktober/20:00": {
-        "checked": "2026-12-17T11:01:11+00:00",
+        "checked": "2026-12-17T17:16:05+00:00",
         "gemeente": "enkhuizen",
         "type": "Raadsvergadering",
         "date": "2026-10-27",
@@ -119969,7 +119969,7 @@
         ]
       },
       "/Vergaderingen/Raadsvergadering/2026/10-november/16:00": {
-        "checked": "2026-12-17T11:01:12+00:00",
+        "checked": "2026-12-17T17:16:07+00:00",
         "gemeente": "enkhuizen",
         "type": "Raadsvergadering",
         "date": "2026-11-10",
@@ -120008,7 +120008,7 @@
         ]
       },
       "/Vergaderingen/Commissie-Bestuur-Openbare-Orde-en-Veiligheid-Erfgoed-Grondgebied-BOEG/2026/30-november/20:00": {
-        "checked": "2026-12-17T11:01:09+00:00",
+        "checked": "2026-12-17T17:16:04+00:00",
         "gemeente": "enkhuizen",
         "type": "Commissie Bestuur Openbare Orde en Veiligheid Erfgoed Grondgebied BOEG",
         "date": "2026-11-30",
@@ -120622,8 +120622,8 @@
       }
     },
     "go_listed": {
-      "enkhuizen": "2026-12-17T16:46:09+00:00",
-      "drechterland": "2026-12-17T16:46:38+00:00"
+      "enkhuizen": "2026-12-17T17:16:03+00:00",
+      "drechterland": "2026-12-17T17:16:33+00:00"
     },
     "elders": {
       "woo": "2026-12-17T16:46:47+00:00"
