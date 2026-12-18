@@ -5,6 +5,41 @@
     "stedebroec"
   ],
   "items": {
+    "39e8863c26f6b00aac32a82a929e4de64fa6160253deca0a48f5adf9d34752f0": {
+      "title": "Technische vragen GBD - storing straatverlichting dr. Nuijensstraat",
+      "url": "https://gemeenteraad.drechterland.nl/Documenten/raadsinstrumenten/Technische-vragen-GBD-storing-straatverlichting-dr-Nuijensstraat/",
+      "source": "Raadsstukken",
+      "gemeente": "drechterland",
+      "first_seen": "2026-12-18T09:16:27+00:00",
+      "updated": "2026-12-18T15:31:13+00:00",
+      "last_change": "2026-12-18T15:31:13+00:00",
+      "hash": "",
+      "revisions": 2,
+      "excerpt": "Technische vragen · portefeuillehouder Sjon Wagenaar",
+      "kind": "raadsinstrument",
+      "rapport": "Technische vragen",
+      "doc_date": "2026-12-18",
+      "doc_date_label": "bijgewerkt",
+      "last_seen": "2026-12-18",
+      "go_seen": true,
+      "missing_count": 0,
+      "text_hash": "7e5aab0868e3075d79f7c14dda045e617b3d69f94723e945f0a0dc6d911dbcc3",
+      "content_checked": "2026-12-18T15:31:13+00:00",
+      "kw_sig": "4f53cda18c2b|7e5aab0868e3075d79f7c14dda045e617b3d69f94723e945f0a0dc6d911dbcc3|Technische vragen GBD - storing straatverlichting dr. Nuijensstraat|Technische vragen · portefeuillehouder Sjon Wagenaar",
+      "changes": [
+        {
+          "at": "2026-12-18T15:31:13+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "2 zin(nen) toegevoegd of aangepast, 0 verwijderd of vervangen",
+          "added": [
+            "Portefeuillehouders",
+            "Sjon Wagenaar"
+          ],
+          "removed": []
+        }
+      ],
+      "change_type": "Tekst gewijzigd"
+    },
     "f6f45b582f27ea77a304b0119aae5352b01dbb910ad64e6ea7b297d8e893a8a3": {
       "title": "Noodfonds energie",
       "url": "https://www.stedebroec.nl/actueel/noodfonds-energie",
@@ -627,30 +662,8 @@
       "go_seen": true,
       "missing_count": 0,
       "text_hash": "da97a580a135211d901180278e13d020924ed2771b8eaed38444cd9482bdaae0",
-      "content_checked": "2026-12-18T09:21:21+00:00",
+      "content_checked": "2026-12-18T15:31:14+00:00",
       "kw_sig": "4f53cda18c2b|da97a580a135211d901180278e13d020924ed2771b8eaed38444cd9482bdaae0|Schriftelijke vragen GBD - storing straatverlichting dr. Nuijensstraat|Schriftelijke vragen · portefeuillehouder Sjon Wagenaar"
-    },
-    "39e8863c26f6b00aac32a82a929e4de64fa6160253deca0a48f5adf9d34752f0": {
-      "title": "Technische vragen GBD - storing straatverlichting dr. Nuijensstraat",
-      "url": "https://gemeenteraad.drechterland.nl/Documenten/raadsinstrumenten/Technische-vragen-GBD-storing-straatverlichting-dr-Nuijensstraat/",
-      "source": "Raadsstukken",
-      "gemeente": "drechterland",
-      "first_seen": "2026-12-18T09:16:27+00:00",
-      "updated": "2026-12-18T09:16:27+00:00",
-      "last_change": null,
-      "hash": "",
-      "revisions": 1,
-      "excerpt": "Technische vragen · portefeuillehouder Sjon Wagenaar",
-      "kind": "raadsinstrument",
-      "rapport": "Technische vragen",
-      "doc_date": "2026-12-18",
-      "doc_date_label": "bijgewerkt",
-      "last_seen": "2026-12-18",
-      "go_seen": true,
-      "missing_count": 0,
-      "text_hash": "f83d20bcce2a098a6d74a7824906c191c244b0c153908a18d615fd05b0cedfc2",
-      "content_checked": "2026-12-18T09:16:33+00:00",
-      "kw_sig": "4f53cda18c2b|f83d20bcce2a098a6d74a7824906c191c244b0c153908a18d615fd05b0cedfc2|Technische vragen GBD - storing straatverlichting dr. Nuijensstraat|Technische vragen · portefeuillehouder Sjon Wagenaar"
     },
     "e6f7d78534b65f6c0ef49457a27c9aaea11be50342180136fc91ae537d452ae6": {
       "title": "Omgevingsvisie gemeente Drechterland",
@@ -121183,14 +121196,14 @@
   "status": {
     "stedebroec": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-18T15:15:42+00:00",
+        "checked": "2026-12-18T15:30:51+00:00",
         "ok": true,
         "count": 38,
         "new": 0,
         "note": "Laatste 30 dagen: 38 van 38 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Nieuws": {
-        "checked": "2026-12-18T15:15:44+00:00",
+        "checked": "2026-12-18T15:30:53+00:00",
         "ok": true,
         "count": 62,
         "new": 0,
@@ -121198,29 +121211,29 @@
         "error": null
       },
       "In de media": {
-        "checked": "2026-12-18T15:15:44+00:00",
+        "checked": "2026-12-18T15:30:53+00:00",
         "ok": true,
         "note": "Google Nieuws even overgeslagen (te veel verzoeken); straks weer."
       }
     },
     "enkhuizen": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-18T15:15:45+00:00",
+        "checked": "2026-12-18T15:30:54+00:00",
         "ok": true,
         "count": 120,
         "new": 0,
         "note": "Laatste 30 dagen: 120 van 120 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Raadsstukken": {
-        "checked": "2026-12-18T15:15:59+00:00",
+        "checked": "2026-12-18T15:30:54+00:00",
         "ok": true,
-        "count": 1,
+        "count": 0,
         "new": 0,
         "error": null,
-        "note": "gemeenteraad.enkhuizen.nl (GO. vergaderen). 1 vergaderpagina's bijgewerkt, 15 vergaderingen tussen 2026-10-19 en 2027-02-01, 114 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
+        "note": "gemeenteraad.enkhuizen.nl (GO. vergaderen). 0 vergaderpagina's bijgewerkt, 15 vergaderingen tussen 2026-10-19 en 2027-02-01, 114 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
       },
       "Nieuws": {
-        "checked": "2026-12-18T15:16:06+00:00",
+        "checked": "2026-12-18T15:31:03+00:00",
         "ok": true,
         "count": 63,
         "new": 0,
@@ -121228,12 +121241,12 @@
         "error": null
       },
       "In de media": {
-        "checked": "2026-12-18T15:16:06+00:00",
+        "checked": "2026-12-18T15:31:03+00:00",
         "ok": true,
         "note": "Google Nieuws even overgeslagen (te veel verzoeken); straks weer."
       },
       "Raadsinstrumenten": {
-        "checked": "2026-12-18T15:16:04+00:00",
+        "checked": "2026-12-18T15:31:01+00:00",
         "ok": true,
         "count": 60,
         "new": 0,
@@ -121243,22 +121256,22 @@
     },
     "drechterland": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-18T15:16:07+00:00",
+        "checked": "2026-12-18T15:31:04+00:00",
         "ok": true,
         "count": 60,
         "new": 0,
         "note": "Laatste 30 dagen: 60 van 60 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Raadsstukken": {
-        "checked": "2026-12-18T15:16:21+00:00",
+        "checked": "2026-12-18T15:31:04+00:00",
         "ok": true,
-        "count": 2,
+        "count": 0,
         "new": 0,
         "error": null,
-        "note": "gemeenteraad.drechterland.nl (GO. vergaderen). 2 vergaderpagina's bijgewerkt, 16 vergaderingen tussen 2026-10-19 en 2027-02-01, 180 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
+        "note": "gemeenteraad.drechterland.nl (GO. vergaderen). 0 vergaderpagina's bijgewerkt, 16 vergaderingen tussen 2026-10-19 en 2027-02-01, 180 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
       },
       "Nieuws": {
-        "checked": "2026-12-18T15:16:28+00:00",
+        "checked": "2026-12-18T15:31:12+00:00",
         "ok": true,
         "count": 65,
         "new": 0,
@@ -121266,12 +121279,12 @@
         "error": null
       },
       "In de media": {
-        "checked": "2026-12-18T15:16:28+00:00",
+        "checked": "2026-12-18T15:31:12+00:00",
         "ok": true,
         "note": "Google Nieuws even overgeslagen (te veel verzoeken); straks weer."
       },
       "Raadsinstrumenten": {
-        "checked": "2026-12-18T15:16:26+00:00",
+        "checked": "2026-12-18T15:31:10+00:00",
         "ok": true,
         "count": 58,
         "new": 0,
@@ -121289,25 +121302,25 @@
         "note": "open.overheid.nl (Woo-publicaties, laatste 45 dagen): alles wat de drie gemeenten openbaar maken, plus documenten van andere overheden met een van de plaatsen in titel of omschrijving. Eén keer per uur."
       },
       "Termijn raadsvragen": {
-        "checked": "2026-12-18T15:16:28+00:00",
+        "checked": "2026-12-18T15:31:12+00:00",
         "ok": true,
         "count": 0,
         "note": "0 raadsvragen staan langer open dan de termijn uit het reglement van orde (Medemblik en Opmeer: 30 dagen). Een uitstelbericht aan de vragensteller is in het portaal niet te zien."
       },
       "Documentcontrole": {
-        "checked": "2026-12-18T15:16:46+00:00",
+        "checked": "2026-12-18T15:31:14+00:00",
         "ok": true,
-        "count": 17,
+        "count": 2,
         "errors": 0,
-        "note": "17 documenten gecontroleerd (4 pdf), 842 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer. 1 pdf zonder tekst deze run."
+        "note": "2 documenten gecontroleerd (0 pdf), 842 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
       },
       "Trefwoorden": {
-        "checked": "2026-12-18T15:16:46+00:00",
+        "checked": "2026-12-18T15:31:14+00:00",
         "ok": true,
         "note": "Nog geen trefwoorden ingesteld (trefwoorden.txt). Deze run 0 stukken doorzocht, 0 nieuwe treffer(s). Gezocht wordt in titel, omschrijving en de volledige tekst van pdf’s, pagina’s en bijlagen."
       },
       "Meldingen": {
-        "checked": "2026-12-18T15:16:46+00:00",
+        "checked": "2026-12-18T15:31:14+00:00",
         "ok": true,
         "note": "Pushmeldingen niet ingesteld (geheim NTFY_TOPIC ontbreekt). Dagelijkse e-mail niet ingesteld (geheimen MAIL_USER en MAIL_APP_PASSWORD ontbreken).",
         "error": null
