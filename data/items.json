@@ -6172,7 +6172,7 @@
       "go_seen": true,
       "missing_count": 0,
       "text_hash": "7e5aab0868e3075d79f7c14dda045e617b3d69f94723e945f0a0dc6d911dbcc3",
-      "content_checked": "2026-12-18T21:38:15+00:00",
+      "content_checked": "2026-12-19T03:46:19+00:00",
       "kw_sig": "4f53cda18c2b|7e5aab0868e3075d79f7c14dda045e617b3d69f94723e945f0a0dc6d911dbcc3|Technische vragen GBD - storing straatverlichting dr. Nuijensstraat|Technische vragen · portefeuillehouder Sjon Wagenaar",
       "changes": [
         {
@@ -6205,7 +6205,7 @@
       "last_seen": "2026-12-19",
       "missing_count": 0,
       "text_hash": "e11ff094874d2ef51a9b2715080b3b9225451645d331f94859f5867c6754946f",
-      "content_checked": "2026-12-18T21:38:14+00:00",
+      "content_checked": "2026-12-19T03:46:18+00:00",
       "kw_sig": "4f53cda18c2b|e11ff094874d2ef51a9b2715080b3b9225451645d331f94859f5867c6754946f|Noodfonds energie|Van 4 januari tot 7 mei 2027 is het Noodfonds Energie open. Het Noodfonds is er voor mensen met een laag inkomen en een hoge energierekening. Het Noodfonds blijft na de opening 4 maanden open. Er is dus genoeg tijd om een aanvraag te doen. Er is ook genoeg geld…",
       "changes": [
         {
@@ -6250,8 +6250,7 @@
           ]
         }
       ],
-      "change_type": "Tekst gewijzigd",
-      "content_error": "HTTPSConnectionPool(host='www.stedebroec.nl', port=443): Max retries exceeded with url: /actueel/noodfonds-energie (Caus"
+      "change_type": "Tekst gewijzigd"
     },
     "9c5f12c2d940ee5cf13efcd8764c33020b0113ec2b1b366b6dedd1ab9be87307": {
       "title": "Storing openbare verlichting Woidzicht in Lutjebroek",
@@ -6811,7 +6810,7 @@
       "go_seen": true,
       "missing_count": 0,
       "text_hash": "da97a580a135211d901180278e13d020924ed2771b8eaed38444cd9482bdaae0",
-      "content_checked": "2026-12-18T21:38:16+00:00",
+      "content_checked": "2026-12-19T03:46:20+00:00",
       "kw_sig": "4f53cda18c2b|da97a580a135211d901180278e13d020924ed2771b8eaed38444cd9482bdaae0|Schriftelijke vragen GBD - storing straatverlichting dr. Nuijensstraat|Schriftelijke vragen · portefeuillehouder Sjon Wagenaar"
     },
     "e6f7d78534b65f6c0ef49457a27c9aaea11be50342180136fc91ae537d452ae6": {
@@ -7900,9 +7899,9 @@
       "doc_date_label": "bijgewerkt",
       "last_seen": "2026-12-17",
       "go_seen": true,
-      "missing_count": 5,
+      "missing_count": 6,
       "text_hash": "f7c6f8dd2680cfd778bcc6048a67738b827274a30334a551bc0c230f4585bf8a",
-      "content_checked": "2026-12-18T21:36:29+00:00",
+      "content_checked": "2026-12-19T03:46:05+00:00",
       "kw_sig": "4f53cda18c2b|f7c6f8dd2680cfd778bcc6048a67738b827274a30334a551bc0c230f4585bf8a|32. Aanbiedingsbrief Kadernota Westfries Archief 2028|Ingekomen stukken · afgedaan 2027-01-26",
       "removed": "2026-12-18T02:39:46+00:00",
       "changes": [
@@ -16254,7 +16253,7 @@
       "go_seen": true,
       "missing_count": 0,
       "text_hash": "15003858bad747dbf2d6d8120db943b404fc1f2737c224dccb1936af00891f18",
-      "content_checked": "2026-12-18T21:36:27+00:00",
+      "content_checked": "2026-12-19T03:46:03+00:00",
       "kw_sig": "4f53cda18c2b|15003858bad747dbf2d6d8120db943b404fc1f2737c224dccb1936af00891f18|8. Raadsbrief provinciale opgave asielvluchtelingen|Raadsbrief · afgedaan 2027-01-26"
     },
     "da10cd512f2dd1aa02eb4753db02978c57d22afae531de23958298f894995d3a": {
@@ -18462,7 +18461,7 @@
       "excerpt": "Raadsvergadering 14 december 2026 20:00 · agendapunt 9 Moties vreemd aan de orde van de dag · Motie · ook in 2 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "64cc44ca6596599e58bb0b85b65e5e81c85d5aa3a485fd68eb12fe4dc19346b9",
-      "content_checked": "2026-12-18T21:36:42+00:00",
+      "content_checked": "2026-12-19T03:46:16+00:00",
       "kw_sig": "4f53cda18c2b|64cc44ca6596599e58bb0b85b65e5e81c85d5aa3a485fd68eb12fe4dc19346b9|Motie CDA GBD - Veilige bereikbaarheid Schalmplein tijdens winterse omstandigheden|Raadsvergadering 14 december 2026 20:00 · agendapunt 9 Moties vreemd aan de orde van de dag · Motie · ook in 2 andere vergadering(en)",
       "changes": [
         {
@@ -18525,7 +18524,7 @@
       "excerpt": "Raadsvergadering 14 december 2026 20:00 · agendapunt 9 Moties vreemd aan de orde van de dag · Motie · ook in 1 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "64cc44ca6596599e58bb0b85b65e5e81c85d5aa3a485fd68eb12fe4dc19346b9",
-      "content_checked": "2026-12-18T21:36:39+00:00",
+      "content_checked": "2026-12-19T03:46:14+00:00",
       "kw_sig": "4f53cda18c2b|64cc44ca6596599e58bb0b85b65e5e81c85d5aa3a485fd68eb12fe4dc19346b9|Motie GBD - Grootschalig onderhoud Dr. Singelenbergpark|Raadsvergadering 14 december 2026 20:00 · agendapunt 9 Moties vreemd aan de orde van de dag · Motie · ook in 1 andere vergadering(en)",
       "changes": [
         {
@@ -19256,7 +19255,7 @@
       "go_seen": true,
       "missing_count": 0,
       "text_hash": "e1759250b2f91a616af3e97b9148aae82e94af761583e43d792938fbebe03fda",
-      "content_checked": "2026-12-18T21:36:30+00:00",
+      "content_checked": "2026-12-19T03:46:06+00:00",
       "kw_sig": "4f53cda18c2b|e1759250b2f91a616af3e97b9148aae82e94af761583e43d792938fbebe03fda|Brief inwoner Drechterland - Nieuwbouwontwikkeling aan de Zuiderdracht|Ingekomen stukken · afgedaan 2026-12-16"
     },
     "2874beef21f1ab6469e31a4202b00be7d4457c6fb57b94f8ac1d0ce55aa0a98d": {
@@ -19279,7 +19278,7 @@
       "go_seen": true,
       "missing_count": 0,
       "text_hash": "fed783335ef74f9fad9d0df14e248b05a93570e8657f6d4b3fdb8e1ed91491ef",
-      "content_checked": "2026-12-18T21:36:31+00:00",
+      "content_checked": "2026-12-19T03:46:07+00:00",
       "kw_sig": "4f53cda18c2b|fed783335ef74f9fad9d0df14e248b05a93570e8657f6d4b3fdb8e1ed91491ef|Aanbieding conceptkadernota 2028 en conceptbeleidsplan 2028–2031 WFA|Ingekomen stukken"
     },
     "1435c56045b467c6afbd4a06314bce1deb63ea4a5998c39682ccad7ca44f7c72": {
@@ -22966,9 +22965,9 @@
       "doc_date_label": "bijgewerkt",
       "last_seen": "2026-12-15",
       "go_seen": true,
-      "missing_count": 14,
+      "missing_count": 15,
       "text_hash": "5fd2f22d860e88eb86c33d56a3bb53f85cbb863c9562484d884fcc2dd2cc4147",
-      "content_checked": "2026-12-18T21:36:43+00:00",
+      "content_checked": "2026-12-19T03:46:17+00:00",
       "kw_sig": "4f53cda18c2b|5fd2f22d860e88eb86c33d56a3bb53f85cbb863c9562484d884fcc2dd2cc4147|Amendement Regionale aansluiting Ontwikkelperspectief NHN|Amendement · portefeuillehouder H.P.F. Nederpelt",
       "removed": "2026-12-15T19:31:26+00:00",
       "changes": [
@@ -28271,7 +28270,7 @@
       "excerpt": "Raadsvergadering 14 december 2026 20:00 · agendapunt 13 Motie CDA GBD - Veilige bereikbaarheid Schalmplein tijdens winterse omstandigheden · Motie · ook in 1 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "80342932eacf364616d05e53634a8acfac704308bb69bd346b7453a09a89d43a",
-      "content_checked": "2026-12-18T21:36:40+00:00",
+      "content_checked": "2026-12-19T03:46:14+00:00",
       "kw_sig": "4f53cda18c2b|80342932eacf364616d05e53634a8acfac704308bb69bd346b7453a09a89d43a|Motie GBD CDA Veilige bereikbaarheid Schalmplein (verworpen)|Raadsvergadering 14 december 2026 20:00 · agendapunt 13 Motie CDA GBD - Veilige bereikbaarheid Schalmplein tijdens winterse omstandigheden · Motie · ook in 1 andere vergadering(en)",
       "motie_status": "Verworpen",
       "file_hash": "3828dce662de635f076ad13ce8ef268c171feb2634aaabf8c91df4461d64c4c9"
@@ -28324,7 +28323,7 @@
       "excerpt": "Raadsvergadering 14 december 2026 20:00 · agendapunt 9 Moties vreemd aan de orde van de dag · Motie",
       "missing_count": 0,
       "text_hash": "64cc44ca6596599e58bb0b85b65e5e81c85d5aa3a485fd68eb12fe4dc19346b9",
-      "content_checked": "2026-12-18T21:36:37+00:00",
+      "content_checked": "2026-12-19T03:46:12+00:00",
       "kw_sig": "4f53cda18c2b|64cc44ca6596599e58bb0b85b65e5e81c85d5aa3a485fd68eb12fe4dc19346b9|Motie Tijdige en volledige informatie samen werken aan een sterker raadsproces cda|Raadsvergadering 14 december 2026 20:00 · agendapunt 9 Moties vreemd aan de orde van de dag · Motie",
       "changes": [
         {
@@ -28440,7 +28439,7 @@
       "go_seen": true,
       "missing_count": 0,
       "text_hash": "0007aef736466bb50affd247b6e80eff2b2858f4179a3ec5ddd5486eeecf91bb",
-      "content_checked": "2026-12-18T21:36:33+00:00",
+      "content_checked": "2026-12-19T03:46:09+00:00",
       "kw_sig": "4f53cda18c2b|0007aef736466bb50affd247b6e80eff2b2858f4179a3ec5ddd5486eeecf91bb|Uitnodiging Dag van Westfriesland, 3 maart 14.30-18.00 uur in gemeente Koggenland|Ingekomen stukken · afgedaan 2026-12-14"
     },
     "e241b67d6bdbe4f1299c76eae1149329dca57fca1495eb60bf73703789576784": {
@@ -34446,7 +34445,7 @@
       "excerpt": "Raadsvergadering 15 december 2026 20:00 · agendapunt 13 Belastingverordeningen 2027 · Raadsstukken",
       "missing_count": 0,
       "text_hash": "5db60966a34a6590162521ad3c5d0b040491ffac9972e346308c687d0faba82f",
-      "content_checked": "2026-12-18T21:36:32+00:00",
+      "content_checked": "2026-12-19T03:46:08+00:00",
       "kw_sig": "4f53cda18c2b|5db60966a34a6590162521ad3c5d0b040491ffac9972e346308c687d0faba82f|Addendum voor raadsvergadering van 15 december 2026 precariobelasting 2027|Raadsvergadering 15 december 2026 20:00 · agendapunt 13 Belastingverordeningen 2027 · Raadsstukken"
     },
     "5210bdb2dc67f03083f6df59fcaef6f094ad56b332ee8c72be0471ab253a914f": {
@@ -34477,7 +34476,7 @@
       "excerpt": "Raadsvergadering 15 december 2026 20:00 · agendapunt 13 Belastingverordeningen 2027 · Raadsbesluit",
       "missing_count": 0,
       "text_hash": "dc4095346d90ab0640c712cc22767fa64f2d3ac08745c30343944568cefcc044",
-      "content_checked": "2026-12-18T21:36:34+00:00",
+      "content_checked": "2026-12-19T03:46:10+00:00",
       "kw_sig": "4f53cda18c2b|dc4095346d90ab0640c712cc22767fa64f2d3ac08745c30343944568cefcc044|11. Verordening precariobelasting Enkhuizen 2027 - aangepast|Raadsvergadering 15 december 2026 20:00 · agendapunt 13 Belastingverordeningen 2027 · Raadsbesluit"
     },
     "bbf5b017fa7b143337084245b077dc14b4fae55e32d28fad6b40c87581a83107": {
@@ -38170,7 +38169,7 @@
       "go_seen": true,
       "missing_count": 0,
       "text_hash": "8a6f82132dc4d4925b27d508309889557425d23f2334392cf0f6308b600a023e",
-      "content_checked": "2026-12-18T21:36:35+00:00",
+      "content_checked": "2026-12-19T03:46:11+00:00",
       "kw_sig": "4f53cda18c2b|8a6f82132dc4d4925b27d508309889557425d23f2334392cf0f6308b600a023e|3. Ledenbrief VNG - Lbr. 26/055 - Vierde nazending Najaars ALV: vier moties met preadviezen|Ingekomen stukken · afgedaan 2027-01-26"
     },
     "10423b1b2173b2d3ebaf9516dd3ff60e7e7203102fa591276550ac55b6a7e200": {
@@ -45754,7 +45753,7 @@
       "excerpt": "Raadsvergadering 15 december 2026 20:00 · agendapunt 14 Spoeddebat n.a.v. provinciaal oordeel vastgestelde begroting 10 november 2026 · Raadsstukken · ook in 1 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "036c092bd3837a6d40b5b09a6efc1f10773cde415f4de392ec97c7a4b8b783ad",
-      "content_checked": "2026-12-18T21:36:28+00:00",
+      "content_checked": "2026-12-19T03:46:04+00:00",
       "kw_sig": "4f53cda18c2b|036c092bd3837a6d40b5b09a6efc1f10773cde415f4de392ec97c7a4b8b783ad|Aanvraag spoeddebat|Raadsvergadering 15 december 2026 20:00 · agendapunt 14 Spoeddebat n.a.v. provinciaal oordeel vastgestelde begroting 10 november 2026 · Raadsstukken · ook in 1 andere vergadering(en)"
     },
     "ecdc581426fcf75d89538fdab78f5ef8ee0755ff1d2e1682dedb770d1271adb7": {
@@ -122355,14 +122354,14 @@
   "status": {
     "stedebroec": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-19T03:30:56+00:00",
+        "checked": "2026-12-19T03:45:42+00:00",
         "ok": true,
         "count": 35,
         "new": 0,
         "note": "Laatste 30 dagen: 35 van 35 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Nieuws": {
-        "checked": "2026-12-19T03:30:59+00:00",
+        "checked": "2026-12-19T03:45:44+00:00",
         "ok": true,
         "count": 62,
         "new": 0,
@@ -122370,31 +122369,29 @@
         "error": null
       },
       "In de media": {
-        "checked": "2026-12-19T03:31:00+00:00",
+        "checked": "2026-12-19T03:45:44+00:00",
         "ok": true,
-        "count": 26,
-        "new": 0,
-        "note": "Google Nieuws, artikelen van de laatste 3 dagen over Stede Broec, Bovenkarspel, Grootebroek, Lutjebroek. Telt mee als de plaats in de kop staat, of als een regionaal medium hem in de tekst noemt."
+        "note": "Google Nieuws even overgeslagen (te veel verzoeken); straks weer."
       }
     },
     "enkhuizen": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-19T03:31:01+00:00",
+        "checked": "2026-12-19T03:45:45+00:00",
         "ok": true,
         "count": 114,
         "new": 0,
         "note": "Laatste 30 dagen: 114 van 114 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Raadsstukken": {
-        "checked": "2026-12-19T03:31:20+00:00",
+        "checked": "2026-12-19T03:45:45+00:00",
         "ok": true,
-        "count": 1,
+        "count": 0,
         "new": 0,
         "error": null,
-        "note": "gemeenteraad.enkhuizen.nl (GO. vergaderen). 1 vergaderpagina's bijgewerkt, 15 vergaderingen tussen 2026-10-20 en 2027-02-02, 127 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
+        "note": "gemeenteraad.enkhuizen.nl (GO. vergaderen). 0 vergaderpagina's bijgewerkt, 15 vergaderingen tussen 2026-10-20 en 2027-02-02, 127 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
       },
       "Nieuws": {
-        "checked": "2026-12-19T03:31:30+00:00",
+        "checked": "2026-12-19T03:45:54+00:00",
         "ok": true,
         "count": 63,
         "new": 0,
@@ -122402,14 +122399,12 @@
         "error": null
       },
       "In de media": {
-        "checked": "2026-12-19T03:31:31+00:00",
+        "checked": "2026-12-19T03:45:54+00:00",
         "ok": true,
-        "count": 26,
-        "new": 0,
-        "note": "Google Nieuws, artikelen van de laatste 3 dagen over Enkhuizen. Telt mee als de plaats in de kop staat, of als een regionaal medium hem in de tekst noemt."
+        "note": "Google Nieuws even overgeslagen (te veel verzoeken); straks weer."
       },
       "Raadsinstrumenten": {
-        "checked": "2026-12-19T03:31:28+00:00",
+        "checked": "2026-12-19T03:45:52+00:00",
         "ok": true,
         "count": 60,
         "new": 0,
@@ -122419,22 +122414,22 @@
     },
     "drechterland": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-19T03:31:33+00:00",
+        "checked": "2026-12-19T03:45:54+00:00",
         "ok": true,
         "count": 58,
         "new": 0,
         "note": "Laatste 30 dagen: 58 van 58 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Raadsstukken": {
-        "checked": "2026-12-19T03:31:50+00:00",
+        "checked": "2026-12-19T03:45:54+00:00",
         "ok": true,
-        "count": 2,
+        "count": 0,
         "new": 0,
         "error": null,
-        "note": "gemeenteraad.drechterland.nl (GO. vergaderen). 2 vergaderpagina's bijgewerkt, 14 vergaderingen tussen 2026-10-20 en 2027-02-02, 180 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
+        "note": "gemeenteraad.drechterland.nl (GO. vergaderen). 0 vergaderpagina's bijgewerkt, 14 vergaderingen tussen 2026-10-20 en 2027-02-02, 180 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
       },
       "Nieuws": {
-        "checked": "2026-12-19T03:31:58+00:00",
+        "checked": "2026-12-19T03:46:02+00:00",
         "ok": true,
         "count": 65,
         "new": 0,
@@ -122442,12 +122437,12 @@
         "error": null
       },
       "In de media": {
-        "checked": "2026-12-19T03:31:58+00:00",
-        "ok": false,
-        "error": "Google Nieuws gaf HTTP 429; 2 uur pauze"
+        "checked": "2026-12-19T03:46:02+00:00",
+        "ok": true,
+        "note": "Google Nieuws even overgeslagen (te veel verzoeken); straks weer."
       },
       "Raadsinstrumenten": {
-        "checked": "2026-12-19T03:31:55+00:00",
+        "checked": "2026-12-19T03:45:59+00:00",
         "ok": true,
         "count": 58,
         "new": 0,
@@ -122465,25 +122460,25 @@
         "note": "open.overheid.nl (Woo-publicaties, laatste 45 dagen): alles wat de drie gemeenten openbaar maken, plus documenten van andere overheden met een van de plaatsen in titel of omschrijving. Eén keer per uur."
       },
       "Termijn raadsvragen": {
-        "checked": "2026-12-19T03:31:58+00:00",
+        "checked": "2026-12-19T03:46:02+00:00",
         "ok": true,
         "count": 0,
         "note": "0 raadsvragen staan langer open dan de termijn uit het reglement van orde (Medemblik en Opmeer: 30 dagen). Een uitstelbericht aan de vragensteller is in het portaal niet te zien."
       },
       "Documentcontrole": {
-        "checked": "2026-12-19T03:31:58+00:00",
+        "checked": "2026-12-19T03:46:20+00:00",
         "ok": true,
-        "count": 0,
+        "count": 17,
         "errors": 0,
-        "note": "0 documenten gecontroleerd (0 pdf), 855 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
+        "note": "17 documenten gecontroleerd (4 pdf), 855 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer. 1 pdf zonder tekst deze run."
       },
       "Trefwoorden": {
-        "checked": "2026-12-19T03:31:58+00:00",
+        "checked": "2026-12-19T03:46:20+00:00",
         "ok": true,
         "note": "Nog geen trefwoorden ingesteld (trefwoorden.txt). Deze run 0 stukken doorzocht, 0 nieuwe treffer(s). Gezocht wordt in titel, omschrijving en de volledige tekst van pdf’s, pagina’s en bijlagen."
       },
       "Meldingen": {
-        "checked": "2026-12-19T03:31:58+00:00",
+        "checked": "2026-12-19T03:46:20+00:00",
         "ok": true,
         "note": "Pushmeldingen niet ingesteld (geheim NTFY_TOPIC ontbreekt). Dagelijkse e-mail niet ingesteld (geheimen MAIL_USER en MAIL_APP_PASSWORD ontbreken).",
         "error": null
