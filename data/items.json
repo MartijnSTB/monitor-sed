@@ -7489,7 +7489,7 @@
       "last_seen": "2026-12-19",
       "missing_count": 0,
       "text_hash": "a009067a4b0107d690682937a5071b84761f3a5583e015fbf5ca0640a4ada5b7",
-      "content_checked": "2026-12-18T19:46:38+00:00",
+      "content_checked": "2026-12-19T20:01:55+00:00",
       "kw_sig": "4f53cda18c2b|a009067a4b0107d690682937a5071b84761f3a5583e015fbf5ca0640a4ada5b7|Veiligheid is van ons allemaal: veiligheidsplan 2027-2030|Wij zetten in op een veilige en leefbare woonomgeving voor inwoners, ondernemers en bezoekers. In het Integrale Veiligheidsplannen (IVP) 2027-2030 staat hoe wij werken aan onderwerpen als verkeersveiligheid, het voorkomen van digitale oplichting, het aanpakken van overlast en zichtbare handhaving in buurten en wijken. Samenwerking, preventie en een gerichte aanpak…",
       "changes": [
         {
@@ -24362,7 +24362,7 @@
       "last_seen": "2026-12-19",
       "missing_count": 0,
       "text_hash": "961e410182d2b3061b44e254219ed117bf776523bf34770d8be6f9059b6da537",
-      "content_checked": "2026-12-18T19:46:41+00:00",
+      "content_checked": "2026-12-19T20:01:56+00:00",
       "kw_sig": "4f53cda18c2b|961e410182d2b3061b44e254219ed117bf776523bf34770d8be6f9059b6da537|Veiligheid is van ons allemaal: veiligheidsplan 2027-2030|Wij zetten in op een veilige en leefbare woonomgeving voor inwoners, ondernemers en bezoekers. In het Integrale Veiligheidsplannen (IVP) 2027-2030 staat hoe wij werken aan onderwerpen als verkeersveiligheid, het voorkomen van digitale oplichting, het aanpakken van overlast en zichtbare handhaving in buurten en wijken. Samenwerking, preventie en een gerichte aanpak…",
       "changes": [
         {
@@ -44236,7 +44236,7 @@
       "go_seen": true,
       "missing_count": 0,
       "text_hash": "ceb0402a12870c6cccb2440dc88c6f2c8359cc2a9c353e925994f91b932eb708",
-      "content_checked": "2026-12-18T19:46:36+00:00",
+      "content_checked": "2026-12-19T20:01:53+00:00",
       "kw_sig": "4f53cda18c2b|ceb0402a12870c6cccb2440dc88c6f2c8359cc2a9c353e925994f91b932eb708|Nieuwsbrief VNG - Raadsledennieuwsbrief december 2026|Ingekomen stukken · afgedaan 2026-12-04"
     },
     "6336592f7eb9c7eb710dfe8f2749a6aa4538ec3a477b7b42fa1293674eb125ff": {
@@ -44299,7 +44299,7 @@
       "go_seen": true,
       "missing_count": 0,
       "text_hash": "977f4de7d62ab0184d64ffc6c9dab2bad72c3b6865ebc21875d61ed7f8343e2d",
-      "content_checked": "2026-12-18T19:46:28+00:00",
+      "content_checked": "2026-12-19T20:01:51+00:00",
       "kw_sig": "4f53cda18c2b|977f4de7d62ab0184d64ffc6c9dab2bad72c3b6865ebc21875d61ed7f8343e2d|Advies adviesraad Samenleving betreft Integraal Veiligheidsplan 2027-2030|Ingekomen stukken",
       "changes": [
         {
@@ -44872,7 +44872,7 @@
       "go_seen": true,
       "missing_count": 0,
       "text_hash": "a983c48a8900c99fd6b75e94fac2c2917eb42b7e920a5a71a9b2b300ee12b2a5",
-      "content_checked": "2026-12-18T19:46:29+00:00",
+      "content_checked": "2026-12-19T20:01:52+00:00",
       "kw_sig": "4f53cda18c2b|a983c48a8900c99fd6b75e94fac2c2917eb42b7e920a5a71a9b2b300ee12b2a5|29. Brief inwoner Enkhuizen - Verkeersontsluiting De Gouwe Vaart|Ingekomen stukken · afgedaan 2026-12-15",
       "changes": [
         {
@@ -48007,7 +48007,7 @@
       "go_seen": true,
       "missing_count": 0,
       "text_hash": "e4cba3da6350ae5a0d2e81ba7ac958c378d148e82c9103a2b5e5e34c6d7ef81b",
-      "content_checked": "2026-12-18T19:46:27+00:00",
+      "content_checked": "2026-12-19T20:01:50+00:00",
       "kw_sig": "4f53cda18c2b|e4cba3da6350ae5a0d2e81ba7ac958c378d148e82c9103a2b5e5e34c6d7ef81b|Nieuwsbrief Westfriesland - December 2026|Ingekomen stukken · afgedaan 2026-12-02"
     },
     "7ccbc9d3b9cf3cfc452f1884bc739726b8c16d95023a0392472d1fbcf1a455d8": {
@@ -122695,14 +122695,14 @@
   "status": {
     "stedebroec": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-19T19:45:38+00:00",
+        "checked": "2026-12-19T20:00:56+00:00",
         "ok": true,
         "count": 35,
         "new": 0,
         "note": "Laatste 30 dagen: 35 van 35 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Nieuws": {
-        "checked": "2026-12-19T19:45:40+00:00",
+        "checked": "2026-12-19T20:00:58+00:00",
         "ok": true,
         "count": 61,
         "new": 0,
@@ -122710,29 +122710,29 @@
         "error": null
       },
       "In de media": {
-        "checked": "2026-12-19T19:45:40+00:00",
+        "checked": "2026-12-19T20:00:58+00:00",
         "ok": true,
         "note": "Google Nieuws even overgeslagen (te veel verzoeken); straks weer."
       }
     },
     "enkhuizen": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-19T19:45:41+00:00",
+        "checked": "2026-12-19T20:00:59+00:00",
         "ok": true,
         "count": 114,
         "new": 0,
         "note": "Laatste 30 dagen: 114 van 114 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Raadsstukken": {
-        "checked": "2026-12-19T19:45:45+00:00",
+        "checked": "2026-12-19T20:01:16+00:00",
         "ok": true,
-        "count": 4,
+        "count": 1,
         "new": 0,
         "error": null,
-        "note": "gemeenteraad.enkhuizen.nl (GO. vergaderen). 4 vergaderpagina's bijgewerkt, 15 vergaderingen tussen 2026-10-20 en 2027-02-02, 127 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
+        "note": "gemeenteraad.enkhuizen.nl (GO. vergaderen). 1 vergaderpagina's bijgewerkt, 15 vergaderingen tussen 2026-10-20 en 2027-02-02, 127 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
       },
       "Nieuws": {
-        "checked": "2026-12-19T19:45:55+00:00",
+        "checked": "2026-12-19T20:01:26+00:00",
         "ok": true,
         "count": 59,
         "new": 0,
@@ -122740,12 +122740,12 @@
         "error": null
       },
       "In de media": {
-        "checked": "2026-12-19T19:45:55+00:00",
+        "checked": "2026-12-19T20:01:26+00:00",
         "ok": true,
         "note": "Google Nieuws even overgeslagen (te veel verzoeken); straks weer."
       },
       "Raadsinstrumenten": {
-        "checked": "2026-12-19T19:45:52+00:00",
+        "checked": "2026-12-19T20:01:23+00:00",
         "ok": true,
         "count": 60,
         "new": 0,
@@ -122755,22 +122755,22 @@
     },
     "drechterland": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-19T19:45:55+00:00",
+        "checked": "2026-12-19T20:01:27+00:00",
         "ok": true,
         "count": 58,
         "new": 0,
         "note": "Laatste 30 dagen: 58 van 58 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Raadsstukken": {
-        "checked": "2026-12-19T19:45:59+00:00",
+        "checked": "2026-12-19T20:01:41+00:00",
         "ok": true,
-        "count": 2,
+        "count": 1,
         "new": 0,
         "error": null,
-        "note": "gemeenteraad.drechterland.nl (GO. vergaderen). 2 vergaderpagina's bijgewerkt, 14 vergaderingen tussen 2026-10-20 en 2027-02-02, 180 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
+        "note": "gemeenteraad.drechterland.nl (GO. vergaderen). 1 vergaderpagina's bijgewerkt, 14 vergaderingen tussen 2026-10-20 en 2027-02-02, 180 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
       },
       "Nieuws": {
-        "checked": "2026-12-19T19:46:08+00:00",
+        "checked": "2026-12-19T20:01:49+00:00",
         "ok": true,
         "count": 64,
         "new": 0,
@@ -122778,12 +122778,12 @@
         "error": null
       },
       "In de media": {
-        "checked": "2026-12-19T19:46:08+00:00",
+        "checked": "2026-12-19T20:01:49+00:00",
         "ok": true,
         "note": "Google Nieuws even overgeslagen (te veel verzoeken); straks weer."
       },
       "Raadsinstrumenten": {
-        "checked": "2026-12-19T19:46:05+00:00",
+        "checked": "2026-12-19T20:01:47+00:00",
         "ok": true,
         "count": 58,
         "new": 0,
@@ -122801,25 +122801,25 @@
         "note": "open.overheid.nl (Woo-publicaties, laatste 45 dagen): alles wat de drie gemeenten openbaar maken, plus documenten van andere overheden met een van de plaatsen in titel of omschrijving. Eén keer per uur."
       },
       "Termijn raadsvragen": {
-        "checked": "2026-12-19T19:46:17+00:00",
+        "checked": "2026-12-19T20:01:49+00:00",
         "ok": true,
         "count": 0,
         "note": "0 raadsvragen staan langer open dan de termijn uit het reglement van orde (Medemblik en Opmeer: 30 dagen). Een uitstelbericht aan de vragensteller is in het portaal niet te zien."
       },
       "Documentcontrole": {
-        "checked": "2026-12-19T19:46:57+00:00",
+        "checked": "2026-12-19T20:01:56+00:00",
         "ok": true,
-        "count": 34,
+        "count": 6,
         "errors": 0,
-        "note": "34 documenten gecontroleerd (15 pdf), 855 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
+        "note": "6 documenten gecontroleerd (0 pdf), 855 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
       },
       "Trefwoorden": {
-        "checked": "2026-12-19T19:46:57+00:00",
+        "checked": "2026-12-19T20:01:56+00:00",
         "ok": true,
         "note": "Nog geen trefwoorden ingesteld (trefwoorden.txt). Deze run 0 stukken doorzocht, 0 nieuwe treffer(s). Gezocht wordt in titel, omschrijving en de volledige tekst van pdf’s, pagina’s en bijlagen."
       },
       "Meldingen": {
-        "checked": "2026-12-19T19:46:57+00:00",
+        "checked": "2026-12-19T20:01:56+00:00",
         "ok": true,
         "note": "Pushmeldingen niet ingesteld (geheim NTFY_TOPIC ontbreekt). Dagelijkse e-mail niet ingesteld (geheimen MAIL_USER en MAIL_APP_PASSWORD ontbreken).",
         "error": null
@@ -123170,7 +123170,7 @@
         "tijd": "20:00"
       },
       "/Vergaderingen/Overige-evenementen/2027/05-januari/20:00": {
-        "checked": "2026-12-19T19:31:32+00:00",
+        "checked": "2026-12-19T20:01:41+00:00",
         "gemeente": "drechterland",
         "type": "Overige evenementen",
         "date": "2027-01-05",
@@ -123640,7 +123640,7 @@
         "agenda": []
       },
       "/Vergaderingen/Bijeenkomst-raad/2027/07-januari/19:30": {
-        "checked": "2026-12-19T19:31:08+00:00",
+        "checked": "2026-12-19T20:01:16+00:00",
         "gemeente": "enkhuizen",
         "type": "Bijeenkomst raad",
         "date": "2027-01-07",
@@ -123650,8 +123650,8 @@
       }
     },
     "go_listed": {
-      "enkhuizen": "2026-12-19T19:31:07+00:00",
-      "drechterland": "2026-12-19T19:31:31+00:00"
+      "enkhuizen": "2026-12-19T20:01:15+00:00",
+      "drechterland": "2026-12-19T20:01:41+00:00"
     },
     "elders": {
       "woo": "2026-12-19T19:46:08+00:00"
