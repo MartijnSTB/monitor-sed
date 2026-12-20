@@ -8046,7 +8046,7 @@
       "go_seen": true,
       "missing_count": 0,
       "text_hash": "7e5aab0868e3075d79f7c14dda045e617b3d69f94723e945f0a0dc6d911dbcc3",
-      "content_checked": "2026-12-19T22:01:50+00:00",
+      "content_checked": "2026-12-20T04:08:42+00:00",
       "kw_sig": "4f53cda18c2b|7e5aab0868e3075d79f7c14dda045e617b3d69f94723e945f0a0dc6d911dbcc3|Technische vragen GBD - storing straatverlichting dr. Nuijensstraat|Technische vragen · portefeuillehouder Sjon Wagenaar",
       "changes": [
         {
@@ -8079,7 +8079,7 @@
       "last_seen": "2026-12-20",
       "missing_count": 0,
       "text_hash": "e11ff094874d2ef51a9b2715080b3b9225451645d331f94859f5867c6754946f",
-      "content_checked": "2026-12-19T22:01:49+00:00",
+      "content_checked": "2026-12-20T04:08:41+00:00",
       "kw_sig": "4f53cda18c2b|e11ff094874d2ef51a9b2715080b3b9225451645d331f94859f5867c6754946f|Noodfonds energie|Van 4 januari tot 7 mei 2027 is het Noodfonds Energie open. Het Noodfonds is er voor mensen met een laag inkomen en een hoge energierekening. Het Noodfonds blijft na de opening 4 maanden open. Er is dus genoeg tijd om een aanvraag te doen. Er is ook genoeg geld…",
       "changes": [
         {
@@ -8124,7 +8124,8 @@
           ]
         }
       ],
-      "change_type": "Tekst gewijzigd"
+      "change_type": "Tekst gewijzigd",
+      "content_error": "HTTPSConnectionPool(host='www.stedebroec.nl', port=443): Max retries exceeded with url: /actueel/noodfonds-energie (Caus"
     },
     "9c5f12c2d940ee5cf13efcd8764c33020b0113ec2b1b366b6dedd1ab9be87307": {
       "title": "Storing openbare verlichting Woidzicht in Lutjebroek",
@@ -8684,7 +8685,7 @@
       "go_seen": true,
       "missing_count": 0,
       "text_hash": "da97a580a135211d901180278e13d020924ed2771b8eaed38444cd9482bdaae0",
-      "content_checked": "2026-12-19T22:01:50+00:00",
+      "content_checked": "2026-12-20T04:08:43+00:00",
       "kw_sig": "4f53cda18c2b|da97a580a135211d901180278e13d020924ed2771b8eaed38444cd9482bdaae0|Schriftelijke vragen GBD - storing straatverlichting dr. Nuijensstraat|Schriftelijke vragen · portefeuillehouder Sjon Wagenaar"
     },
     "e6f7d78534b65f6c0ef49457a27c9aaea11be50342180136fc91ae537d452ae6": {
@@ -9773,9 +9774,9 @@
       "doc_date_label": "bijgewerkt",
       "last_seen": "2026-12-17",
       "go_seen": true,
-      "missing_count": 9,
+      "missing_count": 10,
       "text_hash": "f7c6f8dd2680cfd778bcc6048a67738b827274a30334a551bc0c230f4585bf8a",
-      "content_checked": "2026-12-19T22:01:31+00:00",
+      "content_checked": "2026-12-20T04:06:56+00:00",
       "kw_sig": "4f53cda18c2b|f7c6f8dd2680cfd778bcc6048a67738b827274a30334a551bc0c230f4585bf8a|32. Aanbiedingsbrief Kadernota Westfries Archief 2028|Ingekomen stukken · afgedaan 2027-01-26",
       "removed": "2026-12-18T02:39:46+00:00",
       "changes": [
@@ -18127,7 +18128,7 @@
       "go_seen": true,
       "missing_count": 0,
       "text_hash": "15003858bad747dbf2d6d8120db943b404fc1f2737c224dccb1936af00891f18",
-      "content_checked": "2026-12-19T22:01:28+00:00",
+      "content_checked": "2026-12-20T04:06:53+00:00",
       "kw_sig": "4f53cda18c2b|15003858bad747dbf2d6d8120db943b404fc1f2737c224dccb1936af00891f18|8. Raadsbrief provinciale opgave asielvluchtelingen|Raadsbrief · afgedaan 2027-01-26"
     },
     "da10cd512f2dd1aa02eb4753db02978c57d22afae531de23958298f894995d3a": {
@@ -18240,7 +18241,7 @@
       "go_seen": true,
       "missing_count": 0,
       "text_hash": "e1161446a8ba67ad3543923afa6b8d7b7428efd3f4e25923b6f5f1d82874d86e",
-      "content_checked": "2026-12-19T21:47:12+00:00",
+      "content_checked": "2026-12-20T04:06:15+00:00",
       "kw_sig": "4f53cda18c2b|e1161446a8ba67ad3543923afa6b8d7b7428efd3f4e25923b6f5f1d82874d86e|12. Brief De Regietafel Noord-Holland Noord - Procesupdate FUGR|Ingekomen stukken · afgedaan 2026-12-17"
     },
     "e7b6f4414fa343e38765ff1939b17ef5d924aa8a875495105d9ec0e78a85448d": {
@@ -20335,7 +20336,7 @@
       "excerpt": "Raadsvergadering 14 december 2026 20:00 · agendapunt 9 Moties vreemd aan de orde van de dag · Motie · ook in 2 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "64cc44ca6596599e58bb0b85b65e5e81c85d5aa3a485fd68eb12fe4dc19346b9",
-      "content_checked": "2026-12-19T22:01:45+00:00",
+      "content_checked": "2026-12-20T04:07:09+00:00",
       "kw_sig": "4f53cda18c2b|64cc44ca6596599e58bb0b85b65e5e81c85d5aa3a485fd68eb12fe4dc19346b9|Motie CDA GBD - Veilige bereikbaarheid Schalmplein tijdens winterse omstandigheden|Raadsvergadering 14 december 2026 20:00 · agendapunt 9 Moties vreemd aan de orde van de dag · Motie · ook in 2 andere vergadering(en)",
       "changes": [
         {
@@ -20398,7 +20399,7 @@
       "excerpt": "Raadsvergadering 14 december 2026 20:00 · agendapunt 9 Moties vreemd aan de orde van de dag · Motie · ook in 1 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "64cc44ca6596599e58bb0b85b65e5e81c85d5aa3a485fd68eb12fe4dc19346b9",
-      "content_checked": "2026-12-19T22:01:42+00:00",
+      "content_checked": "2026-12-20T04:07:05+00:00",
       "kw_sig": "4f53cda18c2b|64cc44ca6596599e58bb0b85b65e5e81c85d5aa3a485fd68eb12fe4dc19346b9|Motie GBD - Grootschalig onderhoud Dr. Singelenbergpark|Raadsvergadering 14 december 2026 20:00 · agendapunt 9 Moties vreemd aan de orde van de dag · Motie · ook in 1 andere vergadering(en)",
       "changes": [
         {
@@ -20433,7 +20434,7 @@
       "kind": "vergadering",
       "doc_date": "2026-12-14",
       "doc_date_label": "vergaderdatum",
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-20",
       "kw_sig": "4f53cda18c2b||Raadsvergadering 14 december 2026 20:00|",
       "changes": [
         {
@@ -21129,7 +21130,7 @@
       "go_seen": true,
       "missing_count": 0,
       "text_hash": "e1759250b2f91a616af3e97b9148aae82e94af761583e43d792938fbebe03fda",
-      "content_checked": "2026-12-19T22:01:32+00:00",
+      "content_checked": "2026-12-20T04:06:57+00:00",
       "kw_sig": "4f53cda18c2b|e1759250b2f91a616af3e97b9148aae82e94af761583e43d792938fbebe03fda|Brief inwoner Drechterland - Nieuwbouwontwikkeling aan de Zuiderdracht|Ingekomen stukken · afgedaan 2026-12-16"
     },
     "2874beef21f1ab6469e31a4202b00be7d4457c6fb57b94f8ac1d0ce55aa0a98d": {
@@ -21152,7 +21153,7 @@
       "go_seen": true,
       "missing_count": 0,
       "text_hash": "fed783335ef74f9fad9d0df14e248b05a93570e8657f6d4b3fdb8e1ed91491ef",
-      "content_checked": "2026-12-19T22:01:33+00:00",
+      "content_checked": "2026-12-20T04:06:58+00:00",
       "kw_sig": "4f53cda18c2b|fed783335ef74f9fad9d0df14e248b05a93570e8657f6d4b3fdb8e1ed91491ef|Aanbieding conceptkadernota 2028 en conceptbeleidsplan 2028–2031 WFA|Ingekomen stukken"
     },
     "1435c56045b467c6afbd4a06314bce1deb63ea4a5998c39682ccad7ca44f7c72": {
@@ -24839,9 +24840,9 @@
       "doc_date_label": "bijgewerkt",
       "last_seen": "2026-12-15",
       "go_seen": true,
-      "missing_count": 18,
+      "missing_count": 19,
       "text_hash": "5fd2f22d860e88eb86c33d56a3bb53f85cbb863c9562484d884fcc2dd2cc4147",
-      "content_checked": "2026-12-19T22:01:46+00:00",
+      "content_checked": "2026-12-20T04:07:10+00:00",
       "kw_sig": "4f53cda18c2b|5fd2f22d860e88eb86c33d56a3bb53f85cbb863c9562484d884fcc2dd2cc4147|Amendement Regionale aansluiting Ontwikkelperspectief NHN|Amendement · portefeuillehouder H.P.F. Nederpelt",
       "removed": "2026-12-15T19:31:26+00:00",
       "changes": [
@@ -30140,11 +30141,11 @@
       "doc_date_label": "vergaderdatum",
       "meeting_title": "Raadsvergadering 14 december 2026 20:00",
       "agendapunt": "13 Motie CDA GBD - Veilige bereikbaarheid Schalmplein tijdens winterse omstandigheden",
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-20",
       "excerpt": "Raadsvergadering 14 december 2026 20:00 · agendapunt 13 Motie CDA GBD - Veilige bereikbaarheid Schalmplein tijdens winterse omstandigheden · Motie · ook in 1 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "80342932eacf364616d05e53634a8acfac704308bb69bd346b7453a09a89d43a",
-      "content_checked": "2026-12-19T22:01:43+00:00",
+      "content_checked": "2026-12-20T04:07:07+00:00",
       "kw_sig": "4f53cda18c2b|80342932eacf364616d05e53634a8acfac704308bb69bd346b7453a09a89d43a|Motie GBD CDA Veilige bereikbaarheid Schalmplein (verworpen)|Raadsvergadering 14 december 2026 20:00 · agendapunt 13 Motie CDA GBD - Veilige bereikbaarheid Schalmplein tijdens winterse omstandigheden · Motie · ook in 1 andere vergadering(en)",
       "motie_status": "Verworpen",
       "file_hash": "3828dce662de635f076ad13ce8ef268c171feb2634aaabf8c91df4461d64c4c9"
@@ -30197,7 +30198,7 @@
       "excerpt": "Raadsvergadering 14 december 2026 20:00 · agendapunt 9 Moties vreemd aan de orde van de dag · Motie",
       "missing_count": 0,
       "text_hash": "64cc44ca6596599e58bb0b85b65e5e81c85d5aa3a485fd68eb12fe4dc19346b9",
-      "content_checked": "2026-12-19T22:01:40+00:00",
+      "content_checked": "2026-12-20T04:07:04+00:00",
       "kw_sig": "4f53cda18c2b|64cc44ca6596599e58bb0b85b65e5e81c85d5aa3a485fd68eb12fe4dc19346b9|Motie Tijdige en volledige informatie samen werken aan een sterker raadsproces cda|Raadsvergadering 14 december 2026 20:00 · agendapunt 9 Moties vreemd aan de orde van de dag · Motie",
       "changes": [
         {
@@ -30313,7 +30314,7 @@
       "go_seen": true,
       "missing_count": 0,
       "text_hash": "0007aef736466bb50affd247b6e80eff2b2858f4179a3ec5ddd5486eeecf91bb",
-      "content_checked": "2026-12-19T22:01:35+00:00",
+      "content_checked": "2026-12-20T04:07:00+00:00",
       "kw_sig": "4f53cda18c2b|0007aef736466bb50affd247b6e80eff2b2858f4179a3ec5ddd5486eeecf91bb|Uitnodiging Dag van Westfriesland, 3 maart 14.30-18.00 uur in gemeente Koggenland|Ingekomen stukken · afgedaan 2026-12-14"
     },
     "e241b67d6bdbe4f1299c76eae1149329dca57fca1495eb60bf73703789576784": {
@@ -30380,11 +30381,11 @@
       "doc_date_label": "vergaderdatum",
       "meeting_title": "Raadsvergadering 14 december 2026 20:00",
       "agendapunt": "4 Vragenkwartiertje raadsleden; uiterlijk om 10.00 uur op de dag van de vergadering melden bij de griffier",
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-20",
       "excerpt": "Raadsvergadering 14 december 2026 20:00 · agendapunt 4 Vragenkwartiertje raadsleden; uiterlijk om 10.00 uur op de dag van de vergadering melden bij de griffier · Vragen van raadsleden",
       "missing_count": 0,
       "text_hash": "7de4d5743b140a84dfc439c8a92b2c514f49dbe56ad61d81143f8d55bbbaed66",
-      "content_checked": "2026-12-19T21:47:30+00:00",
+      "content_checked": "2026-12-20T04:06:38+00:00",
       "kw_sig": "4f53cda18c2b|7de4d5743b140a84dfc439c8a92b2c514f49dbe56ad61d81143f8d55bbbaed66|Vragenkwartier raad 14 december (definitief)|Raadsvergadering 14 december 2026 20:00 · agendapunt 4 Vragenkwartiertje raadsleden; uiterlijk om 10.00 uur op de dag van de vergadering melden bij de griffier · Vragen van raadsleden"
     },
     "1a13ff50dea8e52d5bd3cb7a0717c94d90e71c36ff21767298e52147f386b1fa": {
@@ -30411,11 +30412,11 @@
       "doc_date_label": "vergaderdatum",
       "meeting_title": "Raadsvergadering 14 december 2026 20:00",
       "agendapunt": "8 Vaststellen belastingverordeningen 2026 (2026-55)",
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-20",
       "excerpt": "Raadsvergadering 14 december 2026 20:00 · agendapunt 8 Vaststellen belastingverordeningen 2026 (2026-55) · Amendement",
       "missing_count": 0,
       "text_hash": "8413c537dcef22c78ba2ca229a1b0c2b42ba69d4b4df5f6423252f81d06d18be",
-      "content_checked": "2026-12-19T21:47:35+00:00",
+      "content_checked": "2026-12-20T04:06:44+00:00",
       "kw_sig": "4f53cda18c2b|8413c537dcef22c78ba2ca229a1b0c2b42ba69d4b4df5f6423252f81d06d18be|Amendement SPD belastingmaatregelen (aangenomen)|Raadsvergadering 14 december 2026 20:00 · agendapunt 8 Vaststellen belastingverordeningen 2026 (2026-55) · Amendement",
       "motie_status": "Aangenomen",
       "file_hash": "24487762a9729aa396029911ef2b9479e04366079afa428fb3cd5c2696f966c0"
@@ -30444,11 +30445,11 @@
       "doc_date_label": "vergaderdatum",
       "meeting_title": "Raadsvergadering 14 december 2026 20:00",
       "agendapunt": "9 Vaststellen najaarsnota 2026 (2026-58)",
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-20",
       "excerpt": "Raadsvergadering 14 december 2026 20:00 · agendapunt 9 Vaststellen najaarsnota 2026 (2026-58) · Amendement",
       "missing_count": 0,
       "text_hash": "034978aa10686ec27878c2d1b44447634016243568301ef84162ed91141e632e",
-      "content_checked": "2026-12-19T21:47:36+00:00",
+      "content_checked": "2026-12-20T04:06:46+00:00",
       "kw_sig": "4f53cda18c2b|034978aa10686ec27878c2d1b44447634016243568301ef84162ed91141e632e|Amendement PDL Basisvaardigheden behouden voor kwetsbare doelgroepen (AANGENOMEN)|Raadsvergadering 14 december 2026 20:00 · agendapunt 9 Vaststellen najaarsnota 2026 (2026-58) · Amendement",
       "motie_status": "Aangenomen",
       "file_hash": "94546a21bcc0bc662e540119a0b2ac823ee1a51b75d0e01cf001c74d5e4c4de5"
@@ -30482,11 +30483,11 @@
       "doc_date_label": "vergaderdatum",
       "meeting_title": "Raadsvergadering 14 december 2026 20:00",
       "agendapunt": "11 Motie GBD - grootschalig onderhoud Dr. Singelenbergpark",
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-20",
       "excerpt": "Raadsvergadering 14 december 2026 20:00 · agendapunt 11 Motie GBD - grootschalig onderhoud Dr. Singelenbergpark · Motie · ook in 1 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "a4da5e105129f29d92e2454eb1959e45d1719a031e21c1e190d1acdba3176cfc",
-      "content_checked": "2026-12-19T21:47:39+00:00",
+      "content_checked": "2026-12-20T04:06:49+00:00",
       "kw_sig": "4f53cda18c2b|a4da5e105129f29d92e2454eb1959e45d1719a031e21c1e190d1acdba3176cfc|Motie GBD Slingerenbergpark (aangenomen)|Raadsvergadering 14 december 2026 20:00 · agendapunt 11 Motie GBD - grootschalig onderhoud Dr. Singelenbergpark · Motie · ook in 1 andere vergadering(en)",
       "motie_status": "Aangenomen",
       "file_hash": "40ebf28af105fb60cb5f64735fea7150e0861c221ff79cb8b83e917ab1ba61a6"
@@ -30520,11 +30521,11 @@
       "doc_date_label": "vergaderdatum",
       "meeting_title": "Raadsvergadering 14 december 2026 20:00",
       "agendapunt": "12 Motie CDA PDL VVD - Tijdige en volledige informatie: samen werken aan een sterker raadsproces",
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-20",
       "excerpt": "Raadsvergadering 14 december 2026 20:00 · agendapunt 12 Motie CDA PDL VVD - Tijdige en volledige informatie: samen werken aan een sterker raadsproces · Motie · ook in 1 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "6dab20d94eb0268d7b048176f65fb36d6a34a71e1f946b57a3630bebebeee955",
-      "content_checked": "2026-12-19T21:47:40+00:00",
+      "content_checked": "2026-12-20T04:06:51+00:00",
       "kw_sig": "4f53cda18c2b|6dab20d94eb0268d7b048176f65fb36d6a34a71e1f946b57a3630bebebeee955|Motie CDA PDL VVD tijdige en volledige informatie (aangenomen)|Raadsvergadering 14 december 2026 20:00 · agendapunt 12 Motie CDA PDL VVD - Tijdige en volledige informatie: samen werken aan een sterker raadsproces · Motie · ook in 1 andere vergadering(en)",
       "motie_status": "Aangenomen",
       "file_hash": "094b51970f67dbfcac28f9409798a8a32992e684db1086ebb96c43980d18d3fc"
@@ -30557,7 +30558,7 @@
       "excerpt": "Raadsvergadering 14 december 2026 15:02 · agendapunt 5 Bespreekstuk Test 1 · Raadsvoorstel",
       "missing_count": 0,
       "file_hash": "9d30c23411028a8a3e7987d03f69fbf8bba9e72a7025d52a2e6f831c7e6a4070",
-      "content_checked": "2026-12-19T21:47:22+00:00",
+      "content_checked": "2026-12-20T04:06:27+00:00",
       "kw_sig": "4f53cda18c2b|64cc44ca6596599e58bb0b85b65e5e81c85d5aa3a485fd68eb12fe4dc19346b9|TEST VOORSTEL 1|Raadsvergadering 14 december 2026 15:02 · agendapunt 5 Bespreekstuk Test 1 · Raadsvoorstel",
       "text_hash": "64cc44ca6596599e58bb0b85b65e5e81c85d5aa3a485fd68eb12fe4dc19346b9"
     },
@@ -30589,7 +30590,7 @@
       "excerpt": "Raadsvergadering 14 december 2026 15:02 · agendapunt 5 Bespreekstuk Test 1 · Raadsbesluit",
       "missing_count": 0,
       "file_hash": "46b8acdbe794c8507b10f024d1b3fe3319834e94b3905f8c8750c01a9df5f9be",
-      "content_checked": "2026-12-19T21:47:23+00:00",
+      "content_checked": "2026-12-20T04:06:29+00:00",
       "kw_sig": "4f53cda18c2b|64cc44ca6596599e58bb0b85b65e5e81c85d5aa3a485fd68eb12fe4dc19346b9|TEST BESLUIT 1|Raadsvergadering 14 december 2026 15:02 · agendapunt 5 Bespreekstuk Test 1 · Raadsbesluit",
       "text_hash": "64cc44ca6596599e58bb0b85b65e5e81c85d5aa3a485fd68eb12fe4dc19346b9"
     },
@@ -30621,7 +30622,7 @@
       "excerpt": "Raadsvergadering 14 december 2026 15:02 · agendapunt 5 Bespreekstuk Test 1 · Motie",
       "missing_count": 0,
       "file_hash": "2c8b71cd157d7a2ccda2c8141db9ec990f74de30b5157f032a7e13daf8a77dc4",
-      "content_checked": "2026-12-19T21:47:25+00:00",
+      "content_checked": "2026-12-20T04:06:31+00:00",
       "kw_sig": "4f53cda18c2b|64cc44ca6596599e58bb0b85b65e5e81c85d5aa3a485fd68eb12fe4dc19346b9|TEST MOTIE 4|Raadsvergadering 14 december 2026 15:02 · agendapunt 5 Bespreekstuk Test 1 · Motie",
       "text_hash": "64cc44ca6596599e58bb0b85b65e5e81c85d5aa3a485fd68eb12fe4dc19346b9"
     },
@@ -30653,7 +30654,7 @@
       "excerpt": "Raadsvergadering 14 december 2026 15:02 · agendapunt 6 Bespreekstuk Test 2 · Raadsvoorstel",
       "missing_count": 0,
       "file_hash": "5be8281981b6b3a138eac6766a8fc28276326111f009c5f321d078f12ae0c265",
-      "content_checked": "2026-12-19T21:47:26+00:00",
+      "content_checked": "2026-12-20T04:06:33+00:00",
       "kw_sig": "4f53cda18c2b|64cc44ca6596599e58bb0b85b65e5e81c85d5aa3a485fd68eb12fe4dc19346b9|TEST VOORSTEL 2|Raadsvergadering 14 december 2026 15:02 · agendapunt 6 Bespreekstuk Test 2 · Raadsvoorstel",
       "text_hash": "64cc44ca6596599e58bb0b85b65e5e81c85d5aa3a485fd68eb12fe4dc19346b9"
     },
@@ -30685,7 +30686,7 @@
       "excerpt": "Raadsvergadering 14 december 2026 15:02 · agendapunt 6 Bespreekstuk Test 2 · Raadsbesluit",
       "missing_count": 0,
       "file_hash": "c447393ff08ff65d6c2a3f13e7adad586fe58e16caf3f7706f59f0bd375eff4c",
-      "content_checked": "2026-12-19T21:47:28+00:00",
+      "content_checked": "2026-12-20T04:06:35+00:00",
       "kw_sig": "4f53cda18c2b|64cc44ca6596599e58bb0b85b65e5e81c85d5aa3a485fd68eb12fe4dc19346b9|TEST BESLUIT 2|Raadsvergadering 14 december 2026 15:02 · agendapunt 6 Bespreekstuk Test 2 · Raadsbesluit",
       "text_hash": "64cc44ca6596599e58bb0b85b65e5e81c85d5aa3a485fd68eb12fe4dc19346b9"
     },
@@ -30717,7 +30718,7 @@
       "excerpt": "Raadsvergadering 14 december 2026 15:02 · agendapunt 6 Bespreekstuk Test 2 · Amendement",
       "missing_count": 0,
       "file_hash": "fe4f8ed8473d13819651e04134f0f8f4f75a869f1992a29398f9f69919d0772a",
-      "content_checked": "2026-12-19T21:47:29+00:00",
+      "content_checked": "2026-12-20T04:06:37+00:00",
       "kw_sig": "4f53cda18c2b|64cc44ca6596599e58bb0b85b65e5e81c85d5aa3a485fd68eb12fe4dc19346b9|TEST AMENDEMENT|Raadsvergadering 14 december 2026 15:02 · agendapunt 6 Bespreekstuk Test 2 · Amendement",
       "text_hash": "64cc44ca6596599e58bb0b85b65e5e81c85d5aa3a485fd68eb12fe4dc19346b9"
     },
@@ -30749,7 +30750,7 @@
       "excerpt": "Raadsvergadering 14 december 2026 15:02 · agendapunt 7 Motie vreemd aan de orde 1 · Motie",
       "missing_count": 0,
       "file_hash": "75b5954f15bb50dbbbc9f184176509d2b4757a3e4896e0e0f623552fc5e71f1b",
-      "content_checked": "2026-12-19T21:47:32+00:00",
+      "content_checked": "2026-12-20T04:06:40+00:00",
       "kw_sig": "4f53cda18c2b|64cc44ca6596599e58bb0b85b65e5e81c85d5aa3a485fd68eb12fe4dc19346b9|TEST MOTIE 1|Raadsvergadering 14 december 2026 15:02 · agendapunt 7 Motie vreemd aan de orde 1 · Motie",
       "text_hash": "64cc44ca6596599e58bb0b85b65e5e81c85d5aa3a485fd68eb12fe4dc19346b9"
     },
@@ -30781,7 +30782,7 @@
       "excerpt": "Raadsvergadering 14 december 2026 15:02 · agendapunt 8 Motie vreemd aan de orde 2 · Motie",
       "missing_count": 0,
       "file_hash": "0c84428f4af328ab9a52578430f6f8df19b9aec4ce2f5536926f9a06a2a9ca72",
-      "content_checked": "2026-12-19T21:47:33+00:00",
+      "content_checked": "2026-12-20T04:06:42+00:00",
       "kw_sig": "4f53cda18c2b|64cc44ca6596599e58bb0b85b65e5e81c85d5aa3a485fd68eb12fe4dc19346b9|TEST MOTIE 2|Raadsvergadering 14 december 2026 15:02 · agendapunt 8 Motie vreemd aan de orde 2 · Motie",
       "text_hash": "64cc44ca6596599e58bb0b85b65e5e81c85d5aa3a485fd68eb12fe4dc19346b9"
     },
@@ -30813,7 +30814,7 @@
       "excerpt": "Raadsvergadering 14 december 2026 15:02 · agendapunt 9 Motie vreemd aan de orde 3 · Motie",
       "missing_count": 0,
       "file_hash": "deb3eadc2d92b6f2447da73c31f3165b74cee520be90412b50f5fce8925bd856",
-      "content_checked": "2026-12-19T21:47:37+00:00",
+      "content_checked": "2026-12-20T04:06:48+00:00",
       "kw_sig": "4f53cda18c2b|64cc44ca6596599e58bb0b85b65e5e81c85d5aa3a485fd68eb12fe4dc19346b9|TEST MOTIE 3 - kopie|Raadsvergadering 14 december 2026 15:02 · agendapunt 9 Motie vreemd aan de orde 3 · Motie",
       "text_hash": "64cc44ca6596599e58bb0b85b65e5e81c85d5aa3a485fd68eb12fe4dc19346b9"
     },
@@ -34614,7 +34615,7 @@
       "doc_date_label": "vergaderdatum",
       "meeting_title": "Raadsvergadering 14 december 2026 20:00",
       "agendapunt": "3 Benoeming en beëdiging fractievertegenwoordiger (2026-62)",
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-20",
       "excerpt": "Raadsvergadering 14 december 2026 20:00 · agendapunt 3 Benoeming en beëdiging fractievertegenwoordiger (2026-62) · Raadsvoorstel",
       "missing_count": 0,
       "text_hash": "2508f92c98b1ea3cf15017944543cf86b1b693cfcd2a25e5de7e5262ae4b8e99",
@@ -34645,7 +34646,7 @@
       "doc_date_label": "vergaderdatum",
       "meeting_title": "Raadsvergadering 14 december 2026 20:00",
       "agendapunt": "3 Benoeming en beëdiging fractievertegenwoordiger (2026-62)",
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-20",
       "excerpt": "Raadsvergadering 14 december 2026 20:00 · agendapunt 3 Benoeming en beëdiging fractievertegenwoordiger (2026-62) · Raadsbesluit",
       "missing_count": 0,
       "text_hash": "91579ea5a0a29493351e8de5c9f7e05854bedbfa83eed504a083a2b27ea3ef09",
@@ -34935,7 +34936,7 @@
       "excerpt": "Raadsvergadering 15 december 2026 20:00 · agendapunt 13 Belastingverordeningen 2027 · Raadsstukken",
       "missing_count": 0,
       "text_hash": "5db60966a34a6590162521ad3c5d0b040491ffac9972e346308c687d0faba82f",
-      "content_checked": "2026-12-19T22:01:34+00:00",
+      "content_checked": "2026-12-20T04:06:59+00:00",
       "kw_sig": "4f53cda18c2b|5db60966a34a6590162521ad3c5d0b040491ffac9972e346308c687d0faba82f|Addendum voor raadsvergadering van 15 december 2026 precariobelasting 2027|Raadsvergadering 15 december 2026 20:00 · agendapunt 13 Belastingverordeningen 2027 · Raadsstukken"
     },
     "5210bdb2dc67f03083f6df59fcaef6f094ad56b332ee8c72be0471ab253a914f": {
@@ -34966,7 +34967,7 @@
       "excerpt": "Raadsvergadering 15 december 2026 20:00 · agendapunt 13 Belastingverordeningen 2027 · Raadsbesluit",
       "missing_count": 0,
       "text_hash": "dc4095346d90ab0640c712cc22767fa64f2d3ac08745c30343944568cefcc044",
-      "content_checked": "2026-12-19T22:01:37+00:00",
+      "content_checked": "2026-12-20T04:07:01+00:00",
       "kw_sig": "4f53cda18c2b|dc4095346d90ab0640c712cc22767fa64f2d3ac08745c30343944568cefcc044|11. Verordening precariobelasting Enkhuizen 2027 - aangepast|Raadsvergadering 15 december 2026 20:00 · agendapunt 13 Belastingverordeningen 2027 · Raadsbesluit"
     },
     "bbf5b017fa7b143337084245b077dc14b4fae55e32d28fad6b40c87581a83107": {
@@ -35558,9 +35559,9 @@
       "doc_date_label": "bijgewerkt",
       "last_seen": "2026-12-10",
       "go_seen": true,
-      "missing_count": 36,
+      "missing_count": 37,
       "text_hash": "0cad2261d362a32428edfe46f05fa3df958e64a3dcb899f75650048cfad04a1b",
-      "content_checked": "2026-12-19T21:47:41+00:00",
+      "content_checked": "2026-12-20T04:06:52+00:00",
       "kw_sig": "4f53cda18c2b|0cad2261d362a32428edfe46f05fa3df958e64a3dcb899f75650048cfad04a1b|Aanvullende Technische vragen commissie SFB|Technische vragen · planning 2026-12-15",
       "removed": "2026-12-11T03:02:18+00:00",
       "changes": [
@@ -38386,7 +38387,7 @@
       "doc_date_label": "vergaderdatum",
       "meeting_title": "Raadsvergadering 14 december 2026 20:00",
       "agendapunt": "8 Moties vreemd aan de orde van de dag",
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-20",
       "excerpt": "Raadsvergadering 14 december 2026 20:00 · agendapunt 8 Moties vreemd aan de orde van de dag · Motie · ook in 4 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "c9136b8b51dcefbcb0703a96732ba537d497c392975545075a32005faf0d9894",
@@ -38659,7 +38660,7 @@
       "go_seen": true,
       "missing_count": 0,
       "text_hash": "8a6f82132dc4d4925b27d508309889557425d23f2334392cf0f6308b600a023e",
-      "content_checked": "2026-12-19T22:01:38+00:00",
+      "content_checked": "2026-12-20T04:07:02+00:00",
       "kw_sig": "4f53cda18c2b|8a6f82132dc4d4925b27d508309889557425d23f2334392cf0f6308b600a023e|3. Ledenbrief VNG - Lbr. 26/055 - Vierde nazending Najaars ALV: vier moties met preadviezen|Ingekomen stukken · afgedaan 2027-01-26"
     },
     "10423b1b2173b2d3ebaf9516dd3ff60e7e7203102fa591276550ac55b6a7e200": {
@@ -40776,7 +40777,7 @@
       "excerpt": "Raadsvergadering 14 december 2026 20:00 · agendapunt 2 Benoeming en beëdiging verlenging tijdelijke vervanging raadslid B.F. de Vos-Janssen (2026-61) · Raadsbesluit",
       "missing_count": 0,
       "text_hash": "24a4166a7a9f762bc49ceb866a1f3256d8e3675ef07464be85d550596e9d3350",
-      "content_checked": "2026-12-19T21:47:17+00:00",
+      "content_checked": "2026-12-20T04:06:21+00:00",
       "kw_sig": "4f53cda18c2b|24a4166a7a9f762bc49ceb866a1f3256d8e3675ef07464be85d550596e9d3350|Raadsbesluit verlenging tijdelijke vervanging raadslid B.F. de Vos-Janssen wegens ziekte (2026-61)|Raadsvergadering 14 december 2026 20:00 · agendapunt 2 Benoeming en beëdiging verlenging tijdelijke vervanging raadslid B.F. de Vos-Janssen (2026-61) · Raadsbesluit",
       "changes": [
         {
@@ -40812,7 +40813,7 @@
       "go_seen": true,
       "missing_count": 0,
       "text_hash": "c6f205df68688dbab8534967a8da58d676ddc94dd2a0cd1d95f258eea602bfa4",
-      "content_checked": "2026-12-19T21:47:15+00:00",
+      "content_checked": "2026-12-20T04:06:19+00:00",
       "kw_sig": "4f53cda18c2b|c6f205df68688dbab8534967a8da58d676ddc94dd2a0cd1d95f258eea602bfa4|Technische vraag CDA ten aanzien van de bodemkaart|Technische vragen · portefeuillehouder M.H. ten Have · afgedaan 2026-12-08",
       "changes": [
         {
@@ -40859,7 +40860,7 @@
       "go_seen": true,
       "missing_count": 0,
       "text_hash": "83edac7076f497b8dadf518c01f646cb804166265a2eeabb88f45b0ead896034",
-      "content_checked": "2026-12-19T21:47:13+00:00",
+      "content_checked": "2026-12-20T04:06:16+00:00",
       "kw_sig": "4f53cda18c2b|83edac7076f497b8dadf518c01f646cb804166265a2eeabb88f45b0ead896034|Brief bezwaar Camping De Vest tegen voorgenomen verhoging toeristenbelasting (Geanonimiseerd)|Ingekomen stukken · planning 2026-12-09",
       "changes": [
         {
@@ -41005,7 +41006,7 @@
       "doc_date_label": "vergaderdatum",
       "meeting_title": "Raadsvergadering 14 december 2026 20:00",
       "agendapunt": "2 Benoeming en beëdiging verlenging tijdelijke vervanging raadslid B.F. de Vos-Janssen (2026-61)",
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-20",
       "excerpt": "Raadsvergadering 14 december 2026 20:00 · agendapunt 2 Benoeming en beëdiging verlenging tijdelijke vervanging raadslid B.F. de Vos-Janssen (2026-61) · Raadsbesluit",
       "missing_count": 0,
       "text_hash": "24a4166a7a9f762bc49ceb866a1f3256d8e3675ef07464be85d550596e9d3350",
@@ -42049,7 +42050,7 @@
       "go_seen": true,
       "missing_count": 0,
       "text_hash": "f577f246c5ad5c0022c8e5719fb3bd0513065b07506f87fbecde96735c9f9c0d",
-      "content_checked": "2026-12-19T21:47:18+00:00",
+      "content_checked": "2026-12-20T04:06:23+00:00",
       "kw_sig": "4f53cda18c2b|f577f246c5ad5c0022c8e5719fb3bd0513065b07506f87fbecde96735c9f9c0d|Brief Veiligheidsregio NHN - Besluitvorming oprichting en deelname stichting KCR2|Ingekomen stukken · afgedaan 2026-12-07"
     },
     "523100444369c7ea5b282d2fb2e82957c279c6d843599eb14ff1c3f62dd2daad": {
@@ -42072,7 +42073,7 @@
       "go_seen": true,
       "missing_count": 0,
       "text_hash": "a35be748275ffa69f323c470f6351ddfc872e07066c8c90d07e5956f1704c7ae",
-      "content_checked": "2026-12-19T21:47:14+00:00",
+      "content_checked": "2026-12-20T04:06:18+00:00",
       "kw_sig": "4f53cda18c2b|a35be748275ffa69f323c470f6351ddfc872e07066c8c90d07e5956f1704c7ae|Uitnodiging nieuwjaarsreceptie gemeente Drechterland|Ingekomen stukken · afgedaan 2026-12-07"
     },
     "e177a624f28f398f97d351df6e84c31839eeef4f238642b21bd23d0f56fe3674": {
@@ -42164,7 +42165,7 @@
       "doc_date_label": "vergaderdatum",
       "meeting_title": "Raadsvergadering 14 december 2026 20:00",
       "agendapunt": "6 Nota grondbeleid (2026-57)",
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-20",
       "excerpt": "Raadsvergadering 14 december 2026 20:00 · agendapunt 6 Nota grondbeleid (2026-57) · Vragen van raadsleden · ook in 1 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "cd66ca4c0f5b1f2d5a3a7c1eb2d324b9f6b89946ec42f4e3b9420bf80904306e",
@@ -42460,7 +42461,7 @@
       "doc_date_label": "vergaderdatum",
       "meeting_title": "Raadsvergadering 14 december 2026 20:00",
       "agendapunt": "4 Vaststelling besluitenlijst van de openbare raadsvergadering van 23 november 2026",
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-20",
       "excerpt": "Raadsvergadering 14 december 2026 20:00 · agendapunt 4 Vaststelling besluitenlijst van de openbare raadsvergadering van 23 november 2026 · Besluitenlijst · ook in 1 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "3642c3a9b68790b1196977d4804f9dda6802ad0c99de549a05ab87d7426ff1cb",
@@ -43960,11 +43961,11 @@
       "doc_date_label": "vergaderdatum",
       "meeting_title": "Raadsvergadering 14 december 2026 20:00",
       "agendapunt": "2 Benoeming en beëdiging verlenging tijdelijke vervanging raadslid B.F. de Vos-Janssen (2026-61)",
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-20",
       "excerpt": "Raadsvergadering 14 december 2026 20:00 · agendapunt 2 Benoeming en beëdiging verlenging tijdelijke vervanging raadslid B.F. de Vos-Janssen (2026-61) · Raadsvoorstel",
       "missing_count": 0,
       "text_hash": "5454888a2724d962060962eb67d709caa1456c3d3d3eb01211e078cb94ec006a",
-      "content_checked": "2026-12-19T21:47:16+00:00",
+      "content_checked": "2026-12-20T04:06:20+00:00",
       "kw_sig": "4f53cda18c2b|5454888a2724d962060962eb67d709caa1456c3d3d3eb01211e078cb94ec006a|Raadsvoorstel Verlenging tijdelijke vervanging B.F. de Vos-Janssen (2026-61)|Raadsvergadering 14 december 2026 20:00 · agendapunt 2 Benoeming en beëdiging verlenging tijdelijke vervanging raadslid B.F. de Vos-Janssen (2026-61) · Raadsvoorstel"
     },
     "e22b64b7005108beed204568c8ed6472575ad54ef37ec43ffc7376c02c7ffb64": {
@@ -43991,11 +43992,11 @@
       "doc_date_label": "vergaderdatum",
       "meeting_title": "Raadsvergadering 14 december 2026 20:00",
       "agendapunt": "2 Benoeming en beëdiging verlenging tijdelijke vervanging raadslid B.F. de Vos-Janssen (2026-61)",
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-20",
       "excerpt": "Raadsvergadering 14 december 2026 20:00 · agendapunt 2 Benoeming en beëdiging verlenging tijdelijke vervanging raadslid B.F. de Vos-Janssen (2026-61) · Brief",
       "missing_count": 0,
       "file_hash": "11e28f9f7c566604fcef53a2269970720d5540bdc17b1c4d7f13747d7f464cf4",
-      "content_checked": "2026-12-19T21:47:17+00:00",
+      "content_checked": "2026-12-20T04:06:22+00:00",
       "kw_sig": "4f53cda18c2b||Besluit tijdelijk ontslag B.F. de Vos-Janssen brief aan raad|Raadsvergadering 14 december 2026 20:00 · agendapunt 2 Benoeming en beëdiging verlenging tijdelijke vervanging raadslid B.F. de Vos-Janssen (2026-61) · Brief"
     },
     "753e005d59a7d0a3836de58c5eec622a235ea3b117aa67286f9bfe46e1ec99cf": {
@@ -44027,11 +44028,11 @@
       "doc_date_label": "vergaderdatum",
       "meeting_title": "Raadsvergadering 14 december 2026 20:00",
       "agendapunt": "5 Vaststelling besluitenlijst Rondetafelgesprekken van 30 november 2026",
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-20",
       "excerpt": "Raadsvergadering 14 december 2026 20:00 · agendapunt 5 Vaststelling besluitenlijst Rondetafelgesprekken van 30 november 2026 · Besluitenlijst · ook in 1 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "c3fa4d94768f0627ffef6612e417d1f712fdc3b56d4e71d598f4f8b555aed424",
-      "content_checked": "2026-12-19T21:47:19+00:00",
+      "content_checked": "2026-12-20T04:06:24+00:00",
       "kw_sig": "4f53cda18c2b|c3fa4d94768f0627ffef6612e417d1f712fdc3b56d4e71d598f4f8b555aed424|Besluitenlijst RTG 30-11-2026|Raadsvergadering 14 december 2026 20:00 · agendapunt 5 Vaststelling besluitenlijst Rondetafelgesprekken van 30 november 2026 · Besluitenlijst · ook in 1 andere vergadering(en)"
     },
     "f7ee74e5d09c5ae1196dc75d7e3127d1dc4406c7dd66569e44a766882af31518": {
@@ -44063,11 +44064,11 @@
       "doc_date_label": "vergaderdatum",
       "meeting_title": "Raadsvergadering 14 december 2026 20:00",
       "agendapunt": "7 Nota grondbeleid (2026-57)",
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-20",
       "excerpt": "Raadsvergadering 14 december 2026 20:00 · agendapunt 7 Nota grondbeleid (2026-57) · Vragen van raadsleden · ook in 1 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "4a8608fe11979747a43ecd36f6cdffcea17c0ee10ab0a5cb81ed23f3704ed21f",
-      "content_checked": "2026-12-19T21:47:20+00:00",
+      "content_checked": "2026-12-20T04:06:25+00:00",
       "kw_sig": "4f53cda18c2b|4a8608fe11979747a43ecd36f6cdffcea17c0ee10ab0a5cb81ed23f3704ed21f|Beantwoording Toezegging RTG 30-11-2026, cluster 1 Nota Grondbeleid|Raadsvergadering 14 december 2026 20:00 · agendapunt 7 Nota grondbeleid (2026-57) · Vragen van raadsleden · ook in 1 andere vergadering(en)"
     },
     "e16961584dbbbe3f120d4c7b678f44bbd5e2d002e5f7f100ca95fdbb365806e4": {
@@ -44519,7 +44520,7 @@
       "doc_date_label": "vergaderdatum",
       "meeting_title": "Raadsvergadering 14 december 2026 20:00",
       "agendapunt": "6 Actualisatie Nota bodembeheer, bodemkwaliteitskaart en bodemfunctieklassekaart (2026-54)",
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-20",
       "excerpt": "Raadsvergadering 14 december 2026 20:00 · agendapunt 6 Actualisatie Nota bodembeheer, bodemkwaliteitskaart en bodemfunctieklassekaart (2026-54) · Raadsvoorstel · ook in 6 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "e132a755d25de5b9adb4d6224583adf474b6f0b9dd363b8588438ed1c0b11e7f",
@@ -44580,7 +44581,7 @@
       "doc_date_label": "vergaderdatum",
       "meeting_title": "Raadsvergadering 14 december 2026 20:00",
       "agendapunt": "6 Actualisatie Nota bodembeheer, bodemkwaliteitskaart en bodemfunctieklassekaart (2026-54)",
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-20",
       "excerpt": "Raadsvergadering 14 december 2026 20:00 · agendapunt 6 Actualisatie Nota bodembeheer, bodemkwaliteitskaart en bodemfunctieklassekaart (2026-54) · Raadsbesluit · ook in 6 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "9165d582bac73bb8f94efda59a18648413740ec540b29b07a3d792d62f2b8579",
@@ -44641,7 +44642,7 @@
       "doc_date_label": "vergaderdatum",
       "meeting_title": "Raadsvergadering 14 december 2026 20:00",
       "agendapunt": "6 Actualisatie Nota bodembeheer, bodemkwaliteitskaart en bodemfunctieklassekaart (2026-54)",
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-20",
       "excerpt": "Raadsvergadering 14 december 2026 20:00 · agendapunt 6 Actualisatie Nota bodembeheer, bodemkwaliteitskaart en bodemfunctieklassekaart (2026-54) · Overige bijlagen · ook in 6 andere vergadering(en)",
       "missing_count": 0,
       "file_hash": "groot|inline; filename=\"B2-Handreiking-bodembeheer-regio-Noord-Holland.pdf\"|6a5f12a2a81b45cb300af2ad3020400f17ae3c7a172c14634a3288727de01a5d",
@@ -44677,7 +44678,7 @@
       "doc_date_label": "vergaderdatum",
       "meeting_title": "Raadsvergadering 14 december 2026 20:00",
       "agendapunt": "7 Nota grondbeleid (2026-57)",
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-20",
       "excerpt": "Raadsvergadering 14 december 2026 20:00 · agendapunt 7 Nota grondbeleid (2026-57) · Nota · ook in 1 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "10933fd47d5ac16535aba76ede79dc938c4853e69adaef713009e0fc9c34a77c",
@@ -44713,7 +44714,7 @@
       "doc_date_label": "vergaderdatum",
       "meeting_title": "Raadsvergadering 14 december 2026 20:00",
       "agendapunt": "7 Nota grondbeleid (2026-57)",
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-20",
       "excerpt": "Raadsvergadering 14 december 2026 20:00 · agendapunt 7 Nota grondbeleid (2026-57) · Overig · ook in 1 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "18a56338c6544750c99408ac7066c5cca63542bc3a94e4b80e28ee56f4573b41",
@@ -46243,7 +46244,7 @@
       "excerpt": "Raadsvergadering 15 december 2026 20:00 · agendapunt 14 Spoeddebat n.a.v. provinciaal oordeel vastgestelde begroting 10 november 2026 · Raadsstukken · ook in 1 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "036c092bd3837a6d40b5b09a6efc1f10773cde415f4de392ec97c7a4b8b783ad",
-      "content_checked": "2026-12-19T22:01:30+00:00",
+      "content_checked": "2026-12-20T04:06:54+00:00",
       "kw_sig": "4f53cda18c2b|036c092bd3837a6d40b5b09a6efc1f10773cde415f4de392ec97c7a4b8b783ad|Aanvraag spoeddebat|Raadsvergadering 15 december 2026 20:00 · agendapunt 14 Spoeddebat n.a.v. provinciaal oordeel vastgestelde begroting 10 november 2026 · Raadsstukken · ook in 1 andere vergadering(en)"
     },
     "ecdc581426fcf75d89538fdab78f5ef8ee0755ff1d2e1682dedb770d1271adb7": {
@@ -74401,7 +74402,7 @@
       "kind": "vergadering",
       "doc_date": "2026-12-03",
       "doc_date_label": "vergaderdatum",
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-20",
       "kw_sig": "4f53cda18c2b||Verdiepende sessie 3 december 2026 20:00|"
     },
     "db7ea51ec71bfb2f3455e1865256500ddb26bd9ebd5486f5b021b3ee5fe7265d": {
@@ -102110,7 +102111,7 @@
       "kind": "vergadering",
       "doc_date": "2026-11-09",
       "doc_date_label": "vergaderdatum",
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-20",
       "kw_sig": "4f53cda18c2b||Rondetafelgesprekken 9 november 2026 20:00|"
     },
     "7d510b13288751222d86de388c9c361a33c5e496dc5375b7060553efdb8caa46": {
@@ -109540,7 +109541,7 @@
       "kind": "vergadering",
       "doc_date": "2026-10-29",
       "doc_date_label": "vergaderdatum",
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-20",
       "kw_sig": "4f53cda18c2b||Themabijeenkomst 29 oktober 2026 20:00|"
     },
     "5d69c118e2d763b2627291857704ba7ea1f33d97b66d191a8bbad5314414693d": {
@@ -109567,7 +109568,7 @@
       "doc_date_label": "vergaderdatum",
       "meeting_title": "Raadsvergadering 26 oktober 2026 20:00",
       "agendapunt": "2 Vragenkwartiertje",
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-20",
       "excerpt": "Raadsvergadering 26 oktober 2026 20:00 · agendapunt 2 Vragenkwartiertje · Overige bijlagen",
       "kw_sig": "4f53cda18c2b|8561190f3f63402da4d98507bbacc9a021d1c3dce72eaec0d585739a41e5f6c2|Vragenkwartier 26 oktober 2026 (definitief)|Raadsvergadering 26 oktober 2026 20:00 · agendapunt 2 Vragenkwartiertje · Overige bijlagen",
       "missing_count": 0,
@@ -109598,7 +109599,7 @@
       "doc_date_label": "vergaderdatum",
       "meeting_title": "Raadsvergadering 26 oktober 2026 20:00",
       "agendapunt": "2 Vragenkwartiertje",
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-20",
       "excerpt": "Raadsvergadering 26 oktober 2026 20:00 · agendapunt 2 Vragenkwartiertje · Overige bijlagen",
       "kw_sig": "4f53cda18c2b||Screentshot 1|Raadsvergadering 26 oktober 2026 20:00 · agendapunt 2 Vragenkwartiertje · Overige bijlagen",
       "missing_count": 0,
@@ -109629,7 +109630,7 @@
       "doc_date_label": "vergaderdatum",
       "meeting_title": "Raadsvergadering 26 oktober 2026 20:00",
       "agendapunt": "2 Vragenkwartiertje",
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-20",
       "excerpt": "Raadsvergadering 26 oktober 2026 20:00 · agendapunt 2 Vragenkwartiertje · Overige bijlagen",
       "kw_sig": "4f53cda18c2b||Screenshot2|Raadsvergadering 26 oktober 2026 20:00 · agendapunt 2 Vragenkwartiertje · Overige bijlagen",
       "missing_count": 0,
@@ -109660,7 +109661,7 @@
       "doc_date_label": "vergaderdatum",
       "meeting_title": "Raadsvergadering 26 oktober 2026 20:00",
       "agendapunt": "3 Vaststelling besluitenlijst van de openbare raadsvergadering van 21 september 2026",
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-20",
       "excerpt": "Raadsvergadering 26 oktober 2026 20:00 · agendapunt 3 Vaststelling besluitenlijst van de openbare raadsvergadering van 21 september 2026 · Besluitenlijst",
       "kw_sig": "4f53cda18c2b|d79568ae2173182d8d35b1bba3d3f19c684e8184220056964f3280c6b3af414b|Besluitenlijst openbare raadsvergadering 21 september 2026|Raadsvergadering 26 oktober 2026 20:00 · agendapunt 3 Vaststelling besluitenlijst van de openbare raadsvergadering van 21 september 2026 · Besluitenlijst",
       "missing_count": 0,
@@ -109691,7 +109692,7 @@
       "doc_date_label": "vergaderdatum",
       "meeting_title": "Raadsvergadering 26 oktober 2026 20:00",
       "agendapunt": "4 Vaststelling besluitenlijst Rondetafelgesprekken van 5 oktober 2026",
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-20",
       "excerpt": "Raadsvergadering 26 oktober 2026 20:00 · agendapunt 4 Vaststelling besluitenlijst Rondetafelgesprekken van 5 oktober 2026 · Besluitenlijst",
       "kw_sig": "4f53cda18c2b|11920958bed5ff605a509d340849ca6c84bf53697a4699983a49b0dc7a936de6|Besluitenlijst Cluster 1 RTG 5 oktober 2026|Raadsvergadering 26 oktober 2026 20:00 · agendapunt 4 Vaststelling besluitenlijst Rondetafelgesprekken van 5 oktober 2026 · Besluitenlijst",
       "missing_count": 0,
@@ -109722,7 +109723,7 @@
       "doc_date_label": "vergaderdatum",
       "meeting_title": "Raadsvergadering 26 oktober 2026 20:00",
       "agendapunt": "5 Herhuisvesting JGZ locaties Drechterland (2026-39)",
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-20",
       "excerpt": "Raadsvergadering 26 oktober 2026 20:00 · agendapunt 5 Herhuisvesting JGZ locaties Drechterland (2026-39) · Raadsvoorstel",
       "kw_sig": "4f53cda18c2b|a290790e785b4c4247b15e82329a2b34679626d2a439a0727940482e82bd7e8e|Raadsvoorstel JGZ-huisvesting GGD HN Drechterland (2026-39)|Raadsvergadering 26 oktober 2026 20:00 · agendapunt 5 Herhuisvesting JGZ locaties Drechterland (2026-39) · Raadsvoorstel",
       "missing_count": 0,
@@ -109753,7 +109754,7 @@
       "doc_date_label": "vergaderdatum",
       "meeting_title": "Raadsvergadering 26 oktober 2026 20:00",
       "agendapunt": "5 Herhuisvesting JGZ locaties Drechterland (2026-39)",
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-20",
       "excerpt": "Raadsvergadering 26 oktober 2026 20:00 · agendapunt 5 Herhuisvesting JGZ locaties Drechterland (2026-39) · Raadsbesluit",
       "kw_sig": "4f53cda18c2b|607a6af45cbeef87c64cd283293596c316c233cd4c6ae8637a03a30d5fa3010c|Raadsbesluit Herhuisvesting GGD-locaties Drechterland (2026-39)|Raadsvergadering 26 oktober 2026 20:00 · agendapunt 5 Herhuisvesting JGZ locaties Drechterland (2026-39) · Raadsbesluit",
       "missing_count": 0,
@@ -109784,7 +109785,7 @@
       "doc_date_label": "vergaderdatum",
       "meeting_title": "Raadsvergadering 26 oktober 2026 20:00",
       "agendapunt": "5 Herhuisvesting JGZ locaties Drechterland (2026-39)",
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-20",
       "excerpt": "Raadsvergadering 26 oktober 2026 20:00 · agendapunt 5 Herhuisvesting JGZ locaties Drechterland (2026-39) · Overige bijlagen",
       "kw_sig": "4f53cda18c2b|6b17c53c9a40c1798e01a5ccb9f77df55e7b84d6ceeda4e92faec943bf59b306|2. Advies Adviesraad Samenleving Drechterland|Raadsvergadering 26 oktober 2026 20:00 · agendapunt 5 Herhuisvesting JGZ locaties Drechterland (2026-39) · Overige bijlagen",
       "missing_count": 0,
@@ -109815,7 +109816,7 @@
       "doc_date_label": "vergaderdatum",
       "meeting_title": "Raadsvergadering 26 oktober 2026 20:00",
       "agendapunt": "5 Herhuisvesting JGZ locaties Drechterland (2026-39)",
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-20",
       "excerpt": "Raadsvergadering 26 oktober 2026 20:00 · agendapunt 5 Herhuisvesting JGZ locaties Drechterland (2026-39) · Overige bijlagen",
       "kw_sig": "4f53cda18c2b|3ad5fc706bcf67e745b84e17b06d11f757fa06d2384856d7a02ecd4c05fa8b66|3. Reactie op Advies van de Adviesraad Samenleving Drechterland|Raadsvergadering 26 oktober 2026 20:00 · agendapunt 5 Herhuisvesting JGZ locaties Drechterland (2026-39) · Overige bijlagen",
       "missing_count": 0,
@@ -109846,7 +109847,7 @@
       "doc_date_label": "vergaderdatum",
       "meeting_title": "Raadsvergadering 26 oktober 2026 20:00",
       "agendapunt": "5 Herhuisvesting JGZ locaties Drechterland (2026-39)",
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-20",
       "excerpt": "Raadsvergadering 26 oktober 2026 20:00 · agendapunt 5 Herhuisvesting JGZ locaties Drechterland (2026-39) · Overige bijlagen",
       "kw_sig": "4f53cda18c2b|a0dc050624b934642a4128e6d977a94439ce64c3f0763811ef451ecffd14ff52|4. Rapport peiling inwoners herhuisvesting Drechterland|Raadsvergadering 26 oktober 2026 20:00 · agendapunt 5 Herhuisvesting JGZ locaties Drechterland (2026-39) · Overige bijlagen",
       "missing_count": 0,
@@ -109877,7 +109878,7 @@
       "doc_date_label": "vergaderdatum",
       "meeting_title": "Raadsvergadering 26 oktober 2026 20:00",
       "agendapunt": "5 Herhuisvesting JGZ locaties Drechterland (2026-39)",
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-20",
       "excerpt": "Raadsvergadering 26 oktober 2026 20:00 · agendapunt 5 Herhuisvesting JGZ locaties Drechterland (2026-39) · Overige bijlagen",
       "kw_sig": "4f53cda18c2b|0da84baaa10fdc855b7f6043d3abc30b3fb45913c6b44fe7b324476105f9c7ef|5. Programma van Eisen (PvE) GGD HN|Raadsvergadering 26 oktober 2026 20:00 · agendapunt 5 Herhuisvesting JGZ locaties Drechterland (2026-39) · Overige bijlagen",
       "missing_count": 0,
@@ -109908,7 +109909,7 @@
       "doc_date_label": "vergaderdatum",
       "meeting_title": "Raadsvergadering 26 oktober 2026 20:00",
       "agendapunt": "5 Herhuisvesting JGZ locaties Drechterland (2026-39)",
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-20",
       "excerpt": "Raadsvergadering 26 oktober 2026 20:00 · agendapunt 5 Herhuisvesting JGZ locaties Drechterland (2026-39) · Overige bijlagen",
       "kw_sig": "4f53cda18c2b|bb86055d149959855f1e41d5617101db397d51f0db671f6aea990684423eb548|6. Memo GGD HN JGZ-Huivesting Vastgoed|Raadsvergadering 26 oktober 2026 20:00 · agendapunt 5 Herhuisvesting JGZ locaties Drechterland (2026-39) · Overige bijlagen",
       "missing_count": 0,
@@ -109939,7 +109940,7 @@
       "doc_date_label": "vergaderdatum",
       "meeting_title": "Raadsvergadering 26 oktober 2026 20:00",
       "agendapunt": "5 Herhuisvesting JGZ locaties Drechterland (2026-39)",
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-20",
       "excerpt": "Raadsvergadering 26 oktober 2026 20:00 · agendapunt 5 Herhuisvesting JGZ locaties Drechterland (2026-39) · Overige bijlagen",
       "kw_sig": "4f53cda18c2b|6ebd4197814a833ad57c89939f19735f8534ba4e1740d28301a8cd0cd1ee1c03|7. 20260420 JGZ relatieschema|Raadsvergadering 26 oktober 2026 20:00 · agendapunt 5 Herhuisvesting JGZ locaties Drechterland (2026-39) · Overige bijlagen",
       "missing_count": 0,
@@ -109970,7 +109971,7 @@
       "doc_date_label": "vergaderdatum",
       "meeting_title": "Raadsvergadering 26 oktober 2026 20:00",
       "agendapunt": "5 Herhuisvesting JGZ locaties Drechterland (2026-39)",
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-20",
       "excerpt": "Raadsvergadering 26 oktober 2026 20:00 · agendapunt 5 Herhuisvesting JGZ locaties Drechterland (2026-39) · Overige bijlagen",
       "kw_sig": "4f53cda18c2b|7429237133be365b2dd6542124930e2fede45fe62a30453839a032573e48990f|8. Strategisch vastgoedplan|Raadsvergadering 26 oktober 2026 20:00 · agendapunt 5 Herhuisvesting JGZ locaties Drechterland (2026-39) · Overige bijlagen",
       "missing_count": 0,
@@ -110002,7 +110003,7 @@
       "doc_date_label": "vergaderdatum",
       "meeting_title": "Raadsvergadering 26 oktober 2026 20:00",
       "agendapunt": "5 Herhuisvesting JGZ locaties Drechterland (2026-39)",
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-20",
       "excerpt": "Raadsvergadering 26 oktober 2026 20:00 · agendapunt 5 Herhuisvesting JGZ locaties Drechterland (2026-39) · Amendement",
       "kw_sig": "4f53cda18c2b||Amendement CDA - behoud JGZ binnen Drechterland (VERWORPEN)|Raadsvergadering 26 oktober 2026 20:00 · agendapunt 5 Herhuisvesting JGZ locaties Drechterland (2026-39) · Amendement",
       "missing_count": 0,
@@ -110034,7 +110035,7 @@
       "doc_date_label": "vergaderdatum",
       "meeting_title": "Raadsvergadering 26 oktober 2026 20:00",
       "agendapunt": "5 Herhuisvesting JGZ locaties Drechterland (2026-39)",
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-20",
       "excerpt": "Raadsvergadering 26 oktober 2026 20:00 · agendapunt 5 Herhuisvesting JGZ locaties Drechterland (2026-39) · Amendement",
       "kw_sig": "4f53cda18c2b||Amendement VVD PDL SPD - JGZ locaties (AANGENOMEN)|Raadsvergadering 26 oktober 2026 20:00 · agendapunt 5 Herhuisvesting JGZ locaties Drechterland (2026-39) · Amendement",
       "missing_count": 0,
@@ -110066,7 +110067,7 @@
       "doc_date_label": "vergaderdatum",
       "meeting_title": "Raadsvergadering 26 oktober 2026 20:00",
       "agendapunt": "5 Herhuisvesting JGZ locaties Drechterland (2026-39)",
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-20",
       "excerpt": "Raadsvergadering 26 oktober 2026 20:00 · agendapunt 5 Herhuisvesting JGZ locaties Drechterland (2026-39) · Motie",
       "kw_sig": "4f53cda18c2b||Motie VVD PDL SPD - JGZ locaties (AANGENOMEN)|Raadsvergadering 26 oktober 2026 20:00 · agendapunt 5 Herhuisvesting JGZ locaties Drechterland (2026-39) · Motie",
       "missing_count": 0,
@@ -110098,7 +110099,7 @@
       "doc_date_label": "vergaderdatum",
       "meeting_title": "Raadsvergadering 26 oktober 2026 20:00",
       "agendapunt": "5 Herhuisvesting JGZ locaties Drechterland (2026-39)",
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-20",
       "excerpt": "Raadsvergadering 26 oktober 2026 20:00 · agendapunt 5 Herhuisvesting JGZ locaties Drechterland (2026-39) · Motie",
       "kw_sig": "4f53cda18c2b||Motie GBD - JGZ locaties (VERWORPEN)|Raadsvergadering 26 oktober 2026 20:00 · agendapunt 5 Herhuisvesting JGZ locaties Drechterland (2026-39) · Motie",
       "missing_count": 0,
@@ -110130,7 +110131,7 @@
       "doc_date_label": "vergaderdatum",
       "meeting_title": "Raadsvergadering 26 oktober 2026 20:00",
       "agendapunt": "6 Moties vreemd aan de orde: motie Stikstof",
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-20",
       "excerpt": "Raadsvergadering 26 oktober 2026 20:00 · agendapunt 6 Moties vreemd aan de orde: motie Stikstof · Motie",
       "kw_sig": "4f53cda18c2b|61c9d247381a0b82adf2fce3e594ba6b0694220a1dd4b33386647aaa4d8b6a72|Definitieve motie Stikstof (INGETROKKEN)|Raadsvergadering 26 oktober 2026 20:00 · agendapunt 6 Moties vreemd aan de orde: motie Stikstof · Motie",
       "missing_count": 0,
@@ -110161,7 +110162,7 @@
       "doc_date_label": "vergaderdatum",
       "meeting_title": "Raadsvergadering 26 oktober 2026 20:00",
       "agendapunt": "6 Moties vreemd aan de orde: motie Stikstof",
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-20",
       "excerpt": "Raadsvergadering 26 oktober 2026 20:00 · agendapunt 6 Moties vreemd aan de orde: motie Stikstof · Brief",
       "kw_sig": "4f53cda18c2b|1d638e9ecdf7e6796881d4735717f973ab81aa9502fca425ad0d72e85f2dbd1e|Brf_CDA_Landelijke stikstofaanpak ruimte voor landbouw en natuur|Raadsvergadering 26 oktober 2026 20:00 · agendapunt 6 Moties vreemd aan de orde: motie Stikstof · Brief",
       "missing_count": 0,
@@ -110197,7 +110198,7 @@
       "doc_date_label": "vergaderdatum",
       "meeting_title": "Rondetafelgesprekken 5 oktober 2026 20:00",
       "agendapunt": "1 Vaststelling TAM-IMRO Omgevingsplan afwaardering bedrijventerrein De Wijzend (2026-41)",
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-20",
       "excerpt": "Rondetafelgesprekken 5 oktober 2026 20:00 · agendapunt 1 Vaststelling TAM-IMRO Omgevingsplan afwaardering bedrijventerrein De Wijzend (2026-41) · Raadsvoorstel · ook in 1 andere vergadering(en)",
       "kw_sig": "4f53cda18c2b|af3e4a147a0db1ce19fcc7400aeacf8db92315e8da2a9c2071cb7d83b5e68a84|RV TAM-IMRO afwaardering bedrijventerrein de Wijzend (2026-41)|Rondetafelgesprekken 5 oktober 2026 20:00 · agendapunt 1 Vaststelling TAM-IMRO Omgevingsplan afwaardering bedrijventerrein De Wijzend (2026-41) · Raadsvoorstel · ook in 1 andere vergadering(en)",
       "missing_count": 0,
@@ -110233,7 +110234,7 @@
       "doc_date_label": "vergaderdatum",
       "meeting_title": "Rondetafelgesprekken 5 oktober 2026 20:00",
       "agendapunt": "1 Vaststelling TAM-IMRO Omgevingsplan afwaardering bedrijventerrein De Wijzend (2026-41)",
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-20",
       "excerpt": "Rondetafelgesprekken 5 oktober 2026 20:00 · agendapunt 1 Vaststelling TAM-IMRO Omgevingsplan afwaardering bedrijventerrein De Wijzend (2026-41) · Raadsbesluit · ook in 1 andere vergadering(en)",
       "kw_sig": "4f53cda18c2b|9dc0564211df04045daefdf60e954d4eddb54e72a3bddb1fcbcb7356d81fdf22|RB TAM-IMRO afwaardering bedrijventerrein de Wijzend (2026-41)|Rondetafelgesprekken 5 oktober 2026 20:00 · agendapunt 1 Vaststelling TAM-IMRO Omgevingsplan afwaardering bedrijventerrein De Wijzend (2026-41) · Raadsbesluit · ook in 1 andere vergadering(en)",
       "missing_count": 0,
@@ -110269,7 +110270,7 @@
       "doc_date_label": "vergaderdatum",
       "meeting_title": "Rondetafelgesprekken 5 oktober 2026 20:00",
       "agendapunt": "1 Vaststelling TAM-IMRO Omgevingsplan afwaardering bedrijventerrein De Wijzend (2026-41)",
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-20",
       "excerpt": "Rondetafelgesprekken 5 oktober 2026 20:00 · agendapunt 1 Vaststelling TAM-IMRO Omgevingsplan afwaardering bedrijventerrein De Wijzend (2026-41) · Overige bijlagen · ook in 1 andere vergadering(en)",
       "kw_sig": "4f53cda18c2b|96cb13b07b7d6671fd9bf09715f55de57f93cab3747f8787bcbb0d42acf23ef1|B1 Plankaart TAM-IMRO Omgevingsplan De Wijzend|Rondetafelgesprekken 5 oktober 2026 20:00 · agendapunt 1 Vaststelling TAM-IMRO Omgevingsplan afwaardering bedrijventerrein De Wijzend (2026-41) · Overige bijlagen · ook in 1 andere vergadering(en)",
       "missing_count": 0,
@@ -110305,7 +110306,7 @@
       "doc_date_label": "vergaderdatum",
       "meeting_title": "Rondetafelgesprekken 5 oktober 2026 20:00",
       "agendapunt": "1 Vaststelling TAM-IMRO Omgevingsplan afwaardering bedrijventerrein De Wijzend (2026-41)",
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-20",
       "excerpt": "Rondetafelgesprekken 5 oktober 2026 20:00 · agendapunt 1 Vaststelling TAM-IMRO Omgevingsplan afwaardering bedrijventerrein De Wijzend (2026-41) · Overige bijlagen · ook in 1 andere vergadering(en)",
       "kw_sig": "4f53cda18c2b|b188eb882e903e4f90842a4e5cd5d2bf83b3f62a1da2cffd12e04ba8c2bb63d4|B2 Toelichting-regels TAM-Omgevingsplan De Wijzend|Rondetafelgesprekken 5 oktober 2026 20:00 · agendapunt 1 Vaststelling TAM-IMRO Omgevingsplan afwaardering bedrijventerrein De Wijzend (2026-41) · Overige bijlagen · ook in 1 andere vergadering(en)",
       "missing_count": 0,
@@ -110341,7 +110342,7 @@
       "doc_date_label": "vergaderdatum",
       "meeting_title": "Rondetafelgesprekken 5 oktober 2026 20:00",
       "agendapunt": "1 Vaststelling TAM-IMRO Omgevingsplan afwaardering bedrijventerrein De Wijzend (2026-41)",
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-20",
       "excerpt": "Rondetafelgesprekken 5 oktober 2026 20:00 · agendapunt 1 Vaststelling TAM-IMRO Omgevingsplan afwaardering bedrijventerrein De Wijzend (2026-41) · Overige bijlagen · ook in 1 andere vergadering(en)",
       "kw_sig": "4f53cda18c2b|0e6cd6a1407e97305fae0028c13d68adb635e0f270e08f7b1f29a5570401eeee|B3 Publicatie TAM-IMRO Omgevingsplan De Wijzend|Rondetafelgesprekken 5 oktober 2026 20:00 · agendapunt 1 Vaststelling TAM-IMRO Omgevingsplan afwaardering bedrijventerrein De Wijzend (2026-41) · Overige bijlagen · ook in 1 andere vergadering(en)",
       "missing_count": 0,
@@ -110377,7 +110378,7 @@
       "doc_date_label": "vergaderdatum",
       "meeting_title": "Rondetafelgesprekken 5 oktober 2026 20:00",
       "agendapunt": "1 Vaststelling TAM-IMRO Omgevingsplan afwaardering bedrijventerrein De Wijzend (2026-41)",
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-20",
       "excerpt": "Rondetafelgesprekken 5 oktober 2026 20:00 · agendapunt 1 Vaststelling TAM-IMRO Omgevingsplan afwaardering bedrijventerrein De Wijzend (2026-41) · Overige bijlagen · ook in 1 andere vergadering(en)",
       "kw_sig": "4f53cda18c2b|291d96d625ccd06e1f8375f60fe233f744865a791545cfdcdf413c265534a903|B4 Nota van Beantwoording zienswijzen De Wijzend geanonimiseerd|Rondetafelgesprekken 5 oktober 2026 20:00 · agendapunt 1 Vaststelling TAM-IMRO Omgevingsplan afwaardering bedrijventerrein De Wijzend (2026-41) · Overige bijlagen · ook in 1 andere vergadering(en)",
       "missing_count": 0,
@@ -110413,7 +110414,7 @@
       "doc_date_label": "vergaderdatum",
       "meeting_title": "Rondetafelgesprekken 5 oktober 2026 20:00",
       "agendapunt": "2 Vaststellen verordening Computerregeling gemeente Drechterland (2026-47)",
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-20",
       "excerpt": "Rondetafelgesprekken 5 oktober 2026 20:00 · agendapunt 2 Vaststellen verordening Computerregeling gemeente Drechterland (2026-47) · Raadsvoorstel · ook in 1 andere vergadering(en)",
       "kw_sig": "4f53cda18c2b|21b606fecf204c6fd1d5ecef2ac82eb05d8781c8442415859bc7e79f9539e7c5|Raadsvoorstel vaststellen verordening Computerregeling Drechterland(2026-47)|Rondetafelgesprekken 5 oktober 2026 20:00 · agendapunt 2 Vaststellen verordening Computerregeling gemeente Drechterland (2026-47) · Raadsvoorstel · ook in 1 andere vergadering(en)",
       "missing_count": 0,
@@ -110449,7 +110450,7 @@
       "doc_date_label": "vergaderdatum",
       "meeting_title": "Rondetafelgesprekken 5 oktober 2026 20:00",
       "agendapunt": "2 Vaststellen verordening Computerregeling gemeente Drechterland (2026-47)",
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-20",
       "excerpt": "Rondetafelgesprekken 5 oktober 2026 20:00 · agendapunt 2 Vaststellen verordening Computerregeling gemeente Drechterland (2026-47) · Raadsbesluit · ook in 1 andere vergadering(en)",
       "kw_sig": "4f53cda18c2b|7097f482307f9153eaa59b3c5ceaa705113486babf21c9ebfd7cc8b08537d420|Raadsbesluit vaststellen verordening Computerregeling Drechterland (2026-47)|Rondetafelgesprekken 5 oktober 2026 20:00 · agendapunt 2 Vaststellen verordening Computerregeling gemeente Drechterland (2026-47) · Raadsbesluit · ook in 1 andere vergadering(en)",
       "missing_count": 0,
@@ -110485,7 +110486,7 @@
       "doc_date_label": "vergaderdatum",
       "meeting_title": "Rondetafelgesprekken 5 oktober 2026 20:00",
       "agendapunt": "2 Vaststellen verordening Computerregeling gemeente Drechterland (2026-47)",
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-20",
       "excerpt": "Rondetafelgesprekken 5 oktober 2026 20:00 · agendapunt 2 Vaststellen verordening Computerregeling gemeente Drechterland (2026-47) · Overige bijlagen · ook in 1 andere vergadering(en)",
       "kw_sig": "4f53cda18c2b|4d7b673681f8e981b07bcd75518c9153688a69bae1b86cde3e079b74ff3967fa|DTL advies Adviesraad Samenleving computerregeling|Rondetafelgesprekken 5 oktober 2026 20:00 · agendapunt 2 Vaststellen verordening Computerregeling gemeente Drechterland (2026-47) · Overige bijlagen · ook in 1 andere vergadering(en)",
       "missing_count": 0,
@@ -110521,7 +110522,7 @@
       "doc_date_label": "vergaderdatum",
       "meeting_title": "Rondetafelgesprekken 5 oktober 2026 20:00",
       "agendapunt": "2 Vaststellen verordening Computerregeling gemeente Drechterland (2026-47)",
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-20",
       "excerpt": "Rondetafelgesprekken 5 oktober 2026 20:00 · agendapunt 2 Vaststellen verordening Computerregeling gemeente Drechterland (2026-47) · Overige bijlagen · ook in 1 andere vergadering(en)",
       "kw_sig": "4f53cda18c2b|73f2c822115e462b969e5042093fd86da72e68b77a619aa5239212c176972623|DTL Reactie op advies Adviesraad Samenleving|Rondetafelgesprekken 5 oktober 2026 20:00 · agendapunt 2 Vaststellen verordening Computerregeling gemeente Drechterland (2026-47) · Overige bijlagen · ook in 1 andere vergadering(en)",
       "missing_count": 0,
@@ -110557,7 +110558,7 @@
       "doc_date_label": "vergaderdatum",
       "meeting_title": "Rondetafelgesprekken 5 oktober 2026 20:00",
       "agendapunt": "2 Vaststellen verordening Computerregeling gemeente Drechterland (2026-47)",
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-20",
       "excerpt": "Rondetafelgesprekken 5 oktober 2026 20:00 · agendapunt 2 Vaststellen verordening Computerregeling gemeente Drechterland (2026-47) · Overige bijlagen · ook in 1 andere vergadering(en)",
       "kw_sig": "4f53cda18c2b|764585dcf47590fd8ba6c252a7c598fb5371e89616d71de62f0868485a51e82d|DTL Beleidsregel Computerregeling 2022 gemeente Drechterland|Rondetafelgesprekken 5 oktober 2026 20:00 · agendapunt 2 Vaststellen verordening Computerregeling gemeente Drechterland (2026-47) · Overige bijlagen · ook in 1 andere vergadering(en)",
       "missing_count": 0,
@@ -110593,7 +110594,7 @@
       "doc_date_label": "vergaderdatum",
       "meeting_title": "Rondetafelgesprekken 5 oktober 2026 20:00",
       "agendapunt": "3 Benoeming lid Raad van Toezicht Stichting Openbaar Onderwijs Present (2026-46)",
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-20",
       "excerpt": "Rondetafelgesprekken 5 oktober 2026 20:00 · agendapunt 3 Benoeming lid Raad van Toezicht Stichting Openbaar Onderwijs Present (2026-46) · Raadsvoorstel · ook in 1 andere vergadering(en)",
       "kw_sig": "4f53cda18c2b|c96e58533e5a417729a847b2145f63c94a30c1402ec73236917142ec9697896e|RV Benoeming lid RvT Present (2026-46)|Rondetafelgesprekken 5 oktober 2026 20:00 · agendapunt 3 Benoeming lid Raad van Toezicht Stichting Openbaar Onderwijs Present (2026-46) · Raadsvoorstel · ook in 1 andere vergadering(en)",
       "missing_count": 0,
@@ -110629,7 +110630,7 @@
       "doc_date_label": "vergaderdatum",
       "meeting_title": "Rondetafelgesprekken 5 oktober 2026 20:00",
       "agendapunt": "3 Benoeming lid Raad van Toezicht Stichting Openbaar Onderwijs Present (2026-46)",
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-20",
       "excerpt": "Rondetafelgesprekken 5 oktober 2026 20:00 · agendapunt 3 Benoeming lid Raad van Toezicht Stichting Openbaar Onderwijs Present (2026-46) · Raadsbesluit · ook in 1 andere vergadering(en)",
       "kw_sig": "4f53cda18c2b|35973012e1a74c8fcc3a16c337d4e05dc47c12cbb650fe2026bc3bb973bee734|RB Benoeming lid Rvt Present (2026-46)|Rondetafelgesprekken 5 oktober 2026 20:00 · agendapunt 3 Benoeming lid Raad van Toezicht Stichting Openbaar Onderwijs Present (2026-46) · Raadsbesluit · ook in 1 andere vergadering(en)",
       "missing_count": 0,
@@ -110665,7 +110666,7 @@
       "doc_date_label": "vergaderdatum",
       "meeting_title": "Rondetafelgesprekken 5 oktober 2026 20:00",
       "agendapunt": "3 Benoeming lid Raad van Toezicht Stichting Openbaar Onderwijs Present (2026-46)",
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-20",
       "excerpt": "Rondetafelgesprekken 5 oktober 2026 20:00 · agendapunt 3 Benoeming lid Raad van Toezicht Stichting Openbaar Onderwijs Present (2026-46) · Overige bijlagen · ook in 1 andere vergadering(en)",
       "kw_sig": "4f53cda18c2b||4.1 Voordracht benoeming lid RvT Present|Rondetafelgesprekken 5 oktober 2026 20:00 · agendapunt 3 Benoeming lid Raad van Toezicht Stichting Openbaar Onderwijs Present (2026-46) · Overige bijlagen · ook in 1 andere vergadering(en)",
       "missing_count": 0,
@@ -110701,7 +110702,7 @@
       "doc_date_label": "vergaderdatum",
       "meeting_title": "Rondetafelgesprekken 5 oktober 2026 20:00",
       "agendapunt": "3 Benoeming lid Raad van Toezicht Stichting Openbaar Onderwijs Present (2026-46)",
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-20",
       "excerpt": "Rondetafelgesprekken 5 oktober 2026 20:00 · agendapunt 3 Benoeming lid Raad van Toezicht Stichting Openbaar Onderwijs Present (2026-46) · Overige bijlagen · ook in 1 andere vergadering(en)",
       "kw_sig": "4f53cda18c2b|8221b46c62e0a394cc748a76b512916b1e7049f37cf0cbe5f9452c8edf6e69d4|4.1 Profiel lid Raad van Toezicht Stichting Openbaar Onderwijs Present|Rondetafelgesprekken 5 oktober 2026 20:00 · agendapunt 3 Benoeming lid Raad van Toezicht Stichting Openbaar Onderwijs Present (2026-46) · Overige bijlagen · ook in 1 andere vergadering(en)",
       "missing_count": 0,
@@ -110739,7 +110740,7 @@
       "kind": "vergadering",
       "doc_date": "2026-10-26",
       "doc_date_label": "vergaderdatum",
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-20",
       "kw_sig": "4f53cda18c2b||Raadsvergadering 26 oktober 2026 20:00|"
     },
     "672e9bcb31a53ecdb1f54f8147dcd98131559ea64fc8b694aa6c49e85e8e0050": {
@@ -122844,61 +122845,51 @@
   "status": {
     "stedebroec": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-20T03:45:39+00:00",
+        "checked": "2026-12-20T04:01:15+00:00",
         "ok": true,
         "count": 35,
         "new": 0,
         "note": "Laatste 30 dagen: 35 van 35 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Nieuws": {
-        "checked": "2026-12-20T03:45:41+00:00",
-        "ok": true,
-        "count": 61,
-        "new": 0,
-        "note": "De Actueel-pagina van stedebroec.nl (de nieuwste berichten, met datum). De RSS-feed van de gemeente is leeg.",
-        "error": null
+        "checked": "2026-12-20T04:02:45+00:00",
+        "ok": false,
+        "error": "HTTPSConnectionPool(host='www.stedebroec.nl', port=443): Max retries exceeded with url: /actueel/ (Caused by NewConnectionError(\"HTTPSConnection(host='www.stedebroec.nl', port=443): Failed to establish a new connection: [Errno 101] Network is unreach"
       },
       "In de media": {
-        "checked": "2026-12-20T03:45:43+00:00",
-        "ok": true,
-        "count": 13,
-        "new": 0,
-        "note": "Google Nieuws, artikelen van de laatste 3 dagen over Stede Broec, Bovenkarspel, Grootebroek, Lutjebroek. Telt mee als de plaats in de kop staat, of als een regionaal medium hem in de tekst noemt."
+        "checked": "2026-12-20T04:02:50+00:00",
+        "ok": false,
+        "error": "Google Nieuws gaf HTTP 503; 2 uur pauze"
       }
     },
     "enkhuizen": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-20T03:45:44+00:00",
+        "checked": "2026-12-20T04:02:52+00:00",
         "ok": true,
         "count": 107,
         "new": 0,
         "note": "Laatste 30 dagen: 107 van 107 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Raadsstukken": {
-        "checked": "2026-12-20T03:45:58+00:00",
+        "checked": "2026-12-20T04:02:52+00:00",
         "ok": true,
-        "count": 1,
+        "count": 0,
         "new": 0,
         "error": null,
-        "note": "gemeenteraad.enkhuizen.nl (GO. vergaderen). 1 vergaderpagina's bijgewerkt, 15 vergaderingen tussen 2026-10-21 en 2027-02-03, 127 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
+        "note": "gemeenteraad.enkhuizen.nl (GO. vergaderen). 0 vergaderpagina's bijgewerkt, 15 vergaderingen tussen 2026-10-21 en 2027-02-03, 127 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
       },
       "Nieuws": {
-        "checked": "2026-12-20T03:46:06+00:00",
-        "ok": true,
-        "count": 59,
-        "new": 0,
-        "note": "De Actueel-pagina van enkhuizen.nl (de nieuwste berichten, met datum). De RSS-feed van de gemeente is leeg.",
-        "error": null
+        "checked": "2026-12-20T04:04:29+00:00",
+        "ok": false,
+        "error": "HTTPSConnectionPool(host='www.enkhuizen.nl', port=443): Max retries exceeded with url: /actueel/ (Caused by NewConnectionError(\"HTTPSConnection(host='www.enkhuizen.nl', port=443): Failed to establish a new connection: [Errno 101] Network is unreachab"
       },
       "In de media": {
-        "checked": "2026-12-20T03:46:07+00:00",
+        "checked": "2026-12-20T04:04:29+00:00",
         "ok": true,
-        "count": 21,
-        "new": 1,
-        "note": "Google Nieuws, artikelen van de laatste 3 dagen over Enkhuizen. Telt mee als de plaats in de kop staat, of als een regionaal medium hem in de tekst noemt."
+        "note": "Google Nieuws even overgeslagen (te veel verzoeken); straks weer."
       },
       "Raadsinstrumenten": {
-        "checked": "2026-12-20T03:46:04+00:00",
+        "checked": "2026-12-20T04:02:59+00:00",
         "ok": true,
         "count": 60,
         "new": 0,
@@ -122908,37 +122899,32 @@
     },
     "drechterland": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-20T03:46:07+00:00",
+        "checked": "2026-12-20T04:04:31+00:00",
         "ok": true,
         "count": 53,
         "new": 0,
         "note": "Laatste 30 dagen: 53 van 53 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Raadsstukken": {
-        "checked": "2026-12-20T03:46:26+00:00",
+        "checked": "2026-12-20T04:04:38+00:00",
         "ok": true,
-        "count": 4,
+        "count": 5,
         "new": 0,
         "error": null,
-        "note": "gemeenteraad.drechterland.nl (GO. vergaderen). 4 vergaderpagina's bijgewerkt, 14 vergaderingen tussen 2026-10-21 en 2027-02-03, 180 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
+        "note": "gemeenteraad.drechterland.nl (GO. vergaderen). 5 vergaderpagina's bijgewerkt, 14 vergaderingen tussen 2026-10-21 en 2027-02-03, 180 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
       },
       "Nieuws": {
-        "checked": "2026-12-20T03:46:33+00:00",
-        "ok": true,
-        "count": 64,
-        "new": 0,
-        "note": "De Actueel-pagina van drechterland.nl (de nieuwste berichten, met datum). De RSS-feed van de gemeente is leeg.",
-        "error": null
+        "checked": "2026-12-20T04:06:14+00:00",
+        "ok": false,
+        "error": "HTTPSConnectionPool(host='www.drechterland.nl', port=443): Max retries exceeded with url: /actueel/ (Caused by NewConnectionError(\"HTTPSConnection(host='www.drechterland.nl', port=443): Failed to establish a new connection: [Errno 101] Network is unr"
       },
       "In de media": {
-        "checked": "2026-12-20T03:46:36+00:00",
+        "checked": "2026-12-20T04:06:14+00:00",
         "ok": true,
-        "count": 10,
-        "new": 0,
-        "note": "Google Nieuws, artikelen van de laatste 3 dagen over Drechterland, Hem, Hoogkarspel, Oosterblokker, Oosterleek, Schellinkhout, Venhuizen, Westwoud, Wijdenes. Telt mee als de plaats in de kop staat, of als een regionaal medium hem in de tekst noemt."
+        "note": "Google Nieuws even overgeslagen (te veel verzoeken); straks weer."
       },
       "Raadsinstrumenten": {
-        "checked": "2026-12-20T03:46:31+00:00",
+        "checked": "2026-12-20T04:04:44+00:00",
         "ok": true,
         "count": 58,
         "new": 0,
@@ -122956,25 +122942,25 @@
         "note": "open.overheid.nl (Woo-publicaties, laatste 45 dagen): alles wat de drie gemeenten openbaar maken, plus documenten van andere overheden met een van de plaatsen in titel of omschrijving. Eén keer per uur."
       },
       "Termijn raadsvragen": {
-        "checked": "2026-12-20T03:46:45+00:00",
+        "checked": "2026-12-20T04:06:14+00:00",
         "ok": true,
         "count": 0,
         "note": "0 raadsvragen staan langer open dan de termijn uit het reglement van orde (Medemblik en Opmeer: 30 dagen). Een uitstelbericht aan de vragensteller is in het portaal niet te zien."
       },
       "Documentcontrole": {
-        "checked": "2026-12-20T03:46:56+00:00",
-        "ok": true,
-        "count": 10,
-        "errors": 0,
-        "note": "10 documenten gecontroleerd (0 pdf), 855 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
+        "checked": "2026-12-20T04:08:43+00:00",
+        "ok": false,
+        "count": 41,
+        "errors": 1,
+        "note": "41 documenten gecontroleerd (14 pdf), 855 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer. 6 pdf zonder tekst deze run."
       },
       "Trefwoorden": {
-        "checked": "2026-12-20T03:46:56+00:00",
+        "checked": "2026-12-20T04:08:43+00:00",
         "ok": true,
         "note": "Nog geen trefwoorden ingesteld (trefwoorden.txt). Deze run 0 stukken doorzocht, 0 nieuwe treffer(s). Gezocht wordt in titel, omschrijving en de volledige tekst van pdf’s, pagina’s en bijlagen."
       },
       "Meldingen": {
-        "checked": "2026-12-20T03:46:56+00:00",
+        "checked": "2026-12-20T04:08:43+00:00",
         "ok": true,
         "note": "Pushmeldingen niet ingesteld (geheim NTFY_TOPIC ontbreekt). Dagelijkse e-mail niet ingesteld (geheimen MAIL_USER en MAIL_APP_PASSWORD ontbreken).",
         "error": null
@@ -122998,7 +122984,7 @@
       }
     },
     "media": {
-      "pause_until": "2026-12-20T03:30:58+00:00"
+      "pause_until": "2026-12-20T06:02:45+00:00"
     },
     "go_meetings": {
       "/Vergaderingen/Raadsvergadering/2026/23-juni/20:00": {
@@ -123348,7 +123334,7 @@
         "tijd": "20:00"
       },
       "/Vergaderingen/Raadsvergadering/2026/26-oktober/20:00": {
-        "checked": "2026-12-19T21:46:32+00:00",
+        "checked": "2026-12-20T04:04:36+00:00",
         "gemeente": "drechterland",
         "type": "Raadsvergadering",
         "date": "2026-10-26",
@@ -123377,7 +123363,7 @@
         "agenda": []
       },
       "/Vergaderingen/Themabijeenkomst/2026/29-oktober/20:00": {
-        "checked": "2026-12-19T21:46:33+00:00",
+        "checked": "2026-12-20T04:04:37+00:00",
         "gemeente": "drechterland",
         "type": "Themabijeenkomst",
         "date": "2026-10-29",
@@ -123542,7 +123528,7 @@
         "tijd": "20:00"
       },
       "/Vergaderingen/Raadsvergadering/2026/14-december/20:00": {
-        "checked": "2026-12-19T21:46:29+00:00",
+        "checked": "2026-12-20T04:04:33+00:00",
         "gemeente": "drechterland",
         "type": "Raadsvergadering",
         "date": "2026-12-14",
@@ -123599,7 +123585,7 @@
         "tijd": "19:00"
       },
       "/Vergaderingen/Rondetafelgesprekken/2026/09-november/20:00": {
-        "checked": "2026-12-19T21:46:31+00:00",
+        "checked": "2026-12-20T04:04:34+00:00",
         "gemeente": "drechterland",
         "type": "Rondetafelgesprekken",
         "date": "2026-11-09",
@@ -123641,7 +123627,7 @@
         ]
       },
       "/Vergaderingen/Verdiepende-sessie/2026/03-december/20:00": {
-        "checked": "2026-12-19T22:01:17+00:00",
+        "checked": "2026-12-20T04:04:38+00:00",
         "gemeente": "drechterland",
         "type": "Verdiepende sessie",
         "date": "2026-12-03",
