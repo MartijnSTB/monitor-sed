@@ -5,6 +5,172 @@
     "stedebroec"
   ],
   "items": {
+    "2a6a013ba2d2850b5bd3dfe8c71563463d672662cc7d9f9108190075e835667b": {
+      "title": "VERKEERSBESLUIT instellen gehandicaptenparkeerplaats op kenteken Pennekamplaan te Oosterblokker",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-593986.html",
+      "source": "Officiele bekendmakingen (KOOP)",
+      "gemeente": "drechterland",
+      "first_seen": "2026-12-21T08:16:03+00:00",
+      "updated": "2026-12-21T08:16:03+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "koop_version": "1|2026-12-21",
+      "geo": [
+        52.668375,
+        5.113428
+      ],
+      "geo_src": "KOOP",
+      "koop_dates": {
+        "available": "2026-12-21",
+        "issued": null,
+        "date": "2026-12-21"
+      },
+      "doc_date": "2026-12-21",
+      "doc_date_label": "publicatiedatum (KOOP)",
+      "publication_date": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "koop_type": "verkeersbesluit of -mededeling",
+      "locatie": "Punt 1",
+      "publicatie": "Gemeenteblad",
+      "excerpt": "Officiele bekendmaking; publicatiedatum (KOOP): 2026-12-21",
+      "published_at_tried": true,
+      "kw_sig": "4f53cda18c2b||VERKEERSBESLUIT instellen gehandicaptenparkeerplaats op kenteken Pennekamplaan te Oosterblokker|Officiele bekendmaking; publicatiedatum (KOOP): 2026-12-21"
+    },
+    "5880a49e98103096dbe3d32cc433c9a8e3239bcc359de986c770443633b7deca": {
+      "title": "Kennisgeving ontvangst aanvraag Omgevingsvergunning, Koggeweg 12A, 1606MN Venhuizen",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-592855.html",
+      "source": "Officiele bekendmakingen (KOOP)",
+      "gemeente": "drechterland",
+      "first_seen": "2026-12-21T08:16:03+00:00",
+      "updated": "2026-12-21T08:16:03+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "koop_version": "1|2026-12-21",
+      "koop_dates": {
+        "available": "2026-12-21",
+        "issued": null,
+        "date": "2026-12-21"
+      },
+      "doc_date": "2026-12-21",
+      "doc_date_label": "publicatiedatum (KOOP)",
+      "publication_date": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "koop_type": "omgevingsvergunning",
+      "locatie": "Koggeweg 12A, 1606MN Venhuizen",
+      "publicatie": "Gemeenteblad",
+      "excerpt": "Betreft: Aanvraag op locatie Koggeweg 12A, 1606MN Venhuizen",
+      "published_at_tried": true,
+      "geo_tried": true,
+      "geo": [
+        52.661256,
+        5.220689
+      ],
+      "geo_src": "PDOK",
+      "plaats": "Venhuizen",
+      "kw_sig": "4f53cda18c2b||Kennisgeving ontvangst aanvraag Omgevingsvergunning, Koggeweg 12A, 1606MN Venhuizen|Betreft: Aanvraag op locatie Koggeweg 12A, 1606MN Venhuizen"
+    },
+    "ba141439f5d0a2d5104673316d961ad95495b114371bd1e3cc4085faed2d517c": {
+      "title": "Kennisgeving besluit op aanvraag, Karseboomstraat 2, 1601KP Enkhuizen",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-592975.html",
+      "source": "Officiele bekendmakingen (KOOP)",
+      "gemeente": "enkhuizen",
+      "first_seen": "2026-12-21T08:15:40+00:00",
+      "updated": "2026-12-21T08:15:40+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "koop_version": "1|2026-12-21",
+      "koop_dates": {
+        "available": "2026-12-21",
+        "issued": null,
+        "date": "2026-12-21"
+      },
+      "doc_date": "2026-12-21",
+      "doc_date_label": "publicatiedatum (KOOP)",
+      "publication_date": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "koop_type": "omgevingsvergunning",
+      "locatie": "Karseboomstraat 2, 1601KP Enkhuizen",
+      "publicatie": "Gemeenteblad",
+      "excerpt": "Betreft: Beschikking op aanvraag op locatie Karseboomstraat 2, 1601KP Enkhuizen",
+      "published_at_tried": true,
+      "geo_tried": true,
+      "geo": [
+        52.702012,
+        5.295109
+      ],
+      "geo_src": "PDOK",
+      "plaats": "Enkhuizen",
+      "kw_sig": "4f53cda18c2b||Kennisgeving besluit op aanvraag, Karseboomstraat 2, 1601KP Enkhuizen|Betreft: Beschikking op aanvraag op locatie Karseboomstraat 2, 1601KP Enkhuizen"
+    },
+    "fc499358eeda7d666279d2b2b9cec754cfa02577572773eb9784224b56555601": {
+      "title": "Kennisgeving besluit op aanvraag, Breedstraat 120, 1601KG Enkhuizen",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-593531.html",
+      "source": "Officiele bekendmakingen (KOOP)",
+      "gemeente": "enkhuizen",
+      "first_seen": "2026-12-21T08:15:40+00:00",
+      "updated": "2026-12-21T08:15:40+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "koop_version": "1|2026-12-21",
+      "koop_dates": {
+        "available": "2026-12-21",
+        "issued": null,
+        "date": "2026-12-21"
+      },
+      "doc_date": "2026-12-21",
+      "doc_date_label": "publicatiedatum (KOOP)",
+      "publication_date": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "koop_type": "omgevingsvergunning",
+      "locatie": "Breedstraat 120, 1601KG Enkhuizen",
+      "publicatie": "Gemeenteblad",
+      "excerpt": "Betreft: Beschikking op aanvraag op locatie Breedstraat 120, 1601KG Enkhuizen",
+      "published_at_tried": true,
+      "geo_tried": true,
+      "geo": [
+        52.701822,
+        5.294512
+      ],
+      "geo_src": "PDOK",
+      "plaats": "Enkhuizen",
+      "kw_sig": "4f53cda18c2b||Kennisgeving besluit op aanvraag, Breedstraat 120, 1601KG Enkhuizen|Betreft: Beschikking op aanvraag op locatie Breedstraat 120, 1601KG Enkhuizen"
+    },
+    "363fbf06cc7ab21a59ac85658de9a3e13e61da72537849e89596c0180702f7ac": {
+      "title": "Kennisgeving ontvangst aanvraag Omgevingsvergunning, De Gouw 11a, 1611BS Bovenkarspel",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-592890.html",
+      "source": "Officiele bekendmakingen (KOOP)",
+      "gemeente": "stedebroec",
+      "first_seen": "2026-12-21T08:15:38+00:00",
+      "updated": "2026-12-21T08:15:38+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "koop_version": "1|2026-12-21",
+      "geo": [
+        52.707745,
+        5.254494
+      ],
+      "geo_src": "KOOP",
+      "koop_dates": {
+        "available": "2026-12-21",
+        "issued": null,
+        "date": "2026-12-21"
+      },
+      "doc_date": "2026-12-21",
+      "doc_date_label": "publicatiedatum (KOOP)",
+      "publication_date": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "koop_type": "omgevingsvergunning",
+      "locatie": "De Gouw 11a, 1611BS Bovenkarspel",
+      "publicatie": "Gemeenteblad",
+      "excerpt": "Betreft: Aanvraag op locatie De Gouw 11a, 1611BS Bovenkarspel",
+      "published_at_tried": true,
+      "kw_sig": "4f53cda18c2b||Kennisgeving ontvangst aanvraag Omgevingsvergunning, De Gouw 11a, 1611BS Bovenkarspel|Betreft: Aanvraag op locatie De Gouw 11a, 1611BS Bovenkarspel"
+    },
     "35e4cf4e6c9a456d545881811de877bacb382fb879653d466a017892c6d6e79e": {
       "title": "Schriftelijke vragen SP - grondkwaliteit bloemenbuurt",
       "url": "https://gemeenteraad.enkhuizen.nl/Overzichten/stukken/Schriftelijke-vragen-SP-grondkwaliteit-bloemenbuurt/",
@@ -37833,7 +37999,7 @@
       "excerpt": "Raadsvergadering 15 december 2026 20:00 · agendapunt 4 Vaststelling van de besluitenlijst gemeenteraad · Besluitenlijst · ook in 1 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "1545af2915ca2458c7182e6cfa080d172a585741e0558e6617126adc88862865",
-      "content_checked": "2026-12-21T02:16:28+00:00",
+      "content_checked": "2026-12-21T08:16:29+00:00",
       "kw_sig": "4f53cda18c2b|1545af2915ca2458c7182e6cfa080d172a585741e0558e6617126adc88862865|2026-11-10 Besluitenlijst raadsvergadering|Raadsvergadering 15 december 2026 20:00 · agendapunt 4 Vaststelling van de besluitenlijst gemeenteraad · Besluitenlijst · ook in 1 andere vergadering(en)",
       "changes": [
         {
@@ -123657,55 +123823,57 @@
   "status": {
     "stedebroec": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-21T08:01:10+00:00",
+        "checked": "2026-12-21T08:15:38+00:00",
         "ok": true,
-        "count": 33,
-        "new": 0,
-        "note": "Laatste 30 dagen: 33 van 33 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
+        "count": 34,
+        "new": 1,
+        "note": "Laatste 30 dagen: 34 van 34 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Nieuws": {
-        "checked": "2026-12-21T08:02:40+00:00",
-        "ok": false,
-        "error": "HTTPSConnectionPool(host='www.stedebroec.nl', port=443): Max retries exceeded with url: /actueel/ (Caused by NewConnectionError(\"HTTPSConnection(host='www.stedebroec.nl', port=443): Failed to establish a new connection: [Errno 101] Network is unreach"
+        "checked": "2026-12-21T08:15:40+00:00",
+        "ok": true,
+        "count": 61,
+        "new": 0,
+        "note": "De Actueel-pagina van stedebroec.nl (de nieuwste berichten, met datum). De RSS-feed van de gemeente is leeg.",
+        "error": null
       },
       "In de media": {
-        "checked": "2026-12-21T08:02:41+00:00",
+        "checked": "2026-12-21T08:15:40+00:00",
         "ok": true,
-        "count": 11,
-        "new": 1,
-        "note": "Google Nieuws, artikelen van de laatste 3 dagen over Stede Broec, Bovenkarspel, Grootebroek, Lutjebroek. Telt mee als de plaats in de kop staat, of als een regionaal medium hem in de tekst noemt."
+        "note": "Google Nieuws even overgeslagen (te veel verzoeken); straks weer."
       }
     },
     "enkhuizen": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-21T08:02:43+00:00",
+        "checked": "2026-12-21T08:15:40+00:00",
         "ok": true,
-        "count": 101,
-        "new": 0,
-        "note": "Laatste 30 dagen: 101 van 101 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
+        "count": 103,
+        "new": 2,
+        "note": "Laatste 30 dagen: 103 van 103 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Raadsstukken": {
-        "checked": "2026-12-21T08:02:44+00:00",
+        "checked": "2026-12-21T08:15:56+00:00",
         "ok": true,
-        "count": 1,
+        "count": 2,
         "new": 0,
         "error": null,
-        "note": "gemeenteraad.enkhuizen.nl (GO. vergaderen). 1 vergaderpagina's bijgewerkt, 15 vergaderingen tussen 2026-10-22 en 2027-02-04, 127 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
+        "note": "gemeenteraad.enkhuizen.nl (GO. vergaderen). 2 vergaderpagina's bijgewerkt, 15 vergaderingen tussen 2026-10-22 en 2027-02-04, 127 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
       },
       "Nieuws": {
-        "checked": "2026-12-21T08:04:21+00:00",
-        "ok": false,
-        "error": "HTTPSConnectionPool(host='www.enkhuizen.nl', port=443): Max retries exceeded with url: /actueel/ (Caused by NewConnectionError(\"HTTPSConnection(host='www.enkhuizen.nl', port=443): Failed to establish a new connection: [Errno 101] Network is unreachab"
+        "checked": "2026-12-21T08:16:03+00:00",
+        "ok": true,
+        "count": 59,
+        "new": 0,
+        "note": "De Actueel-pagina van enkhuizen.nl (de nieuwste berichten, met datum). De RSS-feed van de gemeente is leeg.",
+        "error": null
       },
       "In de media": {
-        "checked": "2026-12-21T08:04:23+00:00",
+        "checked": "2026-12-21T08:16:03+00:00",
         "ok": true,
-        "count": 13,
-        "new": 1,
-        "note": "Google Nieuws, artikelen van de laatste 3 dagen over Enkhuizen. Telt mee als de plaats in de kop staat, of als een regionaal medium hem in de tekst noemt."
+        "note": "Google Nieuws even overgeslagen (te veel verzoeken); straks weer."
       },
       "Raadsinstrumenten": {
-        "checked": "2026-12-21T08:02:51+00:00",
+        "checked": "2026-12-21T08:16:01+00:00",
         "ok": true,
         "count": 60,
         "new": 0,
@@ -123715,32 +123883,35 @@
     },
     "drechterland": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-21T08:04:24+00:00",
+        "checked": "2026-12-21T08:16:03+00:00",
         "ok": true,
-        "count": 49,
-        "new": 0,
-        "note": "Laatste 30 dagen: 49 van 49 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
+        "count": 51,
+        "new": 2,
+        "note": "Laatste 30 dagen: 51 van 51 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Raadsstukken": {
-        "checked": "2026-12-21T08:04:24+00:00",
+        "checked": "2026-12-21T08:16:18+00:00",
         "ok": true,
-        "count": 0,
+        "count": 2,
         "new": 0,
         "error": null,
-        "note": "gemeenteraad.drechterland.nl (GO. vergaderen). 0 vergaderpagina's bijgewerkt, 14 vergaderingen tussen 2026-10-22 en 2027-02-04, 180 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
+        "note": "gemeenteraad.drechterland.nl (GO. vergaderen). 2 vergaderpagina's bijgewerkt, 14 vergaderingen tussen 2026-10-22 en 2027-02-04, 180 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
       },
       "Nieuws": {
-        "checked": "2026-12-21T08:06:00+00:00",
-        "ok": false,
-        "error": "HTTPSConnectionPool(host='www.drechterland.nl', port=443): Max retries exceeded with url: /actueel/ (Caused by NewConnectionError(\"HTTPSConnection(host='www.drechterland.nl', port=443): Failed to establish a new connection: [Errno 101] Network is unr"
+        "checked": "2026-12-21T08:16:25+00:00",
+        "ok": true,
+        "count": 64,
+        "new": 0,
+        "note": "De Actueel-pagina van drechterland.nl (de nieuwste berichten, met datum). De RSS-feed van de gemeente is leeg.",
+        "error": null
       },
       "In de media": {
-        "checked": "2026-12-21T08:06:01+00:00",
-        "ok": false,
-        "error": "Google Nieuws gaf HTTP 429; 2 uur pauze"
+        "checked": "2026-12-21T08:16:25+00:00",
+        "ok": true,
+        "note": "Google Nieuws even overgeslagen (te veel verzoeken); straks weer."
       },
       "Raadsinstrumenten": {
-        "checked": "2026-12-21T08:04:30+00:00",
+        "checked": "2026-12-21T08:16:24+00:00",
         "ok": true,
         "count": 58,
         "new": 0,
@@ -123758,25 +123929,25 @@
         "note": "open.overheid.nl (Woo-publicaties, laatste 45 dagen): alles wat de drie gemeenten openbaar maken, plus documenten van andere overheden met een van de plaatsen in titel of omschrijving. Eén keer per uur."
       },
       "Termijn raadsvragen": {
-        "checked": "2026-12-21T08:06:01+00:00",
+        "checked": "2026-12-21T08:16:25+00:00",
         "ok": true,
         "count": 0,
         "note": "0 raadsvragen staan langer open dan de termijn uit het reglement van orde (Medemblik en Opmeer: 30 dagen). Een uitstelbericht aan de vragensteller is in het portaal niet te zien."
       },
       "Documentcontrole": {
-        "checked": "2026-12-21T08:06:50+00:00",
+        "checked": "2026-12-21T08:16:29+00:00",
         "ok": true,
-        "count": 48,
+        "count": 1,
         "errors": 0,
-        "note": "48 documenten gecontroleerd (6 pdf), 855 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
+        "note": "1 documenten gecontroleerd (1 pdf), 855 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
       },
       "Trefwoorden": {
-        "checked": "2026-12-21T08:06:50+00:00",
+        "checked": "2026-12-21T08:16:29+00:00",
         "ok": true,
         "note": "Nog geen trefwoorden ingesteld (trefwoorden.txt). Deze run 0 stukken doorzocht, 0 nieuwe treffer(s). Gezocht wordt in titel, omschrijving en de volledige tekst van pdf’s, pagina’s en bijlagen."
       },
       "Meldingen": {
-        "checked": "2026-12-21T08:06:50+00:00",
+        "checked": "2026-12-21T08:16:29+00:00",
         "ok": true,
         "note": "Pushmeldingen niet ingesteld (geheim NTFY_TOPIC ontbreekt). Dagelijkse e-mail niet ingesteld (geheimen MAIL_USER en MAIL_APP_PASSWORD ontbreken).",
         "error": null
@@ -124127,7 +124298,7 @@
         "tijd": "20:00"
       },
       "/Vergaderingen/Overige-evenementen/2027/05-januari/20:00": {
-        "checked": "2026-12-21T07:46:23+00:00",
+        "checked": "2026-12-21T08:16:17+00:00",
         "gemeente": "drechterland",
         "type": "Overige evenementen",
         "date": "2027-01-05",
@@ -124461,7 +124632,7 @@
         "agenda": []
       },
       "/Vergaderingen/Rondetafelgesprekken/2027/11-januari/20:00": {
-        "checked": "2026-12-21T07:46:24+00:00",
+        "checked": "2026-12-21T08:16:18+00:00",
         "gemeente": "drechterland",
         "type": "Rondetafelgesprekken",
         "date": "2027-01-11",
@@ -124525,7 +124696,7 @@
         "tijd": "20:00"
       },
       "/Vergaderingen/Commissie-Bestuur-Openbare-Orde-en-Veiligheid-Erfgoed-Grondgebied-BOEG/2027/11-januari/20:00": {
-        "checked": "2026-12-21T07:45:55+00:00",
+        "checked": "2026-12-21T08:15:55+00:00",
         "gemeente": "enkhuizen",
         "type": "Commissie Bestuur Openbare Orde en Veiligheid Erfgoed Grondgebied BOEG",
         "date": "2027-01-11",
@@ -124597,7 +124768,7 @@
         "agenda": []
       },
       "/Vergaderingen/Bijeenkomst-raad/2027/07-januari/19:30": {
-        "checked": "2026-12-21T07:45:56+00:00",
+        "checked": "2026-12-21T08:15:56+00:00",
         "gemeente": "enkhuizen",
         "type": "Bijeenkomst raad",
         "date": "2027-01-07",
@@ -124607,8 +124778,8 @@
       }
     },
     "go_listed": {
-      "enkhuizen": "2026-12-21T07:45:54+00:00",
-      "drechterland": "2026-12-21T07:46:22+00:00"
+      "enkhuizen": "2026-12-21T08:15:54+00:00",
+      "drechterland": "2026-12-21T08:16:17+00:00"
     },
     "elders": {
       "woo": "2026-12-21T07:31:18+00:00"
