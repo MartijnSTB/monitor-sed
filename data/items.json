@@ -5,6 +5,246 @@
     "stedebroec"
   ],
   "items": {
+    "a73aeb7201afb3d5ab3a7142a243372160afc7d09f07caeb0c41bb6c052544c6": {
+      "title": "Voorgenomen verkoop strook gemeentegrond bij Meester Hommesstraat 5 Enkhuizen",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-594766.html",
+      "source": "Officiele bekendmakingen (KOOP)",
+      "gemeente": "enkhuizen",
+      "first_seen": "2026-12-21T08:30:59+00:00",
+      "updated": "2026-12-21T08:30:59+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "koop_version": "1|2026-12-21",
+      "geo": [
+        52.710193,
+        5.283141
+      ],
+      "geo_src": "KOOP",
+      "koop_dates": {
+        "available": "2026-12-21",
+        "issued": null,
+        "date": "2026-12-21"
+      },
+      "doc_date": "2026-12-21",
+      "doc_date_label": "publicatiedatum (KOOP)",
+      "publication_date": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "koop_type": "overige overheidsinformatie",
+      "locatie": null,
+      "publicatie": "Gemeenteblad",
+      "excerpt": "Verkoop grond voor Meester Hommesstraat 5 Enkhuizen",
+      "published_at_tried": true,
+      "published_at": "2026-12-21T09:00+01:00",
+      "published_at_source": "officielebekendmakingen.nl",
+      "kw_sig": "4f53cda18c2b||Voorgenomen verkoop strook gemeentegrond bij Meester Hommesstraat 5 Enkhuizen|Verkoop grond voor Meester Hommesstraat 5 Enkhuizen"
+    },
+    "b724f8962d3982da36690bce998aa5ddaaf91f9f16933e5bef46619e9cc8bdf1": {
+      "title": "Kennisgeving besluit op aanvraag, Westerstraat 130, 1601AM Enkhuizen",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-595568.html",
+      "source": "Officiele bekendmakingen (KOOP)",
+      "gemeente": "enkhuizen",
+      "first_seen": "2026-12-21T08:30:59+00:00",
+      "updated": "2026-12-21T08:30:59+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "koop_version": "1|2026-12-21",
+      "koop_dates": {
+        "available": "2026-12-21",
+        "issued": null,
+        "date": "2026-12-21"
+      },
+      "doc_date": "2026-12-21",
+      "doc_date_label": "publicatiedatum (KOOP)",
+      "publication_date": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "koop_type": "omgevingsvergunning",
+      "locatie": "Westerstraat 130, 1601AM Enkhuizen",
+      "publicatie": "Gemeenteblad",
+      "excerpt": "Betreft: Beschikking op aanvraag op locatie Westerstraat 130, 1601AM Enkhuizen",
+      "published_at_tried": true,
+      "published_at": "2026-12-21T09:00+01:00",
+      "published_at_source": "officielebekendmakingen.nl",
+      "geo_tried": true,
+      "geo": [
+        52.703531,
+        5.287628
+      ],
+      "geo_src": "PDOK",
+      "plaats": "Enkhuizen",
+      "kw_sig": "4f53cda18c2b||Kennisgeving besluit op aanvraag, Westerstraat 130, 1601AM Enkhuizen|Betreft: Beschikking op aanvraag op locatie Westerstraat 130, 1601AM Enkhuizen"
+    },
+    "b3d514f348f82ae00ec70a9c2af58f2d4b2313f5521e01c85848e07a06e39e59": {
+      "title": "Kennisgeving ontvangst aanvraag Omgevingsvergunning, nabij de Donkerstraat te Enkhuizen",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-594760.html",
+      "source": "Officiele bekendmakingen (KOOP)",
+      "gemeente": "enkhuizen",
+      "first_seen": "2026-12-21T08:30:59+00:00",
+      "updated": "2026-12-21T08:30:59+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "koop_version": "1|2026-12-21",
+      "koop_dates": {
+        "available": "2026-12-21",
+        "issued": null,
+        "date": "2026-12-21"
+      },
+      "doc_date": "2026-12-21",
+      "doc_date_label": "publicatiedatum (KOOP)",
+      "publication_date": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "koop_type": "omgevingsvergunning",
+      "locatie": "nabij de Donkerstraat te Enkhuizen",
+      "publicatie": "Gemeenteblad",
+      "excerpt": "Betreft: Aanvraag op locatie nabij de Donkerstraat te Enkhuizen",
+      "published_at_tried": true,
+      "published_at": "2026-12-21T09:00+01:00",
+      "published_at_source": "officielebekendmakingen.nl",
+      "geo_tried": true,
+      "kw_sig": "4f53cda18c2b||Kennisgeving ontvangst aanvraag Omgevingsvergunning, nabij de Donkerstraat te Enkhuizen|Betreft: Aanvraag op locatie nabij de Donkerstraat te Enkhuizen"
+    },
+    "a5cb20cf8596cae02413669af37c9349c45cfb3a2c94d0a3bc613b56e3f99ee0": {
+      "title": "Kennisgeving ontvangst aanvraag Omgevingsvergunning, Doelenlaantje 14, 1601NL Enkhuizen",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-594667.html",
+      "source": "Officiele bekendmakingen (KOOP)",
+      "gemeente": "enkhuizen",
+      "first_seen": "2026-12-21T08:30:59+00:00",
+      "updated": "2026-12-21T08:30:59+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "koop_version": "1|2026-12-21",
+      "koop_dates": {
+        "available": "2026-12-21",
+        "issued": null,
+        "date": "2026-12-21"
+      },
+      "doc_date": "2026-12-21",
+      "doc_date_label": "publicatiedatum (KOOP)",
+      "publication_date": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "koop_type": "omgevingsvergunning",
+      "locatie": "Doelenlaantje 14, 1601NL Enkhuizen",
+      "publicatie": "Gemeenteblad",
+      "excerpt": "Betreft: Aanvraag op locatie Doelenlaantje 14, 1601NL Enkhuizen",
+      "published_at_tried": true,
+      "published_at": "2026-12-21T09:00+01:00",
+      "published_at_source": "officielebekendmakingen.nl",
+      "geo_tried": true,
+      "geo": [
+        52.70536,
+        5.28821
+      ],
+      "geo_src": "PDOK",
+      "plaats": "Enkhuizen",
+      "kw_sig": "4f53cda18c2b||Kennisgeving ontvangst aanvraag Omgevingsvergunning, Doelenlaantje 14, 1601NL Enkhuizen|Betreft: Aanvraag op locatie Doelenlaantje 14, 1601NL Enkhuizen"
+    },
+    "afae9b272ef2a5a2703691353a41ec0cb961baf3536ec1d091e5fc9deada5529": {
+      "title": "Kennisgeving ontvangst aanvraag Omgevingsvergunning, Hoenderpad 2, 1601RA Enkhuizen",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-594700.html",
+      "source": "Officiele bekendmakingen (KOOP)",
+      "gemeente": "enkhuizen",
+      "first_seen": "2026-12-21T08:30:59+00:00",
+      "updated": "2026-12-21T08:30:59+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "koop_version": "1|2026-12-21",
+      "koop_dates": {
+        "available": "2026-12-21",
+        "issued": null,
+        "date": "2026-12-21"
+      },
+      "doc_date": "2026-12-21",
+      "doc_date_label": "publicatiedatum (KOOP)",
+      "publication_date": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "koop_type": "omgevingsvergunning",
+      "locatie": "Hoenderpad 2, 1601RA Enkhuizen",
+      "publicatie": "Gemeenteblad",
+      "excerpt": "Betreft: Aanvraag op locatie Hoenderpad 2, 1601RA Enkhuizen",
+      "published_at_tried": true,
+      "published_at": "2026-12-21T09:00+01:00",
+      "published_at_source": "officielebekendmakingen.nl",
+      "geo_tried": true,
+      "geo": [
+        52.705783,
+        5.283737
+      ],
+      "geo_src": "PDOK",
+      "plaats": "Enkhuizen",
+      "kw_sig": "4f53cda18c2b||Kennisgeving ontvangst aanvraag Omgevingsvergunning, Hoenderpad 2, 1601RA Enkhuizen|Betreft: Aanvraag op locatie Hoenderpad 2, 1601RA Enkhuizen"
+    },
+    "f5b76e4247d9ddd16a50634253a8ac310a54eac1bfb758d943bf815250453e3f": {
+      "title": "VERKEERSBESLUIT Hark te Bovenkarspel, opheffen van twee parkeervakken voor het opladen van een elektrisch voertuig",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-595389.html",
+      "source": "Officiele bekendmakingen (KOOP)",
+      "gemeente": "stedebroec",
+      "first_seen": "2026-12-21T08:30:56+00:00",
+      "updated": "2026-12-21T08:30:56+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "koop_version": "1|2026-12-21",
+      "geo": [
+        52.700427,
+        5.247189
+      ],
+      "geo_src": "KOOP",
+      "koop_dates": {
+        "available": "2026-12-21",
+        "issued": null,
+        "date": "2026-12-21"
+      },
+      "doc_date": "2026-12-21",
+      "doc_date_label": "publicatiedatum (KOOP)",
+      "publication_date": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "koop_type": "verkeersbesluit of -mededeling",
+      "locatie": "Punt 1",
+      "publicatie": "Gemeenteblad",
+      "excerpt": "Officiele bekendmaking; publicatiedatum (KOOP): 2026-12-21",
+      "published_at_tried": true,
+      "published_at": "2026-12-21T09:00+01:00",
+      "published_at_source": "officielebekendmakingen.nl",
+      "kw_sig": "4f53cda18c2b||VERKEERSBESLUIT Hark te Bovenkarspel, opheffen van twee parkeervakken voor het opladen van een elektrisch voertuig|Officiele bekendmaking; publicatiedatum (KOOP): 2026-12-21"
+    },
+    "13fe73daa90a4ffc2ec84e1853a2035308e0dd9ae841a539b29f570432453f17": {
+      "title": "VERKEERSBESLUIT Abdij te Grootebroek, aanwijzen van twee parkeervakken voor het opladen van een elektrisch voertuig",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-595543.html",
+      "source": "Officiele bekendmakingen (KOOP)",
+      "gemeente": "stedebroec",
+      "first_seen": "2026-12-21T08:30:56+00:00",
+      "updated": "2026-12-21T08:30:56+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "koop_version": "1|2026-12-21",
+      "geo": [
+        52.691621,
+        5.220922
+      ],
+      "geo_src": "KOOP",
+      "koop_dates": {
+        "available": "2026-12-21",
+        "issued": null,
+        "date": "2026-12-21"
+      },
+      "doc_date": "2026-12-21",
+      "doc_date_label": "publicatiedatum (KOOP)",
+      "publication_date": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "koop_type": "verkeersbesluit of -mededeling",
+      "locatie": "Punt 1",
+      "publicatie": "Gemeenteblad",
+      "excerpt": "Officiele bekendmaking; publicatiedatum (KOOP): 2026-12-21",
+      "published_at_tried": true,
+      "published_at": "2026-12-21T09:00+01:00",
+      "published_at_source": "officielebekendmakingen.nl",
+      "kw_sig": "4f53cda18c2b||VERKEERSBESLUIT Abdij te Grootebroek, aanwijzen van twee parkeervakken voor het opladen van een elektrisch voertuig|Officiele bekendmaking; publicatiedatum (KOOP): 2026-12-21"
+    },
     "2a6a013ba2d2850b5bd3dfe8c71563463d672662cc7d9f9108190075e835667b": {
       "title": "VERKEERSBESLUIT instellen gehandicaptenparkeerplaats op kenteken Pennekamplaan te Oosterblokker",
       "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-593986.html",
@@ -40703,7 +40943,7 @@
       "excerpt": "Raadsvergadering 15 december 2026 20:00 · agendapunt 5 Ingekomen stukken · Raadsbesluit",
       "missing_count": 0,
       "text_hash": "7cfdfa9b3f9b552858dec7436ce29ebd306599fde90a6cd7a3852c44658fd45e",
-      "content_checked": "2026-12-21T02:16:29+00:00",
+      "content_checked": "2026-12-21T08:31:25+00:00",
       "kw_sig": "4f53cda18c2b|7cfdfa9b3f9b552858dec7436ce29ebd306599fde90a6cd7a3852c44658fd45e|Ingekomen stukken 15 december 2026 - raadsBESLUIT|Raadsvergadering 15 december 2026 20:00 · agendapunt 5 Ingekomen stukken · Raadsbesluit"
     },
     "b4d91abda32f8097bdea94089c64abaef298fb724e9682b96234aad4673633c8": {
@@ -123823,14 +124063,14 @@
   "status": {
     "stedebroec": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-21T08:15:38+00:00",
+        "checked": "2026-12-21T08:30:56+00:00",
         "ok": true,
-        "count": 34,
-        "new": 1,
-        "note": "Laatste 30 dagen: 34 van 34 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
+        "count": 36,
+        "new": 2,
+        "note": "Laatste 30 dagen: 36 van 36 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Nieuws": {
-        "checked": "2026-12-21T08:15:40+00:00",
+        "checked": "2026-12-21T08:30:58+00:00",
         "ok": true,
         "count": 61,
         "new": 0,
@@ -123838,29 +124078,29 @@
         "error": null
       },
       "In de media": {
-        "checked": "2026-12-21T08:15:40+00:00",
+        "checked": "2026-12-21T08:30:58+00:00",
         "ok": true,
         "note": "Google Nieuws even overgeslagen (te veel verzoeken); straks weer."
       }
     },
     "enkhuizen": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-21T08:15:40+00:00",
+        "checked": "2026-12-21T08:30:59+00:00",
         "ok": true,
-        "count": 103,
-        "new": 2,
-        "note": "Laatste 30 dagen: 103 van 103 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
+        "count": 108,
+        "new": 5,
+        "note": "Laatste 30 dagen: 108 van 108 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Raadsstukken": {
-        "checked": "2026-12-21T08:15:56+00:00",
+        "checked": "2026-12-21T08:30:59+00:00",
         "ok": true,
-        "count": 2,
+        "count": 0,
         "new": 0,
         "error": null,
-        "note": "gemeenteraad.enkhuizen.nl (GO. vergaderen). 2 vergaderpagina's bijgewerkt, 15 vergaderingen tussen 2026-10-22 en 2027-02-04, 127 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
+        "note": "gemeenteraad.enkhuizen.nl (GO. vergaderen). 0 vergaderpagina's bijgewerkt, 15 vergaderingen tussen 2026-10-22 en 2027-02-04, 127 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
       },
       "Nieuws": {
-        "checked": "2026-12-21T08:16:03+00:00",
+        "checked": "2026-12-21T08:31:08+00:00",
         "ok": true,
         "count": 59,
         "new": 0,
@@ -123868,12 +124108,12 @@
         "error": null
       },
       "In de media": {
-        "checked": "2026-12-21T08:16:03+00:00",
+        "checked": "2026-12-21T08:31:08+00:00",
         "ok": true,
         "note": "Google Nieuws even overgeslagen (te veel verzoeken); straks weer."
       },
       "Raadsinstrumenten": {
-        "checked": "2026-12-21T08:16:01+00:00",
+        "checked": "2026-12-21T08:31:06+00:00",
         "ok": true,
         "count": 60,
         "new": 0,
@@ -123883,22 +124123,22 @@
     },
     "drechterland": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-21T08:16:03+00:00",
+        "checked": "2026-12-21T08:31:08+00:00",
         "ok": true,
         "count": 51,
-        "new": 2,
+        "new": 0,
         "note": "Laatste 30 dagen: 51 van 51 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Raadsstukken": {
-        "checked": "2026-12-21T08:16:18+00:00",
+        "checked": "2026-12-21T08:31:08+00:00",
         "ok": true,
-        "count": 2,
+        "count": 0,
         "new": 0,
         "error": null,
-        "note": "gemeenteraad.drechterland.nl (GO. vergaderen). 2 vergaderpagina's bijgewerkt, 14 vergaderingen tussen 2026-10-22 en 2027-02-04, 180 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
+        "note": "gemeenteraad.drechterland.nl (GO. vergaderen). 0 vergaderpagina's bijgewerkt, 14 vergaderingen tussen 2026-10-22 en 2027-02-04, 180 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
       },
       "Nieuws": {
-        "checked": "2026-12-21T08:16:25+00:00",
+        "checked": "2026-12-21T08:31:16+00:00",
         "ok": true,
         "count": 64,
         "new": 0,
@@ -123906,12 +124146,12 @@
         "error": null
       },
       "In de media": {
-        "checked": "2026-12-21T08:16:25+00:00",
+        "checked": "2026-12-21T08:31:16+00:00",
         "ok": true,
         "note": "Google Nieuws even overgeslagen (te veel verzoeken); straks weer."
       },
       "Raadsinstrumenten": {
-        "checked": "2026-12-21T08:16:24+00:00",
+        "checked": "2026-12-21T08:31:14+00:00",
         "ok": true,
         "count": 58,
         "new": 0,
@@ -123929,25 +124169,25 @@
         "note": "open.overheid.nl (Woo-publicaties, laatste 45 dagen): alles wat de drie gemeenten openbaar maken, plus documenten van andere overheden met een van de plaatsen in titel of omschrijving. Eén keer per uur."
       },
       "Termijn raadsvragen": {
-        "checked": "2026-12-21T08:16:25+00:00",
+        "checked": "2026-12-21T08:31:16+00:00",
         "ok": true,
         "count": 0,
         "note": "0 raadsvragen staan langer open dan de termijn uit het reglement van orde (Medemblik en Opmeer: 30 dagen). Een uitstelbericht aan de vragensteller is in het portaal niet te zien."
       },
       "Documentcontrole": {
-        "checked": "2026-12-21T08:16:29+00:00",
+        "checked": "2026-12-21T08:31:25+00:00",
         "ok": true,
         "count": 1,
         "errors": 0,
         "note": "1 documenten gecontroleerd (1 pdf), 855 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
       },
       "Trefwoorden": {
-        "checked": "2026-12-21T08:16:29+00:00",
+        "checked": "2026-12-21T08:31:25+00:00",
         "ok": true,
         "note": "Nog geen trefwoorden ingesteld (trefwoorden.txt). Deze run 0 stukken doorzocht, 0 nieuwe treffer(s). Gezocht wordt in titel, omschrijving en de volledige tekst van pdf’s, pagina’s en bijlagen."
       },
       "Meldingen": {
-        "checked": "2026-12-21T08:16:29+00:00",
+        "checked": "2026-12-21T08:31:25+00:00",
         "ok": true,
         "note": "Pushmeldingen niet ingesteld (geheim NTFY_TOPIC ontbreekt). Dagelijkse e-mail niet ingesteld (geheimen MAIL_USER en MAIL_APP_PASSWORD ontbreken).",
         "error": null
