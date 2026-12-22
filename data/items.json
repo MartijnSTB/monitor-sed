@@ -5,6 +5,26 @@
     "stedebroec"
   ],
   "items": {
+    "5ff1dac6dbb1c69f0d5e9e2ee6d1edb8fd6effc5f6d801e338dbbb391f7a814e": {
+      "title": "Cameratoezicht op en rondom Koperwiekplein in Enkhuizen met twee jaar verlengd",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPYnlXS1RGTC1idDdNS2tCS2VrQ0c2MmQxMGVPSUJINFV1X0VhMUk0dkZLV1dGa09fR1NFMmZYZEVsSmhELVJfbVNtWUdSeE1nX19UZkhTaTVKMFJxLUUweEhxQ0p5Zm5sMFU0aTJmQTJvOU9KUVo4a0hNeDJVWWNGbzF1QmNESVFhODBWNG03eVM5NlFKUnhmTE4yTGlrVTcyVC16NnJicmx5WDlwa2xEaHN6RWFsaGNuUkg3MXI2bW0tdDBNMWIzczVR?oc=5",
+      "source": "In de media",
+      "gemeente": "enkhuizen",
+      "first_seen": "2026-12-22T15:49:12+00:00",
+      "updated": "2026-12-22T15:49:12+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "kind": "media",
+      "media_bron": "www.rodi.nl",
+      "media_match": "kop",
+      "last_seen": "2026-12-22",
+      "doc_date": "2026-12-22",
+      "doc_date_label": "publicatiedatum",
+      "published_at": "2026-12-22T12:39+01:00",
+      "published_at_source": "Google Nieuws",
+      "kw_sig": "4f53cda18c2b||Cameratoezicht op en rondom Koperwiekplein in Enkhuizen met twee jaar verlengd|"
+    },
     "12384bb26b65f16e63c15cb4792e161c7f35d35fec52c822135189b3875f2be6": {
       "title": "Lever je kerstboom in Drechterland in: de gemeente betaalt je 50 cent per boom",
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQanFla1ZjWGdkLVFfdGphUkpGQWZOeHlJb0tncHhWZEY0aS1YdncyS1liejljQVIxV0tnWnB4NUJsSlI5UUNaNHV6bXFNUEsxMEFLRzFfalJPUXF5OHNxQXJuUnpxMFd5T1JkRlVYeW1icWRfS1lqd2hVdk1tdlpLRUtubzdIMHdISkFPbGczUFA4Y0FGbER1S3FpMmN4dDNPXzd6WWdKMVZUdHVJcGdyb29sLXJkTDI1MmEw?oc=5",
@@ -36,7 +56,7 @@
       "hash": "",
       "revisions": 1,
       "kind": "media",
-      "media_bron": "www.rodi.nl",
+      "media_bron": "Rodi.nl",
       "media_match": "tekst",
       "last_seen": "2026-12-22",
       "doc_date": "2026-12-22",
@@ -125401,55 +125421,55 @@
   "status": {
     "stedebroec": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-22T15:31:14+00:00",
+        "checked": "2026-12-22T15:45:59+00:00",
         "ok": true,
         "count": 36,
         "new": 0,
         "note": "Laatste 30 dagen: 36 van 36 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Nieuws": {
-        "checked": "2026-12-22T15:32:44+00:00",
+        "checked": "2026-12-22T15:47:30+00:00",
         "ok": false,
         "error": "HTTPSConnectionPool(host='www.stedebroec.nl', port=443): Max retries exceeded with url: /actueel/ (Caused by NewConnectionError(\"HTTPSConnection(host='www.stedebroec.nl', port=443): Failed to establish a new connection: [Errno 101] Network is unreach"
       },
       "In de media": {
-        "checked": "2026-12-22T15:32:45+00:00",
+        "checked": "2026-12-22T15:47:31+00:00",
         "ok": true,
         "count": 19,
-        "new": 5,
+        "new": 0,
         "note": "Google Nieuws, artikelen van de laatste 3 dagen over Stede Broec, Bovenkarspel, Grootebroek, Lutjebroek. Telt mee als de plaats in de kop staat, of als een regionaal medium hem in de tekst noemt."
       }
     },
     "enkhuizen": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-22T15:32:47+00:00",
+        "checked": "2026-12-22T15:47:32+00:00",
         "ok": true,
         "count": 112,
         "new": 0,
         "note": "Laatste 30 dagen: 112 van 112 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Raadsstukken": {
-        "checked": "2026-12-22T15:33:09+00:00",
+        "checked": "2026-12-22T15:47:32+00:00",
         "ok": true,
-        "count": 3,
+        "count": 0,
         "new": 0,
         "error": null,
-        "note": "gemeenteraad.enkhuizen.nl (GO. vergaderen). 3 vergaderpagina's bijgewerkt, 15 vergaderingen tussen 2026-10-23 en 2027-02-05, 127 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
+        "note": "gemeenteraad.enkhuizen.nl (GO. vergaderen). 0 vergaderpagina's bijgewerkt, 15 vergaderingen tussen 2026-10-23 en 2027-02-05, 127 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
       },
       "Nieuws": {
-        "checked": "2026-12-22T15:34:48+00:00",
+        "checked": "2026-12-22T15:49:11+00:00",
         "ok": false,
         "error": "HTTPSConnectionPool(host='www.enkhuizen.nl', port=443): Max retries exceeded with url: /actueel/ (Caused by NewConnectionError(\"HTTPSConnection(host='www.enkhuizen.nl', port=443): Failed to establish a new connection: [Errno 101] Network is unreachab"
       },
       "In de media": {
-        "checked": "2026-12-22T15:34:49+00:00",
+        "checked": "2026-12-22T15:49:13+00:00",
         "ok": true,
         "count": 21,
         "new": 1,
         "note": "Google Nieuws, artikelen van de laatste 3 dagen over Enkhuizen. Telt mee als de plaats in de kop staat, of als een regionaal medium hem in de tekst noemt."
       },
       "Raadsinstrumenten": {
-        "checked": "2026-12-22T15:33:17+00:00",
+        "checked": "2026-12-22T15:47:41+00:00",
         "ok": true,
         "count": 60,
         "new": 0,
@@ -125459,34 +125479,34 @@
     },
     "drechterland": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-22T15:34:50+00:00",
+        "checked": "2026-12-22T15:49:14+00:00",
         "ok": true,
         "count": 52,
         "new": 0,
         "note": "Laatste 30 dagen: 52 van 52 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Raadsstukken": {
-        "checked": "2026-12-22T15:35:08+00:00",
+        "checked": "2026-12-22T15:49:14+00:00",
         "ok": true,
-        "count": 2,
+        "count": 0,
         "new": 0,
         "error": null,
-        "note": "gemeenteraad.drechterland.nl (GO. vergaderen). 2 vergaderpagina's bijgewerkt, 14 vergaderingen tussen 2026-10-23 en 2027-02-05, 180 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
+        "note": "gemeenteraad.drechterland.nl (GO. vergaderen). 0 vergaderpagina's bijgewerkt, 14 vergaderingen tussen 2026-10-23 en 2027-02-05, 180 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
       },
       "Nieuws": {
-        "checked": "2026-12-22T15:36:45+00:00",
+        "checked": "2026-12-22T15:50:51+00:00",
         "ok": false,
         "error": "HTTPSConnectionPool(host='www.drechterland.nl', port=443): Max retries exceeded with url: /actueel/ (Caused by NewConnectionError(\"HTTPSConnection(host='www.drechterland.nl', port=443): Failed to establish a new connection: [Errno 101] Network is unr"
       },
       "In de media": {
-        "checked": "2026-12-22T15:36:47+00:00",
+        "checked": "2026-12-22T15:50:53+00:00",
         "ok": true,
         "count": 15,
-        "new": 3,
+        "new": 0,
         "note": "Google Nieuws, artikelen van de laatste 3 dagen over Drechterland, Hem, Hoogkarspel, Oosterblokker, Oosterleek, Schellinkhout, Venhuizen, Westwoud, Wijdenes. Telt mee als de plaats in de kop staat, of als een regionaal medium hem in de tekst noemt."
       },
       "Raadsinstrumenten": {
-        "checked": "2026-12-22T15:35:15+00:00",
+        "checked": "2026-12-22T15:49:20+00:00",
         "ok": true,
         "count": 58,
         "new": 0,
@@ -125504,25 +125524,25 @@
         "note": "open.overheid.nl (Woo-publicaties, laatste 45 dagen): alles wat de drie gemeenten openbaar maken, plus documenten van andere overheden met een van de plaatsen in titel of omschrijving. Eén keer per uur."
       },
       "Termijn raadsvragen": {
-        "checked": "2026-12-22T15:36:59+00:00",
+        "checked": "2026-12-22T15:50:53+00:00",
         "ok": true,
         "count": 0,
         "note": "0 raadsvragen staan langer open dan de termijn uit het reglement van orde (Medemblik en Opmeer: 30 dagen). Een uitstelbericht aan de vragensteller is in het portaal niet te zien."
       },
       "Documentcontrole": {
-        "checked": "2026-12-22T15:36:59+00:00",
+        "checked": "2026-12-22T15:50:53+00:00",
         "ok": true,
         "count": 0,
         "errors": 0,
         "note": "0 documenten gecontroleerd (0 pdf), 859 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
       },
       "Trefwoorden": {
-        "checked": "2026-12-22T15:36:59+00:00",
+        "checked": "2026-12-22T15:50:53+00:00",
         "ok": true,
         "note": "Nog geen trefwoorden ingesteld (trefwoorden.txt). Deze run 0 stukken doorzocht, 0 nieuwe treffer(s). Gezocht wordt in titel, omschrijving en de volledige tekst van pdf’s, pagina’s en bijlagen."
       },
       "Meldingen": {
-        "checked": "2026-12-22T15:36:59+00:00",
+        "checked": "2026-12-22T15:50:53+00:00",
         "ok": true,
         "note": "Pushmeldingen niet ingesteld (geheim NTFY_TOPIC ontbreekt). Dagelijkse e-mail niet ingesteld (geheimen MAIL_USER en MAIL_APP_PASSWORD ontbreken).",
         "error": null
