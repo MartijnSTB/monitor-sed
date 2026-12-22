@@ -5,6 +5,104 @@
     "stedebroec"
   ],
   "items": {
+    "6f8c268c4110ed1529868633669945a71a8b323922457e686e7f2a7bfeaa1d51": {
+      "title": "Koninklijke Onderscheiding voor Jan Franx",
+      "url": "https://www.enkhuizen.nl/actueel/koninklijke-onderscheiding-voor-jan-franx",
+      "source": "Nieuws",
+      "gemeente": "enkhuizen",
+      "first_seen": "2026-11-17T17:53:30+00:00",
+      "updated": "2026-12-22T04:16:44+00:00",
+      "last_change": "2026-12-22T04:16:44+00:00",
+      "hash": "",
+      "revisions": 6,
+      "excerpt": "De heer Jan Franx is benoemd tot Ridder in de Orde van Oranje-Nassau. Burgemeester Jeltje Hoekstra-Sikkema reikt de Koninklijke onderscheiding op 24 september uit. Met de onderscheiding wordt waardering uitgesproken voor een lange periode van maatschappelijke betrokkenheid en belangeloze inzet voor Enkhuizen, West-Friesland en daarbuiten. Jan Franx heeft zich sinds…",
+      "doc_date": "2026-09-25",
+      "doc_date_label": "publicatiedatum",
+      "published_at": "2026-09-25T09:20:39+00:00",
+      "last_seen": "2026-12-22",
+      "kw_sig": "4f53cda18c2b|cc46e4490a7c82654393e305e7772287eecb5aa22a7c3fb261f4c555b6e55ba5|Koninklijke Onderscheiding voor Jan Franx|De heer Jan Franx is benoemd tot Ridder in de Orde van Oranje-Nassau. Burgemeester Jeltje Hoekstra-Sikkema reikt de Koninklijke onderscheiding op 24 september uit. Met de onderscheiding wordt waardering uitgesproken voor een lange periode van maatschappelijke betrokkenheid en belangeloze inzet voor Enkhuizen, West-Friesland en daarbuiten. Jan Franx heeft zich sinds…",
+      "missing_count": 0,
+      "text_hash": "cc46e4490a7c82654393e305e7772287eecb5aa22a7c3fb261f4c555b6e55ba5",
+      "content_checked": "2026-12-22T04:16:44+00:00",
+      "changes": [
+        {
+          "at": "2026-11-21T16:21:37+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "4 zin(nen) toegevoegd of aangepast, 4 verwijderd of vervangen",
+          "added": [
+            "Parkeergebieden voor betaald parkeren vastgesteld",
+            "20 november 2026",
+            "Werkzaamheden Zuider Kadijk: weg tijdelijk afgesloten"
+          ],
+          "removed": [
+            "Gezocht: stembureauleden en stemmentellers",
+            "5 november 2026",
+            "Groot feest tijdens de Sinterklaasintocht in Enkhuizen"
+          ]
+        },
+        {
+          "at": "2026-12-01T04:02:14+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "6 zin(nen) toegevoegd of aangepast, 6 verwijderd of vervangen",
+          "added": [
+            "Inloopmoment De Gouwe Vaart",
+            "30 november 2026",
+            "Vier Little Local regelingen van start"
+          ],
+          "removed": [
+            "Gratis woningcheck van de brandweer voor een veiliger thuis",
+            "10 november 2026",
+            "Enkhuizen verlicht tijdens Lichtjesloop"
+          ]
+        },
+        {
+          "at": "2026-12-08T04:15:54+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "4 zin(nen) toegevoegd of aangepast, 4 verwijderd of vervangen",
+          "added": [
+            "Storing openbare verlichting omgeving Meeuwenlaan en Tureluurstraat",
+            "4 december 2026",
+            "Nieuwe wintermelodieën op de carillons"
+          ],
+          "removed": [
+            "Inloopmoment De Gouwe Vaart",
+            "30 november 2026",
+            "Onderhoud kanon achterzijde stadhuis"
+          ]
+        },
+        {
+          "at": "2026-12-15T04:16:33+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "4 zin(nen) toegevoegd of aangepast, 4 verwijderd of vervangen",
+          "added": [
+            "Noodfonds energie",
+            "11 december 2026",
+            "Openingstijden stadhuis in december"
+          ],
+          "removed": [
+            "Veel belangstelling voor slim omgaan met eigen opgewekte energie",
+            "13 november 2026",
+            "Voorkom een woninginbraak: maak het inbrekers niet te makkelijk"
+          ]
+        },
+        {
+          "at": "2026-12-22T04:16:44+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "8 zin(nen) toegevoegd of aangepast, 8 verwijderd of vervangen",
+          "added": [
+            "Opnieuw camaratoezicht op en rondom Koperwiekplein",
+            "17 december 2026",
+            "Eerste steen appartementen Bloemenbuurt"
+          ],
+          "removed": [
+            "Parkeergebieden voor betaald parkeren vastgesteld",
+            "20 november 2026",
+            "Werkzaamheden Zuider Kadijk: weg tijdelijk afgesloten"
+          ]
+        }
+      ],
+      "change_type": "Tekst gewijzigd"
+    },
     "62f5dc8b39b8ba6ece8a498471eaa6e6bfe8658ed5d47286d811186779721541": {
       "title": "UITagenda: Musea op 26 december 2026 in Enkhuizen",
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBRaDN2elg5RWtueUZQTzhuT1dxTmZyOV9LOXNGcWRsSEhqN2NrcXJpUGMwenM4VU1YaGtOeDdaUGxpZjBxeUtOQXNHY19vcVNGX0xvbTFmRDdOb0s5X0xySWpKcWtQcmZiR1Q2UVZfVldJOUU?oc=5",
@@ -33177,89 +33275,6 @@
       "published_at_source": "Google Nieuws",
       "kw_sig": "4f53cda18c2b||UITagenda: Outdoor attractie- en pretparken op 19 december 2026 in Enkhuizen|"
     },
-    "6f8c268c4110ed1529868633669945a71a8b323922457e686e7f2a7bfeaa1d51": {
-      "title": "Koninklijke Onderscheiding voor Jan Franx",
-      "url": "https://www.enkhuizen.nl/actueel/koninklijke-onderscheiding-voor-jan-franx",
-      "source": "Nieuws",
-      "gemeente": "enkhuizen",
-      "first_seen": "2026-11-17T17:53:30+00:00",
-      "updated": "2026-12-15T04:16:33+00:00",
-      "last_change": "2026-12-15T04:16:33+00:00",
-      "hash": "",
-      "revisions": 5,
-      "excerpt": "De heer Jan Franx is benoemd tot Ridder in de Orde van Oranje-Nassau. Burgemeester Jeltje Hoekstra-Sikkema reikt de Koninklijke onderscheiding op 24 september uit. Met de onderscheiding wordt waardering uitgesproken voor een lange periode van maatschappelijke betrokkenheid en belangeloze inzet voor Enkhuizen, West-Friesland en daarbuiten. Jan Franx heeft zich sinds…",
-      "doc_date": "2026-09-25",
-      "doc_date_label": "publicatiedatum",
-      "published_at": "2026-09-25T09:20:39+00:00",
-      "last_seen": "2026-12-22",
-      "kw_sig": "4f53cda18c2b|9a99faf1f76fcb086388f0e4546c7d985645985783d6d14f80237d96a2976db3|Koninklijke Onderscheiding voor Jan Franx|De heer Jan Franx is benoemd tot Ridder in de Orde van Oranje-Nassau. Burgemeester Jeltje Hoekstra-Sikkema reikt de Koninklijke onderscheiding op 24 september uit. Met de onderscheiding wordt waardering uitgesproken voor een lange periode van maatschappelijke betrokkenheid en belangeloze inzet voor Enkhuizen, West-Friesland en daarbuiten. Jan Franx heeft zich sinds…",
-      "missing_count": 0,
-      "text_hash": "9a99faf1f76fcb086388f0e4546c7d985645985783d6d14f80237d96a2976db3",
-      "content_checked": "2026-12-15T04:16:33+00:00",
-      "changes": [
-        {
-          "at": "2026-11-21T16:21:37+00:00",
-          "type": "Tekst gewijzigd",
-          "summary": "4 zin(nen) toegevoegd of aangepast, 4 verwijderd of vervangen",
-          "added": [
-            "Parkeergebieden voor betaald parkeren vastgesteld",
-            "20 november 2026",
-            "Werkzaamheden Zuider Kadijk: weg tijdelijk afgesloten"
-          ],
-          "removed": [
-            "Gezocht: stembureauleden en stemmentellers",
-            "5 november 2026",
-            "Groot feest tijdens de Sinterklaasintocht in Enkhuizen"
-          ]
-        },
-        {
-          "at": "2026-12-01T04:02:14+00:00",
-          "type": "Tekst gewijzigd",
-          "summary": "6 zin(nen) toegevoegd of aangepast, 6 verwijderd of vervangen",
-          "added": [
-            "Inloopmoment De Gouwe Vaart",
-            "30 november 2026",
-            "Vier Little Local regelingen van start"
-          ],
-          "removed": [
-            "Gratis woningcheck van de brandweer voor een veiliger thuis",
-            "10 november 2026",
-            "Enkhuizen verlicht tijdens Lichtjesloop"
-          ]
-        },
-        {
-          "at": "2026-12-08T04:15:54+00:00",
-          "type": "Tekst gewijzigd",
-          "summary": "4 zin(nen) toegevoegd of aangepast, 4 verwijderd of vervangen",
-          "added": [
-            "Storing openbare verlichting omgeving Meeuwenlaan en Tureluurstraat",
-            "4 december 2026",
-            "Nieuwe wintermelodieën op de carillons"
-          ],
-          "removed": [
-            "Inloopmoment De Gouwe Vaart",
-            "30 november 2026",
-            "Onderhoud kanon achterzijde stadhuis"
-          ]
-        },
-        {
-          "at": "2026-12-15T04:16:33+00:00",
-          "type": "Tekst gewijzigd",
-          "summary": "4 zin(nen) toegevoegd of aangepast, 4 verwijderd of vervangen",
-          "added": [
-            "Noodfonds energie",
-            "11 december 2026",
-            "Openingstijden stadhuis in december"
-          ],
-          "removed": [
-            "Veel belangstelling voor slim omgaan met eigen opgewekte energie",
-            "13 november 2026",
-            "Voorkom een woninginbraak: maak het inbrekers niet te makkelijk"
-          ]
-        }
-      ],
-      "change_type": "Tekst gewijzigd"
-    },
     "0a06efcfe9059fa0289ae6b883471d390faa0bc7adb9b1346463c553a3a1eef8": {
       "title": "Hoe hebben Stede Broec, Enkhuizen en Drechterland gestemd in de Top 2000? Bekijk hier de uitslag per gemeente!",
       "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNajhzVzdld19Xd2FVLU5tWmtwUTJ0eUw5ZENPVkpiQkJVdmx1QmRsak5pYTA3bkEtbTk3blhWNTE3ajBUeVhhZXA1ZV9aRE5hdW04djZQOXY2Z3BFSE1qLU1lWGpSNkszVllzZWxwN1FTNnViUFI1dWFhRmhZX2xic2w1LWx4X2VyTksxWE5DNG1aa3hJaGxtdUlXb0hjdjBvTzhpSThUTTlXTUtTejc5VGc4UWxaREFpeEh3MF82MlBsSHNrNlA4WUprQmpEaGRKNGs2VEJuMEh0bVVNZUp1SUsxSUhhaG03b2FhQlR2bDRuNkJu?oc=5",
@@ -36943,7 +36958,7 @@
       "kind": "vergadering",
       "doc_date": "2026-12-15",
       "doc_date_label": "vergaderdatum",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "kw_sig": "4f53cda18c2b||Raadsvergadering 15 december 2026 20:00|",
       "changes": [
         {
@@ -37024,7 +37039,7 @@
       "doc_date_label": "vergaderdatum",
       "meeting_title": "Raadsvergadering 15 december 2026 20:00",
       "agendapunt": "13 Belastingverordeningen 2027",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "excerpt": "Raadsvergadering 15 december 2026 20:00 · agendapunt 13 Belastingverordeningen 2027 · Raadsstukken",
       "missing_count": 0,
       "text_hash": "5db60966a34a6590162521ad3c5d0b040491ffac9972e346308c687d0faba82f",
@@ -37055,7 +37070,7 @@
       "doc_date_label": "vergaderdatum",
       "meeting_title": "Raadsvergadering 15 december 2026 20:00",
       "agendapunt": "13 Belastingverordeningen 2027",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "excerpt": "Raadsvergadering 15 december 2026 20:00 · agendapunt 13 Belastingverordeningen 2027 · Raadsbesluit",
       "missing_count": 0,
       "text_hash": "dc4095346d90ab0640c712cc22767fa64f2d3ac08745c30343944568cefcc044",
@@ -38871,7 +38886,7 @@
       "doc_date_label": "vergaderdatum",
       "meeting_title": "Raadsvergadering 15 december 2026 20:00",
       "agendapunt": "4 Vaststelling van de besluitenlijst gemeenteraad",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "excerpt": "Raadsvergadering 15 december 2026 20:00 · agendapunt 4 Vaststelling van de besluitenlijst gemeenteraad · Besluitenlijst · ook in 1 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "3d94aa584a9afee8fc9c894e20fc993a3ca116a0d95c836c09616ffcbb734e17",
@@ -38923,7 +38938,7 @@
       "doc_date_label": "vergaderdatum",
       "meeting_title": "Raadsvergadering 15 december 2026 20:00",
       "agendapunt": "4 Vaststelling van de besluitenlijst gemeenteraad",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "excerpt": "Raadsvergadering 15 december 2026 20:00 · agendapunt 4 Vaststelling van de besluitenlijst gemeenteraad · Besluitenlijst · ook in 1 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "1545af2915ca2458c7182e6cfa080d172a585741e0558e6617126adc88862865",
@@ -41584,7 +41599,7 @@
       "doc_date_label": "vergaderdatum",
       "meeting_title": "Raadsvergadering 15 december 2026 20:00",
       "agendapunt": "5 Ingekomen stukken",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "excerpt": "Raadsvergadering 15 december 2026 20:00 · agendapunt 5 Ingekomen stukken · Raadsbesluit",
       "missing_count": 0,
       "text_hash": "7cfdfa9b3f9b552858dec7436ce29ebd306599fde90a6cd7a3852c44658fd45e",
@@ -48188,7 +48203,7 @@
       "doc_date_label": "vergaderdatum",
       "meeting_title": "Raadsvergadering 15 december 2026 20:00",
       "agendapunt": "14 Spoeddebat n.a.v. provinciaal oordeel vastgestelde begroting 10 november 2026",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "excerpt": "Raadsvergadering 15 december 2026 20:00 · agendapunt 14 Spoeddebat n.a.v. provinciaal oordeel vastgestelde begroting 10 november 2026 · Raadsstukken · ook in 1 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "036c092bd3837a6d40b5b09a6efc1f10773cde415f4de392ec97c7a4b8b783ad",
@@ -124708,14 +124723,14 @@
   "status": {
     "stedebroec": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-22T04:04:59+00:00",
+        "checked": "2026-12-22T04:15:44+00:00",
         "ok": true,
         "count": 36,
         "new": 0,
         "note": "Laatste 30 dagen: 36 van 36 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Nieuws": {
-        "checked": "2026-12-22T04:05:00+00:00",
+        "checked": "2026-12-22T04:15:46+00:00",
         "ok": true,
         "count": 61,
         "new": 0,
@@ -124723,7 +124738,7 @@
         "error": null
       },
       "In de media": {
-        "checked": "2026-12-22T04:05:02+00:00",
+        "checked": "2026-12-22T04:15:47+00:00",
         "ok": true,
         "count": 14,
         "new": 0,
@@ -124732,22 +124747,22 @@
     },
     "enkhuizen": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-22T04:05:03+00:00",
+        "checked": "2026-12-22T04:15:48+00:00",
         "ok": true,
         "count": 108,
         "new": 0,
         "note": "Laatste 30 dagen: 108 van 108 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Raadsstukken": {
-        "checked": "2026-12-22T04:05:07+00:00",
+        "checked": "2026-12-22T04:16:08+00:00",
         "ok": true,
-        "count": 3,
+        "count": 4,
         "new": 0,
         "error": null,
-        "note": "gemeenteraad.enkhuizen.nl (GO. vergaderen). 3 vergaderpagina's bijgewerkt, 15 vergaderingen tussen 2026-10-23 en 2027-02-05, 127 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
+        "note": "gemeenteraad.enkhuizen.nl (GO. vergaderen). 4 vergaderpagina's bijgewerkt, 15 vergaderingen tussen 2026-10-23 en 2027-02-05, 127 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
       },
       "Nieuws": {
-        "checked": "2026-12-22T04:05:16+00:00",
+        "checked": "2026-12-22T04:16:17+00:00",
         "ok": true,
         "count": 59,
         "new": 0,
@@ -124755,14 +124770,14 @@
         "error": null
       },
       "In de media": {
-        "checked": "2026-12-22T04:05:17+00:00",
+        "checked": "2026-12-22T04:16:18+00:00",
         "ok": true,
         "count": 19,
-        "new": 2,
+        "new": 0,
         "note": "Google Nieuws, artikelen van de laatste 3 dagen over Enkhuizen. Telt mee als de plaats in de kop staat, of als een regionaal medium hem in de tekst noemt."
       },
       "Raadsinstrumenten": {
-        "checked": "2026-12-22T04:05:14+00:00",
+        "checked": "2026-12-22T04:16:15+00:00",
         "ok": true,
         "count": 60,
         "new": 0,
@@ -124772,14 +124787,14 @@
     },
     "drechterland": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-22T04:05:17+00:00",
+        "checked": "2026-12-22T04:16:19+00:00",
         "ok": true,
         "count": 51,
         "new": 0,
         "note": "Laatste 30 dagen: 51 van 51 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Raadsstukken": {
-        "checked": "2026-12-22T04:05:22+00:00",
+        "checked": "2026-12-22T04:16:34+00:00",
         "ok": true,
         "count": 2,
         "new": 0,
@@ -124787,7 +124802,7 @@
         "note": "gemeenteraad.drechterland.nl (GO. vergaderen). 2 vergaderpagina's bijgewerkt, 14 vergaderingen tussen 2026-10-23 en 2027-02-05, 180 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
       },
       "Nieuws": {
-        "checked": "2026-12-22T04:05:29+00:00",
+        "checked": "2026-12-22T04:16:40+00:00",
         "ok": true,
         "count": 64,
         "new": 0,
@@ -124795,14 +124810,14 @@
         "error": null
       },
       "In de media": {
-        "checked": "2026-12-22T04:05:31+00:00",
+        "checked": "2026-12-22T04:16:42+00:00",
         "ok": true,
         "count": 15,
         "new": 0,
         "note": "Google Nieuws, artikelen van de laatste 3 dagen over Drechterland, Hem, Hoogkarspel, Oosterblokker, Oosterleek, Schellinkhout, Venhuizen, Westwoud, Wijdenes. Telt mee als de plaats in de kop staat, of als een regionaal medium hem in de tekst noemt."
       },
       "Raadsinstrumenten": {
-        "checked": "2026-12-22T04:05:27+00:00",
+        "checked": "2026-12-22T04:16:38+00:00",
         "ok": true,
         "count": 58,
         "new": 0,
@@ -124820,25 +124835,25 @@
         "note": "open.overheid.nl (Woo-publicaties, laatste 45 dagen): alles wat de drie gemeenten openbaar maken, plus documenten van andere overheden met een van de plaatsen in titel of omschrijving. Eén keer per uur."
       },
       "Termijn raadsvragen": {
-        "checked": "2026-12-22T04:05:31+00:00",
+        "checked": "2026-12-22T04:16:42+00:00",
         "ok": true,
         "count": 0,
         "note": "0 raadsvragen staan langer open dan de termijn uit het reglement van orde (Medemblik en Opmeer: 30 dagen). Een uitstelbericht aan de vragensteller is in het portaal niet te zien."
       },
       "Documentcontrole": {
-        "checked": "2026-12-22T04:06:20+00:00",
+        "checked": "2026-12-22T04:16:44+00:00",
         "ok": true,
-        "count": 40,
+        "count": 1,
         "errors": 0,
-        "note": "40 documenten gecontroleerd (14 pdf), 856 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
+        "note": "1 documenten gecontroleerd (0 pdf), 856 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
       },
       "Trefwoorden": {
-        "checked": "2026-12-22T04:06:20+00:00",
+        "checked": "2026-12-22T04:16:44+00:00",
         "ok": true,
         "note": "Nog geen trefwoorden ingesteld (trefwoorden.txt). Deze run 0 stukken doorzocht, 0 nieuwe treffer(s). Gezocht wordt in titel, omschrijving en de volledige tekst van pdf’s, pagina’s en bijlagen."
       },
       "Meldingen": {
-        "checked": "2026-12-22T04:06:20+00:00",
+        "checked": "2026-12-22T04:16:44+00:00",
         "ok": true,
         "note": "Pushmeldingen niet ingesteld (geheim NTFY_TOPIC ontbreekt). Dagelijkse e-mail niet ingesteld (geheimen MAIL_USER en MAIL_APP_PASSWORD ontbreken).",
         "error": null
@@ -124873,7 +124888,7 @@
         "tijd": "20:00"
       },
       "/Vergaderingen/Raadsvergadering/2026/15-december/20:00": {
-        "checked": "2026-12-21T22:16:00+00:00",
+        "checked": "2026-12-22T04:16:08+00:00",
         "gemeente": "enkhuizen",
         "type": "Raadsvergadering",
         "date": "2026-12-15",
@@ -125189,7 +125204,7 @@
         "tijd": "20:00"
       },
       "/Vergaderingen/Overige-evenementen/2027/05-januari/20:00": {
-        "checked": "2026-12-22T03:46:27+00:00",
+        "checked": "2026-12-22T04:16:33+00:00",
         "gemeente": "drechterland",
         "type": "Overige evenementen",
         "date": "2027-01-05",
@@ -125523,7 +125538,7 @@
         "agenda": []
       },
       "/Vergaderingen/Rondetafelgesprekken/2027/11-januari/20:00": {
-        "checked": "2026-12-22T03:46:28+00:00",
+        "checked": "2026-12-22T04:16:33+00:00",
         "gemeente": "drechterland",
         "type": "Rondetafelgesprekken",
         "date": "2027-01-11",
@@ -125587,7 +125602,7 @@
         "tijd": "20:00"
       },
       "/Vergaderingen/Commissie-Bestuur-Openbare-Orde-en-Veiligheid-Erfgoed-Grondgebied-BOEG/2027/11-januari/20:00": {
-        "checked": "2026-12-22T03:46:02+00:00",
+        "checked": "2026-12-22T04:16:06+00:00",
         "gemeente": "enkhuizen",
         "type": "Commissie Bestuur Openbare Orde en Veiligheid Erfgoed Grondgebied BOEG",
         "date": "2027-01-11",
@@ -125616,7 +125631,7 @@
         "agenda": []
       },
       "/Vergaderingen/Commissie-Sociaal-Domein-Financien-Bedrijfsvoering-SFB/2027/12-januari/20:00": {
-        "checked": "2026-12-22T03:46:01+00:00",
+        "checked": "2026-12-22T04:16:04+00:00",
         "gemeente": "enkhuizen",
         "type": "Commissie Sociaal Domein Financien Bedrijfsvoering SFB",
         "date": "2027-01-12",
@@ -125659,7 +125674,7 @@
         "agenda": []
       },
       "/Vergaderingen/Bijeenkomst-raad/2027/07-januari/19:30": {
-        "checked": "2026-12-22T03:46:03+00:00",
+        "checked": "2026-12-22T04:16:07+00:00",
         "gemeente": "enkhuizen",
         "type": "Bijeenkomst raad",
         "date": "2027-01-07",
@@ -125669,8 +125684,8 @@
       }
     },
     "go_listed": {
-      "enkhuizen": "2026-12-22T03:46:00+00:00",
-      "drechterland": "2026-12-22T03:46:26+00:00"
+      "enkhuizen": "2026-12-22T04:16:04+00:00",
+      "drechterland": "2026-12-22T04:16:32+00:00"
     },
     "elders": {
       "woo": "2026-12-22T04:01:22+00:00"
