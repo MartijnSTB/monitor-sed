@@ -5,6 +5,26 @@
     "stedebroec"
   ],
   "items": {
+    "2c3cd65dfb983c1cde3755b7302c80a622794b4c85b34f95cb597fd1dfed013a": {
+      "title": "Gaslekkage op Lucht Sebastiaan Centenweg in Enkhuizen",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOX3dMWl9QTlJGY1FQMV9XbV9EYXRYSFBTU0R6QjNtaUhVVUZlUExScFVEQmtISmJ1VVVmQUFoQ3lNSEtHc2JnRWdsVV9lalAzRjN4cjNiOWxwV3Bwb3A3dFdJdmpQNThhRGhvUXA1THF1RFo3YzZqS3FBSmYxZ0czVkdndWJiZ2dFb1ctQ01pNkVlRHJ0T1FZaWJqMA?oc=5",
+      "source": "In de media",
+      "gemeente": "enkhuizen",
+      "first_seen": "2026-12-22T04:31:07+00:00",
+      "updated": "2026-12-22T04:31:07+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "kind": "media",
+      "media_bron": "112Meldkamer.nl",
+      "media_match": "kop",
+      "last_seen": "2026-12-22",
+      "doc_date": "2026-12-21",
+      "doc_date_label": "publicatiedatum",
+      "published_at": "2026-12-21T21:01+01:00",
+      "published_at_source": "Google Nieuws",
+      "kw_sig": "4f53cda18c2b||Gaslekkage op Lucht Sebastiaan Centenweg in Enkhuizen|"
+    },
     "6f8c268c4110ed1529868633669945a71a8b323922457e686e7f2a7bfeaa1d51": {
       "title": "Koninklijke Onderscheiding voor Jan Franx",
       "url": "https://www.enkhuizen.nl/actueel/koninklijke-onderscheiding-voor-jan-franx",
@@ -23210,7 +23230,7 @@
       "go_seen": true,
       "missing_count": 0,
       "text_hash": "c6fb77ee640f93778c0835b8327f11800e748f0d29c6b8e98588888d997aa419",
-      "content_checked": "2026-12-21T22:17:04+00:00",
+      "content_checked": "2026-12-22T04:31:21+00:00",
       "kw_sig": "4f53cda18c2b|c6fb77ee640f93778c0835b8327f11800e748f0d29c6b8e98588888d997aa419|Financiële uitgangspunten Gemeenschappelijke Regelingen (FUGR) - update stand van zaken|Ingekomen stukken"
     },
     "8305aa11929ac9fbadada45a9434df1d24c58869e1e2ba15c3a397e27eb66edd": {
@@ -40167,7 +40187,7 @@
       "go_seen": true,
       "missing_count": 0,
       "text_hash": "958ade3729bd6f7c91b6e01eaa3520a4ca9ee10eac42fa695fe12a1c085b6180",
-      "content_checked": "2026-12-21T22:17:02+00:00",
+      "content_checked": "2026-12-22T04:31:19+00:00",
       "kw_sig": "4f53cda18c2b|958ade3729bd6f7c91b6e01eaa3520a4ca9ee10eac42fa695fe12a1c085b6180|5. Raadsbrief Meerjarenagenda 2026-2030 Arbeidsmarktregio Noord-Holland Noord|Raadsbrief · afgedaan 2027-01-26"
     },
     "b375292ecd823d03ae051602fb8c66a317ae5e86f8aa146f2c8132358d94e913": {
@@ -42861,7 +42881,7 @@
       "go_seen": true,
       "missing_count": 0,
       "text_hash": "d2b78bab657ada8b6569da309e89f6e0cf6b547a8501f126e06720077ccc1c95",
-      "content_checked": "2026-12-21T22:17:03+00:00",
+      "content_checked": "2026-12-22T04:31:20+00:00",
       "kw_sig": "4f53cda18c2b|d2b78bab657ada8b6569da309e89f6e0cf6b547a8501f126e06720077ccc1c95|1. Brief Veiligheidsregio NHN - Besluitvorming oprichting en deelname stichting KCR2|Ingekomen stukken · afgedaan 2026-12-04"
     },
     "10484e0ff21d4ddf468ac6070f76634d44c4578041df877d06fa57e5281d5820": {
@@ -124723,14 +124743,14 @@
   "status": {
     "stedebroec": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-22T04:15:44+00:00",
+        "checked": "2026-12-22T04:30:55+00:00",
         "ok": true,
         "count": 36,
         "new": 0,
         "note": "Laatste 30 dagen: 36 van 36 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Nieuws": {
-        "checked": "2026-12-22T04:15:46+00:00",
+        "checked": "2026-12-22T04:30:56+00:00",
         "ok": true,
         "count": 61,
         "new": 0,
@@ -124738,7 +124758,7 @@
         "error": null
       },
       "In de media": {
-        "checked": "2026-12-22T04:15:47+00:00",
+        "checked": "2026-12-22T04:30:57+00:00",
         "ok": true,
         "count": 14,
         "new": 0,
@@ -124747,22 +124767,22 @@
     },
     "enkhuizen": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-22T04:15:48+00:00",
+        "checked": "2026-12-22T04:30:58+00:00",
         "ok": true,
         "count": 108,
         "new": 0,
         "note": "Laatste 30 dagen: 108 van 108 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Raadsstukken": {
-        "checked": "2026-12-22T04:16:08+00:00",
+        "checked": "2026-12-22T04:30:58+00:00",
         "ok": true,
-        "count": 4,
+        "count": 0,
         "new": 0,
         "error": null,
-        "note": "gemeenteraad.enkhuizen.nl (GO. vergaderen). 4 vergaderpagina's bijgewerkt, 15 vergaderingen tussen 2026-10-23 en 2027-02-05, 127 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
+        "note": "gemeenteraad.enkhuizen.nl (GO. vergaderen). 0 vergaderpagina's bijgewerkt, 15 vergaderingen tussen 2026-10-23 en 2027-02-05, 127 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
       },
       "Nieuws": {
-        "checked": "2026-12-22T04:16:17+00:00",
+        "checked": "2026-12-22T04:31:07+00:00",
         "ok": true,
         "count": 59,
         "new": 0,
@@ -124770,14 +124790,14 @@
         "error": null
       },
       "In de media": {
-        "checked": "2026-12-22T04:16:18+00:00",
+        "checked": "2026-12-22T04:31:08+00:00",
         "ok": true,
-        "count": 19,
-        "new": 0,
+        "count": 20,
+        "new": 1,
         "note": "Google Nieuws, artikelen van de laatste 3 dagen over Enkhuizen. Telt mee als de plaats in de kop staat, of als een regionaal medium hem in de tekst noemt."
       },
       "Raadsinstrumenten": {
-        "checked": "2026-12-22T04:16:15+00:00",
+        "checked": "2026-12-22T04:31:05+00:00",
         "ok": true,
         "count": 60,
         "new": 0,
@@ -124787,22 +124807,22 @@
     },
     "drechterland": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-22T04:16:19+00:00",
+        "checked": "2026-12-22T04:31:09+00:00",
         "ok": true,
         "count": 51,
         "new": 0,
         "note": "Laatste 30 dagen: 51 van 51 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Raadsstukken": {
-        "checked": "2026-12-22T04:16:34+00:00",
+        "checked": "2026-12-22T04:31:09+00:00",
         "ok": true,
-        "count": 2,
+        "count": 0,
         "new": 0,
         "error": null,
-        "note": "gemeenteraad.drechterland.nl (GO. vergaderen). 2 vergaderpagina's bijgewerkt, 14 vergaderingen tussen 2026-10-23 en 2027-02-05, 180 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
+        "note": "gemeenteraad.drechterland.nl (GO. vergaderen). 0 vergaderpagina's bijgewerkt, 14 vergaderingen tussen 2026-10-23 en 2027-02-05, 180 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
       },
       "Nieuws": {
-        "checked": "2026-12-22T04:16:40+00:00",
+        "checked": "2026-12-22T04:31:16+00:00",
         "ok": true,
         "count": 64,
         "new": 0,
@@ -124810,14 +124830,14 @@
         "error": null
       },
       "In de media": {
-        "checked": "2026-12-22T04:16:42+00:00",
+        "checked": "2026-12-22T04:31:18+00:00",
         "ok": true,
         "count": 15,
         "new": 0,
         "note": "Google Nieuws, artikelen van de laatste 3 dagen over Drechterland, Hem, Hoogkarspel, Oosterblokker, Oosterleek, Schellinkhout, Venhuizen, Westwoud, Wijdenes. Telt mee als de plaats in de kop staat, of als een regionaal medium hem in de tekst noemt."
       },
       "Raadsinstrumenten": {
-        "checked": "2026-12-22T04:16:38+00:00",
+        "checked": "2026-12-22T04:31:14+00:00",
         "ok": true,
         "count": 58,
         "new": 0,
@@ -124835,25 +124855,25 @@
         "note": "open.overheid.nl (Woo-publicaties, laatste 45 dagen): alles wat de drie gemeenten openbaar maken, plus documenten van andere overheden met een van de plaatsen in titel of omschrijving. Eén keer per uur."
       },
       "Termijn raadsvragen": {
-        "checked": "2026-12-22T04:16:42+00:00",
+        "checked": "2026-12-22T04:31:18+00:00",
         "ok": true,
         "count": 0,
         "note": "0 raadsvragen staan langer open dan de termijn uit het reglement van orde (Medemblik en Opmeer: 30 dagen). Een uitstelbericht aan de vragensteller is in het portaal niet te zien."
       },
       "Documentcontrole": {
-        "checked": "2026-12-22T04:16:44+00:00",
+        "checked": "2026-12-22T04:31:21+00:00",
         "ok": true,
-        "count": 1,
+        "count": 3,
         "errors": 0,
-        "note": "1 documenten gecontroleerd (0 pdf), 856 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
+        "note": "3 documenten gecontroleerd (0 pdf), 856 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
       },
       "Trefwoorden": {
-        "checked": "2026-12-22T04:16:44+00:00",
+        "checked": "2026-12-22T04:31:21+00:00",
         "ok": true,
         "note": "Nog geen trefwoorden ingesteld (trefwoorden.txt). Deze run 0 stukken doorzocht, 0 nieuwe treffer(s). Gezocht wordt in titel, omschrijving en de volledige tekst van pdf’s, pagina’s en bijlagen."
       },
       "Meldingen": {
-        "checked": "2026-12-22T04:16:44+00:00",
+        "checked": "2026-12-22T04:31:21+00:00",
         "ok": true,
         "note": "Pushmeldingen niet ingesteld (geheim NTFY_TOPIC ontbreekt). Dagelijkse e-mail niet ingesteld (geheimen MAIL_USER en MAIL_APP_PASSWORD ontbreken).",
         "error": null
