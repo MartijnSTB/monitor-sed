@@ -5,6 +5,522 @@
     "stedebroec"
   ],
   "items": {
+    "7445ae2525b6098c02b16236dc52fa2c21065b49c956461d4ec8e4528b46687c": {
+      "title": "Kennisgeving ontvangst aanvraag Omgevingsvergunning, Molenweg 9, 1608EC Wijdenes",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-598808.html",
+      "source": "Officiele bekendmakingen (KOOP)",
+      "gemeente": "drechterland",
+      "first_seen": "2026-12-23T08:31:22+00:00",
+      "updated": "2026-12-23T08:31:22+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "koop_version": "1|2026-12-23",
+      "koop_dates": {
+        "available": "2026-12-23",
+        "issued": null,
+        "date": "2026-12-23"
+      },
+      "doc_date": "2026-12-23",
+      "doc_date_label": "publicatiedatum (KOOP)",
+      "publication_date": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "koop_type": "omgevingsvergunning",
+      "locatie": "Molenweg 9, 1608EC Wijdenes",
+      "publicatie": "Gemeenteblad",
+      "excerpt": "Betreft: Aanvraag op locatie Molenweg 9, 1608EC Wijdenes",
+      "published_at_tried": true,
+      "published_at": "2026-12-23T09:00+01:00",
+      "published_at_source": "officielebekendmakingen.nl",
+      "geo_tried": true,
+      "geo": [
+        52.641681,
+        5.16758
+      ],
+      "geo_src": "PDOK",
+      "plaats": "Wijdenes",
+      "kw_sig": "4f53cda18c2b||Kennisgeving ontvangst aanvraag Omgevingsvergunning, Molenweg 9, 1608EC Wijdenes|Betreft: Aanvraag op locatie Molenweg 9, 1608EC Wijdenes"
+    },
+    "f8dae343744b25ece5c2f7d789c84235ab40bd8beafc00308c1db7fef3ed3c73": {
+      "title": "Kennisgeving ontvangst aanvraag Omgevingsvergunning, Westerkerkweg 40, 1606BE Venhuizen",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-598752.html",
+      "source": "Officiele bekendmakingen (KOOP)",
+      "gemeente": "drechterland",
+      "first_seen": "2026-12-23T08:31:22+00:00",
+      "updated": "2026-12-23T08:31:22+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "koop_version": "1|2026-12-23",
+      "koop_dates": {
+        "available": "2026-12-23",
+        "issued": null,
+        "date": "2026-12-23"
+      },
+      "doc_date": "2026-12-23",
+      "doc_date_label": "publicatiedatum (KOOP)",
+      "publication_date": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "koop_type": "omgevingsvergunning",
+      "locatie": "Westerkerkweg 40, 1606BE Venhuizen",
+      "publicatie": "Gemeenteblad",
+      "excerpt": "Betreft: Aanvraag op locatie Westerkerkweg 40, 1606BE Venhuizen",
+      "published_at_tried": true,
+      "published_at": "2026-12-23T09:00+01:00",
+      "published_at_source": "officielebekendmakingen.nl",
+      "geo_tried": true,
+      "geo": [
+        52.667321,
+        5.208164
+      ],
+      "geo_src": "PDOK",
+      "plaats": "Venhuizen",
+      "kw_sig": "4f53cda18c2b||Kennisgeving ontvangst aanvraag Omgevingsvergunning, Westerkerkweg 40, 1606BE Venhuizen|Betreft: Aanvraag op locatie Westerkerkweg 40, 1606BE Venhuizen"
+    },
+    "aa4416752d803432aca4a8700ec5460835a1742f16b82970d8fd291399c670e8": {
+      "title": "Kennisgeving ontvangst aanvraag Omgevingsvergunning, Westerstraat 57, 1601AC Enkhuizen",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-598769.html",
+      "source": "Officiele bekendmakingen (KOOP)",
+      "gemeente": "enkhuizen",
+      "first_seen": "2026-12-23T08:30:58+00:00",
+      "updated": "2026-12-23T08:30:58+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "koop_version": "1|2026-12-23",
+      "koop_dates": {
+        "available": "2026-12-23",
+        "issued": null,
+        "date": "2026-12-23"
+      },
+      "doc_date": "2026-12-23",
+      "doc_date_label": "publicatiedatum (KOOP)",
+      "publication_date": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "koop_type": "omgevingsvergunning",
+      "locatie": "Westerstraat 57, 1601AC Enkhuizen",
+      "publicatie": "Gemeenteblad",
+      "excerpt": "Betreft: Aanvraag op locatie Westerstraat 57, 1601AC Enkhuizen",
+      "published_at_tried": true,
+      "published_at": "2026-12-23T09:00+01:00",
+      "published_at_source": "officielebekendmakingen.nl",
+      "geo_tried": true,
+      "geo": [
+        52.704079,
+        5.291253
+      ],
+      "geo_src": "PDOK",
+      "plaats": "Enkhuizen",
+      "kw_sig": "4f53cda18c2b||Kennisgeving ontvangst aanvraag Omgevingsvergunning, Westerstraat 57, 1601AC Enkhuizen|Betreft: Aanvraag op locatie Westerstraat 57, 1601AC Enkhuizen"
+    },
+    "8dcb972c93fbffb2f611acd81dd66abc632f823d804f463ca0c9fa4627a66562": {
+      "title": "Kennisgeving besluit op aanvraag, Kaasmarkt 10, 1601JK Enkhuizen",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-599983.html",
+      "source": "Officiele bekendmakingen (KOOP)",
+      "gemeente": "enkhuizen",
+      "first_seen": "2026-12-23T08:30:58+00:00",
+      "updated": "2026-12-23T08:30:58+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "koop_version": "1|2026-12-23",
+      "koop_dates": {
+        "available": "2026-12-23",
+        "issued": null,
+        "date": "2026-12-23"
+      },
+      "doc_date": "2026-12-23",
+      "doc_date_label": "publicatiedatum (KOOP)",
+      "publication_date": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "koop_type": "omgevingsvergunning",
+      "locatie": "Kaasmarkt 10, 1601JK Enkhuizen",
+      "publicatie": "Gemeenteblad",
+      "excerpt": "Betreft: Beschikking verlenging beslistermijn op locatie Kaasmarkt 10, 1601JK Enkhuizen",
+      "published_at_tried": true,
+      "published_at": "2026-12-23T09:00+01:00",
+      "published_at_source": "officielebekendmakingen.nl",
+      "geo_tried": true,
+      "geo": [
+        52.704901,
+        5.293545
+      ],
+      "geo_src": "PDOK",
+      "plaats": "Enkhuizen",
+      "kw_sig": "4f53cda18c2b||Kennisgeving besluit op aanvraag, Kaasmarkt 10, 1601JK Enkhuizen|Betreft: Beschikking verlenging beslistermijn op locatie Kaasmarkt 10, 1601JK Enkhuizen"
+    },
+    "eb6d05e5512987c451df8d35090f2e327b642193a398e398a8d4e60bcd6a8406": {
+      "title": "Kennisgeving ontvangst aanvraag Omgevingsvergunning, Zuiderkerksteeg 22-24 te Enkhuizen",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-598720.html",
+      "source": "Officiele bekendmakingen (KOOP)",
+      "gemeente": "enkhuizen",
+      "first_seen": "2026-12-23T08:30:58+00:00",
+      "updated": "2026-12-23T08:30:58+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "koop_version": "1|2026-12-23",
+      "koop_dates": {
+        "available": "2026-12-23",
+        "issued": null,
+        "date": "2026-12-23"
+      },
+      "doc_date": "2026-12-23",
+      "doc_date_label": "publicatiedatum (KOOP)",
+      "publication_date": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "koop_type": "omgevingsvergunning",
+      "locatie": "Zuiderkerksteeg 22-24 te Enkhuizen",
+      "publicatie": "Gemeenteblad",
+      "excerpt": "Betreft: Aanvraag op locatie Zuiderkerksteeg 22-24 te Enkhuizen",
+      "published_at_tried": true,
+      "published_at": "2026-12-23T09:00+01:00",
+      "published_at_source": "officielebekendmakingen.nl",
+      "geo_tried": true,
+      "kw_sig": "4f53cda18c2b||Kennisgeving ontvangst aanvraag Omgevingsvergunning, Zuiderkerksteeg 22-24 te Enkhuizen|Betreft: Aanvraag op locatie Zuiderkerksteeg 22-24 te Enkhuizen"
+    },
+    "b191b6fbdcd9fc66350cdd941c66510661e4e8c719e554e8936311034b667877": {
+      "title": "Kennisgeving ontvangst aanvraag Omgevingsvergunning, Kruislaan 3c, 1601PJ Enkhuizen",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-598779.html",
+      "source": "Officiele bekendmakingen (KOOP)",
+      "gemeente": "enkhuizen",
+      "first_seen": "2026-12-23T08:30:58+00:00",
+      "updated": "2026-12-23T08:30:58+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "koop_version": "1|2026-12-23",
+      "koop_dates": {
+        "available": "2026-12-23",
+        "issued": null,
+        "date": "2026-12-23"
+      },
+      "doc_date": "2026-12-23",
+      "doc_date_label": "publicatiedatum (KOOP)",
+      "publication_date": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "koop_type": "omgevingsvergunning",
+      "locatie": "Kruislaan 3c, 1601PJ Enkhuizen",
+      "publicatie": "Gemeenteblad",
+      "excerpt": "Betreft: Aanvraag op locatie Kruislaan 3c, 1601PJ Enkhuizen",
+      "published_at_tried": true,
+      "published_at": "2026-12-23T09:00+01:00",
+      "published_at_source": "officielebekendmakingen.nl",
+      "geo_tried": true,
+      "geo": [
+        52.707371,
+        5.287859
+      ],
+      "geo_src": "PDOK",
+      "plaats": "Enkhuizen",
+      "kw_sig": "4f53cda18c2b||Kennisgeving ontvangst aanvraag Omgevingsvergunning, Kruislaan 3c, 1601PJ Enkhuizen|Betreft: Aanvraag op locatie Kruislaan 3c, 1601PJ Enkhuizen"
+    },
+    "21448f56eeb7b83571a9859a6b7b262de220bf1e40dc9f739869b5dbf45a668a": {
+      "title": "Kennisgeving besluit op aanvraag, Paludanushof 77, 1601MP Enkhuizen",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-599753.html",
+      "source": "Officiele bekendmakingen (KOOP)",
+      "gemeente": "enkhuizen",
+      "first_seen": "2026-12-23T08:30:58+00:00",
+      "updated": "2026-12-23T08:30:58+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "koop_version": "1|2026-12-23",
+      "koop_dates": {
+        "available": "2026-12-23",
+        "issued": null,
+        "date": "2026-12-23"
+      },
+      "doc_date": "2026-12-23",
+      "doc_date_label": "publicatiedatum (KOOP)",
+      "publication_date": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "koop_type": "omgevingsvergunning",
+      "locatie": "Paludanushof 77, 1601MP Enkhuizen",
+      "publicatie": "Gemeenteblad",
+      "excerpt": "Betreft: Beschikking op aanvraag op locatie Paludanushof 77, 1601MP Enkhuizen",
+      "published_at_tried": true,
+      "published_at": "2026-12-23T09:00+01:00",
+      "published_at_source": "officielebekendmakingen.nl",
+      "geo_tried": true,
+      "geo": [
+        52.705722,
+        5.296102
+      ],
+      "geo_src": "PDOK",
+      "plaats": "Enkhuizen",
+      "kw_sig": "4f53cda18c2b||Kennisgeving besluit op aanvraag, Paludanushof 77, 1601MP Enkhuizen|Betreft: Beschikking op aanvraag op locatie Paludanushof 77, 1601MP Enkhuizen"
+    },
+    "7195484ce520e4238808bb9bdf005929be457ab5a53530b9fb26b2b2aed3fac3": {
+      "title": "Verordening op de heffing en invordering van begraaf- en grafrechten Stede Broec 2027",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-599748.html",
+      "source": "Officiele bekendmakingen (KOOP)",
+      "gemeente": "stedebroec",
+      "first_seen": "2026-12-23T08:30:54+00:00",
+      "updated": "2026-12-23T08:30:54+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "koop_version": "1|2026-12-23",
+      "koop_dates": {
+        "available": "2026-12-23",
+        "issued": null,
+        "date": "2026-12-23"
+      },
+      "doc_date": "2026-12-23",
+      "doc_date_label": "publicatiedatum (KOOP)",
+      "publication_date": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "koop_type": "algemeen verbindend voorschrift (verordening)",
+      "locatie": null,
+      "publicatie": "Gemeenteblad",
+      "excerpt": "Officiele bekendmaking; publicatiedatum (KOOP): 2026-12-23",
+      "published_at_tried": true,
+      "published_at": "2026-12-23T09:00+01:00",
+      "published_at_source": "officielebekendmakingen.nl",
+      "geo_tried": true,
+      "kw_sig": "4f53cda18c2b||Verordening op de heffing en invordering van begraaf- en grafrechten Stede Broec 2027|Officiele bekendmaking; publicatiedatum (KOOP): 2026-12-23"
+    },
+    "5d6865e324ca6bf46c7c5d4aebd2eed0dfab0649a46ae6e0232a9af745935bd5": {
+      "title": "Raadsbesluit afschaffen hondenbelasting",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-599756.html",
+      "source": "Officiele bekendmakingen (KOOP)",
+      "gemeente": "stedebroec",
+      "first_seen": "2026-12-23T08:30:54+00:00",
+      "updated": "2026-12-23T08:30:54+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "koop_version": "1|2026-12-23",
+      "koop_dates": {
+        "available": "2026-12-23",
+        "issued": null,
+        "date": "2026-12-23"
+      },
+      "doc_date": "2026-12-23",
+      "doc_date_label": "publicatiedatum (KOOP)",
+      "publication_date": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "koop_type": "ander besluit van algemene strekking",
+      "locatie": null,
+      "publicatie": "Gemeenteblad",
+      "excerpt": "Officiele bekendmaking; publicatiedatum (KOOP): 2026-12-23",
+      "published_at_tried": true,
+      "published_at": "2026-12-23T09:00+01:00",
+      "published_at_source": "officielebekendmakingen.nl",
+      "geo_tried": true,
+      "kw_sig": "4f53cda18c2b||Raadsbesluit afschaffen hondenbelasting|Officiele bekendmaking; publicatiedatum (KOOP): 2026-12-23"
+    },
+    "f33b32b82b90c152b902f92bcce88f8b0ce37b5d7ab8fd4f84b41dcdc0fcfe20": {
+      "title": "Verordening op de heffing en invordering van afvalstoffenheffing Stede Broec 2027",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-599731.html",
+      "source": "Officiele bekendmakingen (KOOP)",
+      "gemeente": "stedebroec",
+      "first_seen": "2026-12-23T08:30:54+00:00",
+      "updated": "2026-12-23T08:30:54+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "koop_version": "1|2026-12-23",
+      "koop_dates": {
+        "available": "2026-12-23",
+        "issued": null,
+        "date": "2026-12-23"
+      },
+      "doc_date": "2026-12-23",
+      "doc_date_label": "publicatiedatum (KOOP)",
+      "publication_date": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "koop_type": "algemeen verbindend voorschrift (verordening)",
+      "locatie": null,
+      "publicatie": "Gemeenteblad",
+      "excerpt": "Officiele bekendmaking; publicatiedatum (KOOP): 2026-12-23",
+      "published_at_tried": true,
+      "published_at": "2026-12-23T09:00+01:00",
+      "published_at_source": "officielebekendmakingen.nl",
+      "geo_tried": true,
+      "kw_sig": "4f53cda18c2b||Verordening op de heffing en invordering van afvalstoffenheffing Stede Broec 2027|Officiele bekendmaking; publicatiedatum (KOOP): 2026-12-23"
+    },
+    "df1ff775c991620bb46b60e1e81ab3c54f053e68e7a9d4eb5a02bc86a4d1545e": {
+      "title": "Verordening op de heffing en invordering van toeristenbelasting Stede Broec 2027",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-599820.html",
+      "source": "Officiele bekendmakingen (KOOP)",
+      "gemeente": "stedebroec",
+      "first_seen": "2026-12-23T08:30:54+00:00",
+      "updated": "2026-12-23T08:30:54+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "koop_version": "1|2026-12-23",
+      "koop_dates": {
+        "available": "2026-12-23",
+        "issued": null,
+        "date": "2026-12-23"
+      },
+      "doc_date": "2026-12-23",
+      "doc_date_label": "publicatiedatum (KOOP)",
+      "publication_date": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "koop_type": "algemeen verbindend voorschrift (verordening)",
+      "locatie": null,
+      "publicatie": "Gemeenteblad",
+      "excerpt": "Officiele bekendmaking; publicatiedatum (KOOP): 2026-12-23",
+      "published_at_tried": true,
+      "published_at": "2026-12-23T09:00+01:00",
+      "published_at_source": "officielebekendmakingen.nl",
+      "geo_tried": true,
+      "kw_sig": "4f53cda18c2b||Verordening op de heffing en invordering van toeristenbelasting Stede Broec 2027|Officiele bekendmaking; publicatiedatum (KOOP): 2026-12-23"
+    },
+    "5368e9078549af2218c8ef7d946a47036e2574855aa5ce4967d355ec8102392d": {
+      "title": "Verordening op de heffing en invordering van forensenbelasting Stede Broec 2027",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-599751.html",
+      "source": "Officiele bekendmakingen (KOOP)",
+      "gemeente": "stedebroec",
+      "first_seen": "2026-12-23T08:30:54+00:00",
+      "updated": "2026-12-23T08:30:54+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "koop_version": "1|2026-12-23",
+      "koop_dates": {
+        "available": "2026-12-23",
+        "issued": null,
+        "date": "2026-12-23"
+      },
+      "doc_date": "2026-12-23",
+      "doc_date_label": "publicatiedatum (KOOP)",
+      "publication_date": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "koop_type": "algemeen verbindend voorschrift (verordening)",
+      "locatie": null,
+      "publicatie": "Gemeenteblad",
+      "excerpt": "Officiele bekendmaking; publicatiedatum (KOOP): 2026-12-23",
+      "published_at_tried": true,
+      "published_at": "2026-12-23T09:00+01:00",
+      "published_at_source": "officielebekendmakingen.nl",
+      "geo_tried": true,
+      "kw_sig": "4f53cda18c2b||Verordening op de heffing en invordering van forensenbelasting Stede Broec 2027|Officiele bekendmaking; publicatiedatum (KOOP): 2026-12-23"
+    },
+    "964d43cd3a9a3f40c7f5188e4b12ef848bc55f8287f634b214391c41116312cd": {
+      "title": "Verordening op de heffing en invordering van marktgeld Stede Broec 2027",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-599765.html",
+      "source": "Officiele bekendmakingen (KOOP)",
+      "gemeente": "stedebroec",
+      "first_seen": "2026-12-23T08:30:54+00:00",
+      "updated": "2026-12-23T08:30:54+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "koop_version": "1|2026-12-23",
+      "koop_dates": {
+        "available": "2026-12-23",
+        "issued": null,
+        "date": "2026-12-23"
+      },
+      "doc_date": "2026-12-23",
+      "doc_date_label": "publicatiedatum (KOOP)",
+      "publication_date": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "koop_type": "algemeen verbindend voorschrift (verordening)",
+      "locatie": null,
+      "publicatie": "Gemeenteblad",
+      "excerpt": "Officiele bekendmaking; publicatiedatum (KOOP): 2026-12-23",
+      "published_at_tried": true,
+      "published_at": "2026-12-23T09:00+01:00",
+      "published_at_source": "officielebekendmakingen.nl",
+      "geo_tried": true,
+      "kw_sig": "4f53cda18c2b||Verordening op de heffing en invordering van marktgeld Stede Broec 2027|Officiele bekendmaking; publicatiedatum (KOOP): 2026-12-23"
+    },
+    "e454ad56aad036992a184d90bbba88874977664c78adcb2da1bb05fabcfcf846": {
+      "title": "Verordening op de heffing en invordering van leges Stede Broec 2027",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-599759.html",
+      "source": "Officiele bekendmakingen (KOOP)",
+      "gemeente": "stedebroec",
+      "first_seen": "2026-12-23T08:30:54+00:00",
+      "updated": "2026-12-23T08:30:54+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "koop_version": "1|2026-12-23",
+      "koop_dates": {
+        "available": "2026-12-23",
+        "issued": null,
+        "date": "2026-12-23"
+      },
+      "doc_date": "2026-12-23",
+      "doc_date_label": "publicatiedatum (KOOP)",
+      "publication_date": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "koop_type": "algemeen verbindend voorschrift (verordening)",
+      "locatie": null,
+      "publicatie": "Gemeenteblad",
+      "excerpt": "Officiele bekendmaking; publicatiedatum (KOOP): 2026-12-23",
+      "published_at_tried": true,
+      "published_at": "2026-12-23T09:00+01:00",
+      "published_at_source": "officielebekendmakingen.nl",
+      "geo_tried": true,
+      "kw_sig": "4f53cda18c2b||Verordening op de heffing en invordering van leges Stede Broec 2027|Officiele bekendmaking; publicatiedatum (KOOP): 2026-12-23"
+    },
+    "d222e9d80ce51c645400d84d0f1a2c3995679196b7d51d2ce4e7a39fa84310fb": {
+      "title": "Verordening op de heffing en invordering van onroerendezaakbelastingen Stede Broec 2027",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-599645.html",
+      "source": "Officiele bekendmakingen (KOOP)",
+      "gemeente": "stedebroec",
+      "first_seen": "2026-12-23T08:30:54+00:00",
+      "updated": "2026-12-23T08:30:54+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "koop_version": "1|2026-12-23",
+      "koop_dates": {
+        "available": "2026-12-23",
+        "issued": null,
+        "date": "2026-12-23"
+      },
+      "doc_date": "2026-12-23",
+      "doc_date_label": "publicatiedatum (KOOP)",
+      "publication_date": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "koop_type": "algemeen verbindend voorschrift (verordening)",
+      "locatie": null,
+      "publicatie": "Gemeenteblad",
+      "excerpt": "Officiele bekendmaking; publicatiedatum (KOOP): 2026-12-23",
+      "published_at_tried": true,
+      "published_at": "2026-12-23T09:00+01:00",
+      "published_at_source": "officielebekendmakingen.nl",
+      "geo_tried": true,
+      "kw_sig": "4f53cda18c2b||Verordening op de heffing en invordering van onroerendezaakbelastingen Stede Broec 2027|Officiele bekendmaking; publicatiedatum (KOOP): 2026-12-23"
+    },
+    "bbe01b8c7187f5306e6758c44bcd2e403f5b8d89be5a90ac9ba8eeaab1e2f599": {
+      "title": "Verordening op de heffing en invordering van rioolheffing Stede Broec 2027",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-599740.html",
+      "source": "Officiele bekendmakingen (KOOP)",
+      "gemeente": "stedebroec",
+      "first_seen": "2026-12-23T08:30:54+00:00",
+      "updated": "2026-12-23T08:30:54+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "koop_version": "1|2026-12-23",
+      "koop_dates": {
+        "available": "2026-12-23",
+        "issued": null,
+        "date": "2026-12-23"
+      },
+      "doc_date": "2026-12-23",
+      "doc_date_label": "publicatiedatum (KOOP)",
+      "publication_date": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "koop_type": "algemeen verbindend voorschrift (verordening)",
+      "locatie": null,
+      "publicatie": "Gemeenteblad",
+      "excerpt": "Officiele bekendmaking; publicatiedatum (KOOP): 2026-12-23",
+      "published_at_tried": true,
+      "published_at": "2026-12-23T09:00+01:00",
+      "published_at_source": "officielebekendmakingen.nl",
+      "geo_tried": true,
+      "kw_sig": "4f53cda18c2b||Verordening op de heffing en invordering van rioolheffing Stede Broec 2027|Officiele bekendmaking; publicatiedatum (KOOP): 2026-12-23"
+    },
     "8df58141e55c935ad8753464c7b3ed5d24a611f1407f8d081376ff2a76cdc481": {
       "title": "Auto met drie inzittenden belandt in sloot langs Zuiderdracht in Oosterblokker",
       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQVms1VHRZUFluNlpIaFRYS3hDZjVOQk14eUJZU3AzSDFyYkc2akN3WVhBaVF5QXp5ZEpHOTBUTG9YZk05bWhlX3ZtaE5nQWdqaWZGQzVnUWM1eDFWdUVBbERVaG5PcUhlNW9mMnRVbThKR1E4TEstNnJ1cGI4akxfdjRXRHRTSklxc2YxN3J3RXJfdV9ZbGNvTVpwNjM5U1VqWDIzYTc2Ri1VOFZqM0oyLU5YT1RRRG9oanpMVDBQQ3pQR2JFbmdyaWZGYXNQU1dC?oc=5",
@@ -126002,14 +126518,14 @@
   "status": {
     "stedebroec": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-23T08:15:42+00:00",
+        "checked": "2026-12-23T08:30:54+00:00",
         "ok": true,
-        "count": 36,
-        "new": 0,
-        "note": "Laatste 30 dagen: 36 van 36 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
+        "count": 45,
+        "new": 9,
+        "note": "Laatste 30 dagen: 45 van 45 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Nieuws": {
-        "checked": "2026-12-23T08:15:44+00:00",
+        "checked": "2026-12-23T08:30:56+00:00",
         "ok": true,
         "count": 62,
         "new": 0,
@@ -126017,29 +126533,29 @@
         "error": null
       },
       "In de media": {
-        "checked": "2026-12-23T08:15:45+00:00",
+        "checked": "2026-12-23T08:30:56+00:00",
         "ok": true,
         "note": "Google Nieuws even overgeslagen (te veel verzoeken); straks weer."
       }
     },
     "enkhuizen": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-23T08:15:46+00:00",
+        "checked": "2026-12-23T08:30:58+00:00",
         "ok": true,
-        "count": 112,
-        "new": 0,
-        "note": "Laatste 30 dagen: 112 van 112 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
+        "count": 117,
+        "new": 5,
+        "note": "Laatste 30 dagen: 117 van 117 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Raadsstukken": {
-        "checked": "2026-12-23T08:15:46+00:00",
+        "checked": "2026-12-23T08:31:13+00:00",
         "ok": true,
-        "count": 0,
+        "count": 3,
         "new": 0,
         "error": null,
-        "note": "gemeenteraad.enkhuizen.nl (GO. vergaderen). 0 vergaderpagina's bijgewerkt, 15 vergaderingen tussen 2026-10-24 en 2027-02-06, 127 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
+        "note": "gemeenteraad.enkhuizen.nl (GO. vergaderen). 3 vergaderpagina's bijgewerkt, 15 vergaderingen tussen 2026-10-24 en 2027-02-06, 127 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
       },
       "Nieuws": {
-        "checked": "2026-12-23T08:15:54+00:00",
+        "checked": "2026-12-23T08:31:21+00:00",
         "ok": true,
         "count": 60,
         "new": 0,
@@ -126047,12 +126563,12 @@
         "error": null
       },
       "In de media": {
-        "checked": "2026-12-23T08:15:54+00:00",
+        "checked": "2026-12-23T08:31:21+00:00",
         "ok": true,
         "note": "Google Nieuws even overgeslagen (te veel verzoeken); straks weer."
       },
       "Raadsinstrumenten": {
-        "checked": "2026-12-23T08:15:52+00:00",
+        "checked": "2026-12-23T08:31:19+00:00",
         "ok": true,
         "count": 60,
         "new": 0,
@@ -126062,22 +126578,22 @@
     },
     "drechterland": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-23T08:15:54+00:00",
+        "checked": "2026-12-23T08:31:22+00:00",
         "ok": true,
-        "count": 52,
-        "new": 0,
-        "note": "Laatste 30 dagen: 52 van 52 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
+        "count": 54,
+        "new": 2,
+        "note": "Laatste 30 dagen: 54 van 54 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Raadsstukken": {
-        "checked": "2026-12-23T08:15:54+00:00",
+        "checked": "2026-12-23T08:31:36+00:00",
         "ok": true,
-        "count": 0,
+        "count": 2,
         "new": 0,
         "error": null,
-        "note": "gemeenteraad.drechterland.nl (GO. vergaderen). 0 vergaderpagina's bijgewerkt, 14 vergaderingen tussen 2026-10-24 en 2027-02-06, 180 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
+        "note": "gemeenteraad.drechterland.nl (GO. vergaderen). 2 vergaderpagina's bijgewerkt, 14 vergaderingen tussen 2026-10-24 en 2027-02-06, 180 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
       },
       "Nieuws": {
-        "checked": "2026-12-23T08:16:03+00:00",
+        "checked": "2026-12-23T08:31:43+00:00",
         "ok": true,
         "count": 65,
         "new": 0,
@@ -126085,12 +126601,12 @@
         "error": null
       },
       "In de media": {
-        "checked": "2026-12-23T08:16:03+00:00",
+        "checked": "2026-12-23T08:31:43+00:00",
         "ok": true,
         "note": "Google Nieuws even overgeslagen (te veel verzoeken); straks weer."
       },
       "Raadsinstrumenten": {
-        "checked": "2026-12-23T08:16:00+00:00",
+        "checked": "2026-12-23T08:31:41+00:00",
         "ok": true,
         "count": 58,
         "new": 0,
@@ -126108,25 +126624,25 @@
         "note": "open.overheid.nl (Woo-publicaties, laatste 45 dagen): alles wat de drie gemeenten openbaar maken, plus documenten van andere overheden met een van de plaatsen in titel of omschrijving. Eén keer per uur."
       },
       "Termijn raadsvragen": {
-        "checked": "2026-12-23T08:16:16+00:00",
+        "checked": "2026-12-23T08:31:43+00:00",
         "ok": true,
         "count": 0,
         "note": "0 raadsvragen staan langer open dan de termijn uit het reglement van orde (Medemblik en Opmeer: 30 dagen). Een uitstelbericht aan de vragensteller is in het portaal niet te zien."
       },
       "Documentcontrole": {
-        "checked": "2026-12-23T08:16:37+00:00",
+        "checked": "2026-12-23T08:31:58+00:00",
         "ok": true,
-        "count": 19,
+        "count": 0,
         "errors": 0,
-        "note": "19 documenten gecontroleerd (2 pdf), 859 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
+        "note": "0 documenten gecontroleerd (0 pdf), 859 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
       },
       "Trefwoorden": {
-        "checked": "2026-12-23T08:16:37+00:00",
+        "checked": "2026-12-23T08:31:58+00:00",
         "ok": true,
         "note": "Nog geen trefwoorden ingesteld (trefwoorden.txt). Deze run 0 stukken doorzocht, 0 nieuwe treffer(s). Gezocht wordt in titel, omschrijving en de volledige tekst van pdf’s, pagina’s en bijlagen."
       },
       "Meldingen": {
-        "checked": "2026-12-23T08:16:37+00:00",
+        "checked": "2026-12-23T08:31:58+00:00",
         "ok": true,
         "note": "Pushmeldingen niet ingesteld (geheim NTFY_TOPIC ontbreekt). Dagelijkse e-mail niet ingesteld (geheimen MAIL_USER en MAIL_APP_PASSWORD ontbreken).",
         "error": null
@@ -126477,7 +126993,7 @@
         "tijd": "20:00"
       },
       "/Vergaderingen/Overige-evenementen/2027/05-januari/20:00": {
-        "checked": "2026-12-23T08:01:45+00:00",
+        "checked": "2026-12-23T08:31:36+00:00",
         "gemeente": "drechterland",
         "type": "Overige evenementen",
         "date": "2027-01-05",
@@ -126811,7 +127327,7 @@
         "agenda": []
       },
       "/Vergaderingen/Rondetafelgesprekken/2027/11-januari/20:00": {
-        "checked": "2026-12-23T08:01:46+00:00",
+        "checked": "2026-12-23T08:31:36+00:00",
         "gemeente": "drechterland",
         "type": "Rondetafelgesprekken",
         "date": "2027-01-11",
@@ -126875,7 +127391,7 @@
         "tijd": "20:00"
       },
       "/Vergaderingen/Commissie-Bestuur-Openbare-Orde-en-Veiligheid-Erfgoed-Grondgebied-BOEG/2027/11-januari/20:00": {
-        "checked": "2026-12-23T08:01:21+00:00",
+        "checked": "2026-12-23T08:31:13+00:00",
         "gemeente": "enkhuizen",
         "type": "Commissie Bestuur Openbare Orde en Veiligheid Erfgoed Grondgebied BOEG",
         "date": "2027-01-11",
@@ -126904,7 +127420,7 @@
         "agenda": []
       },
       "/Vergaderingen/Commissie-Sociaal-Domein-Financien-Bedrijfsvoering-SFB/2027/12-januari/20:00": {
-        "checked": "2026-12-23T08:01:20+00:00",
+        "checked": "2026-12-23T08:31:12+00:00",
         "gemeente": "enkhuizen",
         "type": "Commissie Sociaal Domein Financien Bedrijfsvoering SFB",
         "date": "2027-01-12",
@@ -126947,7 +127463,7 @@
         "agenda": []
       },
       "/Vergaderingen/Bijeenkomst-raad/2027/07-januari/19:30": {
-        "checked": "2026-12-23T08:01:22+00:00",
+        "checked": "2026-12-23T08:31:13+00:00",
         "gemeente": "enkhuizen",
         "type": "Bijeenkomst raad",
         "date": "2027-01-07",
@@ -126957,8 +127473,8 @@
       }
     },
     "go_listed": {
-      "enkhuizen": "2026-12-23T08:01:20+00:00",
-      "drechterland": "2026-12-23T08:01:44+00:00"
+      "enkhuizen": "2026-12-23T08:31:11+00:00",
+      "drechterland": "2026-12-23T08:31:35+00:00"
     },
     "elders": {
       "woo": "2026-12-23T08:16:03+00:00"
