@@ -5,6 +5,109 @@
     "stedebroec"
   ],
   "items": {
+    "f6f45b582f27ea77a304b0119aae5352b01dbb910ad64e6ea7b297d8e893a8a3": {
+      "title": "Noodfonds energie",
+      "url": "https://www.stedebroec.nl/actueel/noodfonds-energie",
+      "source": "Nieuws",
+      "gemeente": "stedebroec",
+      "first_seen": "2026-12-11T09:30:52+00:00",
+      "updated": "2026-12-23T18:46:54+00:00",
+      "last_change": "2026-12-23T18:46:54+00:00",
+      "hash": "",
+      "revisions": 7,
+      "excerpt": "Van 4 januari tot 7 mei 2027 is het Noodfonds Energie open. Het Noodfonds is er voor mensen met een laag inkomen en een hoge energierekening. Het Noodfonds blijft na de opening 4 maanden open. Er is dus genoeg tijd om een aanvraag te doen. Er is ook genoeg geld…",
+      "doc_date": "2026-12-11",
+      "doc_date_label": "publicatiedatum",
+      "published_at": "2026-12-11T10:20:56+00:00",
+      "last_seen": "2026-12-23",
+      "missing_count": 0,
+      "text_hash": "1f5c05b9dee863fe16f8c5a57d8eeaf959e0f247bbd9de823d644b8e3ada92f7",
+      "content_checked": "2026-12-23T18:46:54+00:00",
+      "kw_sig": "4f53cda18c2b|1f5c05b9dee863fe16f8c5a57d8eeaf959e0f247bbd9de823d644b8e3ada92f7|Noodfonds energie|Van 4 januari tot 7 mei 2027 is het Noodfonds Energie open. Het Noodfonds is er voor mensen met een laag inkomen en een hoge energierekening. Het Noodfonds blijft na de opening 4 maanden open. Er is dus genoeg tijd om een aanvraag te doen. Er is ook genoeg geld…",
+      "changes": [
+        {
+          "at": "2026-12-15T13:16:37+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "4 zin(nen) toegevoegd of aangepast, 4 verwijderd of vervangen",
+          "added": [
+            "Uitnodiging nieuwjaarsreceptie 6 januari",
+            "15 december 2026",
+            "Aangepaste afval ophaaldagen"
+          ],
+          "removed": [
+            "Werkzaamheden Broekerhavenweg in Bovenkarspel",
+            "20 november 2026",
+            "Onderhoud systeem burgerzaken op 1 en 2 december"
+          ]
+        },
+        {
+          "at": "2026-12-16T13:47:02+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "2 zin(nen) toegevoegd of aangepast, 2 verwijderd of vervangen",
+          "added": [
+            "Bezoek aan de Woid",
+            "16 december 2026"
+          ],
+          "removed": [
+            "Tijdelijke wegafsluiting",
+            "23 november 2026"
+          ]
+        },
+        {
+          "at": "2026-12-18T15:16:46+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "2 zin(nen) toegevoegd of aangepast, 2 verwijderd of vervangen",
+          "added": [
+            "Op bezoek bij: MediaIn",
+            "18 december 2026"
+          ],
+          "removed": [
+            "Lichtpuntjes",
+            "26 november 2026"
+          ]
+        },
+        {
+          "at": "2026-12-22T12:03:20+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "2 zin(nen) toegevoegd of aangepast, 2 verwijderd of vervangen",
+          "added": [
+            "Kerstbomen inleveren",
+            "22 december 2026"
+          ],
+          "removed": [
+            "De schop de grond in voor de plant-estafette",
+            "26 november 2026"
+          ]
+        },
+        {
+          "at": "2026-12-23T12:32:36+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "2 zin(nen) toegevoegd of aangepast, 2 verwijderd of vervangen",
+          "added": [
+            "Afspraken over sociale huurwoningen in Stede Broec voor 2027 ondertekend",
+            "23 december 2026"
+          ],
+          "removed": [
+            "Vier Little Local regelingen van start",
+            "27 november 2026"
+          ]
+        },
+        {
+          "at": "2026-12-23T18:46:54+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "2 zin(nen) toegevoegd of aangepast, 2 verwijderd of vervangen",
+          "added": [
+            "Strooiroutes en zoutkisten",
+            "23 december 2026"
+          ],
+          "removed": [
+            "Storing openbare verlichting Woidzicht in Lutjebroek",
+            "4 december 2026"
+          ]
+        }
+      ],
+      "change_type": "Tekst gewijzigd"
+    },
     "e7b6f4414fa343e38765ff1939b17ef5d924aa8a875495105d9ec0e78a85448d": {
       "title": "Eerste steen appartementen Bloemenbuurt",
       "url": "https://www.enkhuizen.nl/actueel/eerste-steen-appartementen-bloemenbuurt",
@@ -5839,96 +5942,6 @@
       "published_at": "2026-12-23T15:29+01:00",
       "published_at_source": "Google Nieuws",
       "kw_sig": "4f53cda18c2b||Groot onderhoud Zuiderdracht in Oosterblokker uitgesteld. Start van werkzaamheden verschuift naar de zomer|"
-    },
-    "f6f45b582f27ea77a304b0119aae5352b01dbb910ad64e6ea7b297d8e893a8a3": {
-      "title": "Noodfonds energie",
-      "url": "https://www.stedebroec.nl/actueel/noodfonds-energie",
-      "source": "Nieuws",
-      "gemeente": "stedebroec",
-      "first_seen": "2026-12-11T09:30:52+00:00",
-      "updated": "2026-12-23T12:32:36+00:00",
-      "last_change": "2026-12-23T12:32:36+00:00",
-      "hash": "",
-      "revisions": 6,
-      "excerpt": "Van 4 januari tot 7 mei 2027 is het Noodfonds Energie open. Het Noodfonds is er voor mensen met een laag inkomen en een hoge energierekening. Het Noodfonds blijft na de opening 4 maanden open. Er is dus genoeg tijd om een aanvraag te doen. Er is ook genoeg geld…",
-      "doc_date": "2026-12-11",
-      "doc_date_label": "publicatiedatum",
-      "published_at": "2026-12-11T10:20:56+00:00",
-      "last_seen": "2026-12-23",
-      "missing_count": 0,
-      "text_hash": "92447fc8aa5d9f063638ced86a15a1cf57b23dace62b0fee68a02f5c0ff9be2b",
-      "content_checked": "2026-12-23T12:32:36+00:00",
-      "kw_sig": "4f53cda18c2b|92447fc8aa5d9f063638ced86a15a1cf57b23dace62b0fee68a02f5c0ff9be2b|Noodfonds energie|Van 4 januari tot 7 mei 2027 is het Noodfonds Energie open. Het Noodfonds is er voor mensen met een laag inkomen en een hoge energierekening. Het Noodfonds blijft na de opening 4 maanden open. Er is dus genoeg tijd om een aanvraag te doen. Er is ook genoeg geld…",
-      "changes": [
-        {
-          "at": "2026-12-15T13:16:37+00:00",
-          "type": "Tekst gewijzigd",
-          "summary": "4 zin(nen) toegevoegd of aangepast, 4 verwijderd of vervangen",
-          "added": [
-            "Uitnodiging nieuwjaarsreceptie 6 januari",
-            "15 december 2026",
-            "Aangepaste afval ophaaldagen"
-          ],
-          "removed": [
-            "Werkzaamheden Broekerhavenweg in Bovenkarspel",
-            "20 november 2026",
-            "Onderhoud systeem burgerzaken op 1 en 2 december"
-          ]
-        },
-        {
-          "at": "2026-12-16T13:47:02+00:00",
-          "type": "Tekst gewijzigd",
-          "summary": "2 zin(nen) toegevoegd of aangepast, 2 verwijderd of vervangen",
-          "added": [
-            "Bezoek aan de Woid",
-            "16 december 2026"
-          ],
-          "removed": [
-            "Tijdelijke wegafsluiting",
-            "23 november 2026"
-          ]
-        },
-        {
-          "at": "2026-12-18T15:16:46+00:00",
-          "type": "Tekst gewijzigd",
-          "summary": "2 zin(nen) toegevoegd of aangepast, 2 verwijderd of vervangen",
-          "added": [
-            "Op bezoek bij: MediaIn",
-            "18 december 2026"
-          ],
-          "removed": [
-            "Lichtpuntjes",
-            "26 november 2026"
-          ]
-        },
-        {
-          "at": "2026-12-22T12:03:20+00:00",
-          "type": "Tekst gewijzigd",
-          "summary": "2 zin(nen) toegevoegd of aangepast, 2 verwijderd of vervangen",
-          "added": [
-            "Kerstbomen inleveren",
-            "22 december 2026"
-          ],
-          "removed": [
-            "De schop de grond in voor de plant-estafette",
-            "26 november 2026"
-          ]
-        },
-        {
-          "at": "2026-12-23T12:32:36+00:00",
-          "type": "Tekst gewijzigd",
-          "summary": "2 zin(nen) toegevoegd of aangepast, 2 verwijderd of vervangen",
-          "added": [
-            "Afspraken over sociale huurwoningen in Stede Broec voor 2027 ondertekend",
-            "23 december 2026"
-          ],
-          "removed": [
-            "Vier Little Local regelingen van start",
-            "27 november 2026"
-          ]
-        }
-      ],
-      "change_type": "Tekst gewijzigd"
     },
     "1fd0152d5283de9b1047575f00832d88110325be4bd158024689e935867db533": {
       "title": "Afspraken over sociale huurwoningen in Stede Broec voor 2027 ondertekend",
@@ -24343,7 +24356,7 @@
       "go_seen": true,
       "missing_count": 0,
       "text_hash": "7e5aab0868e3075d79f7c14dda045e617b3d69f94723e945f0a0dc6d911dbcc3",
-      "content_checked": "2026-12-23T12:32:34+00:00",
+      "content_checked": "2026-12-23T18:46:51+00:00",
       "kw_sig": "4f53cda18c2b|7e5aab0868e3075d79f7c14dda045e617b3d69f94723e945f0a0dc6d911dbcc3|Technische vragen GBD - storing straatverlichting dr. Nuijensstraat|Technische vragen · portefeuillehouder Sjon Wagenaar",
       "changes": [
         {
@@ -24578,7 +24591,7 @@
       "go_seen": true,
       "missing_count": 0,
       "text_hash": "da97a580a135211d901180278e13d020924ed2771b8eaed38444cd9482bdaae0",
-      "content_checked": "2026-12-23T12:32:36+00:00",
+      "content_checked": "2026-12-23T18:46:52+00:00",
       "kw_sig": "4f53cda18c2b|da97a580a135211d901180278e13d020924ed2771b8eaed38444cd9482bdaae0|Schriftelijke vragen GBD - storing straatverlichting dr. Nuijensstraat|Schriftelijke vragen · portefeuillehouder Sjon Wagenaar"
     },
     "e6f7d78534b65f6c0ef49457a27c9aaea11be50342180136fc91ae537d452ae6": {
@@ -25667,9 +25680,9 @@
       "doc_date_label": "bijgewerkt",
       "last_seen": "2026-12-17",
       "go_seen": true,
-      "missing_count": 23,
+      "missing_count": 24,
       "text_hash": "f7c6f8dd2680cfd778bcc6048a67738b827274a30334a551bc0c230f4585bf8a",
-      "content_checked": "2026-12-23T12:32:20+00:00",
+      "content_checked": "2026-12-23T18:46:37+00:00",
       "kw_sig": "4f53cda18c2b|f7c6f8dd2680cfd778bcc6048a67738b827274a30334a551bc0c230f4585bf8a|32. Aanbiedingsbrief Kadernota Westfries Archief 2028|Ingekomen stukken · afgedaan 2027-01-26",
       "removed": "2026-12-18T02:39:46+00:00",
       "changes": [
@@ -30620,7 +30633,7 @@
       "go_seen": true,
       "missing_count": 0,
       "text_hash": "15003858bad747dbf2d6d8120db943b404fc1f2737c224dccb1936af00891f18",
-      "content_checked": "2026-12-23T12:32:18+00:00",
+      "content_checked": "2026-12-23T18:46:35+00:00",
       "kw_sig": "4f53cda18c2b|15003858bad747dbf2d6d8120db943b404fc1f2737c224dccb1936af00891f18|8. Raadsbrief provinciale opgave asielvluchtelingen|Raadsbrief · afgedaan 2027-01-26"
     },
     "88f3abea36356eb1a0302dc2ebbac035e68d7d600076249ef462f3f2984a719b": {
@@ -32620,7 +32633,7 @@
       "excerpt": "Raadsvergadering 14 december 2026 20:00 · agendapunt 9 Moties vreemd aan de orde van de dag · Motie · ook in 2 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "64cc44ca6596599e58bb0b85b65e5e81c85d5aa3a485fd68eb12fe4dc19346b9",
-      "content_checked": "2026-12-23T12:32:32+00:00",
+      "content_checked": "2026-12-23T18:46:49+00:00",
       "kw_sig": "4f53cda18c2b|64cc44ca6596599e58bb0b85b65e5e81c85d5aa3a485fd68eb12fe4dc19346b9|Motie CDA GBD - Veilige bereikbaarheid Schalmplein tijdens winterse omstandigheden|Raadsvergadering 14 december 2026 20:00 · agendapunt 9 Moties vreemd aan de orde van de dag · Motie · ook in 2 andere vergadering(en)",
       "changes": [
         {
@@ -32683,7 +32696,7 @@
       "excerpt": "Raadsvergadering 14 december 2026 20:00 · agendapunt 9 Moties vreemd aan de orde van de dag · Motie · ook in 1 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "64cc44ca6596599e58bb0b85b65e5e81c85d5aa3a485fd68eb12fe4dc19346b9",
-      "content_checked": "2026-12-23T12:32:29+00:00",
+      "content_checked": "2026-12-23T18:46:46+00:00",
       "kw_sig": "4f53cda18c2b|64cc44ca6596599e58bb0b85b65e5e81c85d5aa3a485fd68eb12fe4dc19346b9|Motie GBD - Grootschalig onderhoud Dr. Singelenbergpark|Raadsvergadering 14 december 2026 20:00 · agendapunt 9 Moties vreemd aan de orde van de dag · Motie · ook in 1 andere vergadering(en)",
       "changes": [
         {
@@ -33414,7 +33427,7 @@
       "go_seen": true,
       "missing_count": 0,
       "text_hash": "e1759250b2f91a616af3e97b9148aae82e94af761583e43d792938fbebe03fda",
-      "content_checked": "2026-12-23T12:32:21+00:00",
+      "content_checked": "2026-12-23T18:46:38+00:00",
       "kw_sig": "4f53cda18c2b|e1759250b2f91a616af3e97b9148aae82e94af761583e43d792938fbebe03fda|Brief inwoner Drechterland - Nieuwbouwontwikkeling aan de Zuiderdracht|Ingekomen stukken · afgedaan 2026-12-16"
     },
     "2874beef21f1ab6469e31a4202b00be7d4457c6fb57b94f8ac1d0ce55aa0a98d": {
@@ -33437,7 +33450,7 @@
       "go_seen": true,
       "missing_count": 0,
       "text_hash": "fed783335ef74f9fad9d0df14e248b05a93570e8657f6d4b3fdb8e1ed91491ef",
-      "content_checked": "2026-12-23T12:32:23+00:00",
+      "content_checked": "2026-12-23T18:46:39+00:00",
       "kw_sig": "4f53cda18c2b|fed783335ef74f9fad9d0df14e248b05a93570e8657f6d4b3fdb8e1ed91491ef|Aanbieding conceptkadernota 2028 en conceptbeleidsplan 2028–2031 WFA|Ingekomen stukken"
     },
     "1435c56045b467c6afbd4a06314bce1deb63ea4a5998c39682ccad7ca44f7c72": {
@@ -35218,9 +35231,9 @@
       "doc_date_label": "bijgewerkt",
       "last_seen": "2026-12-15",
       "go_seen": true,
-      "missing_count": 32,
+      "missing_count": 33,
       "text_hash": "5fd2f22d860e88eb86c33d56a3bb53f85cbb863c9562484d884fcc2dd2cc4147",
-      "content_checked": "2026-12-23T12:32:33+00:00",
+      "content_checked": "2026-12-23T18:46:50+00:00",
       "kw_sig": "4f53cda18c2b|5fd2f22d860e88eb86c33d56a3bb53f85cbb863c9562484d884fcc2dd2cc4147|Amendement Regionale aansluiting Ontwikkelperspectief NHN|Amendement · portefeuillehouder H.P.F. Nederpelt",
       "removed": "2026-12-15T19:31:26+00:00",
       "changes": [
@@ -37081,7 +37094,7 @@
       "excerpt": "Raadsvergadering 14 december 2026 20:00 · agendapunt 13 Motie CDA GBD - Veilige bereikbaarheid Schalmplein tijdens winterse omstandigheden · Motie · ook in 1 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "80342932eacf364616d05e53634a8acfac704308bb69bd346b7453a09a89d43a",
-      "content_checked": "2026-12-23T12:32:31+00:00",
+      "content_checked": "2026-12-23T18:46:47+00:00",
       "kw_sig": "4f53cda18c2b|80342932eacf364616d05e53634a8acfac704308bb69bd346b7453a09a89d43a|Motie GBD CDA Veilige bereikbaarheid Schalmplein (verworpen)|Raadsvergadering 14 december 2026 20:00 · agendapunt 13 Motie CDA GBD - Veilige bereikbaarheid Schalmplein tijdens winterse omstandigheden · Motie · ook in 1 andere vergadering(en)",
       "motie_status": "Verworpen",
       "file_hash": "3828dce662de635f076ad13ce8ef268c171feb2634aaabf8c91df4461d64c4c9"
@@ -37134,7 +37147,7 @@
       "excerpt": "Raadsvergadering 14 december 2026 20:00 · agendapunt 9 Moties vreemd aan de orde van de dag · Motie",
       "missing_count": 0,
       "text_hash": "64cc44ca6596599e58bb0b85b65e5e81c85d5aa3a485fd68eb12fe4dc19346b9",
-      "content_checked": "2026-12-23T12:32:28+00:00",
+      "content_checked": "2026-12-23T18:46:45+00:00",
       "kw_sig": "4f53cda18c2b|64cc44ca6596599e58bb0b85b65e5e81c85d5aa3a485fd68eb12fe4dc19346b9|Motie Tijdige en volledige informatie samen werken aan een sterker raadsproces cda|Raadsvergadering 14 december 2026 20:00 · agendapunt 9 Moties vreemd aan de orde van de dag · Motie",
       "changes": [
         {
@@ -37250,7 +37263,7 @@
       "go_seen": true,
       "missing_count": 0,
       "text_hash": "0007aef736466bb50affd247b6e80eff2b2858f4179a3ec5ddd5486eeecf91bb",
-      "content_checked": "2026-12-23T12:32:25+00:00",
+      "content_checked": "2026-12-23T18:46:42+00:00",
       "kw_sig": "4f53cda18c2b|0007aef736466bb50affd247b6e80eff2b2858f4179a3ec5ddd5486eeecf91bb|Uitnodiging Dag van Westfriesland, 3 maart 14.30-18.00 uur in gemeente Koggenland|Ingekomen stukken · afgedaan 2026-12-14"
     },
     "e241b67d6bdbe4f1299c76eae1149329dca57fca1495eb60bf73703789576784": {
@@ -37321,7 +37334,7 @@
       "excerpt": "Raadsvergadering 14 december 2026 20:00 · agendapunt 4 Vragenkwartiertje raadsleden; uiterlijk om 10.00 uur op de dag van de vergadering melden bij de griffier · Vragen van raadsleden",
       "missing_count": 0,
       "text_hash": "7de4d5743b140a84dfc439c8a92b2c514f49dbe56ad61d81143f8d55bbbaed66",
-      "content_checked": "2026-12-23T12:32:06+00:00",
+      "content_checked": "2026-12-23T18:46:23+00:00",
       "kw_sig": "4f53cda18c2b|7de4d5743b140a84dfc439c8a92b2c514f49dbe56ad61d81143f8d55bbbaed66|Vragenkwartier raad 14 december (definitief)|Raadsvergadering 14 december 2026 20:00 · agendapunt 4 Vragenkwartiertje raadsleden; uiterlijk om 10.00 uur op de dag van de vergadering melden bij de griffier · Vragen van raadsleden"
     },
     "1a13ff50dea8e52d5bd3cb7a0717c94d90e71c36ff21767298e52147f386b1fa": {
@@ -37352,7 +37365,7 @@
       "excerpt": "Raadsvergadering 14 december 2026 20:00 · agendapunt 8 Vaststellen belastingverordeningen 2026 (2026-55) · Amendement",
       "missing_count": 0,
       "text_hash": "8413c537dcef22c78ba2ca229a1b0c2b42ba69d4b4df5f6423252f81d06d18be",
-      "content_checked": "2026-12-23T12:32:12+00:00",
+      "content_checked": "2026-12-23T18:46:29+00:00",
       "kw_sig": "4f53cda18c2b|8413c537dcef22c78ba2ca229a1b0c2b42ba69d4b4df5f6423252f81d06d18be|Amendement SPD belastingmaatregelen (aangenomen)|Raadsvergadering 14 december 2026 20:00 · agendapunt 8 Vaststellen belastingverordeningen 2026 (2026-55) · Amendement",
       "motie_status": "Aangenomen",
       "file_hash": "24487762a9729aa396029911ef2b9479e04366079afa428fb3cd5c2696f966c0"
@@ -37385,7 +37398,7 @@
       "excerpt": "Raadsvergadering 14 december 2026 20:00 · agendapunt 9 Vaststellen najaarsnota 2026 (2026-58) · Amendement",
       "missing_count": 0,
       "text_hash": "034978aa10686ec27878c2d1b44447634016243568301ef84162ed91141e632e",
-      "content_checked": "2026-12-23T12:32:13+00:00",
+      "content_checked": "2026-12-23T18:46:30+00:00",
       "kw_sig": "4f53cda18c2b|034978aa10686ec27878c2d1b44447634016243568301ef84162ed91141e632e|Amendement PDL Basisvaardigheden behouden voor kwetsbare doelgroepen (AANGENOMEN)|Raadsvergadering 14 december 2026 20:00 · agendapunt 9 Vaststellen najaarsnota 2026 (2026-58) · Amendement",
       "motie_status": "Aangenomen",
       "file_hash": "94546a21bcc0bc662e540119a0b2ac823ee1a51b75d0e01cf001c74d5e4c4de5"
@@ -37423,7 +37436,7 @@
       "excerpt": "Raadsvergadering 14 december 2026 20:00 · agendapunt 11 Motie GBD - grootschalig onderhoud Dr. Singelenbergpark · Motie · ook in 1 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "a4da5e105129f29d92e2454eb1959e45d1719a031e21c1e190d1acdba3176cfc",
-      "content_checked": "2026-12-23T12:32:16+00:00",
+      "content_checked": "2026-12-23T18:46:33+00:00",
       "kw_sig": "4f53cda18c2b|a4da5e105129f29d92e2454eb1959e45d1719a031e21c1e190d1acdba3176cfc|Motie GBD Slingerenbergpark (aangenomen)|Raadsvergadering 14 december 2026 20:00 · agendapunt 11 Motie GBD - grootschalig onderhoud Dr. Singelenbergpark · Motie · ook in 1 andere vergadering(en)",
       "motie_status": "Aangenomen",
       "file_hash": "40ebf28af105fb60cb5f64735fea7150e0861c221ff79cb8b83e917ab1ba61a6"
@@ -37461,7 +37474,7 @@
       "excerpt": "Raadsvergadering 14 december 2026 20:00 · agendapunt 12 Motie CDA PDL VVD - Tijdige en volledige informatie: samen werken aan een sterker raadsproces · Motie · ook in 1 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "6dab20d94eb0268d7b048176f65fb36d6a34a71e1f946b57a3630bebebeee955",
-      "content_checked": "2026-12-23T12:32:17+00:00",
+      "content_checked": "2026-12-23T18:46:34+00:00",
       "kw_sig": "4f53cda18c2b|6dab20d94eb0268d7b048176f65fb36d6a34a71e1f946b57a3630bebebeee955|Motie CDA PDL VVD tijdige en volledige informatie (aangenomen)|Raadsvergadering 14 december 2026 20:00 · agendapunt 12 Motie CDA PDL VVD - Tijdige en volledige informatie: samen werken aan een sterker raadsproces · Motie · ook in 1 andere vergadering(en)",
       "motie_status": "Aangenomen",
       "file_hash": "094b51970f67dbfcac28f9409798a8a32992e684db1086ebb96c43980d18d3fc"
@@ -37494,7 +37507,7 @@
       "excerpt": "Raadsvergadering 14 december 2026 15:02 · agendapunt 5 Bespreekstuk Test 1 · Raadsvoorstel",
       "missing_count": 0,
       "file_hash": "9d30c23411028a8a3e7987d03f69fbf8bba9e72a7025d52a2e6f831c7e6a4070",
-      "content_checked": "2026-12-23T12:31:59+00:00",
+      "content_checked": "2026-12-23T18:46:15+00:00",
       "kw_sig": "4f53cda18c2b|64cc44ca6596599e58bb0b85b65e5e81c85d5aa3a485fd68eb12fe4dc19346b9|TEST VOORSTEL 1|Raadsvergadering 14 december 2026 15:02 · agendapunt 5 Bespreekstuk Test 1 · Raadsvoorstel",
       "text_hash": "64cc44ca6596599e58bb0b85b65e5e81c85d5aa3a485fd68eb12fe4dc19346b9"
     },
@@ -37526,7 +37539,7 @@
       "excerpt": "Raadsvergadering 14 december 2026 15:02 · agendapunt 5 Bespreekstuk Test 1 · Raadsbesluit",
       "missing_count": 0,
       "file_hash": "46b8acdbe794c8507b10f024d1b3fe3319834e94b3905f8c8750c01a9df5f9be",
-      "content_checked": "2026-12-23T12:32:00+00:00",
+      "content_checked": "2026-12-23T18:46:17+00:00",
       "kw_sig": "4f53cda18c2b|64cc44ca6596599e58bb0b85b65e5e81c85d5aa3a485fd68eb12fe4dc19346b9|TEST BESLUIT 1|Raadsvergadering 14 december 2026 15:02 · agendapunt 5 Bespreekstuk Test 1 · Raadsbesluit",
       "text_hash": "64cc44ca6596599e58bb0b85b65e5e81c85d5aa3a485fd68eb12fe4dc19346b9"
     },
@@ -37558,7 +37571,7 @@
       "excerpt": "Raadsvergadering 14 december 2026 15:02 · agendapunt 5 Bespreekstuk Test 1 · Motie",
       "missing_count": 0,
       "file_hash": "2c8b71cd157d7a2ccda2c8141db9ec990f74de30b5157f032a7e13daf8a77dc4",
-      "content_checked": "2026-12-23T12:32:02+00:00",
+      "content_checked": "2026-12-23T18:46:18+00:00",
       "kw_sig": "4f53cda18c2b|64cc44ca6596599e58bb0b85b65e5e81c85d5aa3a485fd68eb12fe4dc19346b9|TEST MOTIE 4|Raadsvergadering 14 december 2026 15:02 · agendapunt 5 Bespreekstuk Test 1 · Motie",
       "text_hash": "64cc44ca6596599e58bb0b85b65e5e81c85d5aa3a485fd68eb12fe4dc19346b9"
     },
@@ -37590,7 +37603,7 @@
       "excerpt": "Raadsvergadering 14 december 2026 15:02 · agendapunt 6 Bespreekstuk Test 2 · Raadsvoorstel",
       "missing_count": 0,
       "file_hash": "5be8281981b6b3a138eac6766a8fc28276326111f009c5f321d078f12ae0c265",
-      "content_checked": "2026-12-23T12:32:03+00:00",
+      "content_checked": "2026-12-23T18:46:20+00:00",
       "kw_sig": "4f53cda18c2b|64cc44ca6596599e58bb0b85b65e5e81c85d5aa3a485fd68eb12fe4dc19346b9|TEST VOORSTEL 2|Raadsvergadering 14 december 2026 15:02 · agendapunt 6 Bespreekstuk Test 2 · Raadsvoorstel",
       "text_hash": "64cc44ca6596599e58bb0b85b65e5e81c85d5aa3a485fd68eb12fe4dc19346b9"
     },
@@ -37622,7 +37635,7 @@
       "excerpt": "Raadsvergadering 14 december 2026 15:02 · agendapunt 6 Bespreekstuk Test 2 · Raadsbesluit",
       "missing_count": 0,
       "file_hash": "c447393ff08ff65d6c2a3f13e7adad586fe58e16caf3f7706f59f0bd375eff4c",
-      "content_checked": "2026-12-23T12:32:05+00:00",
+      "content_checked": "2026-12-23T18:46:22+00:00",
       "kw_sig": "4f53cda18c2b|64cc44ca6596599e58bb0b85b65e5e81c85d5aa3a485fd68eb12fe4dc19346b9|TEST BESLUIT 2|Raadsvergadering 14 december 2026 15:02 · agendapunt 6 Bespreekstuk Test 2 · Raadsbesluit",
       "text_hash": "64cc44ca6596599e58bb0b85b65e5e81c85d5aa3a485fd68eb12fe4dc19346b9"
     },
@@ -37654,7 +37667,7 @@
       "excerpt": "Raadsvergadering 14 december 2026 15:02 · agendapunt 6 Bespreekstuk Test 2 · Amendement",
       "missing_count": 0,
       "file_hash": "fe4f8ed8473d13819651e04134f0f8f4f75a869f1992a29398f9f69919d0772a",
-      "content_checked": "2026-12-23T12:32:07+00:00",
+      "content_checked": "2026-12-23T18:46:24+00:00",
       "kw_sig": "4f53cda18c2b|64cc44ca6596599e58bb0b85b65e5e81c85d5aa3a485fd68eb12fe4dc19346b9|TEST AMENDEMENT|Raadsvergadering 14 december 2026 15:02 · agendapunt 6 Bespreekstuk Test 2 · Amendement",
       "text_hash": "64cc44ca6596599e58bb0b85b65e5e81c85d5aa3a485fd68eb12fe4dc19346b9"
     },
@@ -37686,7 +37699,7 @@
       "excerpt": "Raadsvergadering 14 december 2026 15:02 · agendapunt 7 Motie vreemd aan de orde 1 · Motie",
       "missing_count": 0,
       "file_hash": "75b5954f15bb50dbbbc9f184176509d2b4757a3e4896e0e0f623552fc5e71f1b",
-      "content_checked": "2026-12-23T12:32:09+00:00",
+      "content_checked": "2026-12-23T18:46:26+00:00",
       "kw_sig": "4f53cda18c2b|64cc44ca6596599e58bb0b85b65e5e81c85d5aa3a485fd68eb12fe4dc19346b9|TEST MOTIE 1|Raadsvergadering 14 december 2026 15:02 · agendapunt 7 Motie vreemd aan de orde 1 · Motie",
       "text_hash": "64cc44ca6596599e58bb0b85b65e5e81c85d5aa3a485fd68eb12fe4dc19346b9"
     },
@@ -37718,7 +37731,7 @@
       "excerpt": "Raadsvergadering 14 december 2026 15:02 · agendapunt 8 Motie vreemd aan de orde 2 · Motie",
       "missing_count": 0,
       "file_hash": "0c84428f4af328ab9a52578430f6f8df19b9aec4ce2f5536926f9a06a2a9ca72",
-      "content_checked": "2026-12-23T12:32:10+00:00",
+      "content_checked": "2026-12-23T18:46:27+00:00",
       "kw_sig": "4f53cda18c2b|64cc44ca6596599e58bb0b85b65e5e81c85d5aa3a485fd68eb12fe4dc19346b9|TEST MOTIE 2|Raadsvergadering 14 december 2026 15:02 · agendapunt 8 Motie vreemd aan de orde 2 · Motie",
       "text_hash": "64cc44ca6596599e58bb0b85b65e5e81c85d5aa3a485fd68eb12fe4dc19346b9"
     },
@@ -37750,7 +37763,7 @@
       "excerpt": "Raadsvergadering 14 december 2026 15:02 · agendapunt 9 Motie vreemd aan de orde 3 · Motie",
       "missing_count": 0,
       "file_hash": "deb3eadc2d92b6f2447da73c31f3165b74cee520be90412b50f5fce8925bd856",
-      "content_checked": "2026-12-23T12:32:15+00:00",
+      "content_checked": "2026-12-23T18:46:32+00:00",
       "kw_sig": "4f53cda18c2b|64cc44ca6596599e58bb0b85b65e5e81c85d5aa3a485fd68eb12fe4dc19346b9|TEST MOTIE 3 - kopie|Raadsvergadering 14 december 2026 15:02 · agendapunt 9 Motie vreemd aan de orde 3 · Motie",
       "text_hash": "64cc44ca6596599e58bb0b85b65e5e81c85d5aa3a485fd68eb12fe4dc19346b9"
     },
@@ -39974,7 +39987,7 @@
       "excerpt": "Raadsvergadering 15 december 2026 20:00 · agendapunt 13 Belastingverordeningen 2027 · Raadsstukken",
       "missing_count": 0,
       "text_hash": "5db60966a34a6590162521ad3c5d0b040491ffac9972e346308c687d0faba82f",
-      "content_checked": "2026-12-23T12:32:24+00:00",
+      "content_checked": "2026-12-23T18:46:40+00:00",
       "kw_sig": "4f53cda18c2b|5db60966a34a6590162521ad3c5d0b040491ffac9972e346308c687d0faba82f|Addendum voor raadsvergadering van 15 december 2026 precariobelasting 2027|Raadsvergadering 15 december 2026 20:00 · agendapunt 13 Belastingverordeningen 2027 · Raadsstukken"
     },
     "5210bdb2dc67f03083f6df59fcaef6f094ad56b332ee8c72be0471ab253a914f": {
@@ -40005,7 +40018,7 @@
       "excerpt": "Raadsvergadering 15 december 2026 20:00 · agendapunt 13 Belastingverordeningen 2027 · Raadsbesluit",
       "missing_count": 0,
       "text_hash": "dc4095346d90ab0640c712cc22767fa64f2d3ac08745c30343944568cefcc044",
-      "content_checked": "2026-12-23T12:32:25+00:00",
+      "content_checked": "2026-12-23T18:46:41+00:00",
       "kw_sig": "4f53cda18c2b|dc4095346d90ab0640c712cc22767fa64f2d3ac08745c30343944568cefcc044|11. Verordening precariobelasting Enkhuizen 2027 - aangepast|Raadsvergadering 15 december 2026 20:00 · agendapunt 13 Belastingverordeningen 2027 · Raadsbesluit"
     },
     "bbf5b017fa7b143337084245b077dc14b4fae55e32d28fad6b40c87581a83107": {
@@ -40597,9 +40610,9 @@
       "doc_date_label": "bijgewerkt",
       "last_seen": "2026-12-10",
       "go_seen": true,
-      "missing_count": 50,
+      "missing_count": 51,
       "text_hash": "0cad2261d362a32428edfe46f05fa3df958e64a3dcb899f75650048cfad04a1b",
-      "content_checked": "2026-12-23T12:32:19+00:00",
+      "content_checked": "2026-12-23T18:46:36+00:00",
       "kw_sig": "4f53cda18c2b|0cad2261d362a32428edfe46f05fa3df958e64a3dcb899f75650048cfad04a1b|Aanvullende Technische vragen commissie SFB|Technische vragen · planning 2026-12-15",
       "removed": "2026-12-11T03:02:18+00:00",
       "changes": [
@@ -43655,7 +43668,7 @@
       "go_seen": true,
       "missing_count": 0,
       "text_hash": "8a6f82132dc4d4925b27d508309889557425d23f2334392cf0f6308b600a023e",
-      "content_checked": "2026-12-23T12:32:26+00:00",
+      "content_checked": "2026-12-23T18:46:43+00:00",
       "kw_sig": "4f53cda18c2b|8a6f82132dc4d4925b27d508309889557425d23f2334392cf0f6308b600a023e|3. Ledenbrief VNG - Lbr. 26/055 - Vierde nazending Najaars ALV: vier moties met preadviezen|Ingekomen stukken · afgedaan 2027-01-26"
     },
     "10423b1b2173b2d3ebaf9516dd3ff60e7e7203102fa591276550ac55b6a7e200": {
@@ -46943,7 +46956,7 @@
       "go_seen": true,
       "missing_count": 0,
       "text_hash": "f577f246c5ad5c0022c8e5719fb3bd0513065b07506f87fbecde96735c9f9c0d",
-      "content_checked": "2026-12-23T12:31:55+00:00",
+      "content_checked": "2026-12-23T18:46:12+00:00",
       "kw_sig": "4f53cda18c2b|f577f246c5ad5c0022c8e5719fb3bd0513065b07506f87fbecde96735c9f9c0d|Brief Veiligheidsregio NHN - Besluitvorming oprichting en deelname stichting KCR2|Ingekomen stukken · afgedaan 2026-12-07"
     },
     "523100444369c7ea5b282d2fb2e82957c279c6d843599eb14ff1c3f62dd2daad": {
@@ -48889,7 +48902,7 @@
       "excerpt": "Raadsvergadering 14 december 2026 20:00 · agendapunt 2 Benoeming en beëdiging verlenging tijdelijke vervanging raadslid B.F. de Vos-Janssen (2026-61) · Brief",
       "missing_count": 0,
       "file_hash": "11e28f9f7c566604fcef53a2269970720d5540bdc17b1c4d7f13747d7f464cf4",
-      "content_checked": "2026-12-23T12:31:54+00:00",
+      "content_checked": "2026-12-23T18:46:11+00:00",
       "kw_sig": "4f53cda18c2b||Besluit tijdelijk ontslag B.F. de Vos-Janssen brief aan raad|Raadsvergadering 14 december 2026 20:00 · agendapunt 2 Benoeming en beëdiging verlenging tijdelijke vervanging raadslid B.F. de Vos-Janssen (2026-61) · Brief"
     },
     "753e005d59a7d0a3836de58c5eec622a235ea3b117aa67286f9bfe46e1ec99cf": {
@@ -48925,7 +48938,7 @@
       "excerpt": "Raadsvergadering 14 december 2026 20:00 · agendapunt 5 Vaststelling besluitenlijst Rondetafelgesprekken van 30 november 2026 · Besluitenlijst · ook in 1 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "c3fa4d94768f0627ffef6612e417d1f712fdc3b56d4e71d598f4f8b555aed424",
-      "content_checked": "2026-12-23T12:31:56+00:00",
+      "content_checked": "2026-12-23T18:46:13+00:00",
       "kw_sig": "4f53cda18c2b|c3fa4d94768f0627ffef6612e417d1f712fdc3b56d4e71d598f4f8b555aed424|Besluitenlijst RTG 30-11-2026|Raadsvergadering 14 december 2026 20:00 · agendapunt 5 Vaststelling besluitenlijst Rondetafelgesprekken van 30 november 2026 · Besluitenlijst · ook in 1 andere vergadering(en)"
     },
     "f7ee74e5d09c5ae1196dc75d7e3127d1dc4406c7dd66569e44a766882af31518": {
@@ -48961,7 +48974,7 @@
       "excerpt": "Raadsvergadering 14 december 2026 20:00 · agendapunt 7 Nota grondbeleid (2026-57) · Vragen van raadsleden · ook in 1 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "4a8608fe11979747a43ecd36f6cdffcea17c0ee10ab0a5cb81ed23f3704ed21f",
-      "content_checked": "2026-12-23T12:31:57+00:00",
+      "content_checked": "2026-12-23T18:46:14+00:00",
       "kw_sig": "4f53cda18c2b|4a8608fe11979747a43ecd36f6cdffcea17c0ee10ab0a5cb81ed23f3704ed21f|Beantwoording Toezegging RTG 30-11-2026, cluster 1 Nota Grondbeleid|Raadsvergadering 14 december 2026 20:00 · agendapunt 7 Nota grondbeleid (2026-57) · Vragen van raadsleden · ook in 1 andere vergadering(en)"
     },
     "e16961584dbbbe3f120d4c7b678f44bbd5e2d002e5f7f100ca95fdbb365806e4": {
@@ -51138,7 +51151,7 @@
       "excerpt": "Raadsvergadering 15 december 2026 20:00 · agendapunt 14 Spoeddebat n.a.v. provinciaal oordeel vastgestelde begroting 10 november 2026 · Raadsstukken · ook in 1 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "036c092bd3837a6d40b5b09a6efc1f10773cde415f4de392ec97c7a4b8b783ad",
-      "content_checked": "2026-12-23T12:32:21+00:00",
+      "content_checked": "2026-12-23T18:46:39+00:00",
       "kw_sig": "4f53cda18c2b|036c092bd3837a6d40b5b09a6efc1f10773cde415f4de392ec97c7a4b8b783ad|Aanvraag spoeddebat|Raadsvergadering 15 december 2026 20:00 · agendapunt 14 Spoeddebat n.a.v. provinciaal oordeel vastgestelde begroting 10 november 2026 · Raadsstukken · ook in 1 andere vergadering(en)"
     },
     "ecdc581426fcf75d89538fdab78f5ef8ee0755ff1d2e1682dedb770d1271adb7": {
@@ -127654,14 +127667,14 @@
   "status": {
     "stedebroec": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-23T18:30:55+00:00",
+        "checked": "2026-12-23T18:45:44+00:00",
         "ok": true,
         "count": 45,
         "new": 0,
         "note": "Laatste 30 dagen: 45 van 45 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Nieuws": {
-        "checked": "2026-12-23T18:30:57+00:00",
+        "checked": "2026-12-23T18:45:47+00:00",
         "ok": true,
         "count": 63,
         "new": 0,
@@ -127669,29 +127682,29 @@
         "error": null
       },
       "In de media": {
-        "checked": "2026-12-23T18:30:57+00:00",
+        "checked": "2026-12-23T18:45:47+00:00",
         "ok": true,
         "note": "Google Nieuws even overgeslagen (te veel verzoeken); straks weer."
       }
     },
     "enkhuizen": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-23T18:30:58+00:00",
+        "checked": "2026-12-23T18:45:48+00:00",
         "ok": true,
         "count": 120,
         "new": 0,
         "note": "Laatste 30 dagen: 120 van 120 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Raadsstukken": {
-        "checked": "2026-12-23T18:31:13+00:00",
+        "checked": "2026-12-23T18:45:48+00:00",
         "ok": true,
-        "count": 3,
+        "count": 1,
         "new": 0,
         "error": null,
-        "note": "gemeenteraad.enkhuizen.nl (GO. vergaderen). 3 vergaderpagina's bijgewerkt, 15 vergaderingen tussen 2026-10-24 en 2027-02-06, 127 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
+        "note": "gemeenteraad.enkhuizen.nl (GO. vergaderen). 1 vergaderpagina's bijgewerkt, 15 vergaderingen tussen 2026-10-24 en 2027-02-06, 127 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
       },
       "Nieuws": {
-        "checked": "2026-12-23T18:31:21+00:00",
+        "checked": "2026-12-23T18:45:57+00:00",
         "ok": true,
         "count": 60,
         "new": 0,
@@ -127699,12 +127712,12 @@
         "error": null
       },
       "In de media": {
-        "checked": "2026-12-23T18:31:21+00:00",
+        "checked": "2026-12-23T18:45:57+00:00",
         "ok": true,
         "note": "Google Nieuws even overgeslagen (te veel verzoeken); straks weer."
       },
       "Raadsinstrumenten": {
-        "checked": "2026-12-23T18:31:19+00:00",
+        "checked": "2026-12-23T18:45:55+00:00",
         "ok": true,
         "count": 60,
         "new": 0,
@@ -127714,14 +127727,14 @@
     },
     "drechterland": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-23T18:31:21+00:00",
+        "checked": "2026-12-23T18:45:57+00:00",
         "ok": true,
         "count": 57,
         "new": 0,
         "note": "Laatste 30 dagen: 57 van 57 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Raadsstukken": {
-        "checked": "2026-12-23T18:31:41+00:00",
+        "checked": "2026-12-23T18:46:02+00:00",
         "ok": true,
         "count": 4,
         "new": 0,
@@ -127729,7 +127742,7 @@
         "note": "gemeenteraad.drechterland.nl (GO. vergaderen). 4 vergaderpagina's bijgewerkt, 14 vergaderingen tussen 2026-10-24 en 2027-02-06, 180 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
       },
       "Nieuws": {
-        "checked": "2026-12-23T18:31:48+00:00",
+        "checked": "2026-12-23T18:46:10+00:00",
         "ok": true,
         "count": 66,
         "new": 0,
@@ -127737,12 +127750,12 @@
         "error": null
       },
       "In de media": {
-        "checked": "2026-12-23T18:31:48+00:00",
+        "checked": "2026-12-23T18:46:10+00:00",
         "ok": true,
         "note": "Google Nieuws even overgeslagen (te veel verzoeken); straks weer."
       },
       "Raadsinstrumenten": {
-        "checked": "2026-12-23T18:31:46+00:00",
+        "checked": "2026-12-23T18:46:08+00:00",
         "ok": true,
         "count": 58,
         "new": 0,
@@ -127760,25 +127773,25 @@
         "note": "open.overheid.nl (Woo-publicaties, laatste 45 dagen): alles wat de drie gemeenten openbaar maken, plus documenten van andere overheden met een van de plaatsen in titel of omschrijving. Eén keer per uur."
       },
       "Termijn raadsvragen": {
-        "checked": "2026-12-23T18:31:48+00:00",
+        "checked": "2026-12-23T18:46:10+00:00",
         "ok": true,
         "count": 0,
         "note": "0 raadsvragen staan langer open dan de termijn uit het reglement van orde (Medemblik en Opmeer: 30 dagen). Een uitstelbericht aan de vragensteller is in het portaal niet te zien."
       },
       "Documentcontrole": {
-        "checked": "2026-12-23T18:32:18+00:00",
+        "checked": "2026-12-23T18:46:54+00:00",
         "ok": true,
-        "count": 26,
+        "count": 36,
         "errors": 0,
-        "note": "26 documenten gecontroleerd (10 pdf), 863 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer. 1 pdf zonder tekst deze run."
+        "note": "36 documenten gecontroleerd (12 pdf), 863 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer. 6 pdf zonder tekst deze run."
       },
       "Trefwoorden": {
-        "checked": "2026-12-23T18:32:18+00:00",
+        "checked": "2026-12-23T18:46:54+00:00",
         "ok": true,
         "note": "Nog geen trefwoorden ingesteld (trefwoorden.txt). Deze run 0 stukken doorzocht, 0 nieuwe treffer(s). Gezocht wordt in titel, omschrijving en de volledige tekst van pdf’s, pagina’s en bijlagen."
       },
       "Meldingen": {
-        "checked": "2026-12-23T18:32:19+00:00",
+        "checked": "2026-12-23T18:46:54+00:00",
         "ok": true,
         "note": "Pushmeldingen niet ingesteld (geheim NTFY_TOPIC ontbreekt). Dagelijkse e-mail niet ingesteld (geheimen MAIL_USER en MAIL_APP_PASSWORD ontbreken).",
         "error": null
@@ -128152,7 +128165,7 @@
         "tijd": "20:00"
       },
       "/Vergaderingen/Raadsvergadering/2026/26-oktober/20:00": {
-        "checked": "2026-12-23T12:31:44+00:00",
+        "checked": "2026-12-23T18:46:00+00:00",
         "gemeente": "drechterland",
         "type": "Raadsvergadering",
         "date": "2026-10-26",
@@ -128181,7 +128194,7 @@
         "agenda": []
       },
       "/Vergaderingen/Themabijeenkomst/2026/29-oktober/20:00": {
-        "checked": "2026-12-23T12:31:45+00:00",
+        "checked": "2026-12-23T18:46:01+00:00",
         "gemeente": "drechterland",
         "type": "Themabijeenkomst",
         "date": "2026-10-29",
@@ -128403,7 +128416,7 @@
         "tijd": "19:00"
       },
       "/Vergaderingen/Rondetafelgesprekken/2026/09-november/20:00": {
-        "checked": "2026-12-23T12:31:43+00:00",
+        "checked": "2026-12-23T18:45:59+00:00",
         "gemeente": "drechterland",
         "type": "Rondetafelgesprekken",
         "date": "2026-11-09",
@@ -128445,7 +128458,7 @@
         ]
       },
       "/Vergaderingen/Verdiepende-sessie/2026/03-december/20:00": {
-        "checked": "2026-12-23T12:31:46+00:00",
+        "checked": "2026-12-23T18:46:02+00:00",
         "gemeente": "drechterland",
         "type": "Verdiepende sessie",
         "date": "2026-12-03",
@@ -128565,7 +128578,7 @@
         "agenda": []
       },
       "/Vergaderingen/Raadsvergadering/2027/26-januari/20:00": {
-        "checked": "2026-12-23T12:31:16+00:00",
+        "checked": "2026-12-23T18:45:48+00:00",
         "gemeente": "enkhuizen",
         "type": "Raadsvergadering",
         "date": "2027-01-26",
