@@ -6304,7 +6304,7 @@
       "last_seen": "2026-12-24",
       "missing_count": 0,
       "text_hash": "101b004db16dd74287766205d2eebb22a244916e53dfe61b7e092958e0b35292",
-      "content_checked": "2026-12-24T14:48:44+00:00",
+      "content_checked": "2026-12-24T21:08:35+00:00",
       "kw_sig": "4f53cda18c2b|101b004db16dd74287766205d2eebb22a244916e53dfe61b7e092958e0b35292|Noodfonds energie|Van 4 januari tot 7 mei 2027 is het Noodfonds Energie open. Het Noodfonds is er voor mensen met een laag inkomen en een hoge energierekening. Het Noodfonds blijft na de opening 4 maanden open. Er is dus genoeg tijd om een aanvraag te doen. Er is ook genoeg geld…",
       "changes": [
         {
@@ -6388,7 +6388,8 @@
           ]
         }
       ],
-      "change_type": "Tekst gewijzigd"
+      "change_type": "Tekst gewijzigd",
+      "content_error": "HTTPSConnectionPool(host='www.enkhuizen.nl', port=443): Max retries exceeded with url: /actueel/noodfonds-energie-2 (Cau"
     },
     "9cf59f51e6dc621d3f90e57aba710c1a2ba1e2ca88044bd5db55831687aea9f3": {
       "title": "Cognitieve fitness: lichaam en brein in topvorm",
@@ -32263,7 +32264,7 @@
       "go_seen": true,
       "missing_count": 0,
       "text_hash": "54191a981200d1317b84c548548804e77c8ea979cccfd6c926b2411871afbb82",
-      "content_checked": "2026-12-24T14:48:45+00:00",
+      "content_checked": "2026-12-24T21:08:36+00:00",
       "kw_sig": "4f53cda18c2b|54191a981200d1317b84c548548804e77c8ea979cccfd6c926b2411871afbb82|33. Aanbiedingsbrief Kadernota Westfries Archief 2028|Ingekomen stukken · afgedaan 2027-01-26"
     },
     "924da3b099b966e00a1c5e667040d04fbedf7153591dcdca97ffb5146dc89730": {
@@ -36492,7 +36493,7 @@
       "motie_status": "Aangenomen",
       "missing_count": 0,
       "text_hash": "e6e22e391ebffeee157ffd62800619a376b8dfa05c6b3a08f9af92827839a6c8",
-      "content_checked": "2026-12-24T14:48:40+00:00",
+      "content_checked": "2026-12-24T21:07:02+00:00",
       "kw_sig": "4f53cda18c2b|e6e22e391ebffeee157ffd62800619a376b8dfa05c6b3a08f9af92827839a6c8|Motie CDA PDL VVD tijdige en volledige informatie (aangenomen)|Motie"
     },
     "58e7155728e5c60dd26274558c1e47e310be7daeab4136a2d92eced28dcca735": {
@@ -36516,7 +36517,7 @@
       "motie_status": "Aangenomen",
       "missing_count": 0,
       "text_hash": "ec740e59f2fd67947e1f4e3c85a5a57e64c6c30ec3529495e1d23485788c778c",
-      "content_checked": "2026-12-24T14:48:42+00:00",
+      "content_checked": "2026-12-24T21:07:04+00:00",
       "kw_sig": "4f53cda18c2b|ec740e59f2fd67947e1f4e3c85a5a57e64c6c30ec3529495e1d23485788c778c|Amendement PDL Basisvaardigheden behouden voor kwetsbare doelgroepen (aangenomen)|Amendement"
     },
     "39a08892d16b883da09d65ba4ae1683a4987fb2a7b78f4f2b5f805d6eac7d033": {
@@ -36540,7 +36541,7 @@
       "motie_status": "Aangenomen",
       "missing_count": 0,
       "text_hash": "e1b9323958f2a3f1e2cd401d996b07978757d0456b02caf59f31e499af1f4491",
-      "content_checked": "2026-12-24T14:48:41+00:00",
+      "content_checked": "2026-12-24T21:07:03+00:00",
       "kw_sig": "4f53cda18c2b|e1b9323958f2a3f1e2cd401d996b07978757d0456b02caf59f31e499af1f4491|Motie GBD Slingerenbergpark (aangenomen)|Motie"
     },
     "1580b5ab022f69b96abc01834f074c50e717f14e4d8112c592d1de9393c9bc82": {
@@ -46658,7 +46659,7 @@
       "go_seen": true,
       "missing_count": 0,
       "text_hash": "353679c8b6494bf3c15e86102d76e527cb278c2887ba1e6300e4b36cdd992fb8",
-      "content_checked": "2026-12-23T20:46:26+00:00",
+      "content_checked": "2026-12-24T21:06:58+00:00",
       "kw_sig": "4f53cda18c2b|353679c8b6494bf3c15e86102d76e527cb278c2887ba1e6300e4b36cdd992fb8|Ledenbrief VNG - Lbr. 26/055 - Vierde nazending Najaars ALV: vier moties met preadviezen|Ingekomen stukken · afgedaan 2026-12-09"
     },
     "054ed47b5294f45cdd863533808c94d02433c5ae9608b3cfb726f25880923e16": {
@@ -46681,7 +46682,7 @@
       "go_seen": true,
       "missing_count": 0,
       "text_hash": "5923d13389b487f219f91561b71b1c381ddd1a98d0f9b86c13f8c8ecff278593",
-      "content_checked": "2026-12-23T20:46:27+00:00",
+      "content_checked": "2026-12-24T21:07:00+00:00",
       "kw_sig": "4f53cda18c2b|5923d13389b487f219f91561b71b1c381ddd1a98d0f9b86c13f8c8ecff278593|Herinnering uitnodiging Salta - Webinar Verzilting van drinkwater in de veehouderij, 17 december van 19.30 tot 20.30|Ingekomen stukken · afgedaan 2026-12-09"
     },
     "d7f31b1ee478886e5959427b238217c920b6fca85c2002f2dfbde0b0529e1b9b": {
@@ -47322,7 +47323,7 @@
       "go_seen": true,
       "missing_count": 0,
       "text_hash": "d1349cc2c64ca5bcc996258e7c00555624590224c4924db7faab64d82596566d",
-      "content_checked": "2026-12-23T20:46:28+00:00",
+      "content_checked": "2026-12-24T21:07:01+00:00",
       "kw_sig": "4f53cda18c2b|d1349cc2c64ca5bcc996258e7c00555624590224c4924db7faab64d82596566d|Uitnodiging Relevant Gesprek® Academie - Webinar Participatie 12 januari 10.00-11.00 uur|Ingekomen stukken · afgedaan 2026-12-09"
     },
     "df304c3fb92f9570ed947d7a89976a3d5d35f299de94a4a867910902aba914b1": {
@@ -130058,57 +130059,51 @@
   "status": {
     "stedebroec": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-24T20:45:44+00:00",
+        "checked": "2026-12-24T21:01:20+00:00",
         "ok": true,
         "count": 43,
         "new": 0,
         "note": "Laatste 30 dagen: 43 van 43 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Nieuws": {
-        "checked": "2026-12-24T20:45:45+00:00",
-        "ok": true,
-        "count": 64,
-        "new": 0,
-        "note": "De Actueel-pagina van stedebroec.nl (de nieuwste berichten, met datum). De RSS-feed van de gemeente is leeg.",
-        "error": null
+        "checked": "2026-12-24T21:02:51+00:00",
+        "ok": false,
+        "error": "HTTPSConnectionPool(host='www.stedebroec.nl', port=443): Max retries exceeded with url: /actueel/ (Caused by NewConnectionError(\"HTTPSConnection(host='www.stedebroec.nl', port=443): Failed to establish a new connection: [Errno 101] Network is unreach"
       },
       "In de media": {
-        "checked": "2026-12-24T20:45:45+00:00",
+        "checked": "2026-12-24T21:02:51+00:00",
         "ok": true,
         "note": "Google Nieuws even overgeslagen (te veel verzoeken); straks weer."
       }
     },
     "enkhuizen": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-24T20:45:47+00:00",
+        "checked": "2026-12-24T21:02:53+00:00",
         "ok": true,
         "count": 118,
         "new": 0,
         "note": "Laatste 30 dagen: 118 van 118 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Raadsstukken": {
-        "checked": "2026-12-24T20:45:47+00:00",
+        "checked": "2026-12-24T21:03:15+00:00",
         "ok": true,
-        "count": 0,
+        "count": 3,
         "new": 0,
         "error": null,
-        "note": "gemeenteraad.enkhuizen.nl (GO. vergaderen). 0 vergaderpagina's bijgewerkt, 15 vergaderingen tussen 2026-10-25 en 2027-02-07, 127 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
+        "note": "gemeenteraad.enkhuizen.nl (GO. vergaderen). 3 vergaderpagina's bijgewerkt, 15 vergaderingen tussen 2026-10-25 en 2027-02-07, 127 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
       },
       "Nieuws": {
-        "checked": "2026-12-24T20:45:55+00:00",
-        "ok": true,
-        "count": 61,
-        "new": 0,
-        "note": "De Actueel-pagina van enkhuizen.nl (de nieuwste berichten, met datum). De RSS-feed van de gemeente is leeg.",
-        "error": null
+        "checked": "2026-12-24T21:04:53+00:00",
+        "ok": false,
+        "error": "HTTPSConnectionPool(host='www.enkhuizen.nl', port=443): Max retries exceeded with url: /actueel/ (Caused by NewConnectionError(\"HTTPSConnection(host='www.enkhuizen.nl', port=443): Failed to establish a new connection: [Errno 101] Network is unreachab"
       },
       "In de media": {
-        "checked": "2026-12-24T20:45:55+00:00",
+        "checked": "2026-12-24T21:04:53+00:00",
         "ok": true,
         "note": "Google Nieuws even overgeslagen (te veel verzoeken); straks weer."
       },
       "Raadsinstrumenten": {
-        "checked": "2026-12-24T20:45:54+00:00",
+        "checked": "2026-12-24T21:03:23+00:00",
         "ok": true,
         "count": 60,
         "new": 0,
@@ -130118,35 +130113,32 @@
     },
     "drechterland": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-24T20:45:56+00:00",
+        "checked": "2026-12-24T21:04:55+00:00",
         "ok": true,
         "count": 55,
         "new": 0,
         "note": "Laatste 30 dagen: 55 van 55 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Raadsstukken": {
-        "checked": "2026-12-24T20:45:56+00:00",
+        "checked": "2026-12-24T21:05:20+00:00",
         "ok": true,
-        "count": 0,
+        "count": 3,
         "new": 0,
         "error": null,
-        "note": "gemeenteraad.drechterland.nl (GO. vergaderen). 0 vergaderpagina's bijgewerkt, 14 vergaderingen tussen 2026-10-25 en 2027-02-07, 180 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
+        "note": "gemeenteraad.drechterland.nl (GO. vergaderen). 3 vergaderpagina's bijgewerkt, 14 vergaderingen tussen 2026-10-25 en 2027-02-07, 180 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
       },
       "Nieuws": {
-        "checked": "2026-12-24T20:46:05+00:00",
-        "ok": true,
-        "count": 68,
-        "new": 0,
-        "note": "De Actueel-pagina van drechterland.nl (de nieuwste berichten, met datum). De RSS-feed van de gemeente is leeg.",
-        "error": null
+        "checked": "2026-12-24T21:06:57+00:00",
+        "ok": false,
+        "error": "HTTPSConnectionPool(host='www.drechterland.nl', port=443): Max retries exceeded with url: /actueel/ (Caused by NewConnectionError(\"HTTPSConnection(host='www.drechterland.nl', port=443): Failed to establish a new connection: [Errno 101] Network is unr"
       },
       "In de media": {
-        "checked": "2026-12-24T20:46:05+00:00",
+        "checked": "2026-12-24T21:06:57+00:00",
         "ok": true,
         "note": "Google Nieuws even overgeslagen (te veel verzoeken); straks weer."
       },
       "Raadsinstrumenten": {
-        "checked": "2026-12-24T20:46:03+00:00",
+        "checked": "2026-12-24T21:05:27+00:00",
         "ok": true,
         "count": 58,
         "new": 0,
@@ -130164,25 +130156,25 @@
         "note": "open.overheid.nl (Woo-publicaties, laatste 45 dagen): alles wat de drie gemeenten openbaar maken, plus documenten van andere overheden met een van de plaatsen in titel of omschrijving. Eén keer per uur."
       },
       "Termijn raadsvragen": {
-        "checked": "2026-12-24T20:46:15+00:00",
+        "checked": "2026-12-24T21:06:57+00:00",
         "ok": true,
         "count": 0,
         "note": "0 raadsvragen staan langer open dan de termijn uit het reglement van orde (Medemblik en Opmeer: 30 dagen). Een uitstelbericht aan de vragensteller is in het portaal niet te zien."
       },
       "Documentcontrole": {
-        "checked": "2026-12-24T20:46:44+00:00",
-        "ok": true,
-        "count": 25,
-        "errors": 0,
-        "note": "25 documenten gecontroleerd (14 pdf), 867 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
+        "checked": "2026-12-24T21:08:36+00:00",
+        "ok": false,
+        "count": 7,
+        "errors": 1,
+        "note": "7 documenten gecontroleerd (0 pdf), 867 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
       },
       "Trefwoorden": {
-        "checked": "2026-12-24T20:46:44+00:00",
+        "checked": "2026-12-24T21:08:36+00:00",
         "ok": true,
         "note": "Nog geen trefwoorden ingesteld (trefwoorden.txt). Deze run 0 stukken doorzocht, 0 nieuwe treffer(s). Gezocht wordt in titel, omschrijving en de volledige tekst van pdf’s, pagina’s en bijlagen."
       },
       "Meldingen": {
-        "checked": "2026-12-24T20:46:44+00:00",
+        "checked": "2026-12-24T21:08:36+00:00",
         "ok": true,
         "note": "Pushmeldingen niet ingesteld (geheim NTFY_TOPIC ontbreekt). Dagelijkse e-mail niet ingesteld (geheimen MAIL_USER en MAIL_APP_PASSWORD ontbreken).",
         "error": null
@@ -130533,7 +130525,7 @@
         "tijd": "20:00"
       },
       "/Vergaderingen/Overige-evenementen/2027/05-januari/20:00": {
-        "checked": "2026-12-24T20:31:40+00:00",
+        "checked": "2026-12-24T21:05:14+00:00",
         "gemeente": "drechterland",
         "type": "Overige evenementen",
         "date": "2027-01-05",
@@ -130777,7 +130769,7 @@
         ]
       },
       "/Vergaderingen/Themabijeenkomst/2026/03-december/20:00": {
-        "checked": "2026-12-24T14:47:41+00:00",
+        "checked": "2026-12-24T21:05:20+00:00",
         "gemeente": "drechterland",
         "type": "Themabijeenkomst",
         "date": "2026-12-03",
@@ -130867,7 +130859,7 @@
         "agenda": []
       },
       "/Vergaderingen/Rondetafelgesprekken/2027/11-januari/20:00": {
-        "checked": "2026-12-24T20:31:41+00:00",
+        "checked": "2026-12-24T21:05:15+00:00",
         "gemeente": "drechterland",
         "type": "Rondetafelgesprekken",
         "date": "2027-01-11",
@@ -130931,7 +130923,7 @@
         "tijd": "20:00"
       },
       "/Vergaderingen/Commissie-Bestuur-Openbare-Orde-en-Veiligheid-Erfgoed-Grondgebied-BOEG/2027/11-januari/20:00": {
-        "checked": "2026-12-24T20:31:13+00:00",
+        "checked": "2026-12-24T21:03:12+00:00",
         "gemeente": "enkhuizen",
         "type": "Commissie Bestuur Openbare Orde en Veiligheid Erfgoed Grondgebied BOEG",
         "date": "2027-01-11",
@@ -130960,7 +130952,7 @@
         "agenda": []
       },
       "/Vergaderingen/Commissie-Sociaal-Domein-Financien-Bedrijfsvoering-SFB/2027/12-januari/20:00": {
-        "checked": "2026-12-24T20:31:14+00:00",
+        "checked": "2026-12-24T21:03:14+00:00",
         "gemeente": "enkhuizen",
         "type": "Commissie Sociaal Domein Financien Bedrijfsvoering SFB",
         "date": "2027-01-12",
@@ -131003,7 +130995,7 @@
         "agenda": []
       },
       "/Vergaderingen/Bijeenkomst-raad/2027/07-januari/19:30": {
-        "checked": "2026-12-24T20:31:15+00:00",
+        "checked": "2026-12-24T21:03:15+00:00",
         "gemeente": "enkhuizen",
         "type": "Bijeenkomst raad",
         "date": "2027-01-07",
@@ -131013,8 +131005,8 @@
       }
     },
     "go_listed": {
-      "enkhuizen": "2026-12-24T20:31:12+00:00",
-      "drechterland": "2026-12-24T20:31:39+00:00"
+      "enkhuizen": "2026-12-24T21:03:11+00:00",
+      "drechterland": "2026-12-24T21:05:13+00:00"
     },
     "elders": {
       "woo": "2026-12-24T20:46:05+00:00"
