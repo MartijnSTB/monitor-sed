@@ -5,6 +5,62 @@
     "stedebroec"
   ],
   "items": {
+    "a75190a23b52784241db0b90d198b237b954e0d4f5ab739dda6f5f7abb730dca": {
+      "title": "Storing openbare verlichting Oosterblokker en Westwoud",
+      "url": "https://www.drechterland.nl/actueel/storing-openbare-verlichting-oosterblokker-en-westwoud",
+      "source": "Nieuws",
+      "gemeente": "drechterland",
+      "first_seen": "2026-12-24T09:31:31+00:00",
+      "updated": "2026-12-24T09:31:31+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "excerpt": "Op dit moment is er een storing aan de openbare verlichting op Oudijk, Laantje en Noorderboekert in Westwoud en op de Oosterblokker in Oosterblokker. Leander is bezig met de voorbereidingen voor het oplossen van de storing. Om metingen te kunnen uitvoeren is een stroomonderbreking nodig. Bewoners kunnen dan een dagdeel…",
+      "doc_date": "2026-12-24",
+      "doc_date_label": "publicatiedatum",
+      "published_at": "2026-12-24T10:18:52+00:00",
+      "last_seen": "2026-12-24",
+      "missing_count": 0,
+      "text_hash": "f56d93b34e86effc584427027a4b529dd98975f208a61c985b2cbf9b065b5f6d",
+      "content_checked": "2026-12-24T09:31:40+00:00",
+      "kw_sig": "4f53cda18c2b|f56d93b34e86effc584427027a4b529dd98975f208a61c985b2cbf9b065b5f6d|Storing openbare verlichting Oosterblokker en Westwoud|Op dit moment is er een storing aan de openbare verlichting op Oudijk, Laantje en Noorderboekert in Westwoud en op de Oosterblokker in Oosterblokker. Leander is bezig met de voorbereidingen voor het oplossen van de storing. Om metingen te kunnen uitvoeren is een stroomonderbreking nodig. Bewoners kunnen dan een dagdeel…"
+    },
+    "f6021158782fdbb4e1a5e7ff677f56e0d28c802d8d01f0fb31936e1df4c5958f": {
+      "title": "Kennisgeving ontvangst aanvraag Omgevingsvergunning, Paludanushof 80, 1601MP Enkhuizen",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-603404.html",
+      "source": "Officiele bekendmakingen (KOOP)",
+      "gemeente": "enkhuizen",
+      "first_seen": "2026-12-24T09:31:07+00:00",
+      "updated": "2026-12-24T09:31:07+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "koop_version": "1|2026-12-24",
+      "koop_dates": {
+        "available": "2026-12-24",
+        "issued": null,
+        "date": "2026-12-24"
+      },
+      "doc_date": "2026-12-24",
+      "doc_date_label": "publicatiedatum (KOOP)",
+      "publication_date": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "koop_type": "omgevingsvergunning",
+      "locatie": "Paludanushof 80, 1601MP Enkhuizen",
+      "publicatie": "Gemeenteblad",
+      "excerpt": "Betreft: Aanvraag op locatie Paludanushof 80, 1601MP Enkhuizen",
+      "published_at_tried": true,
+      "published_at": "2026-12-24T09:00+01:00",
+      "published_at_source": "officielebekendmakingen.nl",
+      "geo_tried": true,
+      "geo": [
+        52.705587,
+        5.296194
+      ],
+      "geo_src": "PDOK",
+      "plaats": "Enkhuizen",
+      "kw_sig": "4f53cda18c2b||Kennisgeving ontvangst aanvraag Omgevingsvergunning, Paludanushof 80, 1601MP Enkhuizen|Betreft: Aanvraag op locatie Paludanushof 80, 1601MP Enkhuizen"
+    },
     "32ff21c1c0a53b0321d7a378af2e1441e0bc5bba2cab057f23af72c99ef4b306": {
       "title": "Openingstijden gemeentehuis in december",
       "url": "https://www.stedebroec.nl/actueel/openingstijden-gemeentehuis-in-december-3",
@@ -128788,14 +128844,14 @@
   "status": {
     "stedebroec": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-24T09:15:52+00:00",
+        "checked": "2026-12-24T09:31:00+00:00",
         "ok": true,
         "count": 43,
         "new": 0,
         "note": "Laatste 30 dagen: 43 van 43 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Nieuws": {
-        "checked": "2026-12-24T09:15:56+00:00",
+        "checked": "2026-12-24T09:31:05+00:00",
         "ok": true,
         "count": 63,
         "new": 0,
@@ -128803,29 +128859,29 @@
         "error": null
       },
       "In de media": {
-        "checked": "2026-12-24T09:15:56+00:00",
+        "checked": "2026-12-24T09:31:05+00:00",
         "ok": true,
         "note": "Google Nieuws even overgeslagen (te veel verzoeken); straks weer."
       }
     },
     "enkhuizen": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-24T09:15:57+00:00",
+        "checked": "2026-12-24T09:31:07+00:00",
         "ok": true,
-        "count": 115,
-        "new": 0,
-        "note": "Laatste 30 dagen: 115 van 115 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
+        "count": 116,
+        "new": 1,
+        "note": "Laatste 30 dagen: 116 van 116 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Raadsstukken": {
-        "checked": "2026-12-24T09:16:18+00:00",
+        "checked": "2026-12-24T09:31:07+00:00",
         "ok": true,
-        "count": 3,
+        "count": 0,
         "new": 0,
         "error": null,
-        "note": "gemeenteraad.enkhuizen.nl (GO. vergaderen). 3 vergaderpagina's bijgewerkt, 15 vergaderingen tussen 2026-10-25 en 2027-02-07, 127 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
+        "note": "gemeenteraad.enkhuizen.nl (GO. vergaderen). 0 vergaderpagina's bijgewerkt, 15 vergaderingen tussen 2026-10-25 en 2027-02-07, 127 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
       },
       "Nieuws": {
-        "checked": "2026-12-24T09:16:28+00:00",
+        "checked": "2026-12-24T09:31:20+00:00",
         "ok": true,
         "count": 60,
         "new": 0,
@@ -128833,12 +128889,12 @@
         "error": null
       },
       "In de media": {
-        "checked": "2026-12-24T09:16:28+00:00",
+        "checked": "2026-12-24T09:31:20+00:00",
         "ok": true,
         "note": "Google Nieuws even overgeslagen (te veel verzoeken); straks weer."
       },
       "Raadsinstrumenten": {
-        "checked": "2026-12-24T09:16:25+00:00",
+        "checked": "2026-12-24T09:31:14+00:00",
         "ok": true,
         "count": 60,
         "new": 0,
@@ -128848,35 +128904,35 @@
     },
     "drechterland": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-24T09:16:30+00:00",
+        "checked": "2026-12-24T09:31:21+00:00",
         "ok": true,
         "count": 54,
         "new": 0,
         "note": "Laatste 30 dagen: 54 van 54 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Raadsstukken": {
-        "checked": "2026-12-24T09:16:50+00:00",
+        "checked": "2026-12-24T09:31:21+00:00",
         "ok": true,
-        "count": 2,
+        "count": 0,
         "new": 0,
         "error": null,
-        "note": "gemeenteraad.drechterland.nl (GO. vergaderen). 2 vergaderpagina's bijgewerkt, 14 vergaderingen tussen 2026-10-25 en 2027-02-07, 180 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
+        "note": "gemeenteraad.drechterland.nl (GO. vergaderen). 0 vergaderpagina's bijgewerkt, 14 vergaderingen tussen 2026-10-25 en 2027-02-07, 180 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
       },
       "Nieuws": {
-        "checked": "2026-12-24T09:17:00+00:00",
+        "checked": "2026-12-24T09:31:31+00:00",
         "ok": true,
-        "count": 66,
-        "new": 0,
+        "count": 67,
+        "new": 1,
         "note": "De Actueel-pagina van drechterland.nl (de nieuwste berichten, met datum). De RSS-feed van de gemeente is leeg.",
         "error": null
       },
       "In de media": {
-        "checked": "2026-12-24T09:17:00+00:00",
+        "checked": "2026-12-24T09:31:31+00:00",
         "ok": true,
         "note": "Google Nieuws even overgeslagen (te veel verzoeken); straks weer."
       },
       "Raadsinstrumenten": {
-        "checked": "2026-12-24T09:16:57+00:00",
+        "checked": "2026-12-24T09:31:28+00:00",
         "ok": true,
         "count": 58,
         "new": 0,
@@ -128894,25 +128950,25 @@
         "note": "open.overheid.nl (Woo-publicaties, laatste 45 dagen): alles wat de drie gemeenten openbaar maken, plus documenten van andere overheden met een van de plaatsen in titel of omschrijving. Eén keer per uur."
       },
       "Termijn raadsvragen": {
-        "checked": "2026-12-24T09:17:10+00:00",
+        "checked": "2026-12-24T09:31:31+00:00",
         "ok": true,
         "count": 0,
         "note": "0 raadsvragen staan langer open dan de termijn uit het reglement van orde (Medemblik en Opmeer: 30 dagen). Een uitstelbericht aan de vragensteller is in het portaal niet te zien."
       },
       "Documentcontrole": {
-        "checked": "2026-12-24T09:17:31+00:00",
+        "checked": "2026-12-24T09:31:40+00:00",
         "ok": true,
-        "count": 12,
+        "count": 1,
         "errors": 0,
-        "note": "12 documenten gecontroleerd (2 pdf), 863 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
+        "note": "1 documenten gecontroleerd (0 pdf), 864 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
       },
       "Trefwoorden": {
-        "checked": "2026-12-24T09:17:31+00:00",
+        "checked": "2026-12-24T09:31:40+00:00",
         "ok": true,
         "note": "Nog geen trefwoorden ingesteld (trefwoorden.txt). Deze run 0 stukken doorzocht, 0 nieuwe treffer(s). Gezocht wordt in titel, omschrijving en de volledige tekst van pdf’s, pagina’s en bijlagen."
       },
       "Meldingen": {
-        "checked": "2026-12-24T09:17:31+00:00",
+        "checked": "2026-12-24T09:31:40+00:00",
         "ok": true,
         "note": "Pushmeldingen niet ingesteld (geheim NTFY_TOPIC ontbreekt). Dagelijkse e-mail niet ingesteld (geheimen MAIL_USER en MAIL_APP_PASSWORD ontbreken).",
         "error": null
