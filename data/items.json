@@ -18367,7 +18367,7 @@
       "last_seen": "2026-12-26",
       "missing_count": 0,
       "text_hash": "6085c5dfb477bfc3b48a7edd264fce421ca9a2f89a163a7bd58cdac022f7b3dc",
-      "content_checked": "2026-12-26T04:08:14+00:00",
+      "content_checked": "2026-12-26T10:16:16+00:00",
       "kw_sig": "4f53cda18c2b|6085c5dfb477bfc3b48a7edd264fce421ca9a2f89a163a7bd58cdac022f7b3dc|Storing openbare verlichting Woidzicht in Lutjebroek|Op dit moment is er een storing aan de openbare verlichting op de Woidzicht in Lutjebroek. Leander is bezig met de voorbereidingen voor het oplossen van de storing. Om metingen te kunnen uitvoeren is een stroomonderbreking nodig. Bewoners kunnen dan een dagdeel zonder stroom zitten. Hierover ontvangen bewoners een brief…",
       "changes": [
         {
@@ -18508,8 +18508,7 @@
           ]
         }
       ],
-      "change_type": "Tekst gewijzigd",
-      "content_error": "HTTPSConnectionPool(host='www.stedebroec.nl', port=443): Max retries exceeded with url: /actueel/storing-openbare-verlic"
+      "change_type": "Tekst gewijzigd"
     },
     "5301d82ead749bef33c9cc76e5a2a9fe73b7da6758f254d05b6b014adc6bd9e6": {
       "title": "Gemeente Stede Broec waarschuwt voor isolatiebedrijven aan de deur",
@@ -34051,7 +34050,7 @@
       "go_seen": true,
       "missing_count": 0,
       "text_hash": "54191a981200d1317b84c548548804e77c8ea979cccfd6c926b2411871afbb82",
-      "content_checked": "2026-12-26T04:06:43+00:00",
+      "content_checked": "2026-12-26T10:16:14+00:00",
       "kw_sig": "4f53cda18c2b|54191a981200d1317b84c548548804e77c8ea979cccfd6c926b2411871afbb82|33. Aanbiedingsbrief Kadernota Westfries Archief 2028|Ingekomen stukken · afgedaan 2027-01-26"
     },
     "924da3b099b966e00a1c5e667040d04fbedf7153591dcdca97ffb5146dc89730": {
@@ -34074,7 +34073,7 @@
       "go_seen": true,
       "missing_count": 0,
       "text_hash": "7edbf4519fdaea0fea076d5b7adfaa72d852db6e869a53b0cf00f5eda4d254a5",
-      "content_checked": "2026-12-26T04:16:04+00:00",
+      "content_checked": "2026-12-26T10:16:18+00:00",
       "kw_sig": "4f53cda18c2b|7edbf4519fdaea0fea076d5b7adfaa72d852db6e869a53b0cf00f5eda4d254a5|32. Aanbiedingsbrief Kadernota SED organisatie 2028|Ingekomen stukken · afgedaan 2027-01-26"
     },
     "ffc70acc88d6843a57800c5be5fea00cb684b62996d4575ba6ebe0c66668e1e1": {
@@ -34096,7 +34095,7 @@
       "go_seen": true,
       "missing_count": 0,
       "text_hash": "db0672843cc2ddbe7c250494cfb6f0d331a2e6f86d3fb24dd7c3a90cd8c86a10",
-      "content_checked": "2026-12-26T04:08:15+00:00",
+      "content_checked": "2026-12-26T10:16:17+00:00",
       "kw_sig": "4f53cda18c2b|db0672843cc2ddbe7c250494cfb6f0d331a2e6f86d3fb24dd7c3a90cd8c86a10|Aanvullende Technische vragen commissie SFB Belastingmaatregelen 2027|Technische vragen · afgedaan 2026-12-14",
       "changes": [
         {
@@ -37965,7 +37964,7 @@
       "motie_status": "Aangenomen",
       "missing_count": 0,
       "text_hash": "d1a42cc24c32e85e986df00df0ebd115902ef178f56452f95af0c59b709e552a",
-      "content_checked": "2026-12-26T04:16:05+00:00",
+      "content_checked": "2026-12-26T10:16:19+00:00",
       "kw_sig": "4f53cda18c2b|d1a42cc24c32e85e986df00df0ebd115902ef178f56452f95af0c59b709e552a|Amendement SPD belastingmaatregelen (aangenomen)|Amendement · afgedaan 2026-12-14"
     },
     "f3341911e93d2e26a65c6262107a1ff2a9ea1af72fa0f36453fba944de686995": {
@@ -38129,7 +38128,7 @@
       "motie_status": "Aangenomen",
       "missing_count": 0,
       "text_hash": "e6e22e391ebffeee157ffd62800619a376b8dfa05c6b3a08f9af92827839a6c8",
-      "content_checked": "2026-12-26T04:06:40+00:00",
+      "content_checked": "2026-12-26T10:16:12+00:00",
       "kw_sig": "4f53cda18c2b|e6e22e391ebffeee157ffd62800619a376b8dfa05c6b3a08f9af92827839a6c8|Motie CDA PDL VVD tijdige en volledige informatie (aangenomen)|Motie"
     },
     "58e7155728e5c60dd26274558c1e47e310be7daeab4136a2d92eced28dcca735": {
@@ -38153,7 +38152,7 @@
       "motie_status": "Aangenomen",
       "missing_count": 0,
       "text_hash": "ec740e59f2fd67947e1f4e3c85a5a57e64c6c30ec3529495e1d23485788c778c",
-      "content_checked": "2026-12-26T04:06:42+00:00",
+      "content_checked": "2026-12-26T10:16:13+00:00",
       "kw_sig": "4f53cda18c2b|ec740e59f2fd67947e1f4e3c85a5a57e64c6c30ec3529495e1d23485788c778c|Amendement PDL Basisvaardigheden behouden voor kwetsbare doelgroepen (aangenomen)|Amendement"
     },
     "39a08892d16b883da09d65ba4ae1683a4987fb2a7b78f4f2b5f805d6eac7d033": {
@@ -38177,7 +38176,7 @@
       "motie_status": "Aangenomen",
       "missing_count": 0,
       "text_hash": "e1b9323958f2a3f1e2cd401d996b07978757d0456b02caf59f31e499af1f4491",
-      "content_checked": "2026-12-26T04:06:41+00:00",
+      "content_checked": "2026-12-26T10:16:12+00:00",
       "kw_sig": "4f53cda18c2b|e1b9323958f2a3f1e2cd401d996b07978757d0456b02caf59f31e499af1f4491|Motie GBD Slingerenbergpark (aangenomen)|Motie"
     },
     "1580b5ab022f69b96abc01834f074c50e717f14e4d8112c592d1de9393c9bc82": {
@@ -39485,7 +39484,7 @@
       "go_seen": true,
       "missing_count": 0,
       "text_hash": "341b5cfc823565f8c8ff576448cd1171a0a9f1c32b401071578002788fe4126c",
-      "content_checked": "2026-12-26T04:16:04+00:00",
+      "content_checked": "2026-12-26T10:16:18+00:00",
       "kw_sig": "4f53cda18c2b|341b5cfc823565f8c8ff576448cd1171a0a9f1c32b401071578002788fe4126c|Aanvullende Technische vragen commissie SFB Najaarsnota 2026|Technische vragen · afgedaan 2026-12-15",
       "changes": [
         {
@@ -43992,7 +43991,7 @@
       "excerpt": "Raadsvergadering 14 december 2026 20:00 · agendapunt 3 Benoeming en beëdiging fractievertegenwoordiger (2026-62) · Raadsvoorstel",
       "missing_count": 0,
       "text_hash": "2508f92c98b1ea3cf15017944543cf86b1b693cfcd2a25e5de7e5262ae4b8e99",
-      "content_checked": "2026-12-26T04:16:06+00:00",
+      "content_checked": "2026-12-26T10:16:20+00:00",
       "kw_sig": "4f53cda18c2b|2508f92c98b1ea3cf15017944543cf86b1b693cfcd2a25e5de7e5262ae4b8e99|Raadsvoorstel benoeming fractievertegenwoordiger SPD (2026-62)|Raadsvergadering 14 december 2026 20:00 · agendapunt 3 Benoeming en beëdiging fractievertegenwoordiger (2026-62) · Raadsvoorstel"
     },
     "264104d44fbc999f5a8ef5bab7415c91e68929f8fd864d52b69e083ec284e744": {
@@ -44023,7 +44022,7 @@
       "excerpt": "Raadsvergadering 14 december 2026 20:00 · agendapunt 3 Benoeming en beëdiging fractievertegenwoordiger (2026-62) · Raadsbesluit",
       "missing_count": 0,
       "text_hash": "91579ea5a0a29493351e8de5c9f7e05854bedbfa83eed504a083a2b27ea3ef09",
-      "content_checked": "2026-12-26T04:16:07+00:00",
+      "content_checked": "2026-12-26T10:16:21+00:00",
       "kw_sig": "4f53cda18c2b|91579ea5a0a29493351e8de5c9f7e05854bedbfa83eed504a083a2b27ea3ef09|Raadsbesluit benoeming fractievertegenwoordiger SPD (2026-62)|Raadsvergadering 14 december 2026 20:00 · agendapunt 3 Benoeming en beëdiging fractievertegenwoordiger (2026-62) · Raadsbesluit"
     },
     "9f2f1467f71607de1212963eaafc6aa15d53a0bbd703210d8a89a90c21c6998c": {
@@ -44046,7 +44045,7 @@
       "go_seen": true,
       "missing_count": 0,
       "text_hash": "7e17dc813231bd302bf6de525c7c78636658a3a61cf9dcab6db2bb26b31c06ef",
-      "content_checked": "2026-12-26T04:16:08+00:00",
+      "content_checked": "2026-12-26T10:16:22+00:00",
       "kw_sig": "4f53cda18c2b|7e17dc813231bd302bf6de525c7c78636658a3a61cf9dcab6db2bb26b31c06ef|Raadsbrief communicatie financieel toezicht|Raadsbrief · portefeuillehouder H.P.F. Nederpelt · planning 2026-12-15"
     },
     "1d6186fe582a72676bdc6e2c719c9e61f843ac0e2b5712b3af7e650bd95cc2e7": {
@@ -131387,44 +131386,44 @@
   "status": {
     "stedebroec": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-26T10:01:01+00:00",
+        "checked": "2026-12-26T10:15:40+00:00",
         "ok": true,
         "count": 39,
         "new": 0,
         "note": "Laatste 30 dagen: 39 van 39 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Nieuws": {
-        "checked": "2026-12-26T10:01:03+00:00",
+        "checked": "2026-12-26T10:15:43+00:00",
         "ok": true,
-        "count": 61,
+        "count": 60,
         "new": 0,
         "note": "De Actueel-pagina van stedebroec.nl (de nieuwste berichten, met datum). De RSS-feed van de gemeente is leeg.",
         "error": null
       },
       "In de media": {
-        "checked": "2026-12-26T10:01:03+00:00",
+        "checked": "2026-12-26T10:15:43+00:00",
         "ok": true,
         "note": "Google Nieuws even overgeslagen (te veel verzoeken); straks weer."
       }
     },
     "enkhuizen": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-26T10:01:04+00:00",
+        "checked": "2026-12-26T10:15:44+00:00",
         "ok": true,
         "count": 106,
         "new": 0,
         "note": "Laatste 30 dagen: 106 van 106 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Raadsstukken": {
-        "checked": "2026-12-26T10:01:20+00:00",
+        "checked": "2026-12-26T10:15:44+00:00",
         "ok": true,
-        "count": 3,
+        "count": 0,
         "new": 0,
         "error": null,
-        "note": "gemeenteraad.enkhuizen.nl (GO. vergaderen). 3 vergaderpagina's bijgewerkt, 15 vergaderingen tussen 2026-10-27 en 2027-02-09, 127 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
+        "note": "gemeenteraad.enkhuizen.nl (GO. vergaderen). 0 vergaderpagina's bijgewerkt, 15 vergaderingen tussen 2026-10-27 en 2027-02-09, 127 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
       },
       "Nieuws": {
-        "checked": "2026-12-26T10:01:26+00:00",
+        "checked": "2026-12-26T10:15:51+00:00",
         "ok": true,
         "count": 59,
         "new": 0,
@@ -131432,12 +131431,12 @@
         "error": null
       },
       "In de media": {
-        "checked": "2026-12-26T10:01:26+00:00",
+        "checked": "2026-12-26T10:15:51+00:00",
         "ok": true,
         "note": "Google Nieuws even overgeslagen (te veel verzoeken); straks weer."
       },
       "Raadsinstrumenten": {
-        "checked": "2026-12-26T10:01:25+00:00",
+        "checked": "2026-12-26T10:15:50+00:00",
         "ok": true,
         "count": 60,
         "new": 0,
@@ -131447,22 +131446,22 @@
     },
     "drechterland": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-26T10:01:27+00:00",
+        "checked": "2026-12-26T10:15:52+00:00",
         "ok": true,
         "count": 54,
         "new": 0,
         "note": "Laatste 30 dagen: 54 van 54 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Raadsstukken": {
-        "checked": "2026-12-26T10:01:41+00:00",
+        "checked": "2026-12-26T10:15:55+00:00",
         "ok": true,
-        "count": 2,
+        "count": 1,
         "new": 0,
         "error": null,
-        "note": "gemeenteraad.drechterland.nl (GO. vergaderen). 2 vergaderpagina's bijgewerkt, 14 vergaderingen tussen 2026-10-27 en 2027-02-09, 180 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
+        "note": "gemeenteraad.drechterland.nl (GO. vergaderen). 1 vergaderpagina's bijgewerkt, 14 vergaderingen tussen 2026-10-27 en 2027-02-09, 180 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
       },
       "Nieuws": {
-        "checked": "2026-12-26T10:01:47+00:00",
+        "checked": "2026-12-26T10:16:03+00:00",
         "ok": true,
         "count": 65,
         "new": 0,
@@ -131470,12 +131469,12 @@
         "error": null
       },
       "In de media": {
-        "checked": "2026-12-26T10:01:47+00:00",
+        "checked": "2026-12-26T10:16:03+00:00",
         "ok": true,
         "note": "Google Nieuws even overgeslagen (te veel verzoeken); straks weer."
       },
       "Raadsinstrumenten": {
-        "checked": "2026-12-26T10:01:46+00:00",
+        "checked": "2026-12-26T10:16:01+00:00",
         "ok": true,
         "count": 58,
         "new": 0,
@@ -131485,7 +131484,7 @@
     },
     "algemeen": {
       "Woo-publicaties": {
-        "checked": "2026-12-26T09:16:10+00:00",
+        "checked": "2026-12-26T10:16:11+00:00",
         "ok": true,
         "count": 0,
         "new": 0,
@@ -131493,25 +131492,25 @@
         "note": "open.overheid.nl (Woo-publicaties, laatste 45 dagen): alles wat de drie gemeenten openbaar maken, plus documenten van andere overheden met een van de plaatsen in titel of omschrijving. Eén keer per uur."
       },
       "Termijn raadsvragen": {
-        "checked": "2026-12-26T10:01:47+00:00",
+        "checked": "2026-12-26T10:16:11+00:00",
         "ok": true,
         "count": 0,
         "note": "0 raadsvragen staan langer open dan de termijn uit het reglement van orde (Medemblik en Opmeer: 30 dagen). Een uitstelbericht aan de vragensteller is in het portaal niet te zien."
       },
       "Documentcontrole": {
-        "checked": "2026-12-26T10:01:47+00:00",
+        "checked": "2026-12-26T10:16:22+00:00",
         "ok": true,
-        "count": 0,
+        "count": 12,
         "errors": 0,
-        "note": "0 documenten gecontroleerd (0 pdf), 867 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
+        "note": "12 documenten gecontroleerd (2 pdf), 867 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
       },
       "Trefwoorden": {
-        "checked": "2026-12-26T10:01:47+00:00",
+        "checked": "2026-12-26T10:16:22+00:00",
         "ok": true,
         "note": "Nog geen trefwoorden ingesteld (trefwoorden.txt). Deze run 0 stukken doorzocht, 0 nieuwe treffer(s). Gezocht wordt in titel, omschrijving en de volledige tekst van pdf’s, pagina’s en bijlagen."
       },
       "Meldingen": {
-        "checked": "2026-12-26T10:01:47+00:00",
+        "checked": "2026-12-26T10:16:22+00:00",
         "ok": true,
         "note": "Pushmeldingen niet ingesteld (geheim NTFY_TOPIC ontbreekt). Dagelijkse e-mail niet ingesteld (geheimen MAIL_USER en MAIL_APP_PASSWORD ontbreken).",
         "error": null
@@ -132106,7 +132105,7 @@
         ]
       },
       "/Vergaderingen/Themabijeenkomst/2026/03-december/20:00": {
-        "checked": "2026-12-26T04:05:03+00:00",
+        "checked": "2026-12-26T10:15:55+00:00",
         "gemeente": "drechterland",
         "type": "Themabijeenkomst",
         "date": "2026-12-03",
@@ -132348,7 +132347,7 @@
       "drechterland": "2026-12-26T10:01:40+00:00"
     },
     "elders": {
-      "woo": "2026-12-26T09:16:02+00:00"
+      "woo": "2026-12-26T10:16:03+00:00"
     },
     "termijn_v1": true,
     "keywords": {
