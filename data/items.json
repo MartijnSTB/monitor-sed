@@ -17442,7 +17442,7 @@
       "last_seen": "2026-12-26",
       "missing_count": 0,
       "text_hash": "4b89ffcf76d4ca36168c17ab3a75142270f470d08004f0f96f5b08f766496009",
-      "content_checked": "2026-12-26T00:47:51+00:00",
+      "content_checked": "2026-12-26T06:52:39+00:00",
       "kw_sig": "4f53cda18c2b|4b89ffcf76d4ca36168c17ab3a75142270f470d08004f0f96f5b08f766496009|Afspraken over sociale huurwoningen in Stede Broec voor 2027 ondertekend|De gemeente Stede Broec, woningcorporatie De Woonschakel en Huurdersraad De Woonschakel hebben eerder meerjarige afspraken gemaakt over sociale huurwoningen. Afgelopen week ondertekenden zij de afspraken voor 2027. Hierin staan afspraken over nieuwbouw, betaalbaarheid, duurzaamheid en leefbaarheid. Samen zetten zij zich in voor voldoende passende huurwoningen en prettige buurten in Stede…",
       "changes": [
         {
@@ -17485,7 +17485,8 @@
           ]
         }
       ],
-      "change_type": "Tekst gewijzigd"
+      "change_type": "Tekst gewijzigd",
+      "content_error": "HTTPSConnectionPool(host='www.stedebroec.nl', port=443): Max retries exceeded with url: /actueel/afspraken-over-sociale-"
     },
     "a410e95e755163d683a59a87a45ca9248ffb15151992d95140e4becbfc3917a8": {
       "title": "Evenementenvergunning verleend voor jubileumavond carnavalsvereniging aan Dr. Nuijensstraat 14b in Westwoud",
@@ -37808,7 +37809,7 @@
       "excerpt": "Raadsvergadering 14 december 2026 20:00 · agendapunt 9 Moties vreemd aan de orde van de dag · Motie · ook in 1 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "64cc44ca6596599e58bb0b85b65e5e81c85d5aa3a485fd68eb12fe4dc19346b9",
-      "content_checked": "2026-12-26T00:47:54+00:00",
+      "content_checked": "2026-12-26T06:52:42+00:00",
       "kw_sig": "4f53cda18c2b|64cc44ca6596599e58bb0b85b65e5e81c85d5aa3a485fd68eb12fe4dc19346b9|Motie CDA PDL VVD - Tijdige en volledige informatie samen werken aan een sterker raadsproces|Raadsvergadering 14 december 2026 20:00 · agendapunt 9 Moties vreemd aan de orde van de dag · Motie · ook in 1 andere vergadering(en)",
       "changes": [
         {
@@ -40061,7 +40062,7 @@
       "go_seen": true,
       "missing_count": 0,
       "text_hash": "fd10093b001887da7e9a76c5c6917e86f89b6b27f932eab8a1e1cf8ce1d29d27",
-      "content_checked": "2026-12-26T00:47:48+00:00",
+      "content_checked": "2026-12-26T06:51:06+00:00",
       "kw_sig": "4f53cda18c2b|fd10093b001887da7e9a76c5c6917e86f89b6b27f932eab8a1e1cf8ce1d29d27|31. Aanbiedingsbrief Kadernota SSC DeSom 2028|Ingekomen stukken · afgedaan 2027-01-26"
     },
     "d9f60b8908f41caee79e2d05e6d434edfe5324df166f04fc4b2e65f2b1b698fc": {
@@ -46095,7 +46096,7 @@
       "excerpt": "Raadsvergadering 15 december 2026 20:00 · agendapunt 4 Vaststelling van de besluitenlijst gemeenteraad · Besluitenlijst · ook in 1 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "3d94aa584a9afee8fc9c894e20fc993a3ca116a0d95c836c09616ffcbb734e17",
-      "content_checked": "2026-12-26T00:47:47+00:00",
+      "content_checked": "2026-12-26T06:51:05+00:00",
       "kw_sig": "4f53cda18c2b|3d94aa584a9afee8fc9c894e20fc993a3ca116a0d95c836c09616ffcbb734e17|2026-11-24 Besluitenlijst raadsvergadering|Raadsvergadering 15 december 2026 20:00 · agendapunt 4 Vaststelling van de besluitenlijst gemeenteraad · Besluitenlijst · ook in 1 andere vergadering(en)",
       "changes": [
         {
@@ -46147,7 +46148,7 @@
       "excerpt": "Raadsvergadering 15 december 2026 20:00 · agendapunt 4 Vaststelling van de besluitenlijst gemeenteraad · Besluitenlijst · ook in 1 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "1545af2915ca2458c7182e6cfa080d172a585741e0558e6617126adc88862865",
-      "content_checked": "2026-12-26T00:47:49+00:00",
+      "content_checked": "2026-12-26T06:51:07+00:00",
       "kw_sig": "4f53cda18c2b|1545af2915ca2458c7182e6cfa080d172a585741e0558e6617126adc88862865|2026-11-10 Besluitenlijst raadsvergadering|Raadsvergadering 15 december 2026 20:00 · agendapunt 4 Vaststelling van de besluitenlijst gemeenteraad · Besluitenlijst · ook in 1 andere vergadering(en)",
       "changes": [
         {
@@ -48206,7 +48207,7 @@
       "excerpt": "Raadsvergadering 15 december 2026 20:00 · agendapunt 5 Ingekomen stukken · Raadsbesluit",
       "missing_count": 0,
       "text_hash": "7cfdfa9b3f9b552858dec7436ce29ebd306599fde90a6cd7a3852c44658fd45e",
-      "content_checked": "2026-12-26T00:47:50+00:00",
+      "content_checked": "2026-12-26T06:51:08+00:00",
       "kw_sig": "4f53cda18c2b|7cfdfa9b3f9b552858dec7436ce29ebd306599fde90a6cd7a3852c44658fd45e|Ingekomen stukken 15 december 2026 - raadsBESLUIT|Raadsvergadering 15 december 2026 20:00 · agendapunt 5 Ingekomen stukken · Raadsbesluit"
     },
     "b4d91abda32f8097bdea94089c64abaef298fb724e9682b96234aad4673633c8": {
@@ -49575,7 +49576,7 @@
       "excerpt": "Raadsvergadering 14 december 2026 20:00 · agendapunt 2 Benoeming en beëdiging verlenging tijdelijke vervanging raadslid B.F. de Vos-Janssen (2026-61) · Raadsbesluit",
       "missing_count": 0,
       "text_hash": "24a4166a7a9f762bc49ceb866a1f3256d8e3675ef07464be85d550596e9d3350",
-      "content_checked": "2026-12-26T00:47:52+00:00",
+      "content_checked": "2026-12-26T06:52:40+00:00",
       "kw_sig": "4f53cda18c2b|24a4166a7a9f762bc49ceb866a1f3256d8e3675ef07464be85d550596e9d3350|Raadsbesluit verlenging tijdelijke vervanging raadslid B.F. de Vos-Janssen wegens ziekte (2026-61)|Raadsvergadering 14 december 2026 20:00 · agendapunt 2 Benoeming en beëdiging verlenging tijdelijke vervanging raadslid B.F. de Vos-Janssen (2026-61) · Raadsbesluit"
     },
     "30246f1150c44d366a4f81e54c9d343f705db423a8bdd9f266b2ed9578e7c00e": {
@@ -51030,7 +51031,7 @@
       "excerpt": "Raadsvergadering 14 december 2026 20:00 · agendapunt 4 Vaststelling besluitenlijst van de openbare raadsvergadering van 23 november 2026 · Besluitenlijst · ook in 1 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "3642c3a9b68790b1196977d4804f9dda6802ad0c99de549a05ab87d7426ff1cb",
-      "content_checked": "2026-12-26T00:47:55+00:00",
+      "content_checked": "2026-12-26T06:52:44+00:00",
       "kw_sig": "4f53cda18c2b|3642c3a9b68790b1196977d4804f9dda6802ad0c99de549a05ab87d7426ff1cb|Besluitenlijst openbare raadsvergadering 23 november 2026 (definitieft)|Raadsvergadering 14 december 2026 20:00 · agendapunt 4 Vaststelling besluitenlijst van de openbare raadsvergadering van 23 november 2026 · Besluitenlijst · ook in 1 andere vergadering(en)"
     },
     "c94673bff8e75ef29fe80903268db4295a9de48928eedc3f08c76cf743a39ca7": {
@@ -131326,57 +131327,51 @@
   "status": {
     "stedebroec": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-26T06:30:55+00:00",
+        "checked": "2026-12-26T06:45:57+00:00",
         "ok": true,
         "count": 39,
         "new": 0,
         "note": "Laatste 30 dagen: 39 van 39 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Nieuws": {
-        "checked": "2026-12-26T06:30:56+00:00",
-        "ok": true,
-        "count": 63,
-        "new": 0,
-        "note": "De Actueel-pagina van stedebroec.nl (de nieuwste berichten, met datum). De RSS-feed van de gemeente is leeg.",
-        "error": null
+        "checked": "2026-12-26T06:47:27+00:00",
+        "ok": false,
+        "error": "HTTPSConnectionPool(host='www.stedebroec.nl', port=443): Max retries exceeded with url: /actueel/ (Caused by NewConnectionError(\"HTTPSConnection(host='www.stedebroec.nl', port=443): Failed to establish a new connection: [Errno 101] Network is unreach"
       },
       "In de media": {
-        "checked": "2026-12-26T06:30:56+00:00",
+        "checked": "2026-12-26T06:47:27+00:00",
         "ok": true,
         "note": "Google Nieuws even overgeslagen (te veel verzoeken); straks weer."
       }
     },
     "enkhuizen": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-26T06:30:57+00:00",
+        "checked": "2026-12-26T06:47:29+00:00",
         "ok": true,
         "count": 106,
         "new": 0,
         "note": "Laatste 30 dagen: 106 van 106 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Raadsstukken": {
-        "checked": "2026-12-26T06:31:16+00:00",
+        "checked": "2026-12-26T06:47:31+00:00",
         "ok": true,
-        "count": 3,
+        "count": 2,
         "new": 0,
         "error": null,
-        "note": "gemeenteraad.enkhuizen.nl (GO. vergaderen). 3 vergaderpagina's bijgewerkt, 15 vergaderingen tussen 2026-10-27 en 2027-02-09, 127 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
+        "note": "gemeenteraad.enkhuizen.nl (GO. vergaderen). 2 vergaderpagina's bijgewerkt, 15 vergaderingen tussen 2026-10-27 en 2027-02-09, 127 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
       },
       "Nieuws": {
-        "checked": "2026-12-26T06:31:24+00:00",
-        "ok": true,
-        "count": 60,
-        "new": 0,
-        "note": "De Actueel-pagina van enkhuizen.nl (de nieuwste berichten, met datum). De RSS-feed van de gemeente is leeg.",
-        "error": null
+        "checked": "2026-12-26T06:49:08+00:00",
+        "ok": false,
+        "error": "HTTPSConnectionPool(host='www.enkhuizen.nl', port=443): Max retries exceeded with url: /actueel/ (Caused by NewConnectionError(\"HTTPSConnection(host='www.enkhuizen.nl', port=443): Failed to establish a new connection: [Errno 101] Network is unreachab"
       },
       "In de media": {
-        "checked": "2026-12-26T06:31:24+00:00",
+        "checked": "2026-12-26T06:49:08+00:00",
         "ok": true,
         "note": "Google Nieuws even overgeslagen (te veel verzoeken); straks weer."
       },
       "Raadsinstrumenten": {
-        "checked": "2026-12-26T06:31:23+00:00",
+        "checked": "2026-12-26T06:47:38+00:00",
         "ok": true,
         "count": 60,
         "new": 0,
@@ -131386,14 +131381,14 @@
     },
     "drechterland": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-26T06:31:26+00:00",
+        "checked": "2026-12-26T06:49:10+00:00",
         "ok": true,
         "count": 54,
         "new": 0,
         "note": "Laatste 30 dagen: 54 van 54 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Raadsstukken": {
-        "checked": "2026-12-26T06:31:43+00:00",
+        "checked": "2026-12-26T06:49:14+00:00",
         "ok": true,
         "count": 2,
         "new": 0,
@@ -131401,20 +131396,17 @@
         "note": "gemeenteraad.drechterland.nl (GO. vergaderen). 2 vergaderpagina's bijgewerkt, 14 vergaderingen tussen 2026-10-27 en 2027-02-09, 180 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
       },
       "Nieuws": {
-        "checked": "2026-12-26T06:31:51+00:00",
-        "ok": true,
-        "count": 67,
-        "new": 0,
-        "note": "De Actueel-pagina van drechterland.nl (de nieuwste berichten, met datum). De RSS-feed van de gemeente is leeg.",
-        "error": null
+        "checked": "2026-12-26T06:50:51+00:00",
+        "ok": false,
+        "error": "HTTPSConnectionPool(host='www.drechterland.nl', port=443): Max retries exceeded with url: /actueel/ (Caused by NewConnectionError(\"HTTPSConnection(host='www.drechterland.nl', port=443): Failed to establish a new connection: [Errno 101] Network is unr"
       },
       "In de media": {
-        "checked": "2026-12-26T06:31:51+00:00",
+        "checked": "2026-12-26T06:50:51+00:00",
         "ok": true,
         "note": "Google Nieuws even overgeslagen (te veel verzoeken); straks weer."
       },
       "Raadsinstrumenten": {
-        "checked": "2026-12-26T06:31:49+00:00",
+        "checked": "2026-12-26T06:49:20+00:00",
         "ok": true,
         "count": 58,
         "new": 0,
@@ -131424,7 +131416,7 @@
     },
     "algemeen": {
       "Woo-publicaties": {
-        "checked": "2026-12-26T05:32:42+00:00",
+        "checked": "2026-12-26T06:51:03+00:00",
         "ok": true,
         "count": 0,
         "new": 0,
@@ -131432,25 +131424,25 @@
         "note": "open.overheid.nl (Woo-publicaties, laatste 45 dagen): alles wat de drie gemeenten openbaar maken, plus documenten van andere overheden met een van de plaatsen in titel of omschrijving. Eén keer per uur."
       },
       "Termijn raadsvragen": {
-        "checked": "2026-12-26T06:31:51+00:00",
+        "checked": "2026-12-26T06:51:03+00:00",
         "ok": true,
         "count": 0,
         "note": "0 raadsvragen staan langer open dan de termijn uit het reglement van orde (Medemblik en Opmeer: 30 dagen). Een uitstelbericht aan de vragensteller is in het portaal niet te zien."
       },
       "Documentcontrole": {
-        "checked": "2026-12-26T06:31:51+00:00",
-        "ok": true,
-        "count": 0,
-        "errors": 0,
-        "note": "0 documenten gecontroleerd (0 pdf), 867 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
+        "checked": "2026-12-26T06:52:44+00:00",
+        "ok": false,
+        "count": 7,
+        "errors": 1,
+        "note": "7 documenten gecontroleerd (5 pdf), 867 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
       },
       "Trefwoorden": {
-        "checked": "2026-12-26T06:31:51+00:00",
+        "checked": "2026-12-26T06:52:44+00:00",
         "ok": true,
         "note": "Nog geen trefwoorden ingesteld (trefwoorden.txt). Deze run 0 stukken doorzocht, 0 nieuwe treffer(s). Gezocht wordt in titel, omschrijving en de volledige tekst van pdf’s, pagina’s en bijlagen."
       },
       "Meldingen": {
-        "checked": "2026-12-26T06:31:51+00:00",
+        "checked": "2026-12-26T06:52:44+00:00",
         "ok": true,
         "note": "Pushmeldingen niet ingesteld (geheim NTFY_TOPIC ontbreekt). Dagelijkse e-mail niet ingesteld (geheimen MAIL_USER en MAIL_APP_PASSWORD ontbreken).",
         "error": null
@@ -131661,7 +131653,7 @@
         ]
       },
       "/Vergaderingen/Presidium/2026/17-november/20:00": {
-        "checked": "2026-12-26T00:47:07+00:00",
+        "checked": "2026-12-26T06:47:31+00:00",
         "gemeente": "enkhuizen",
         "type": "Presidium",
         "date": "2026-11-17",
@@ -132126,7 +132118,7 @@
         "agenda": []
       },
       "/Vergaderingen/Raadsvergadering/2026/23-november/15:30": {
-        "checked": "2026-12-26T00:47:37+00:00",
+        "checked": "2026-12-26T06:49:14+00:00",
         "gemeente": "drechterland",
         "type": "Raadsvergadering",
         "date": "2026-11-23",
@@ -132192,7 +132184,7 @@
         ]
       },
       "/Vergaderingen/Rondetafelgesprekken/2027/08-februari/20:00": {
-        "checked": "2026-12-26T00:47:34+00:00",
+        "checked": "2026-12-26T06:49:11+00:00",
         "gemeente": "drechterland",
         "type": "Rondetafelgesprekken",
         "date": "2027-02-08",
@@ -132221,7 +132213,7 @@
         ]
       },
       "/Vergaderingen/Presidium/2027/19-januari/20:00": {
-        "checked": "2026-12-26T00:47:05+00:00",
+        "checked": "2026-12-26T06:47:30+00:00",
         "gemeente": "enkhuizen",
         "type": "Presidium",
         "date": "2027-01-19",
@@ -132287,7 +132279,7 @@
       "drechterland": "2026-12-26T06:31:41+00:00"
     },
     "elders": {
-      "woo": "2026-12-26T05:32:31+00:00"
+      "woo": "2026-12-26T06:50:51+00:00"
     },
     "termijn_v1": true,
     "keywords": {
