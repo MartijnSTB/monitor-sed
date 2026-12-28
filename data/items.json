@@ -68811,7 +68811,7 @@
       "kw_sig": "4f53cda18c2b|6463f31824edecead6545946f5e53f08ac54e2adede5853c0453295ceb6441c5|Toezegging POET-lijsten|Toezeggingen",
       "missing_count": 0,
       "text_hash": "6463f31824edecead6545946f5e53f08ac54e2adede5853c0453295ceb6441c5",
-      "content_checked": "2026-12-21T14:31:56+00:00"
+      "content_checked": "2026-12-28T14:36:12+00:00"
     },
     "7d1719293d787179f49f0b4c77f942a0b5f457710be13d937f2bd982e9dd2160": {
       "title": "Toezegging afschrift bewonersbrief",
@@ -68834,7 +68834,7 @@
       "kw_sig": "4f53cda18c2b|e9066d86fae0cf8f409ce09f9abdcec8671143369f9a440ad358f9077ba1f628|Toezegging afschrift bewonersbrief|Toezeggingen · afgedaan 2026-10-08",
       "missing_count": 0,
       "text_hash": "e9066d86fae0cf8f409ce09f9abdcec8671143369f9a440ad358f9077ba1f628",
-      "content_checked": "2026-12-21T14:31:57+00:00"
+      "content_checked": "2026-12-28T14:36:13+00:00"
     },
     "d9753187adbf8ff455a30abcbd5ccc08ba591d0d6da7d06ab9e71ad80a527ea7": {
       "title": "Amendement CDA - Beperking extra OZB-verhoging en zorgvuldige inzet Algemene Reserve",
@@ -133376,57 +133376,51 @@
   "status": {
     "stedebroec": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-28T14:15:42+00:00",
+        "checked": "2026-12-28T14:31:22+00:00",
         "ok": true,
         "count": 38,
         "new": 0,
         "note": "Laatste 30 dagen: 38 van 38 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Nieuws": {
-        "checked": "2026-12-28T14:15:44+00:00",
-        "ok": true,
-        "count": 61,
-        "new": 0,
-        "note": "De Actueel-pagina van stedebroec.nl (de nieuwste berichten, met datum). De RSS-feed van de gemeente is leeg.",
-        "error": null
+        "checked": "2026-12-28T14:32:53+00:00",
+        "ok": false,
+        "error": "HTTPSConnectionPool(host='www.stedebroec.nl', port=443): Max retries exceeded with url: /actueel/ (Caused by NewConnectionError(\"HTTPSConnection(host='www.stedebroec.nl', port=443): Failed to establish a new connection: [Errno 101] Network is unreach"
       },
       "In de media": {
-        "checked": "2026-12-28T14:15:44+00:00",
+        "checked": "2026-12-28T14:32:53+00:00",
         "ok": true,
         "note": "Google Nieuws even overgeslagen (te veel verzoeken); straks weer."
       }
     },
     "enkhuizen": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-28T14:15:45+00:00",
+        "checked": "2026-12-28T14:32:55+00:00",
         "ok": true,
         "count": 115,
         "new": 0,
         "note": "Laatste 30 dagen: 115 van 115 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Raadsstukken": {
-        "checked": "2026-12-28T14:16:04+00:00",
+        "checked": "2026-12-28T14:32:55+00:00",
         "ok": true,
-        "count": 3,
+        "count": 0,
         "new": 0,
         "error": null,
-        "note": "gemeenteraad.enkhuizen.nl (GO. vergaderen). 3 vergaderpagina's bijgewerkt, 14 vergaderingen tussen 2026-10-29 en 2027-02-11, 127 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
+        "note": "gemeenteraad.enkhuizen.nl (GO. vergaderen). 0 vergaderpagina's bijgewerkt, 14 vergaderingen tussen 2026-10-29 en 2027-02-11, 127 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
       },
       "Nieuws": {
-        "checked": "2026-12-28T14:16:13+00:00",
-        "ok": true,
-        "count": 60,
-        "new": 0,
-        "note": "De Actueel-pagina van enkhuizen.nl (de nieuwste berichten, met datum). De RSS-feed van de gemeente is leeg.",
-        "error": null
+        "checked": "2026-12-28T14:34:32+00:00",
+        "ok": false,
+        "error": "HTTPSConnectionPool(host='www.enkhuizen.nl', port=443): Max retries exceeded with url: /actueel/ (Caused by NewConnectionError(\"HTTPSConnection(host='www.enkhuizen.nl', port=443): Failed to establish a new connection: [Errno 101] Network is unreachab"
       },
       "In de media": {
-        "checked": "2026-12-28T14:16:13+00:00",
+        "checked": "2026-12-28T14:34:32+00:00",
         "ok": true,
         "note": "Google Nieuws even overgeslagen (te veel verzoeken); straks weer."
       },
       "Raadsinstrumenten": {
-        "checked": "2026-12-28T14:16:11+00:00",
+        "checked": "2026-12-28T14:33:02+00:00",
         "ok": true,
         "count": 60,
         "new": 0,
@@ -133436,35 +133430,32 @@
     },
     "drechterland": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-28T14:16:14+00:00",
+        "checked": "2026-12-28T14:34:34+00:00",
         "ok": true,
         "count": 54,
         "new": 0,
         "note": "Laatste 30 dagen: 54 van 54 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Raadsstukken": {
-        "checked": "2026-12-28T14:16:31+00:00",
+        "checked": "2026-12-28T14:34:34+00:00",
         "ok": true,
-        "count": 2,
+        "count": 0,
         "new": 0,
         "error": null,
-        "note": "gemeenteraad.drechterland.nl (GO. vergaderen). 2 vergaderpagina's bijgewerkt, 14 vergaderingen tussen 2026-10-29 en 2027-02-11, 180 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
+        "note": "gemeenteraad.drechterland.nl (GO. vergaderen). 0 vergaderpagina's bijgewerkt, 14 vergaderingen tussen 2026-10-29 en 2027-02-11, 180 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
       },
       "Nieuws": {
-        "checked": "2026-12-28T14:16:39+00:00",
-        "ok": true,
-        "count": 63,
-        "new": 0,
-        "note": "De Actueel-pagina van drechterland.nl (de nieuwste berichten, met datum). De RSS-feed van de gemeente is leeg.",
-        "error": null
+        "checked": "2026-12-28T14:36:10+00:00",
+        "ok": false,
+        "error": "HTTPSConnectionPool(host='www.drechterland.nl', port=443): Max retries exceeded with url: /actueel/ (Caused by NewConnectionError(\"HTTPSConnection(host='www.drechterland.nl', port=443): Failed to establish a new connection: [Errno 101] Network is unr"
       },
       "In de media": {
-        "checked": "2026-12-28T14:16:39+00:00",
+        "checked": "2026-12-28T14:36:10+00:00",
         "ok": true,
         "note": "Google Nieuws even overgeslagen (te veel verzoeken); straks weer."
       },
       "Raadsinstrumenten": {
-        "checked": "2026-12-28T14:16:37+00:00",
+        "checked": "2026-12-28T14:34:40+00:00",
         "ok": true,
         "count": 58,
         "new": 0,
@@ -133482,25 +133473,25 @@
         "note": "open.overheid.nl (Woo-publicaties, laatste 45 dagen): alles wat de drie gemeenten openbaar maken, plus documenten van andere overheden met een van de plaatsen in titel of omschrijving. Eén keer per uur."
       },
       "Termijn raadsvragen": {
-        "checked": "2026-12-28T14:16:50+00:00",
+        "checked": "2026-12-28T14:36:10+00:00",
         "ok": true,
         "count": 0,
         "note": "0 raadsvragen staan langer open dan de termijn uit het reglement van orde (Medemblik en Opmeer: 30 dagen). Een uitstelbericht aan de vragensteller is in het portaal niet te zien."
       },
       "Documentcontrole": {
-        "checked": "2026-12-28T14:16:50+00:00",
+        "checked": "2026-12-28T14:36:13+00:00",
         "ok": true,
-        "count": 0,
+        "count": 2,
         "errors": 0,
-        "note": "0 documenten gecontroleerd (0 pdf), 870 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
+        "note": "2 documenten gecontroleerd (0 pdf), 870 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
       },
       "Trefwoorden": {
-        "checked": "2026-12-28T14:16:50+00:00",
+        "checked": "2026-12-28T14:36:13+00:00",
         "ok": true,
         "note": "Nog geen trefwoorden ingesteld (trefwoorden.txt). Deze run 0 stukken doorzocht, 0 nieuwe treffer(s). Gezocht wordt in titel, omschrijving en de volledige tekst van pdf’s, pagina’s en bijlagen."
       },
       "Meldingen": {
-        "checked": "2026-12-28T14:16:50+00:00",
+        "checked": "2026-12-28T14:36:13+00:00",
         "ok": true,
         "note": "Pushmeldingen niet ingesteld (geheim NTFY_TOPIC ontbreekt). Dagelijkse e-mail niet ingesteld (geheimen MAIL_USER en MAIL_APP_PASSWORD ontbreken).",
         "error": null
