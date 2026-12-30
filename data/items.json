@@ -5,6 +5,496 @@
     "stedebroec"
   ],
   "items": {
+    "591259b5e8dc1b36b41ca79cdfe91fb201f957871d83bf77803ef34661fd5a55": {
+      "title": "Bezoek aan de Woid",
+      "url": "https://www.stedebroec.nl/actueel/bezoek-aan-de-woid",
+      "source": "Nieuws",
+      "gemeente": "stedebroec",
+      "first_seen": "2026-12-16T08:45:44+00:00",
+      "updated": "2026-12-30T08:16:39+00:00",
+      "last_change": "2026-12-30T08:16:39+00:00",
+      "hash": "",
+      "revisions": 9,
+      "excerpt": "Park De Woid is al 40 jaar een geliefde ontmoetingsplek in Lutjebroek. Een plek om te wandelen, te spelen, dieren te bekijken of gewoon te genieten van het groen. Dit bijzondere jubileum is dit jaar uitgebreid gevierd. Ook wethouders Joey Leeuwinga en Thijs Visser brachten een bezoek aan het park.…",
+      "doc_date": "2026-12-16",
+      "doc_date_label": "publicatiedatum",
+      "published_at": "2026-12-16T09:33:23+00:00",
+      "last_seen": "2026-12-30",
+      "missing_count": 0,
+      "text_hash": "61b677e425d78949cb13c3f342d2b8650c1979baa8814d199af66bd6b7b0ad63",
+      "content_checked": "2026-12-30T08:16:39+00:00",
+      "kw_sig": "4f53cda18c2b|61b677e425d78949cb13c3f342d2b8650c1979baa8814d199af66bd6b7b0ad63|Bezoek aan de Woid|Park De Woid is al 40 jaar een geliefde ontmoetingsplek in Lutjebroek. Een plek om te wandelen, te spelen, dieren te bekijken of gewoon te genieten van het groen. Dit bijzondere jubileum is dit jaar uitgebreid gevierd. Ook wethouders Joey Leeuwinga en Thijs Visser brachten een bezoek aan het park.…",
+      "changes": [
+        {
+          "at": "2026-12-18T16:47:35+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "2 zin(nen) toegevoegd of aangepast, 2 verwijderd of vervangen",
+          "added": [
+            "Op bezoek bij: MediaIn",
+            "18 december 2026"
+          ],
+          "removed": [
+            "Lichtpuntjes",
+            "26 november 2026"
+          ]
+        },
+        {
+          "at": "2026-12-22T14:02:30+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "2 zin(nen) toegevoegd of aangepast, 2 verwijderd of vervangen",
+          "added": [
+            "Kerstbomen inleveren",
+            "22 december 2026"
+          ],
+          "removed": [
+            "De schop de grond in voor de plant-estafette",
+            "26 november 2026"
+          ]
+        },
+        {
+          "at": "2026-12-23T21:17:42+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "4 zin(nen) toegevoegd of aangepast, 4 verwijderd of vervangen",
+          "added": [
+            "Strooiroutes en zoutkisten",
+            "23 december 2026",
+            "Afspraken over sociale huurwoningen in Stede Broec voor 2027 ondertekend"
+          ],
+          "removed": [
+            "Storing openbare verlichting Woidzicht in Lutjebroek",
+            "4 december 2026",
+            "Vier Little Local regelingen van start"
+          ]
+        },
+        {
+          "at": "2026-12-24T09:47:03+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "2 zin(nen) toegevoegd of aangepast, 2 verwijderd of vervangen",
+          "added": [
+            "Storing openbare verlichting Woidzicht in Lutjebroek",
+            "24 december 2026"
+          ],
+          "removed": [
+            "Veiligheid is van ons allemaal: veiligheidsplan 2027-2030",
+            "4 december 2026"
+          ]
+        },
+        {
+          "at": "2026-12-24T22:09:27+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "2 zin(nen) toegevoegd of aangepast, 2 verwijderd of vervangen",
+          "added": [
+            "Let op: wees alert op isolatiebedrijven die aan de deur komen",
+            "24 december 2026"
+          ],
+          "removed": [
+            "Openingstijden gemeentehuis in december",
+            "10 december 2026"
+          ]
+        },
+        {
+          "at": "2026-12-28T13:16:49+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "3 zin(nen) toegevoegd of aangepast, 2 verwijderd of vervangen",
+          "added": [
+            "Geen spoed, wel brandweer?",
+            "Bel 0900-0904",
+            "28 december 2026"
+          ],
+          "removed": [
+            "Begroting 2027 vastgesteld: samen werken aan een fijn Stede Broec",
+            "10 december 2026"
+          ]
+        },
+        {
+          "at": "2026-12-29T20:02:59+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "2 zin(nen) toegevoegd of aangepast, 2 verwijderd of vervangen",
+          "added": [
+            "Gemeentebelasting december wordt later afgeschreven",
+            "29 december 2026"
+          ],
+          "removed": [
+            "Noodfonds energie",
+            "11 december 2026"
+          ]
+        },
+        {
+          "at": "2026-12-30T08:16:39+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "2 zin(nen) toegevoegd of aangepast, 2 verwijderd of vervangen",
+          "added": [
+            "Bankstoring heeft mogelijk gevolgen voor uitbetaling uitkeringen",
+            "30 december 2026"
+          ],
+          "removed": [
+            "Aangepaste afval ophaaldagen",
+            "15 december 2026"
+          ]
+        }
+      ],
+      "change_type": "Tekst gewijzigd"
+    },
+    "75e363f74951a8a3a52d6d3b265a6b7dc14492511e1397459f2c0bf7d6165c13": {
+      "title": "Bankstoring heeft mogelijk gevolgen voor uitbetaling uitkeringen",
+      "url": "https://www.drechterland.nl/actueel/uiterking",
+      "source": "Nieuws",
+      "gemeente": "drechterland",
+      "first_seen": "2026-12-30T08:16:16+00:00",
+      "updated": "2026-12-30T08:16:16+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "excerpt": "BNG Bank heeft op dit moment een storing. Hierdoor kan WerkSaam Westfriesland, onze uitkeringsinstantie, tijdelijk geen betalingen uitvoeren. De betaling van de uitkeringen staat gepland voor – vandaag – woensdag 30 december. Houd de website van WerkSaam in de gaten voor meer informatie. Als de storing gevolgen heeft voor de uitbetaling,…",
+      "doc_date": "2026-12-30",
+      "doc_date_label": "publicatiedatum",
+      "published_at": "2026-12-30T09:06:17+00:00",
+      "last_seen": "2026-12-30",
+      "missing_count": 0,
+      "text_hash": "75bbf9ea01c244ad5bb58c15f1466f89e9c61a835a2d5c951c524862e02ff064",
+      "content_checked": "2026-12-30T08:16:33+00:00",
+      "kw_sig": "4f53cda18c2b|75bbf9ea01c244ad5bb58c15f1466f89e9c61a835a2d5c951c524862e02ff064|Bankstoring heeft mogelijk gevolgen voor uitbetaling uitkeringen|BNG Bank heeft op dit moment een storing. Hierdoor kan WerkSaam Westfriesland, onze uitkeringsinstantie, tijdelijk geen betalingen uitvoeren. De betaling van de uitkeringen staat gepland voor – vandaag – woensdag 30 december. Houd de website van WerkSaam in de gaten voor meer informatie. Als de storing gevolgen heeft voor de uitbetaling,…"
+    },
+    "1b831512d509a9372eeebdc1230d88c6581bde07eb32c4e2ec897a8fe5d951c4": {
+      "title": "Intrekkingsbesluit Beleidsregel Computerregeling 2022 gemeente Drechterland",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-605615.html",
+      "source": "Officiele bekendmakingen (KOOP)",
+      "gemeente": "drechterland",
+      "first_seen": "2026-12-30T08:16:06+00:00",
+      "updated": "2026-12-30T08:16:06+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "koop_version": "1|2026-12-30",
+      "koop_dates": {
+        "available": "2026-12-30",
+        "issued": null,
+        "date": "2026-12-30"
+      },
+      "doc_date": "2026-12-30",
+      "doc_date_label": "publicatiedatum (KOOP)",
+      "publication_date": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "koop_type": "ander besluit van algemene strekking",
+      "locatie": null,
+      "publicatie": "Gemeenteblad",
+      "excerpt": "Officiele bekendmaking; publicatiedatum (KOOP): 2026-12-30",
+      "published_at_tried": true,
+      "published_at": "2026-12-30T09:00+01:00",
+      "published_at_source": "officielebekendmakingen.nl",
+      "geo_tried": true,
+      "kw_sig": "4f53cda18c2b||Intrekkingsbesluit Beleidsregel Computerregeling 2022 gemeente Drechterland|Officiele bekendmaking; publicatiedatum (KOOP): 2026-12-30"
+    },
+    "0efaea690d57225b83903a3698e83ba80fbb9e916be3ce79a3b02cce967151ca": {
+      "title": "Kennisgeving ontvangst aanvraag Omgevingsvergunning, Julianastraat 11, 1616CH Hoogkarspel",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-609709.html",
+      "source": "Officiele bekendmakingen (KOOP)",
+      "gemeente": "drechterland",
+      "first_seen": "2026-12-30T08:16:06+00:00",
+      "updated": "2026-12-30T08:16:06+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "koop_version": "1|2026-12-30",
+      "koop_dates": {
+        "available": "2026-12-30",
+        "issued": null,
+        "date": "2026-12-30"
+      },
+      "doc_date": "2026-12-30",
+      "doc_date_label": "publicatiedatum (KOOP)",
+      "publication_date": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "koop_type": "omgevingsvergunning",
+      "locatie": "Julianastraat 11, 1616CH Hoogkarspel",
+      "publicatie": "Gemeenteblad",
+      "excerpt": "Betreft: Aanvraag op locatie Julianastraat 11, 1616CH Hoogkarspel",
+      "published_at_tried": true,
+      "published_at": "2026-12-30T09:00+01:00",
+      "published_at_source": "officielebekendmakingen.nl",
+      "geo_tried": true,
+      "geo": [
+        52.693761,
+        5.179891
+      ],
+      "geo_src": "PDOK",
+      "plaats": "Hoogkarspel",
+      "kw_sig": "4f53cda18c2b||Kennisgeving ontvangst aanvraag Omgevingsvergunning, Julianastraat 11, 1616CH Hoogkarspel|Betreft: Aanvraag op locatie Julianastraat 11, 1616CH Hoogkarspel"
+    },
+    "fa40183cd09878a602e7cd483b309f72dd8093bb7c9e1a2a4fb121ba7a8190e6": {
+      "title": "Bankstoring heeft mogelijk gevolgen voor uitbetaling uitkeringen",
+      "url": "https://www.enkhuizen.nl/actueel/uiterking",
+      "source": "Nieuws",
+      "gemeente": "enkhuizen",
+      "first_seen": "2026-12-30T08:16:05+00:00",
+      "updated": "2026-12-30T08:16:05+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "excerpt": "BNG Bank heeft op dit moment een storing. Hierdoor kan WerkSaam Westfriesland, onze uitkeringsinstantie, tijdelijk geen betalingen uitvoeren. De betaling van de uitkeringen staat gepland voor – vandaag – woensdag 30 december. Houd de website van WerkSaam in de gaten voor meer informatie. Als de storing gevolgen heeft voor de uitbetaling,…",
+      "doc_date": "2026-12-30",
+      "doc_date_label": "publicatiedatum",
+      "published_at": "2026-12-30T09:06:17+00:00",
+      "last_seen": "2026-12-30",
+      "missing_count": 0,
+      "text_hash": "543a388297bea04448124ee9caa0a3480ecb07ac8bab4e0b30dc313e06b0d1fc",
+      "content_checked": "2026-12-30T08:16:31+00:00",
+      "kw_sig": "4f53cda18c2b|543a388297bea04448124ee9caa0a3480ecb07ac8bab4e0b30dc313e06b0d1fc|Bankstoring heeft mogelijk gevolgen voor uitbetaling uitkeringen|BNG Bank heeft op dit moment een storing. Hierdoor kan WerkSaam Westfriesland, onze uitkeringsinstantie, tijdelijk geen betalingen uitvoeren. De betaling van de uitkeringen staat gepland voor – vandaag – woensdag 30 december. Houd de website van WerkSaam in de gaten voor meer informatie. Als de storing gevolgen heeft voor de uitbetaling,…"
+    },
+    "2df9999b12f43d8744ea8a80c75d0407e3bd6a72851d44ddae747bca0c14daea": {
+      "title": "Kennisgeving ontvangst aanvraag Omgevingsvergunning, Lange Tuinstraat 12, 1601EG Enkhuizen",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-609645.html",
+      "source": "Officiele bekendmakingen (KOOP)",
+      "gemeente": "enkhuizen",
+      "first_seen": "2026-12-30T08:15:48+00:00",
+      "updated": "2026-12-30T08:15:48+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "koop_version": "1|2026-12-30",
+      "koop_dates": {
+        "available": "2026-12-30",
+        "issued": null,
+        "date": "2026-12-30"
+      },
+      "doc_date": "2026-12-30",
+      "doc_date_label": "publicatiedatum (KOOP)",
+      "publication_date": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "koop_type": "omgevingsvergunning",
+      "locatie": "Lange Tuinstraat 12, 1601EG Enkhuizen",
+      "publicatie": "Gemeenteblad",
+      "excerpt": "Betreft: Aanvraag op locatie Lange Tuinstraat 12, 1601EG Enkhuizen",
+      "published_at_tried": true,
+      "published_at": "2026-12-30T09:00+01:00",
+      "published_at_source": "officielebekendmakingen.nl",
+      "geo_tried": true,
+      "geo": [
+        52.699788,
+        5.282931
+      ],
+      "geo_src": "PDOK",
+      "plaats": "Enkhuizen",
+      "kw_sig": "4f53cda18c2b||Kennisgeving ontvangst aanvraag Omgevingsvergunning, Lange Tuinstraat 12, 1601EG Enkhuizen|Betreft: Aanvraag op locatie Lange Tuinstraat 12, 1601EG Enkhuizen"
+    },
+    "6ca5f962e80640d537b69a56ae6b2b19161191994eb3a09ecc89d6085db01379": {
+      "title": "Kennisgeving ontvangst aanvraag Omgevingsvergunning, Klopperstraat 1, 1601CE Enkhuizen",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-609644.html",
+      "source": "Officiele bekendmakingen (KOOP)",
+      "gemeente": "enkhuizen",
+      "first_seen": "2026-12-30T08:15:48+00:00",
+      "updated": "2026-12-30T08:15:48+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "koop_version": "1|2026-12-30",
+      "koop_dates": {
+        "available": "2026-12-30",
+        "issued": null,
+        "date": "2026-12-30"
+      },
+      "doc_date": "2026-12-30",
+      "doc_date_label": "publicatiedatum (KOOP)",
+      "publication_date": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "koop_type": "omgevingsvergunning",
+      "locatie": "Klopperstraat 1, 1601CE Enkhuizen",
+      "publicatie": "Gemeenteblad",
+      "excerpt": "Betreft: Aanvraag op locatie Klopperstraat 1, 1601CE Enkhuizen",
+      "published_at_tried": true,
+      "published_at": "2026-12-30T09:00+01:00",
+      "published_at_source": "officielebekendmakingen.nl",
+      "geo_tried": true,
+      "geo": [
+        52.702274,
+        5.28278
+      ],
+      "geo_src": "PDOK",
+      "plaats": "Enkhuizen",
+      "kw_sig": "4f53cda18c2b||Kennisgeving ontvangst aanvraag Omgevingsvergunning, Klopperstraat 1, 1601CE Enkhuizen|Betreft: Aanvraag op locatie Klopperstraat 1, 1601CE Enkhuizen"
+    },
+    "79be68a6869485b93e71d00507a6726b3c28aa4e42904fad68783617244dac2e": {
+      "title": "Bankstoring heeft mogelijk gevolgen voor uitbetaling uitkeringen",
+      "url": "https://www.stedebroec.nl/actueel/uiterking",
+      "source": "Nieuws",
+      "gemeente": "stedebroec",
+      "first_seen": "2026-12-30T08:15:47+00:00",
+      "updated": "2026-12-30T08:15:47+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "excerpt": "BNG Bank heeft op dit moment een storing. Hierdoor kan WerkSaam Westfriesland, onze uitkeringsinstantie, tijdelijk geen betalingen uitvoeren. De betaling van de uitkeringen staat gepland voor – vandaag – woensdag 30 december. Houd de website van WerkSaam in de gaten voor meer informatie. Als de storing gevolgen heeft voor de uitbetaling,…",
+      "doc_date": "2026-12-30",
+      "doc_date_label": "publicatiedatum",
+      "published_at": "2026-12-30T09:06:17+00:00",
+      "last_seen": "2026-12-30",
+      "missing_count": 0,
+      "text_hash": "c608eadbf8a6f444b374be1ecca5276b048640b36f2aeab1abe6534917ffaf92",
+      "content_checked": "2026-12-30T08:16:29+00:00",
+      "kw_sig": "4f53cda18c2b|c608eadbf8a6f444b374be1ecca5276b048640b36f2aeab1abe6534917ffaf92|Bankstoring heeft mogelijk gevolgen voor uitbetaling uitkeringen|BNG Bank heeft op dit moment een storing. Hierdoor kan WerkSaam Westfriesland, onze uitkeringsinstantie, tijdelijk geen betalingen uitvoeren. De betaling van de uitkeringen staat gepland voor – vandaag – woensdag 30 december. Houd de website van WerkSaam in de gaten voor meer informatie. Als de storing gevolgen heeft voor de uitbetaling,…"
+    },
+    "ae64210a59b0abf0872df460abf0dfc14be3f41c835b7853d9a02cce73d8a2e4": {
+      "title": "Kennisgeving besluit op aanvraag, Overstort 5, 1613BA Grootebroek",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-609829.html",
+      "source": "Officiele bekendmakingen (KOOP)",
+      "gemeente": "stedebroec",
+      "first_seen": "2026-12-30T08:15:45+00:00",
+      "updated": "2026-12-30T08:15:45+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "koop_version": "1|2026-12-30",
+      "koop_dates": {
+        "available": "2026-12-30",
+        "issued": null,
+        "date": "2026-12-30"
+      },
+      "doc_date": "2026-12-30",
+      "doc_date_label": "publicatiedatum (KOOP)",
+      "publication_date": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "koop_type": "omgevingsvergunning",
+      "locatie": "Overstort 5, 1613BA Grootebroek",
+      "publicatie": "Gemeenteblad",
+      "excerpt": "Betreft: Beschikking verlenging beslistermijn op locatie Overstort 5, 1613BA Grootebroek",
+      "published_at_tried": true,
+      "published_at": "2026-12-30T09:00+01:00",
+      "published_at_source": "officielebekendmakingen.nl",
+      "geo_tried": true,
+      "geo": [
+        52.687679,
+        5.226534
+      ],
+      "geo_src": "PDOK",
+      "plaats": "Grootebroek",
+      "kw_sig": "4f53cda18c2b||Kennisgeving besluit op aanvraag, Overstort 5, 1613BA Grootebroek|Betreft: Beschikking verlenging beslistermijn op locatie Overstort 5, 1613BA Grootebroek"
+    },
+    "72485734aca78485784d43100bdb7cb42f6531d1bc01464567b6b4f5b752ebd9": {
+      "title": "Intrekkingsbesluit Beleidsregel Kindpakket 2022 gemeente Stede Broec",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-605565.html",
+      "source": "Officiele bekendmakingen (KOOP)",
+      "gemeente": "stedebroec",
+      "first_seen": "2026-12-30T08:15:45+00:00",
+      "updated": "2026-12-30T08:15:45+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "koop_version": "1|2026-12-30",
+      "koop_dates": {
+        "available": "2026-12-30",
+        "issued": null,
+        "date": "2026-12-30"
+      },
+      "doc_date": "2026-12-30",
+      "doc_date_label": "publicatiedatum (KOOP)",
+      "publication_date": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "koop_type": "ander besluit van algemene strekking",
+      "locatie": null,
+      "publicatie": "Gemeenteblad",
+      "excerpt": "Officiele bekendmaking; publicatiedatum (KOOP): 2026-12-30",
+      "published_at_tried": true,
+      "published_at": "2026-12-30T09:00+01:00",
+      "published_at_source": "officielebekendmakingen.nl",
+      "geo_tried": true,
+      "kw_sig": "4f53cda18c2b||Intrekkingsbesluit Beleidsregel Kindpakket 2022 gemeente Stede Broec|Officiele bekendmaking; publicatiedatum (KOOP): 2026-12-30"
+    },
+    "d6d1fa72399dab2cbc281da9c98b4bacc14b6487f94ffe1aa89aa28e75acc4b8": {
+      "title": "Intrekkingsbesluit Beleidsregel Meedoen! 2022 gemeente Stede Broec",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-605554.html",
+      "source": "Officiele bekendmakingen (KOOP)",
+      "gemeente": "stedebroec",
+      "first_seen": "2026-12-30T08:15:45+00:00",
+      "updated": "2026-12-30T08:15:45+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "koop_version": "1|2026-12-30",
+      "koop_dates": {
+        "available": "2026-12-30",
+        "issued": null,
+        "date": "2026-12-30"
+      },
+      "doc_date": "2026-12-30",
+      "doc_date_label": "publicatiedatum (KOOP)",
+      "publication_date": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "koop_type": "ander besluit van algemene strekking",
+      "locatie": null,
+      "publicatie": "Gemeenteblad",
+      "excerpt": "Officiele bekendmaking; publicatiedatum (KOOP): 2026-12-30",
+      "published_at_tried": true,
+      "published_at": "2026-12-30T09:00+01:00",
+      "published_at_source": "officielebekendmakingen.nl",
+      "geo_tried": true,
+      "kw_sig": "4f53cda18c2b||Intrekkingsbesluit Beleidsregel Meedoen! 2022 gemeente Stede Broec|Officiele bekendmaking; publicatiedatum (KOOP): 2026-12-30"
+    },
+    "52e89dddde8323a1b4e01bd2265cc5bafde57d95226b7ee6617f0c93d1c53dd7": {
+      "title": "Intrekkingsbesluit Beleidsregel Computerregeling 2022 gemeente Stede Broec",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-605580.html",
+      "source": "Officiele bekendmakingen (KOOP)",
+      "gemeente": "stedebroec",
+      "first_seen": "2026-12-30T08:15:45+00:00",
+      "updated": "2026-12-30T08:15:45+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "koop_version": "1|2026-12-30",
+      "koop_dates": {
+        "available": "2026-12-30",
+        "issued": null,
+        "date": "2026-12-30"
+      },
+      "doc_date": "2026-12-30",
+      "doc_date_label": "publicatiedatum (KOOP)",
+      "publication_date": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "koop_type": "ander besluit van algemene strekking",
+      "locatie": null,
+      "publicatie": "Gemeenteblad",
+      "excerpt": "Officiele bekendmaking; publicatiedatum (KOOP): 2026-12-30",
+      "published_at_tried": true,
+      "published_at": "2026-12-30T09:00+01:00",
+      "published_at_source": "officielebekendmakingen.nl",
+      "geo_tried": true,
+      "kw_sig": "4f53cda18c2b||Intrekkingsbesluit Beleidsregel Computerregeling 2022 gemeente Stede Broec|Officiele bekendmaking; publicatiedatum (KOOP): 2026-12-30"
+    },
+    "fb3f087ded7247859d63036c83a04d504b2622d830375efc8e567ff1336adcfd": {
+      "title": "Kennisgeving ontvangst aanvraag Omgevingsvergunning, Outger Jacobszstraat 42, 1611BG Bovenkarspel",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-609618.html",
+      "source": "Officiele bekendmakingen (KOOP)",
+      "gemeente": "stedebroec",
+      "first_seen": "2026-12-30T08:15:45+00:00",
+      "updated": "2026-12-30T08:15:45+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "koop_version": "1|2026-12-30",
+      "koop_dates": {
+        "available": "2026-12-30",
+        "issued": null,
+        "date": "2026-12-30"
+      },
+      "doc_date": "2026-12-30",
+      "doc_date_label": "publicatiedatum (KOOP)",
+      "publication_date": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "koop_type": "omgevingsvergunning",
+      "locatie": "Outger Jacobszstraat 42, 1611BG Bovenkarspel",
+      "publicatie": "Gemeenteblad",
+      "excerpt": "Betreft: Aanvraag op locatie Outger Jacobszstraat 42, 1611BG Bovenkarspel",
+      "published_at_tried": true,
+      "published_at": "2026-12-30T09:00+01:00",
+      "published_at_source": "officielebekendmakingen.nl",
+      "geo_tried": true,
+      "geo": [
+        52.696515,
+        5.249477
+      ],
+      "geo_src": "PDOK",
+      "plaats": "Bovenkarspel",
+      "kw_sig": "4f53cda18c2b||Kennisgeving ontvangst aanvraag Omgevingsvergunning, Outger Jacobszstraat 42, 1611BG Bovenkarspel|Betreft: Aanvraag op locatie Outger Jacobszstraat 42, 1611BG Bovenkarspel"
+    },
     "634b895c6fe67844fc7f9168de86f9eab22be44cdf6c1a531c68d2b18e601eee": {
       "title": "In Grootebroek kunnen kinderen meedoen aan een sportieve zwemmiddag",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOLUxXQW5BdWlfOFNjcE5aSjhxWDdMbVhjYVdUMDVIbWVrV0VZVXVGVl9VRlBZT0VTWVlvVG5qNDdKSFBrVV9RNEU2WDN4WkRaMXJBU0diRHlLaS1wVW1Nd1JyMXM1RTVHa2FjMEp5N3dRcHZjUW9CaVhzUGlicHlQZmZsX2JXdHlhX2xjdDQ2TE44YVQyZE02cFd1anp6ZTFvWnA5QkR6SVk5OUdT?oc=5",
@@ -8282,123 +8772,6 @@
       ],
       "change_type": "Tekst gewijzigd"
     },
-    "591259b5e8dc1b36b41ca79cdfe91fb201f957871d83bf77803ef34661fd5a55": {
-      "title": "Bezoek aan de Woid",
-      "url": "https://www.stedebroec.nl/actueel/bezoek-aan-de-woid",
-      "source": "Nieuws",
-      "gemeente": "stedebroec",
-      "first_seen": "2026-12-16T08:45:44+00:00",
-      "updated": "2026-12-29T20:02:59+00:00",
-      "last_change": "2026-12-29T20:02:59+00:00",
-      "hash": "",
-      "revisions": 8,
-      "excerpt": "Park De Woid is al 40 jaar een geliefde ontmoetingsplek in Lutjebroek. Een plek om te wandelen, te spelen, dieren te bekijken of gewoon te genieten van het groen. Dit bijzondere jubileum is dit jaar uitgebreid gevierd. Ook wethouders Joey Leeuwinga en Thijs Visser brachten een bezoek aan het park.…",
-      "doc_date": "2026-12-16",
-      "doc_date_label": "publicatiedatum",
-      "published_at": "2026-12-16T09:33:23+00:00",
-      "last_seen": "2026-12-30",
-      "missing_count": 0,
-      "text_hash": "a0812307ec15c766f88603e49407f1ca0dc6dce3e7aad24acec9d22de486ad7e",
-      "content_checked": "2026-12-30T02:04:19+00:00",
-      "kw_sig": "4f53cda18c2b|a0812307ec15c766f88603e49407f1ca0dc6dce3e7aad24acec9d22de486ad7e|Bezoek aan de Woid|Park De Woid is al 40 jaar een geliefde ontmoetingsplek in Lutjebroek. Een plek om te wandelen, te spelen, dieren te bekijken of gewoon te genieten van het groen. Dit bijzondere jubileum is dit jaar uitgebreid gevierd. Ook wethouders Joey Leeuwinga en Thijs Visser brachten een bezoek aan het park.…",
-      "changes": [
-        {
-          "at": "2026-12-18T16:47:35+00:00",
-          "type": "Tekst gewijzigd",
-          "summary": "2 zin(nen) toegevoegd of aangepast, 2 verwijderd of vervangen",
-          "added": [
-            "Op bezoek bij: MediaIn",
-            "18 december 2026"
-          ],
-          "removed": [
-            "Lichtpuntjes",
-            "26 november 2026"
-          ]
-        },
-        {
-          "at": "2026-12-22T14:02:30+00:00",
-          "type": "Tekst gewijzigd",
-          "summary": "2 zin(nen) toegevoegd of aangepast, 2 verwijderd of vervangen",
-          "added": [
-            "Kerstbomen inleveren",
-            "22 december 2026"
-          ],
-          "removed": [
-            "De schop de grond in voor de plant-estafette",
-            "26 november 2026"
-          ]
-        },
-        {
-          "at": "2026-12-23T21:17:42+00:00",
-          "type": "Tekst gewijzigd",
-          "summary": "4 zin(nen) toegevoegd of aangepast, 4 verwijderd of vervangen",
-          "added": [
-            "Strooiroutes en zoutkisten",
-            "23 december 2026",
-            "Afspraken over sociale huurwoningen in Stede Broec voor 2027 ondertekend"
-          ],
-          "removed": [
-            "Storing openbare verlichting Woidzicht in Lutjebroek",
-            "4 december 2026",
-            "Vier Little Local regelingen van start"
-          ]
-        },
-        {
-          "at": "2026-12-24T09:47:03+00:00",
-          "type": "Tekst gewijzigd",
-          "summary": "2 zin(nen) toegevoegd of aangepast, 2 verwijderd of vervangen",
-          "added": [
-            "Storing openbare verlichting Woidzicht in Lutjebroek",
-            "24 december 2026"
-          ],
-          "removed": [
-            "Veiligheid is van ons allemaal: veiligheidsplan 2027-2030",
-            "4 december 2026"
-          ]
-        },
-        {
-          "at": "2026-12-24T22:09:27+00:00",
-          "type": "Tekst gewijzigd",
-          "summary": "2 zin(nen) toegevoegd of aangepast, 2 verwijderd of vervangen",
-          "added": [
-            "Let op: wees alert op isolatiebedrijven die aan de deur komen",
-            "24 december 2026"
-          ],
-          "removed": [
-            "Openingstijden gemeentehuis in december",
-            "10 december 2026"
-          ]
-        },
-        {
-          "at": "2026-12-28T13:16:49+00:00",
-          "type": "Tekst gewijzigd",
-          "summary": "3 zin(nen) toegevoegd of aangepast, 2 verwijderd of vervangen",
-          "added": [
-            "Geen spoed, wel brandweer?",
-            "Bel 0900-0904",
-            "28 december 2026"
-          ],
-          "removed": [
-            "Begroting 2027 vastgesteld: samen werken aan een fijn Stede Broec",
-            "10 december 2026"
-          ]
-        },
-        {
-          "at": "2026-12-29T20:02:59+00:00",
-          "type": "Tekst gewijzigd",
-          "summary": "2 zin(nen) toegevoegd of aangepast, 2 verwijderd of vervangen",
-          "added": [
-            "Gemeentebelasting december wordt later afgeschreven",
-            "29 december 2026"
-          ],
-          "removed": [
-            "Noodfonds energie",
-            "11 december 2026"
-          ]
-        }
-      ],
-      "change_type": "Tekst gewijzigd"
-    },
     "37f00792fcf8551355eb56d32ade1f7b5a292d3acf67c8e6f1a98011e32fe37c": {
       "title": "Adviesraad samenleving op bezoek bij MFA Schellinkhout",
       "url": "https://www.drechterland.nl/actueel/wilt-u-de-ogen-en-oren-van-drechterland-zijn",
@@ -14151,7 +14524,7 @@
       "last_change": null,
       "hash": "",
       "revisions": 1,
-      "excerpt": "Door een storing bij de Bank Nederlandse Gemeenten (BNG) kunnen we de gemeentebelasting van december niet op tijd afschrijven. We schrijven het bedrag op of na 4 januari 2027 van uw rekening af. Voor veel inwoners en bedrijven gaat het om de laatste betaling van de gemeentebelasting van 2026. U…",
+      "excerpt": "Door een storing bij de Bank Nederlandse Gemeenten (BNG) kunnen we de gemeentebelasting van december mogelijk niet op tijd afschrijven. We schrijven het bedrag mogelijk op of na 4 januari 2027 van uw rekening af. Voor veel inwoners en bedrijven gaat het om de laatste incasso van de gemeentebelasting van…",
       "doc_date": "2026-12-29",
       "doc_date_label": "publicatiedatum",
       "published_at": "2026-12-29T15:35:37+00:00",
@@ -14159,7 +14532,7 @@
       "missing_count": 0,
       "text_hash": "499df66d27e96894829898fa30c520fb57ddd1a8f25c9f9da4859ce43ac350df",
       "content_checked": "2026-12-30T03:16:14+00:00",
-      "kw_sig": "4f53cda18c2b|499df66d27e96894829898fa30c520fb57ddd1a8f25c9f9da4859ce43ac350df|Gemeentebelasting december wordt later afgeschreven|Door een storing bij de Bank Nederlandse Gemeenten (BNG) kunnen we de gemeentebelasting van december niet op tijd afschrijven. We schrijven het bedrag op of na 4 januari 2027 van uw rekening af. Voor veel inwoners en bedrijven gaat het om de laatste betaling van de gemeentebelasting van 2026. U…"
+      "kw_sig": "4f53cda18c2b|499df66d27e96894829898fa30c520fb57ddd1a8f25c9f9da4859ce43ac350df|Gemeentebelasting december wordt later afgeschreven|Door een storing bij de Bank Nederlandse Gemeenten (BNG) kunnen we de gemeentebelasting van december mogelijk niet op tijd afschrijven. We schrijven het bedrag mogelijk op of na 4 januari 2027 van uw rekening af. Voor veel inwoners en bedrijven gaat het om de laatste incasso van de gemeentebelasting van…"
     },
     "a2bea3eb7df7b12ffe5d5f99744ace0f8e8cc3f722468863f086eb03a20af549": {
       "title": "Gemeentebelasting december wordt later afgeschreven",
@@ -14171,7 +14544,7 @@
       "last_change": null,
       "hash": "",
       "revisions": 1,
-      "excerpt": "Door een storing bij de Bank Nederlandse Gemeenten (BNG) kunnen we de gemeentebelasting van december niet op tijd afschrijven. We schrijven het bedrag op of na 4 januari 2027 van uw rekening af. Voor veel inwoners en bedrijven gaat het om de laatste betaling van de gemeentebelasting van 2026. U…",
+      "excerpt": "Door een storing bij de Bank Nederlandse Gemeenten (BNG) kunnen we de gemeentebelasting van december mogelijk niet op tijd afschrijven. We schrijven het bedrag mogelijk op of na 4 januari 2027 van uw rekening af. Voor veel inwoners en bedrijven gaat het om de laatste incasso van de gemeentebelasting van…",
       "doc_date": "2026-12-29",
       "doc_date_label": "publicatiedatum",
       "published_at": "2026-12-29T15:35:37+00:00",
@@ -14179,7 +14552,7 @@
       "missing_count": 0,
       "text_hash": "882bb5d4121eb3800a34fcb130320e5a48ffceaccd6ae7b1eb6e0517b16fdda2",
       "content_checked": "2026-12-30T03:16:12+00:00",
-      "kw_sig": "4f53cda18c2b|882bb5d4121eb3800a34fcb130320e5a48ffceaccd6ae7b1eb6e0517b16fdda2|Gemeentebelasting december wordt later afgeschreven|Door een storing bij de Bank Nederlandse Gemeenten (BNG) kunnen we de gemeentebelasting van december niet op tijd afschrijven. We schrijven het bedrag op of na 4 januari 2027 van uw rekening af. Voor veel inwoners en bedrijven gaat het om de laatste betaling van de gemeentebelasting van 2026. U…"
+      "kw_sig": "4f53cda18c2b|882bb5d4121eb3800a34fcb130320e5a48ffceaccd6ae7b1eb6e0517b16fdda2|Gemeentebelasting december wordt later afgeschreven|Door een storing bij de Bank Nederlandse Gemeenten (BNG) kunnen we de gemeentebelasting van december mogelijk niet op tijd afschrijven. We schrijven het bedrag mogelijk op of na 4 januari 2027 van uw rekening af. Voor veel inwoners en bedrijven gaat het om de laatste incasso van de gemeentebelasting van…"
     },
     "bdc13968da2dc766d4b14f6b490aa06d19ce5171a00fb04b70b9c9bad92a1af3": {
       "title": "Gemeentebelasting december wordt later afgeschreven",
@@ -14191,7 +14564,7 @@
       "last_change": null,
       "hash": "",
       "revisions": 1,
-      "excerpt": "Door een storing bij de Bank Nederlandse Gemeenten (BNG) kunnen we de gemeentebelasting van december niet op tijd afschrijven. We schrijven het bedrag op of na 4 januari 2027 van uw rekening af. Voor veel inwoners en bedrijven gaat het om de laatste betaling van de gemeentebelasting van 2026. U…",
+      "excerpt": "Door een storing bij de Bank Nederlandse Gemeenten (BNG) kunnen we de gemeentebelasting van december mogelijk niet op tijd afschrijven. We schrijven het bedrag mogelijk op of na 4 januari 2027 van uw rekening af. Voor veel inwoners en bedrijven gaat het om de laatste incasso van de gemeentebelasting van…",
       "doc_date": "2026-12-29",
       "doc_date_label": "publicatiedatum",
       "published_at": "2026-12-29T15:35:37+00:00",
@@ -14199,7 +14572,7 @@
       "missing_count": 0,
       "text_hash": "2707d071bf161c055fc41b1e13a966c21700703ca0567e4676bfd086a3184527",
       "content_checked": "2026-12-30T03:16:10+00:00",
-      "kw_sig": "4f53cda18c2b|2707d071bf161c055fc41b1e13a966c21700703ca0567e4676bfd086a3184527|Gemeentebelasting december wordt later afgeschreven|Door een storing bij de Bank Nederlandse Gemeenten (BNG) kunnen we de gemeentebelasting van december niet op tijd afschrijven. We schrijven het bedrag op of na 4 januari 2027 van uw rekening af. Voor veel inwoners en bedrijven gaat het om de laatste betaling van de gemeentebelasting van 2026. U…"
+      "kw_sig": "4f53cda18c2b|2707d071bf161c055fc41b1e13a966c21700703ca0567e4676bfd086a3184527|Gemeentebelasting december wordt later afgeschreven|Door een storing bij de Bank Nederlandse Gemeenten (BNG) kunnen we de gemeentebelasting van december mogelijk niet op tijd afschrijven. We schrijven het bedrag mogelijk op of na 4 januari 2027 van uw rekening af. Voor veel inwoners en bedrijven gaat het om de laatste incasso van de gemeentebelasting van…"
     },
     "e19089f86f598da76a21fdf2b69947d91a2bd6b30605313efc0094fe242cad28": {
       "title": "Auto belandt na botsing door haag in tuin in Oosterblokker",
@@ -34784,7 +35157,7 @@
       "go_seen": true,
       "missing_count": 0,
       "text_hash": "f3aae15c6200e4c8d261c4ef48b91c3a901a49896edd50c8957d7087f8a5651c",
-      "content_checked": "2026-12-30T02:04:10+00:00",
+      "content_checked": "2026-12-30T08:16:34+00:00",
       "kw_sig": "4f53cda18c2b|f3aae15c6200e4c8d261c4ef48b91c3a901a49896edd50c8957d7087f8a5651c|Petitie huishoudelijke hulp behouden na 2029|Ingekomen stukken"
     },
     "0374bc1ba87fe38411b45ef9ed258300915ed663632142d18b15b45c321a26e7": {
@@ -35383,7 +35756,7 @@
       "go_seen": true,
       "missing_count": 0,
       "text_hash": "65b82385f48c9a741e38afad9f3edb8baa96b5220fb5a4c0bc0cd34bb33af7ec",
-      "content_checked": "2026-12-30T02:16:11+00:00",
+      "content_checked": "2026-12-30T08:16:41+00:00",
       "kw_sig": "4f53cda18c2b|65b82385f48c9a741e38afad9f3edb8baa96b5220fb5a4c0bc0cd34bb33af7ec|Schriftelijke vragen SP - voormalige parlan woningen toereppel|Schriftelijke vragen · portefeuillehouder H.P.F. Nederpelt · planning 2027-01-04",
       "afgedaan": false,
       "changes": [
@@ -35431,7 +35804,7 @@
       "go_seen": true,
       "missing_count": 0,
       "text_hash": "c6b3691ed875c6686ee6919e4675416728ac387c4e4fa101da29c6abc4f8de0d",
-      "content_checked": "2026-12-30T02:16:12+00:00",
+      "content_checked": "2026-12-30T08:16:42+00:00",
       "kw_sig": "4f53cda18c2b|c6b3691ed875c6686ee6919e4675416728ac387c4e4fa101da29c6abc4f8de0d|Schriftelijke vragen EV! - Aanvullende vragen woonwagenbewoners|Schriftelijke vragen · portefeuillehouder H.P.F. Nederpelt · planning 2027-01-04",
       "afgedaan": false,
       "changes": [
@@ -35470,7 +35843,7 @@
       "go_seen": true,
       "missing_count": 0,
       "text_hash": "2128a6edb31dd04135594841909cc8c4d55de6c709a0db563f1dfa3ddf404356",
-      "content_checked": "2026-12-30T02:16:13+00:00",
+      "content_checked": "2026-12-30T08:16:43+00:00",
       "kw_sig": "4f53cda18c2b|2128a6edb31dd04135594841909cc8c4d55de6c709a0db563f1dfa3ddf404356|2026-11-25 Schriftelijke vragen SP - Stalling scootmobielen|Schriftelijke vragen · portefeuillehouder M. van der Ven · planning 2027-01-04",
       "changes": [
         {
@@ -35522,7 +35895,7 @@
       "go_seen": true,
       "missing_count": 0,
       "text_hash": "1761c3bac38584a788d2cfdfeeb711c26633a358b16b5504e11991202fe25e47",
-      "content_checked": "2026-12-30T02:16:10+00:00",
+      "content_checked": "2026-12-30T08:16:40+00:00",
       "kw_sig": "4f53cda18c2b|1761c3bac38584a788d2cfdfeeb711c26633a358b16b5504e11991202fe25e47|Schriftelijke vragen SP - verplaatsing woonwagenkamp|Schriftelijke vragen · portefeuillehouder H.P.F. Nederpelt · planning 2027-01-04",
       "afgedaan": false,
       "changes": [
@@ -41462,7 +41835,7 @@
       "go_seen": true,
       "missing_count": 0,
       "text_hash": "c1c6c7a4f0bdf8243880b9f5710296e4787625537e560f206aecc00298d58a0f",
-      "content_checked": "2026-12-30T02:04:11+00:00",
+      "content_checked": "2026-12-30T08:16:35+00:00",
       "kw_sig": "4f53cda18c2b|c1c6c7a4f0bdf8243880b9f5710296e4787625537e560f206aecc00298d58a0f|7. Brief Participatieraad Enkhuizen - Ongevraagd advies Wmo|Ingekomen stukken · afgedaan 2027-01-26"
     },
     "01e86fa4e72ff717c4d65a5be82e904cfdc0e3ce076c2ec3633c2e0e4f41050b": {
@@ -41485,7 +41858,7 @@
       "go_seen": true,
       "missing_count": 0,
       "text_hash": "257a6c46a008f70828b4c3e7fca639c94d54eedd7f234ff2da602988c91294af",
-      "content_checked": "2026-12-30T02:04:17+00:00",
+      "content_checked": "2026-12-30T08:16:37+00:00",
       "kw_sig": "4f53cda18c2b|257a6c46a008f70828b4c3e7fca639c94d54eedd7f234ff2da602988c91294af|VNG Lbr. 26/058 - Model Archiefverordening, Model Beheerregeling informatiehuishouding en Model Aanwijzingsbesluit|Ingekomen stukken"
     },
     "c9bd7b6cee99ad41fce68d502b0ee68e99fb051ee817b2ea89cd4f60f623c1ab": {
@@ -41508,7 +41881,7 @@
       "go_seen": true,
       "missing_count": 0,
       "text_hash": "f4ff84bc7f2137f1e8f30bd0ec8172314c1f32f413d281a34ad8d04c9b2de6d2",
-      "content_checked": "2026-12-30T02:04:14+00:00",
+      "content_checked": "2026-12-30T08:16:36+00:00",
       "kw_sig": "4f53cda18c2b|f4ff84bc7f2137f1e8f30bd0ec8172314c1f32f413d281a34ad8d04c9b2de6d2|Schriftelijke vragen inzake verkeersplan en bijbehorend Uitvoeringsprogramma 2024-2034.|Schriftelijke vragen · portefeuillehouder M.H. ten Have · afgedaan 2026-12-17"
     },
     "a334515934ae8b01b16ebdf21e43c16c671b6683d1d7360e7a5e69182fb2ec60": {
@@ -41531,7 +41904,7 @@
       "go_seen": true,
       "missing_count": 0,
       "text_hash": "d25d604d689e75f4dee1c8a25c7bac8928d1f82ddf10761eace9b0d3422ef561",
-      "content_checked": "2026-12-30T02:04:18+00:00",
+      "content_checked": "2026-12-30T08:16:38+00:00",
       "kw_sig": "4f53cda18c2b|d25d604d689e75f4dee1c8a25c7bac8928d1f82ddf10761eace9b0d3422ef561|Raadsbrief beantwoording schriftelijke vragen SPD uitvoeringsprogramma Verkeersplan 2024-2034|Raadsbrief"
     },
     "0260b5275598857080fa7f7dfa53bc9965f60f498ff230e21c35502c6402a348": {
@@ -135666,61 +136039,57 @@
   "status": {
     "stedebroec": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-30T08:01:04+00:00",
+        "checked": "2026-12-30T08:15:45+00:00",
         "ok": true,
-        "count": 39,
-        "new": 0,
-        "note": "Laatste 30 dagen: 39 van 39 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
+        "count": 44,
+        "new": 5,
+        "note": "Laatste 30 dagen: 44 van 44 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Nieuws": {
-        "checked": "2026-12-30T08:01:06+00:00",
+        "checked": "2026-12-30T08:15:47+00:00",
         "ok": true,
-        "count": 62,
-        "new": 0,
+        "count": 63,
+        "new": 1,
         "note": "De Actueel-pagina van stedebroec.nl (de nieuwste berichten, met datum). De RSS-feed van de gemeente is leeg.",
         "error": null
       },
       "In de media": {
-        "checked": "2026-12-30T08:01:07+00:00",
+        "checked": "2026-12-30T08:15:47+00:00",
         "ok": true,
-        "count": 22,
-        "new": 1,
-        "note": "Google Nieuws, artikelen van de laatste 3 dagen over Stede Broec, Bovenkarspel, Grootebroek, Lutjebroek. Telt mee als de plaats in de kop staat, of als een regionaal medium hem in de tekst noemt."
+        "note": "Google Nieuws even overgeslagen (te veel verzoeken); straks weer."
       }
     },
     "enkhuizen": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-30T08:01:08+00:00",
+        "checked": "2026-12-30T08:15:48+00:00",
         "ok": true,
-        "count": 115,
-        "new": 0,
-        "note": "Laatste 30 dagen: 115 van 115 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
+        "count": 117,
+        "new": 2,
+        "note": "Laatste 30 dagen: 117 van 117 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Raadsstukken": {
-        "checked": "2026-12-30T08:01:26+00:00",
+        "checked": "2026-12-30T08:15:52+00:00",
         "ok": true,
-        "count": 4,
+        "count": 2,
         "new": 0,
         "error": null,
-        "note": "gemeenteraad.enkhuizen.nl (GO. vergaderen). 4 vergaderpagina's bijgewerkt, 14 vergaderingen tussen 2026-10-31 en 2027-02-13, 127 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
+        "note": "gemeenteraad.enkhuizen.nl (GO. vergaderen). 2 vergaderpagina's bijgewerkt, 14 vergaderingen tussen 2026-10-31 en 2027-02-13, 127 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
       },
       "Nieuws": {
-        "checked": "2026-12-30T08:01:34+00:00",
+        "checked": "2026-12-30T08:16:05+00:00",
         "ok": true,
-        "count": 61,
-        "new": 0,
+        "count": 62,
+        "new": 1,
         "note": "De Actueel-pagina van enkhuizen.nl (de nieuwste berichten, met datum). De RSS-feed van de gemeente is leeg.",
         "error": null
       },
       "In de media": {
-        "checked": "2026-12-30T08:01:35+00:00",
+        "checked": "2026-12-30T08:16:05+00:00",
         "ok": true,
-        "count": 18,
-        "new": 0,
-        "note": "Google Nieuws, artikelen van de laatste 3 dagen over Enkhuizen. Telt mee als de plaats in de kop staat, of als een regionaal medium hem in de tekst noemt."
+        "note": "Google Nieuws even overgeslagen (te veel verzoeken); straks weer."
       },
       "Raadsinstrumenten": {
-        "checked": "2026-12-30T08:01:32+00:00",
+        "checked": "2026-12-30T08:15:58+00:00",
         "ok": true,
         "count": 60,
         "new": 0,
@@ -135730,35 +136099,35 @@
     },
     "drechterland": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-30T08:01:36+00:00",
+        "checked": "2026-12-30T08:16:06+00:00",
         "ok": true,
-        "count": 55,
-        "new": 0,
-        "note": "Laatste 30 dagen: 55 van 55 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
+        "count": 57,
+        "new": 2,
+        "note": "Laatste 30 dagen: 57 van 57 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Raadsstukken": {
-        "checked": "2026-12-30T08:01:52+00:00",
+        "checked": "2026-12-30T08:16:07+00:00",
         "ok": true,
-        "count": 2,
+        "count": 1,
         "new": 0,
         "error": null,
-        "note": "gemeenteraad.drechterland.nl (GO. vergaderen). 2 vergaderpagina's bijgewerkt, 13 vergaderingen tussen 2026-10-31 en 2027-02-13, 180 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
+        "note": "gemeenteraad.drechterland.nl (GO. vergaderen). 1 vergaderpagina's bijgewerkt, 13 vergaderingen tussen 2026-10-31 en 2027-02-13, 180 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
       },
       "Nieuws": {
-        "checked": "2026-12-30T08:01:59+00:00",
+        "checked": "2026-12-30T08:16:16+00:00",
         "ok": true,
-        "count": 64,
-        "new": 0,
+        "count": 65,
+        "new": 1,
         "note": "De Actueel-pagina van drechterland.nl (de nieuwste berichten, met datum). De RSS-feed van de gemeente is leeg.",
         "error": null
       },
       "In de media": {
-        "checked": "2026-12-30T08:01:59+00:00",
-        "ok": false,
-        "error": "Google Nieuws gaf HTTP 429; 2 uur pauze"
+        "checked": "2026-12-30T08:16:16+00:00",
+        "ok": true,
+        "note": "Google Nieuws even overgeslagen (te veel verzoeken); straks weer."
       },
       "Raadsinstrumenten": {
-        "checked": "2026-12-30T08:01:57+00:00",
+        "checked": "2026-12-30T08:16:13+00:00",
         "ok": true,
         "count": 58,
         "new": 0,
@@ -135776,25 +136145,25 @@
         "note": "open.overheid.nl (Woo-publicaties, laatste 45 dagen): alles wat de drie gemeenten openbaar maken, plus documenten van andere overheden met een van de plaatsen in titel of omschrijving. Eén keer per uur."
       },
       "Termijn raadsvragen": {
-        "checked": "2026-12-30T08:01:59+00:00",
+        "checked": "2026-12-30T08:16:16+00:00",
         "ok": true,
         "count": 0,
         "note": "0 raadsvragen staan langer open dan de termijn uit het reglement van orde (Medemblik en Opmeer: 30 dagen). Een uitstelbericht aan de vragensteller is in het portaal niet te zien."
       },
       "Documentcontrole": {
-        "checked": "2026-12-30T08:01:59+00:00",
+        "checked": "2026-12-30T08:16:43+00:00",
         "ok": true,
-        "count": 0,
+        "count": 13,
         "errors": 0,
-        "note": "0 documenten gecontroleerd (0 pdf), 873 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
+        "note": "13 documenten gecontroleerd (0 pdf), 876 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
       },
       "Trefwoorden": {
-        "checked": "2026-12-30T08:01:59+00:00",
+        "checked": "2026-12-30T08:16:43+00:00",
         "ok": true,
         "note": "Nog geen trefwoorden ingesteld (trefwoorden.txt). Deze run 0 stukken doorzocht, 0 nieuwe treffer(s). Gezocht wordt in titel, omschrijving en de volledige tekst van pdf’s, pagina’s en bijlagen."
       },
       "Meldingen": {
-        "checked": "2026-12-30T08:02:00+00:00",
+        "checked": "2026-12-30T08:16:43+00:00",
         "ok": true,
         "note": "Pushmeldingen niet ingesteld (geheim NTFY_TOPIC ontbreekt). Dagelijkse e-mail niet ingesteld (geheimen MAIL_USER en MAIL_APP_PASSWORD ontbreken).",
         "error": null
@@ -136057,7 +136426,7 @@
         "tijd": "20:00"
       },
       "/Vergaderingen/Commissie-Sociaal-Domein-Financien-Bedrijfsvoering-SFB/2026/01-december/20:00": {
-        "checked": "2026-12-30T02:02:23+00:00",
+        "checked": "2026-12-30T08:15:50+00:00",
         "gemeente": "enkhuizen",
         "type": "Commissie Sociaal Domein Financien Bedrijfsvoering SFB",
         "date": "2026-12-01",
@@ -136096,7 +136465,7 @@
         "tijd": "20:00"
       },
       "/Vergaderingen/Raadsvergadering/2026/24-november/20:00": {
-        "checked": "2026-12-30T02:02:28+00:00",
+        "checked": "2026-12-30T08:15:51+00:00",
         "gemeente": "enkhuizen",
         "type": "Raadsvergadering",
         "date": "2026-11-24",
@@ -136491,7 +136860,7 @@
         ]
       },
       "/Vergaderingen/Raadsvergadering/2027/25-januari/20:00": {
-        "checked": "2026-12-30T02:03:39+00:00",
+        "checked": "2026-12-30T08:16:07+00:00",
         "gemeente": "drechterland",
         "type": "Raadsvergadering",
         "date": "2027-01-25",
