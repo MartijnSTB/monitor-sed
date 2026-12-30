@@ -5,6 +5,93 @@
     "stedebroec"
   ],
   "items": {
+    "a75190a23b52784241db0b90d198b237b954e0d4f5ab739dda6f5f7abb730dca": {
+      "title": "Storing openbare verlichting Oosterblokker en Westwoud",
+      "url": "https://www.drechterland.nl/actueel/storing-openbare-verlichting-oosterblokker-en-westwoud",
+      "source": "Nieuws",
+      "gemeente": "drechterland",
+      "first_seen": "2026-12-24T09:31:31+00:00",
+      "updated": "2026-12-30T13:46:01+00:00",
+      "last_change": "2026-12-30T13:46:01+00:00",
+      "hash": "",
+      "revisions": 6,
+      "excerpt": "Op dit moment is er een storing aan de openbare verlichting op Oudijk, Laantje en Noorderboekert in Westwoud en op de Oosterblokker in Oosterblokker. Liander is bezig met de voorbereidingen voor het oplossen van de storing. Om metingen te kunnen uitvoeren is een stroomonderbreking nodig. Bewoners kunnen dan een dagdeel…",
+      "doc_date": "2026-12-24",
+      "doc_date_label": "publicatiedatum",
+      "published_at": "2026-12-24T10:18:52+00:00",
+      "last_seen": "2026-12-30",
+      "missing_count": 0,
+      "text_hash": "0161dd8782116c4ff8287f183a357389a036c0b29649b40cc87b9a388bb5bfe5",
+      "content_checked": "2026-12-30T13:46:01+00:00",
+      "kw_sig": "4f53cda18c2b|0161dd8782116c4ff8287f183a357389a036c0b29649b40cc87b9a388bb5bfe5|Storing openbare verlichting Oosterblokker en Westwoud|Op dit moment is er een storing aan de openbare verlichting op Oudijk, Laantje en Noorderboekert in Westwoud en op de Oosterblokker in Oosterblokker. Liander is bezig met de voorbereidingen voor het oplossen van de storing. Om metingen te kunnen uitvoeren is een stroomonderbreking nodig. Bewoners kunnen dan een dagdeel…",
+      "changes": [
+        {
+          "at": "2026-12-24T15:46:37+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "2 zin(nen) toegevoegd of aangepast, 2 verwijderd of vervangen",
+          "added": [
+            "Let op: wees alert op isolatiebedrijven die aan de deur komen",
+            "24 december 2026"
+          ],
+          "removed": [
+            "Veiligheid is van ons allemaal: veiligheidsplan 2027-2030",
+            "4 december 2026"
+          ]
+        },
+        {
+          "at": "2026-12-28T18:46:57+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "3 zin(nen) toegevoegd of aangepast, 2 verwijderd of vervangen",
+          "added": [
+            "Geen spoed, wel brandweer?",
+            "Bel 0900-0904",
+            "28 december 2026"
+          ],
+          "removed": [
+            "Openingstijden gemeentehuis in december",
+            "10 december 2026"
+          ]
+        },
+        {
+          "at": "2026-12-29T13:16:05+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "1 zin(nen) toegevoegd of aangepast, 1 verwijderd of vervangen",
+          "added": [
+            "Liander is bezig met de voorbereidingen voor het oplossen van de storing."
+          ],
+          "removed": [
+            "Leander is bezig met de voorbereidingen voor het oplossen van de storing."
+          ]
+        },
+        {
+          "at": "2026-12-29T19:31:57+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "2 zin(nen) toegevoegd of aangepast, 2 verwijderd of vervangen",
+          "added": [
+            "Gemeentebelasting december wordt later afgeschreven",
+            "29 december 2026"
+          ],
+          "removed": [
+            "Begroting 2027: blijven investeren in Drechterland",
+            "10 december 2026"
+          ]
+        },
+        {
+          "at": "2026-12-30T13:46:01+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "2 zin(nen) toegevoegd of aangepast, 2 verwijderd of vervangen",
+          "added": [
+            "Bankstoring heeft mogelijk gevolgen voor uitbetaling uitkeringen",
+            "30 december 2026"
+          ],
+          "removed": [
+            "Noodfonds energie",
+            "11 december 2026"
+          ]
+        }
+      ],
+      "change_type": "Tekst gewijzigd"
+    },
     "9c5f12c2d940ee5cf13efcd8764c33020b0113ec2b1b366b6dedd1ab9be87307": {
       "title": "Storing openbare verlichting Woidzicht in Lutjebroek",
       "url": "https://www.stedebroec.nl/actueel/storing-openbare-verlichting-woidzicht-in-lutjebroek",
@@ -11948,81 +12035,6 @@
         }
       ],
       "change_type": "Tekst gewijzigd"
-    },
-    "a75190a23b52784241db0b90d198b237b954e0d4f5ab739dda6f5f7abb730dca": {
-      "title": "Storing openbare verlichting Oosterblokker en Westwoud",
-      "url": "https://www.drechterland.nl/actueel/storing-openbare-verlichting-oosterblokker-en-westwoud",
-      "source": "Nieuws",
-      "gemeente": "drechterland",
-      "first_seen": "2026-12-24T09:31:31+00:00",
-      "updated": "2026-12-29T19:31:57+00:00",
-      "last_change": "2026-12-29T19:31:57+00:00",
-      "hash": "",
-      "revisions": 5,
-      "excerpt": "Op dit moment is er een storing aan de openbare verlichting op Oudijk, Laantje en Noorderboekert in Westwoud en op de Oosterblokker in Oosterblokker. Liander is bezig met de voorbereidingen voor het oplossen van de storing. Om metingen te kunnen uitvoeren is een stroomonderbreking nodig. Bewoners kunnen dan een dagdeel…",
-      "doc_date": "2026-12-24",
-      "doc_date_label": "publicatiedatum",
-      "published_at": "2026-12-24T10:18:52+00:00",
-      "last_seen": "2026-12-30",
-      "missing_count": 0,
-      "text_hash": "d069ac9b69b60d0d682c25ac3dabfb032f730b5ba2fb083fc1d0c6d8f6876cbc",
-      "content_checked": "2026-12-30T07:38:22+00:00",
-      "kw_sig": "4f53cda18c2b|d069ac9b69b60d0d682c25ac3dabfb032f730b5ba2fb083fc1d0c6d8f6876cbc|Storing openbare verlichting Oosterblokker en Westwoud|Op dit moment is er een storing aan de openbare verlichting op Oudijk, Laantje en Noorderboekert in Westwoud en op de Oosterblokker in Oosterblokker. Liander is bezig met de voorbereidingen voor het oplossen van de storing. Om metingen te kunnen uitvoeren is een stroomonderbreking nodig. Bewoners kunnen dan een dagdeel…",
-      "changes": [
-        {
-          "at": "2026-12-24T15:46:37+00:00",
-          "type": "Tekst gewijzigd",
-          "summary": "2 zin(nen) toegevoegd of aangepast, 2 verwijderd of vervangen",
-          "added": [
-            "Let op: wees alert op isolatiebedrijven die aan de deur komen",
-            "24 december 2026"
-          ],
-          "removed": [
-            "Veiligheid is van ons allemaal: veiligheidsplan 2027-2030",
-            "4 december 2026"
-          ]
-        },
-        {
-          "at": "2026-12-28T18:46:57+00:00",
-          "type": "Tekst gewijzigd",
-          "summary": "3 zin(nen) toegevoegd of aangepast, 2 verwijderd of vervangen",
-          "added": [
-            "Geen spoed, wel brandweer?",
-            "Bel 0900-0904",
-            "28 december 2026"
-          ],
-          "removed": [
-            "Openingstijden gemeentehuis in december",
-            "10 december 2026"
-          ]
-        },
-        {
-          "at": "2026-12-29T13:16:05+00:00",
-          "type": "Tekst gewijzigd",
-          "summary": "1 zin(nen) toegevoegd of aangepast, 1 verwijderd of vervangen",
-          "added": [
-            "Liander is bezig met de voorbereidingen voor het oplossen van de storing."
-          ],
-          "removed": [
-            "Leander is bezig met de voorbereidingen voor het oplossen van de storing."
-          ]
-        },
-        {
-          "at": "2026-12-29T19:31:57+00:00",
-          "type": "Tekst gewijzigd",
-          "summary": "2 zin(nen) toegevoegd of aangepast, 2 verwijderd of vervangen",
-          "added": [
-            "Gemeentebelasting december wordt later afgeschreven",
-            "29 december 2026"
-          ],
-          "removed": [
-            "Begroting 2027: blijven investeren in Drechterland",
-            "10 december 2026"
-          ]
-        }
-      ],
-      "change_type": "Tekst gewijzigd",
-      "content_error": "HTTPSConnectionPool(host='www.drechterland.nl', port=443): Max retries exceeded with url: /actueel/storing-openbare-verl"
     },
     "c17ed26da86b161e6777ada548d09b5826c8001df228830c942f6c53b7373513": {
       "title": "Leer kijken door de ogen van het kind",
@@ -136471,14 +136483,14 @@
   "status": {
     "stedebroec": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-30T13:31:01+00:00",
+        "checked": "2026-12-30T13:45:42+00:00",
         "ok": true,
         "count": 44,
         "new": 0,
         "note": "Laatste 30 dagen: 44 van 44 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Nieuws": {
-        "checked": "2026-12-30T13:31:03+00:00",
+        "checked": "2026-12-30T13:45:44+00:00",
         "ok": true,
         "count": 63,
         "new": 0,
@@ -136486,29 +136498,29 @@
         "error": null
       },
       "In de media": {
-        "checked": "2026-12-30T13:31:03+00:00",
+        "checked": "2026-12-30T13:45:44+00:00",
         "ok": true,
         "note": "Google Nieuws even overgeslagen (te veel verzoeken); straks weer."
       }
     },
     "enkhuizen": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-30T13:31:04+00:00",
+        "checked": "2026-12-30T13:45:45+00:00",
         "ok": true,
         "count": 118,
         "new": 0,
         "note": "Laatste 30 dagen: 118 van 118 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Raadsstukken": {
-        "checked": "2026-12-30T13:31:23+00:00",
+        "checked": "2026-12-30T13:45:45+00:00",
         "ok": true,
-        "count": 4,
+        "count": 0,
         "new": 0,
         "error": null,
-        "note": "gemeenteraad.enkhuizen.nl (GO. vergaderen). 4 vergaderpagina's bijgewerkt, 14 vergaderingen tussen 2026-10-31 en 2027-02-13, 127 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
+        "note": "gemeenteraad.enkhuizen.nl (GO. vergaderen). 0 vergaderpagina's bijgewerkt, 14 vergaderingen tussen 2026-10-31 en 2027-02-13, 127 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
       },
       "Nieuws": {
-        "checked": "2026-12-30T13:31:32+00:00",
+        "checked": "2026-12-30T13:45:52+00:00",
         "ok": true,
         "count": 62,
         "new": 0,
@@ -136516,12 +136528,12 @@
         "error": null
       },
       "In de media": {
-        "checked": "2026-12-30T13:31:32+00:00",
+        "checked": "2026-12-30T13:45:52+00:00",
         "ok": true,
         "note": "Google Nieuws even overgeslagen (te veel verzoeken); straks weer."
       },
       "Raadsinstrumenten": {
-        "checked": "2026-12-30T13:31:30+00:00",
+        "checked": "2026-12-30T13:45:50+00:00",
         "ok": true,
         "count": 60,
         "new": 0,
@@ -136531,22 +136543,22 @@
     },
     "drechterland": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-30T13:31:33+00:00",
+        "checked": "2026-12-30T13:45:52+00:00",
         "ok": true,
         "count": 57,
         "new": 0,
         "note": "Laatste 30 dagen: 57 van 57 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Raadsstukken": {
-        "checked": "2026-12-30T13:31:53+00:00",
+        "checked": "2026-12-30T13:45:52+00:00",
         "ok": true,
-        "count": 3,
+        "count": 0,
         "new": 0,
         "error": null,
-        "note": "gemeenteraad.drechterland.nl (GO. vergaderen). 3 vergaderpagina's bijgewerkt, 13 vergaderingen tussen 2026-10-31 en 2027-02-13, 180 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
+        "note": "gemeenteraad.drechterland.nl (GO. vergaderen). 0 vergaderpagina's bijgewerkt, 13 vergaderingen tussen 2026-10-31 en 2027-02-13, 180 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
       },
       "Nieuws": {
-        "checked": "2026-12-30T13:32:01+00:00",
+        "checked": "2026-12-30T13:45:59+00:00",
         "ok": true,
         "count": 65,
         "new": 0,
@@ -136554,12 +136566,12 @@
         "error": null
       },
       "In de media": {
-        "checked": "2026-12-30T13:32:01+00:00",
+        "checked": "2026-12-30T13:45:59+00:00",
         "ok": true,
         "note": "Google Nieuws even overgeslagen (te veel verzoeken); straks weer."
       },
       "Raadsinstrumenten": {
-        "checked": "2026-12-30T13:31:59+00:00",
+        "checked": "2026-12-30T13:45:58+00:00",
         "ok": true,
         "count": 58,
         "new": 0,
@@ -136577,25 +136589,25 @@
         "note": "open.overheid.nl (Woo-publicaties, laatste 45 dagen): alles wat de drie gemeenten openbaar maken, plus documenten van andere overheden met een van de plaatsen in titel of omschrijving. Eén keer per uur."
       },
       "Termijn raadsvragen": {
-        "checked": "2026-12-30T13:32:01+00:00",
+        "checked": "2026-12-30T13:45:59+00:00",
         "ok": true,
         "count": 0,
         "note": "0 raadsvragen staan langer open dan de termijn uit het reglement van orde (Medemblik en Opmeer: 30 dagen). Een uitstelbericht aan de vragensteller is in het portaal niet te zien."
       },
       "Documentcontrole": {
-        "checked": "2026-12-30T13:32:21+00:00",
+        "checked": "2026-12-30T13:46:01+00:00",
         "ok": true,
-        "count": 17,
+        "count": 1,
         "errors": 0,
-        "note": "17 documenten gecontroleerd (0 pdf), 876 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
+        "note": "1 documenten gecontroleerd (0 pdf), 876 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
       },
       "Trefwoorden": {
-        "checked": "2026-12-30T13:32:21+00:00",
+        "checked": "2026-12-30T13:46:01+00:00",
         "ok": true,
         "note": "Nog geen trefwoorden ingesteld (trefwoorden.txt). Deze run 0 stukken doorzocht, 0 nieuwe treffer(s). Gezocht wordt in titel, omschrijving en de volledige tekst van pdf’s, pagina’s en bijlagen."
       },
       "Meldingen": {
-        "checked": "2026-12-30T13:32:21+00:00",
+        "checked": "2026-12-30T13:46:01+00:00",
         "ok": true,
         "note": "Pushmeldingen niet ingesteld (geheim NTFY_TOPIC ontbreekt). Dagelijkse e-mail niet ingesteld (geheimen MAIL_USER en MAIL_APP_PASSWORD ontbreken).",
         "error": null
