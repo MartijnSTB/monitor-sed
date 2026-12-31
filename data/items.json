@@ -5,6 +5,46 @@
     "stedebroec"
   ],
   "items": {
+    "e3f7f44e6419cff0ab58f811136b0d752a758ec3f8de2505e195aabf63214275": {
+      "title": "Ongeval met letsel in Bovenkarspel",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOaXJoTHFIRE1oek8tSGxjOTRBOEhQZXlGWkVhTUljT1Mza3BwRHI3eURBVGxVTnhXTmtJTGdvU1JCb3F3YkNHb0hJU3VoSjQ5TTA0TWh2VkMxbDUxRHNqV1ZHUEktdHEySjl2TFdkWjFqTV9xbHNQY01xMFBKNW1HM3VmdVU?oc=5",
+      "source": "In de media",
+      "gemeente": "stedebroec",
+      "first_seen": "2026-12-31T16:30:59+00:00",
+      "updated": "2026-12-31T16:30:59+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "kind": "media",
+      "media_bron": "112Meldkamer.nl",
+      "media_match": "kop",
+      "last_seen": "2026-12-31",
+      "doc_date": "2026-12-31",
+      "doc_date_label": "publicatiedatum",
+      "published_at": "2026-12-31T08:42+01:00",
+      "published_at_source": "Google Nieuws",
+      "kw_sig": "4f53cda18c2b||Ongeval met letsel in Bovenkarspel|"
+    },
+    "51d27bce8c501cb676eb4aa3736d3fc64f76b507502f82145ce7c2549062ebe2": {
+      "title": "Waar kun jij je kerstboom kwijt? Bekijk hier alle locaties in SED-gemeenten",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPd0RBZWRJMENhdUpSc1BfWGdSZEhwNTQ4VjdoUmNaYWZFX0piejdhRGl2M1ZaelB0NHNEVS1oYWpxYWJrS3JhU1R0dnlzaTZfQ0lPV1JzLU1veDBGQzlHY1RaZFM4QWJQVm1JR280cVQxQ2RkMkcxc3lQby1jbmtoQmQxS0VRMzZNZXhhUTlBYmxFUll3WmRQeTZicEpHV05OQjRHUk5MRTRxNHVxOURNX1FFbUpvWVhreWc?oc=5",
+      "source": "In de media",
+      "gemeente": "stedebroec",
+      "first_seen": "2026-12-31T16:30:59+00:00",
+      "updated": "2026-12-31T16:30:59+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "kind": "media",
+      "media_bron": "Rodi.nl",
+      "media_match": "tekst",
+      "last_seen": "2026-12-31",
+      "doc_date": "2026-12-31",
+      "doc_date_label": "publicatiedatum",
+      "published_at": "2026-12-31T07:05+01:00",
+      "published_at_source": "Google Nieuws",
+      "kw_sig": "4f53cda18c2b||Waar kun jij je kerstboom kwijt? Bekijk hier alle locaties in SED-gemeenten|"
+    },
     "e161671e2c0243ed35a38742401cb974ba4985d33703ef8b36b045cc290cbb5d": {
       "title": "Brand op Water Oudijk in Westwoud",
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOSjJHZTVLOEE2ZnJwdElrWTQtX2tWZVNodXVYd2hPaWN2WUkwUkZycjVCMHdaQTZXTUtVOFZMTFU3RjJheXdHTEk1OGhaLUcwNTdOY1dBZjRyUzVabDcwM3l3RVpsdWtwZjNxcjdETlBBMHlfaGx2SHVINnFBQ0dnQg?oc=5",
@@ -138075,14 +138115,14 @@
   "status": {
     "stedebroec": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-31T16:15:40+00:00",
+        "checked": "2026-12-31T16:30:56+00:00",
         "ok": true,
         "count": 44,
         "new": 0,
         "note": "Laatste 30 dagen: 44 van 44 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Nieuws": {
-        "checked": "2026-12-31T16:15:43+00:00",
+        "checked": "2026-12-31T16:30:59+00:00",
         "ok": true,
         "count": 60,
         "new": 0,
@@ -138090,29 +138130,31 @@
         "error": null
       },
       "In de media": {
-        "checked": "2026-12-31T16:15:43+00:00",
+        "checked": "2026-12-31T16:31:00+00:00",
         "ok": true,
-        "note": "Google Nieuws even overgeslagen (te veel verzoeken); straks weer."
+        "count": 21,
+        "new": 2,
+        "note": "Google Nieuws, artikelen van de laatste 3 dagen over Stede Broec, Bovenkarspel, Grootebroek, Lutjebroek. Telt mee als de plaats in de kop staat, of als een regionaal medium hem in de tekst noemt."
       }
     },
     "enkhuizen": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-31T16:15:44+00:00",
+        "checked": "2026-12-31T16:31:01+00:00",
         "ok": true,
         "count": 126,
         "new": 0,
         "note": "Laatste 30 dagen: 126 van 126 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Raadsstukken": {
-        "checked": "2026-12-31T16:16:00+00:00",
+        "checked": "2026-12-31T16:31:01+00:00",
         "ok": true,
-        "count": 4,
+        "count": 0,
         "new": 0,
         "error": null,
-        "note": "gemeenteraad.enkhuizen.nl (GO. vergaderen). 4 vergaderpagina's bijgewerkt, 14 vergaderingen tussen 2026-11-01 en 2027-02-14, 127 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
+        "note": "gemeenteraad.enkhuizen.nl (GO. vergaderen). 0 vergaderpagina's bijgewerkt, 14 vergaderingen tussen 2026-11-01 en 2027-02-14, 127 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
       },
       "Nieuws": {
-        "checked": "2026-12-31T16:16:07+00:00",
+        "checked": "2026-12-31T16:31:10+00:00",
         "ok": true,
         "count": 61,
         "new": 0,
@@ -138120,12 +138162,12 @@
         "error": null
       },
       "In de media": {
-        "checked": "2026-12-31T16:16:07+00:00",
-        "ok": true,
-        "note": "Google Nieuws even overgeslagen (te veel verzoeken); straks weer."
+        "checked": "2026-12-31T16:31:10+00:00",
+        "ok": false,
+        "error": "Google Nieuws gaf HTTP 429; 2 uur pauze"
       },
       "Raadsinstrumenten": {
-        "checked": "2026-12-31T16:16:05+00:00",
+        "checked": "2026-12-31T16:31:08+00:00",
         "ok": true,
         "count": 60,
         "new": 0,
@@ -138135,22 +138177,22 @@
     },
     "drechterland": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-31T16:16:07+00:00",
+        "checked": "2026-12-31T16:31:11+00:00",
         "ok": true,
         "count": 57,
         "new": 0,
         "note": "Laatste 30 dagen: 57 van 57 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Raadsstukken": {
-        "checked": "2026-12-31T16:16:22+00:00",
+        "checked": "2026-12-31T16:31:11+00:00",
         "ok": true,
-        "count": 2,
+        "count": 0,
         "new": 0,
         "error": null,
-        "note": "gemeenteraad.drechterland.nl (GO. vergaderen). 2 vergaderpagina's bijgewerkt, 13 vergaderingen tussen 2026-11-01 en 2027-02-14, 180 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
+        "note": "gemeenteraad.drechterland.nl (GO. vergaderen). 0 vergaderpagina's bijgewerkt, 13 vergaderingen tussen 2026-11-01 en 2027-02-14, 180 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
       },
       "Nieuws": {
-        "checked": "2026-12-31T16:16:28+00:00",
+        "checked": "2026-12-31T16:31:19+00:00",
         "ok": true,
         "count": 63,
         "new": 0,
@@ -138158,14 +138200,12 @@
         "error": null
       },
       "In de media": {
-        "checked": "2026-12-31T16:16:31+00:00",
+        "checked": "2026-12-31T16:31:19+00:00",
         "ok": true,
-        "count": 21,
-        "new": 2,
-        "note": "Google Nieuws, artikelen van de laatste 3 dagen over Drechterland, Hem, Hoogkarspel, Oosterblokker, Oosterleek, Schellinkhout, Venhuizen, Westwoud, Wijdenes. Telt mee als de plaats in de kop staat, of als een regionaal medium hem in de tekst noemt."
+        "note": "Google Nieuws even overgeslagen (te veel verzoeken); straks weer."
       },
       "Raadsinstrumenten": {
-        "checked": "2026-12-31T16:16:27+00:00",
+        "checked": "2026-12-31T16:31:17+00:00",
         "ok": true,
         "count": 58,
         "new": 0,
@@ -138175,7 +138215,7 @@
     },
     "algemeen": {
       "Woo-publicaties": {
-        "checked": "2026-12-31T15:31:18+00:00",
+        "checked": "2026-12-31T16:31:31+00:00",
         "ok": true,
         "count": 0,
         "new": 0,
@@ -138183,25 +138223,25 @@
         "note": "open.overheid.nl (Woo-publicaties, laatste 45 dagen): alles wat de drie gemeenten openbaar maken, plus documenten van andere overheden met een van de plaatsen in titel of omschrijving. Eén keer per uur."
       },
       "Termijn raadsvragen": {
-        "checked": "2026-12-31T16:16:31+00:00",
+        "checked": "2026-12-31T16:31:31+00:00",
         "ok": true,
         "count": 0,
         "note": "0 raadsvragen staan langer open dan de termijn uit het reglement van orde (Medemblik en Opmeer: 30 dagen). Een uitstelbericht aan de vragensteller is in het portaal niet te zien."
       },
       "Documentcontrole": {
-        "checked": "2026-12-31T16:16:31+00:00",
+        "checked": "2026-12-31T16:31:31+00:00",
         "ok": true,
         "count": 0,
         "errors": 0,
         "note": "0 documenten gecontroleerd (0 pdf), 876 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
       },
       "Trefwoorden": {
-        "checked": "2026-12-31T16:16:31+00:00",
+        "checked": "2026-12-31T16:31:31+00:00",
         "ok": true,
         "note": "Nog geen trefwoorden ingesteld (trefwoorden.txt). Deze run 0 stukken doorzocht, 0 nieuwe treffer(s). Gezocht wordt in titel, omschrijving en de volledige tekst van pdf’s, pagina’s en bijlagen."
       },
       "Meldingen": {
-        "checked": "2026-12-31T16:16:31+00:00",
+        "checked": "2026-12-31T16:31:31+00:00",
         "ok": true,
         "note": "Pushmeldingen niet ingesteld (geheim NTFY_TOPIC ontbreekt). Dagelijkse e-mail niet ingesteld (geheimen MAIL_USER en MAIL_APP_PASSWORD ontbreken).",
         "error": null
@@ -138225,7 +138265,7 @@
       }
     },
     "media": {
-      "pause_until": "2026-12-31T16:16:14+00:00"
+      "pause_until": "2026-12-31T18:31:10+00:00"
     },
     "go_meetings": {
       "/Vergaderingen/Raadsvergadering/2026/23-juni/20:00": {
@@ -139038,7 +139078,7 @@
       "drechterland": "2026-12-31T16:16:20+00:00"
     },
     "elders": {
-      "woo": "2026-12-31T15:31:10+00:00"
+      "woo": "2026-12-31T16:31:19+00:00"
     },
     "termijn_v1": true,
     "keywords": {
