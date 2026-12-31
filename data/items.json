@@ -5,6 +5,244 @@
     "stedebroec"
   ],
   "items": {
+    "2a8d9d813f7c55edd20aeadca3b4c7a5e2473488ceac2d3fbb625d35a73928b3": {
+      "title": "Kennisgeving besluit op aanvraag, Burgwal 12, 1601BA Enkhuizen",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-612172.html",
+      "source": "Officiele bekendmakingen (KOOP)",
+      "gemeente": "enkhuizen",
+      "first_seen": "2026-12-31T08:31:01+00:00",
+      "updated": "2026-12-31T08:31:01+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "koop_version": "1|2026-12-31",
+      "koop_dates": {
+        "available": "2026-12-31",
+        "issued": null,
+        "date": "2026-12-31"
+      },
+      "doc_date": "2026-12-31",
+      "doc_date_label": "publicatiedatum (KOOP)",
+      "publication_date": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "koop_type": "omgevingsvergunning",
+      "locatie": "Burgwal 12, 1601BA Enkhuizen",
+      "publicatie": "Gemeenteblad",
+      "excerpt": "Betreft: Beschikking op aanvraag op locatie Burgwal 12, 1601BA Enkhuizen",
+      "published_at_tried": true,
+      "published_at": "2026-12-31T09:00+01:00",
+      "published_at_source": "officielebekendmakingen.nl",
+      "geo_tried": true,
+      "geo": [
+        52.700896,
+        5.278536
+      ],
+      "geo_src": "PDOK",
+      "plaats": "Enkhuizen",
+      "kw_sig": "4f53cda18c2b||Kennisgeving besluit op aanvraag, Burgwal 12, 1601BA Enkhuizen|Betreft: Beschikking op aanvraag op locatie Burgwal 12, 1601BA Enkhuizen"
+    },
+    "bda3104145053051dcdae2d4e1872c56c59696d6e1a55ad17ade90b2f07f043c": {
+      "title": "Kennisgeving besluit op aanvraag, Zoutketen 53 in Enkhuizen",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-612242.html",
+      "source": "Officiele bekendmakingen (KOOP)",
+      "gemeente": "enkhuizen",
+      "first_seen": "2026-12-31T08:31:01+00:00",
+      "updated": "2026-12-31T08:31:01+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "koop_version": "1|2026-12-31",
+      "koop_dates": {
+        "available": "2026-12-31",
+        "issued": null,
+        "date": "2026-12-31"
+      },
+      "doc_date": "2026-12-31",
+      "doc_date_label": "publicatiedatum (KOOP)",
+      "publication_date": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "koop_type": "omgevingsvergunning",
+      "locatie": "Zoutketen 53 in Enkhuizen",
+      "publicatie": "Gemeenteblad",
+      "excerpt": "Betreft: Beschikking verlenging beslistermijn op locatie Zoutketen 53 in Enkhuizen",
+      "published_at_tried": true,
+      "published_at": "2026-12-31T09:00+01:00",
+      "published_at_source": "officielebekendmakingen.nl",
+      "geo_tried": true,
+      "kw_sig": "4f53cda18c2b||Kennisgeving besluit op aanvraag, Zoutketen 53 in Enkhuizen|Betreft: Beschikking verlenging beslistermijn op locatie Zoutketen 53 in Enkhuizen"
+    },
+    "42b58ad2ff4c5f3c9c32c36e594597977417f6576aa158c5281bbf3994261c49": {
+      "title": "Kennisgeving besluit op aanvraag, Johanna de Vriesstraat 7 in Enkhuizen",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-612458.html",
+      "source": "Officiele bekendmakingen (KOOP)",
+      "gemeente": "enkhuizen",
+      "first_seen": "2026-12-31T08:31:01+00:00",
+      "updated": "2026-12-31T08:31:01+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "koop_version": "1|2026-12-31",
+      "koop_dates": {
+        "available": "2026-12-31",
+        "issued": null,
+        "date": "2026-12-31"
+      },
+      "doc_date": "2026-12-31",
+      "doc_date_label": "publicatiedatum (KOOP)",
+      "publication_date": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "koop_type": "omgevingsvergunning",
+      "locatie": "Johanna de Vriesstraat 7 in Enkhuizen",
+      "publicatie": "Gemeenteblad",
+      "excerpt": "Betreft: Beschikking op aanvraag op locatie Johanna de Vriesstraat 7 in Enkhuizen",
+      "published_at_tried": true,
+      "published_at": "2026-12-31T09:00+01:00",
+      "published_at_source": "officielebekendmakingen.nl",
+      "geo_tried": true,
+      "kw_sig": "4f53cda18c2b||Kennisgeving besluit op aanvraag, Johanna de Vriesstraat 7 in Enkhuizen|Betreft: Beschikking op aanvraag op locatie Johanna de Vriesstraat 7 in Enkhuizen"
+    },
+    "44eacbe29f0c5d25db4eb792a8f60048cf3864a243bbcc527e97cc40b8985d53": {
+      "title": "Kennisgeving besluit op aanvraag, Vette Knol 13, 1601CW Enkhuizen",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-612205.html",
+      "source": "Officiele bekendmakingen (KOOP)",
+      "gemeente": "enkhuizen",
+      "first_seen": "2026-12-31T08:31:01+00:00",
+      "updated": "2026-12-31T08:31:01+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "koop_version": "1|2026-12-31",
+      "koop_dates": {
+        "available": "2026-12-31",
+        "issued": null,
+        "date": "2026-12-31"
+      },
+      "doc_date": "2026-12-31",
+      "doc_date_label": "publicatiedatum (KOOP)",
+      "publication_date": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "koop_type": "omgevingsvergunning",
+      "locatie": "Vette Knol 13, 1601CW Enkhuizen",
+      "publicatie": "Gemeenteblad",
+      "excerpt": "Betreft: Beschikking op aanvraag op locatie Vette Knol 13, 1601CW Enkhuizen",
+      "published_at_tried": true,
+      "published_at": "2026-12-31T09:00+01:00",
+      "published_at_source": "officielebekendmakingen.nl",
+      "geo_tried": true,
+      "geo": [
+        52.701851,
+        5.285708
+      ],
+      "geo_src": "PDOK",
+      "plaats": "Enkhuizen",
+      "kw_sig": "4f53cda18c2b||Kennisgeving besluit op aanvraag, Vette Knol 13, 1601CW Enkhuizen|Betreft: Beschikking op aanvraag op locatie Vette Knol 13, 1601CW Enkhuizen"
+    },
+    "1dfaff063e322026a7b8a4800dbcb17a97a696bc3bc059e69874b71659c5da4f": {
+      "title": "Kennisgeving besluit op aanvraag, Korte Burgwal 7, 1601CA Enkhuizen",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-612605.html",
+      "source": "Officiele bekendmakingen (KOOP)",
+      "gemeente": "enkhuizen",
+      "first_seen": "2026-12-31T08:31:01+00:00",
+      "updated": "2026-12-31T08:31:01+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "koop_version": "1|2026-12-31",
+      "koop_dates": {
+        "available": "2026-12-31",
+        "issued": null,
+        "date": "2026-12-31"
+      },
+      "doc_date": "2026-12-31",
+      "doc_date_label": "publicatiedatum (KOOP)",
+      "publication_date": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "koop_type": "omgevingsvergunning",
+      "locatie": "Korte Burgwal 7, 1601CA Enkhuizen",
+      "publicatie": "Gemeenteblad",
+      "excerpt": "Betreft: Beschikking verlenging beslistermijn op locatie Korte Burgwal 7, 1601CA Enkhuizen",
+      "published_at_tried": true,
+      "published_at": "2026-12-31T09:00+01:00",
+      "published_at_source": "officielebekendmakingen.nl",
+      "geo_tried": true,
+      "geo": [
+        52.701381,
+        5.279047
+      ],
+      "geo_src": "PDOK",
+      "plaats": "Enkhuizen",
+      "kw_sig": "4f53cda18c2b||Kennisgeving besluit op aanvraag, Korte Burgwal 7, 1601CA Enkhuizen|Betreft: Beschikking verlenging beslistermijn op locatie Korte Burgwal 7, 1601CA Enkhuizen"
+    },
+    "e379281801b14a4ec36c37b884f8fb44df31820efb8de95199697e7e62fb9913": {
+      "title": "Kennisgeving besluit op aanvraag, Klopperstraat 25, 1601CG Enkhuizen",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-611888.html",
+      "source": "Officiele bekendmakingen (KOOP)",
+      "gemeente": "enkhuizen",
+      "first_seen": "2026-12-31T08:31:01+00:00",
+      "updated": "2026-12-31T08:31:01+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "koop_version": "1|2026-12-31",
+      "koop_dates": {
+        "available": "2026-12-31",
+        "issued": null,
+        "date": "2026-12-31"
+      },
+      "doc_date": "2026-12-31",
+      "doc_date_label": "publicatiedatum (KOOP)",
+      "publication_date": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "koop_type": "omgevingsvergunning",
+      "locatie": "Klopperstraat 25, 1601CG Enkhuizen",
+      "publicatie": "Gemeenteblad",
+      "excerpt": "Betreft: Beschikking op aanvraag op locatie Klopperstraat 25, 1601CG Enkhuizen",
+      "published_at_tried": true,
+      "published_at": "2026-12-31T09:00+01:00",
+      "published_at_source": "officielebekendmakingen.nl",
+      "geo_tried": true,
+      "geo": [
+        52.701306,
+        5.283188
+      ],
+      "geo_src": "PDOK",
+      "plaats": "Enkhuizen",
+      "kw_sig": "4f53cda18c2b||Kennisgeving besluit op aanvraag, Klopperstraat 25, 1601CG Enkhuizen|Betreft: Beschikking op aanvraag op locatie Klopperstraat 25, 1601CG Enkhuizen"
+    },
+    "afaa0ba4490ab2db516a138a2a9881c548e4524ac19bc68f38b99351437405ee": {
+      "title": "Kennisgeving besluit op aanvraag, Vissersdijk 67, 1601LN Enkhuizen",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-612139.html",
+      "source": "Officiele bekendmakingen (KOOP)",
+      "gemeente": "enkhuizen",
+      "first_seen": "2026-12-31T08:31:01+00:00",
+      "updated": "2026-12-31T08:31:01+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "koop_version": "1|2026-12-31",
+      "geo": [
+        52.70629,
+        5.290681
+      ],
+      "geo_src": "KOOP",
+      "koop_dates": {
+        "available": "2026-12-31",
+        "issued": null,
+        "date": "2026-12-31"
+      },
+      "doc_date": "2026-12-31",
+      "doc_date_label": "publicatiedatum (KOOP)",
+      "publication_date": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "koop_type": "omgevingsvergunning",
+      "locatie": "Vissersdijk 67, 1601LN Enkhuizen",
+      "publicatie": "Gemeenteblad",
+      "excerpt": "Betreft: Beschikking op aanvraag op locatie Vissersdijk 67, 1601LN Enkhuizen",
+      "published_at_tried": true,
+      "published_at": "2026-12-31T09:00+01:00",
+      "published_at_source": "officielebekendmakingen.nl",
+      "kw_sig": "4f53cda18c2b||Kennisgeving besluit op aanvraag, Vissersdijk 67, 1601LN Enkhuizen|Betreft: Beschikking op aanvraag op locatie Vissersdijk 67, 1601LN Enkhuizen"
+    },
     "c53b0c14ac7eb4e286f48cd8821879dcd973c892f51d3f03935a2d99bb65d75b": {
       "title": "Tarieven Gemeente Drechterland voor openbaar groen kopen, huren of gebruiken per 1 januari 2027",
       "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-579144.html",
@@ -137365,14 +137603,14 @@
   "status": {
     "stedebroec": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-31T08:15:57+00:00",
+        "checked": "2026-12-31T08:30:58+00:00",
         "ok": true,
         "count": 44,
-        "new": 1,
+        "new": 0,
         "note": "Laatste 30 dagen: 44 van 44 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Nieuws": {
-        "checked": "2026-12-31T08:15:59+00:00",
+        "checked": "2026-12-31T08:31:00+00:00",
         "ok": true,
         "count": 60,
         "new": 0,
@@ -137380,29 +137618,29 @@
         "error": null
       },
       "In de media": {
-        "checked": "2026-12-31T08:15:59+00:00",
+        "checked": "2026-12-31T08:31:00+00:00",
         "ok": true,
         "note": "Google Nieuws even overgeslagen (te veel verzoeken); straks weer."
       }
     },
     "enkhuizen": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-31T08:16:00+00:00",
+        "checked": "2026-12-31T08:31:01+00:00",
         "ok": true,
-        "count": 119,
-        "new": 4,
-        "note": "Laatste 30 dagen: 119 van 119 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
+        "count": 126,
+        "new": 7,
+        "note": "Laatste 30 dagen: 126 van 126 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Raadsstukken": {
-        "checked": "2026-12-31T08:16:03+00:00",
+        "checked": "2026-12-31T08:31:20+00:00",
         "ok": true,
-        "count": 2,
+        "count": 4,
         "new": 0,
         "error": null,
-        "note": "gemeenteraad.enkhuizen.nl (GO. vergaderen). 2 vergaderpagina's bijgewerkt, 14 vergaderingen tussen 2026-11-01 en 2027-02-14, 127 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
+        "note": "gemeenteraad.enkhuizen.nl (GO. vergaderen). 4 vergaderpagina's bijgewerkt, 14 vergaderingen tussen 2026-11-01 en 2027-02-14, 127 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
       },
       "Nieuws": {
-        "checked": "2026-12-31T08:16:11+00:00",
+        "checked": "2026-12-31T08:31:28+00:00",
         "ok": true,
         "count": 61,
         "new": 0,
@@ -137410,12 +137648,12 @@
         "error": null
       },
       "In de media": {
-        "checked": "2026-12-31T08:16:11+00:00",
+        "checked": "2026-12-31T08:31:28+00:00",
         "ok": true,
         "note": "Google Nieuws even overgeslagen (te veel verzoeken); straks weer."
       },
       "Raadsinstrumenten": {
-        "checked": "2026-12-31T08:16:09+00:00",
+        "checked": "2026-12-31T08:31:26+00:00",
         "ok": true,
         "count": 60,
         "new": 0,
@@ -137425,14 +137663,14 @@
     },
     "drechterland": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-31T08:16:12+00:00",
+        "checked": "2026-12-31T08:31:29+00:00",
         "ok": true,
         "count": 57,
-        "new": 1,
+        "new": 0,
         "note": "Laatste 30 dagen: 57 van 57 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Raadsstukken": {
-        "checked": "2026-12-31T08:16:16+00:00",
+        "checked": "2026-12-31T08:31:46+00:00",
         "ok": true,
         "count": 2,
         "new": 0,
@@ -137440,7 +137678,7 @@
         "note": "gemeenteraad.drechterland.nl (GO. vergaderen). 2 vergaderpagina's bijgewerkt, 13 vergaderingen tussen 2026-11-01 en 2027-02-14, 180 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
       },
       "Nieuws": {
-        "checked": "2026-12-31T08:16:24+00:00",
+        "checked": "2026-12-31T08:31:53+00:00",
         "ok": true,
         "count": 63,
         "new": 0,
@@ -137448,12 +137686,12 @@
         "error": null
       },
       "In de media": {
-        "checked": "2026-12-31T08:16:24+00:00",
+        "checked": "2026-12-31T08:31:53+00:00",
         "ok": true,
         "note": "Google Nieuws even overgeslagen (te veel verzoeken); straks weer."
       },
       "Raadsinstrumenten": {
-        "checked": "2026-12-31T08:16:22+00:00",
+        "checked": "2026-12-31T08:31:51+00:00",
         "ok": true,
         "count": 58,
         "new": 0,
@@ -137463,7 +137701,7 @@
     },
     "algemeen": {
       "Woo-publicaties": {
-        "checked": "2026-12-31T07:16:38+00:00",
+        "checked": "2026-12-31T08:32:06+00:00",
         "ok": true,
         "count": 0,
         "new": 0,
@@ -137471,25 +137709,25 @@
         "note": "open.overheid.nl (Woo-publicaties, laatste 45 dagen): alles wat de drie gemeenten openbaar maken, plus documenten van andere overheden met een van de plaatsen in titel of omschrijving. Eén keer per uur."
       },
       "Termijn raadsvragen": {
-        "checked": "2026-12-31T08:16:24+00:00",
+        "checked": "2026-12-31T08:32:06+00:00",
         "ok": true,
         "count": 0,
         "note": "0 raadsvragen staan langer open dan de termijn uit het reglement van orde (Medemblik en Opmeer: 30 dagen). Een uitstelbericht aan de vragensteller is in het portaal niet te zien."
       },
       "Documentcontrole": {
-        "checked": "2026-12-31T08:16:47+00:00",
+        "checked": "2026-12-31T08:32:14+00:00",
         "ok": true,
-        "count": 12,
+        "count": 0,
         "errors": 0,
-        "note": "12 documenten gecontroleerd (0 pdf), 876 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
+        "note": "0 documenten gecontroleerd (0 pdf), 876 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
       },
       "Trefwoorden": {
-        "checked": "2026-12-31T08:16:47+00:00",
+        "checked": "2026-12-31T08:32:14+00:00",
         "ok": true,
         "note": "Nog geen trefwoorden ingesteld (trefwoorden.txt). Deze run 0 stukken doorzocht, 0 nieuwe treffer(s). Gezocht wordt in titel, omschrijving en de volledige tekst van pdf’s, pagina’s en bijlagen."
       },
       "Meldingen": {
-        "checked": "2026-12-31T08:16:47+00:00",
+        "checked": "2026-12-31T08:32:14+00:00",
         "ok": true,
         "note": "Pushmeldingen niet ingesteld (geheim NTFY_TOPIC ontbreekt). Dagelijkse e-mail niet ingesteld (geheimen MAIL_USER en MAIL_APP_PASSWORD ontbreken).",
         "error": null
@@ -137840,7 +138078,7 @@
         "tijd": "20:00"
       },
       "/Vergaderingen/Overige-evenementen/2027/05-januari/20:00": {
-        "checked": "2026-12-31T08:01:46+00:00",
+        "checked": "2026-12-31T08:31:45+00:00",
         "gemeente": "drechterland",
         "type": "Overige evenementen",
         "date": "2027-01-05",
@@ -138174,7 +138412,7 @@
         "agenda": []
       },
       "/Vergaderingen/Rondetafelgesprekken/2027/11-januari/20:00": {
-        "checked": "2026-12-31T08:01:47+00:00",
+        "checked": "2026-12-31T08:31:45+00:00",
         "gemeente": "drechterland",
         "type": "Rondetafelgesprekken",
         "date": "2027-01-11",
@@ -138240,7 +138478,7 @@
         "agenda": []
       },
       "/Vergaderingen/Commissie-Bestuur-Openbare-Orde-en-Veiligheid-Erfgoed-Grondgebied-BOEG/2027/11-januari/20:00": {
-        "checked": "2026-12-31T08:01:18+00:00",
+        "checked": "2026-12-31T08:31:17+00:00",
         "gemeente": "enkhuizen",
         "type": "Commissie Bestuur Openbare Orde en Veiligheid Erfgoed Grondgebied BOEG",
         "date": "2027-01-11",
@@ -138260,7 +138498,7 @@
         ]
       },
       "/Vergaderingen/Presidium/2027/19-januari/20:00": {
-        "checked": "2026-12-31T08:01:19+00:00",
+        "checked": "2026-12-31T08:31:18+00:00",
         "gemeente": "enkhuizen",
         "type": "Presidium",
         "date": "2027-01-19",
@@ -138269,7 +138507,7 @@
         "agenda": []
       },
       "/Vergaderingen/Commissie-Sociaal-Domein-Financien-Bedrijfsvoering-SFB/2027/12-januari/20:00": {
-        "checked": "2026-12-31T08:01:20+00:00",
+        "checked": "2026-12-31T08:31:19+00:00",
         "gemeente": "enkhuizen",
         "type": "Commissie Sociaal Domein Financien Bedrijfsvoering SFB",
         "date": "2027-01-12",
@@ -138312,7 +138550,7 @@
         "agenda": []
       },
       "/Vergaderingen/Bijeenkomst-raad/2027/07-januari/19:30": {
-        "checked": "2026-12-31T08:01:21+00:00",
+        "checked": "2026-12-31T08:31:20+00:00",
         "gemeente": "enkhuizen",
         "type": "Bijeenkomst raad",
         "date": "2027-01-07",
@@ -138322,11 +138560,11 @@
       }
     },
     "go_listed": {
-      "enkhuizen": "2026-12-31T08:01:17+00:00",
-      "drechterland": "2026-12-31T08:01:46+00:00"
+      "enkhuizen": "2026-12-31T08:31:16+00:00",
+      "drechterland": "2026-12-31T08:31:44+00:00"
     },
     "elders": {
-      "woo": "2026-12-31T07:16:29+00:00"
+      "woo": "2026-12-31T08:31:53+00:00"
     },
     "termijn_v1": true,
     "keywords": {
