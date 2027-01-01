@@ -5,6 +5,26 @@
     "stedebroec"
   ],
   "items": {
+    "9abdcfdc77cfad280238ff0833d5d944ea5055b549f64d3f9c68be1b48a28364": {
+      "title": "Auto te water in Westwoud, inzittende bevrijd door brandweer",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNdzF6bHFaMi1RRm5TSU50OWd3NDFPWU1vZDdzLV83MVlXRVJuWEpTZUZoVXVyaGlFY2xOeGdzZkhMSkxUbkt0QUMwQmVfeG1CVGRQVS0yVjFWRTlPS24xRGF0cGhWSjh1ejlEaEVlQVpZV2FRYUNXUDVjcjJnLWdnWm9qU1pPT05DVjdBVVBpOEVLU240eWNtT0VDUjF2aXFfbGZUX3ZTWG1KZ19MV3Zn?oc=5",
+      "source": "In de media",
+      "gemeente": "drechterland",
+      "first_seen": "2027-01-01T18:15:59+00:00",
+      "updated": "2027-01-01T18:15:59+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "kind": "media",
+      "media_bron": "Nieuwskoerier.nl",
+      "media_match": "kop",
+      "last_seen": "2027-01-01",
+      "doc_date": "2026-12-31",
+      "doc_date_label": "publicatiedatum",
+      "published_at": "2026-12-31T14:03+01:00",
+      "published_at_source": "Google Nieuws",
+      "kw_sig": "4f53cda18c2b||Auto te water in Westwoud, inzittende bevrijd door brandweer|"
+    },
     "f2cfcfc7232185b66da71734c14a2eb4b72dfb8c1867cb31e5a318922685c0f2": {
       "title": "Brand in Enkhuizen",
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9sZW9kQmp5ZlhOa1RDUi0zM3JfaEJfb3JDNi0zSHMtemRQTVMzMThaQzJSbm5HTDlnNklHTm5Qb0V4ekdCbDJ4anpfTnN4RFNkVW1UV2hUNTJ0ZVlQcEotMlozNV85NlZVeGpCdUZiSQ?oc=5",
@@ -138990,14 +139010,14 @@
   "status": {
     "stedebroec": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2027-01-01T18:00:56+00:00",
+        "checked": "2027-01-01T18:15:36+00:00",
         "ok": true,
         "count": 42,
         "new": 0,
         "note": "Laatste 30 dagen: 42 van 42 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Nieuws": {
-        "checked": "2027-01-01T18:00:58+00:00",
+        "checked": "2027-01-01T18:15:38+00:00",
         "ok": true,
         "count": 58,
         "new": 0,
@@ -139005,31 +139025,31 @@
         "error": null
       },
       "In de media": {
-        "checked": "2027-01-01T18:00:59+00:00",
+        "checked": "2027-01-01T18:15:39+00:00",
         "ok": true,
-        "count": 19,
+        "count": 20,
         "new": 0,
         "note": "Google Nieuws, artikelen van de laatste 3 dagen over Stede Broec, Bovenkarspel, Grootebroek, Lutjebroek. Telt mee als de plaats in de kop staat, of als een regionaal medium hem in de tekst noemt."
       }
     },
     "enkhuizen": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2027-01-01T18:01:00+00:00",
+        "checked": "2027-01-01T18:15:41+00:00",
         "ok": true,
         "count": 122,
         "new": 0,
         "note": "Laatste 30 dagen: 122 van 122 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Raadsstukken": {
-        "checked": "2027-01-01T18:01:28+00:00",
+        "checked": "2027-01-01T18:15:41+00:00",
         "ok": true,
-        "count": 4,
+        "count": 0,
         "new": 0,
         "error": null,
-        "note": "gemeenteraad.enkhuizen.nl (GO. vergaderen). 4 vergaderpagina's bijgewerkt, 14 vergaderingen tussen 2026-11-02 en 2027-02-15, 127 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
+        "note": "gemeenteraad.enkhuizen.nl (GO. vergaderen). 0 vergaderpagina's bijgewerkt, 14 vergaderingen tussen 2026-11-02 en 2027-02-15, 127 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
       },
       "Nieuws": {
-        "checked": "2027-01-01T18:01:35+00:00",
+        "checked": "2027-01-01T18:15:49+00:00",
         "ok": true,
         "count": 58,
         "new": 0,
@@ -139037,14 +139057,14 @@
         "error": null
       },
       "In de media": {
-        "checked": "2027-01-01T18:01:36+00:00",
+        "checked": "2027-01-01T18:15:50+00:00",
         "ok": true,
         "count": 24,
         "new": 0,
         "note": "Google Nieuws, artikelen van de laatste 3 dagen over Enkhuizen. Telt mee als de plaats in de kop staat, of als een regionaal medium hem in de tekst noemt."
       },
       "Raadsinstrumenten": {
-        "checked": "2027-01-01T18:01:33+00:00",
+        "checked": "2027-01-01T18:15:47+00:00",
         "ok": true,
         "count": 60,
         "new": 0,
@@ -139054,22 +139074,22 @@
     },
     "drechterland": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2027-01-01T18:01:37+00:00",
+        "checked": "2027-01-01T18:15:51+00:00",
         "ok": true,
         "count": 57,
         "new": 0,
         "note": "Laatste 30 dagen: 57 van 57 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Raadsstukken": {
-        "checked": "2027-01-01T18:02:03+00:00",
+        "checked": "2027-01-01T18:15:51+00:00",
         "ok": true,
-        "count": 2,
+        "count": 0,
         "new": 0,
         "error": null,
-        "note": "gemeenteraad.drechterland.nl (GO. vergaderen). 2 vergaderpagina's bijgewerkt, 13 vergaderingen tussen 2026-11-02 en 2027-02-15, 180 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
+        "note": "gemeenteraad.drechterland.nl (GO. vergaderen). 0 vergaderpagina's bijgewerkt, 13 vergaderingen tussen 2026-11-02 en 2027-02-15, 180 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
       },
       "Nieuws": {
-        "checked": "2027-01-01T18:02:10+00:00",
+        "checked": "2027-01-01T18:15:58+00:00",
         "ok": true,
         "count": 61,
         "new": 0,
@@ -139077,14 +139097,14 @@
         "error": null
       },
       "In de media": {
-        "checked": "2027-01-01T18:02:13+00:00",
+        "checked": "2027-01-01T18:16:01+00:00",
         "ok": true,
-        "count": 17,
-        "new": 0,
+        "count": 18,
+        "new": 1,
         "note": "Google Nieuws, artikelen van de laatste 3 dagen over Drechterland, Hem, Hoogkarspel, Oosterblokker, Oosterleek, Schellinkhout, Venhuizen, Westwoud, Wijdenes. Telt mee als de plaats in de kop staat, of als een regionaal medium hem in de tekst noemt."
       },
       "Raadsinstrumenten": {
-        "checked": "2027-01-01T18:02:08+00:00",
+        "checked": "2027-01-01T18:15:57+00:00",
         "ok": true,
         "count": 58,
         "new": 0,
@@ -139094,7 +139114,7 @@
     },
     "algemeen": {
       "Woo-publicaties": {
-        "checked": "2027-01-01T17:02:25+00:00",
+        "checked": "2027-01-01T18:16:11+00:00",
         "ok": true,
         "count": 0,
         "new": 0,
@@ -139102,25 +139122,25 @@
         "note": "open.overheid.nl (Woo-publicaties, laatste 45 dagen): alles wat de drie gemeenten openbaar maken, plus documenten van andere overheden met een van de plaatsen in titel of omschrijving. Eén keer per uur."
       },
       "Termijn raadsvragen": {
-        "checked": "2027-01-01T18:02:13+00:00",
+        "checked": "2027-01-01T18:16:11+00:00",
         "ok": true,
         "count": 0,
         "note": "0 raadsvragen staan langer open dan de termijn uit het reglement van orde (Medemblik en Opmeer: 30 dagen). Een uitstelbericht aan de vragensteller is in het portaal niet te zien."
       },
       "Documentcontrole": {
-        "checked": "2027-01-01T18:02:13+00:00",
+        "checked": "2027-01-01T18:16:11+00:00",
         "ok": true,
         "count": 0,
         "errors": 0,
         "note": "0 documenten gecontroleerd (0 pdf), 876 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
       },
       "Trefwoorden": {
-        "checked": "2027-01-01T18:02:13+00:00",
+        "checked": "2027-01-01T18:16:11+00:00",
         "ok": true,
         "note": "Nog geen trefwoorden ingesteld (trefwoorden.txt). Deze run 0 stukken doorzocht, 0 nieuwe treffer(s). Gezocht wordt in titel, omschrijving en de volledige tekst van pdf’s, pagina’s en bijlagen."
       },
       "Meldingen": {
-        "checked": "2027-01-01T18:02:13+00:00",
+        "checked": "2027-01-01T18:16:11+00:00",
         "ok": true,
         "note": "Pushmeldingen niet ingesteld (geheim NTFY_TOPIC ontbreekt). Dagelijkse e-mail niet ingesteld (geheimen MAIL_USER en MAIL_APP_PASSWORD ontbreken).",
         "error": null
@@ -139957,7 +139977,7 @@
       "drechterland": "2027-01-01T18:02:02+00:00"
     },
     "elders": {
-      "woo": "2027-01-01T17:02:15+00:00"
+      "woo": "2027-01-01T18:16:01+00:00"
     },
     "termijn_v1": true,
     "keywords": {
