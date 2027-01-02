@@ -5,6 +5,72 @@
     "stedebroec"
   ],
   "items": {
+    "79be68a6869485b93e71d00507a6726b3c28aa4e42904fad68783617244dac2e": {
+      "title": "Bankstoring heeft mogelijk gevolgen voor uitbetaling uitkeringen",
+      "url": "https://www.stedebroec.nl/actueel/uiterking",
+      "source": "Nieuws",
+      "gemeente": "stedebroec",
+      "first_seen": "2026-12-30T08:15:47+00:00",
+      "updated": "2027-01-02T11:16:09+00:00",
+      "last_change": "2027-01-02T11:16:09+00:00",
+      "hash": "",
+      "revisions": 3,
+      "excerpt": "BNG Bank heeft op dit moment een storing. Hierdoor kan WerkSaam Westfriesland, onze uitkeringsinstantie, tijdelijk geen betalingen uitvoeren. De betaling van de uitkeringen staat gepland voor – vandaag – woensdag 30 december. Houd de website van WerkSaam in de gaten voor meer informatie. Als de storing gevolgen heeft voor de uitbetaling,…",
+      "doc_date": "2026-12-30",
+      "doc_date_label": "publicatiedatum",
+      "published_at": "2026-12-30T09:06:17+00:00",
+      "last_seen": "2027-01-02",
+      "missing_count": 0,
+      "text_hash": "87d578ceae174f8ee98c6af77a41fffadbc251858fc339f7f5699beb8e86d403",
+      "content_checked": "2027-01-02T11:16:09+00:00",
+      "kw_sig": "4f53cda18c2b|87d578ceae174f8ee98c6af77a41fffadbc251858fc339f7f5699beb8e86d403|Bankstoring heeft mogelijk gevolgen voor uitbetaling uitkeringen|BNG Bank heeft op dit moment een storing. Hierdoor kan WerkSaam Westfriesland, onze uitkeringsinstantie, tijdelijk geen betalingen uitvoeren. De betaling van de uitkeringen staat gepland voor – vandaag – woensdag 30 december. Houd de website van WerkSaam in de gaten voor meer informatie. Als de storing gevolgen heeft voor de uitbetaling,…",
+      "changes": [
+        {
+          "at": "2026-12-30T20:46:31+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "2 zin(nen) toegevoegd of aangepast, 0 verwijderd of vervangen",
+          "added": [
+            "Update 30-12, 16.00 uur: Er wordt druk gewerkt om de betaling van de uitkering te doen.",
+            "De verwachting is dat de betaling uiterlijk 31 december gedaan zal worden."
+          ],
+          "removed": []
+        },
+        {
+          "at": "2027-01-02T11:16:09+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "2 zin(nen) toegevoegd of aangepast, 2 verwijderd of vervangen",
+          "added": [
+            "Nieuwjaarsduik Streekbos",
+            "2 januari 2027"
+          ],
+          "removed": [
+            "Uitnodiging nieuwjaarsreceptie 6 januari",
+            "15 december 2026"
+          ]
+        }
+      ],
+      "change_type": "Tekst gewijzigd"
+    },
+    "40837fe8c5034e89af68ca727695290f7393b124265aee2ff98d1f2dc4361b80": {
+      "title": "Ongeval met letsel op Zuiderdijk in Venhuizen",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNemdUcDA0WkpyQ3B6elQ5OUFoamlJTUwyRENPcUZkLXV4cm5HSUFIRGFhalA0djYzcUlWb2ZzczJubXQ2SlItSGVtUlQxQXE1ckdWUXpjbHVZQ2dYVDAyd0NTc0xDZWRZTHdlbkNCVVo0TkFxakpLaUJIYjNmdXZFQ2pYMFJoWWRCN0Y4a25rbVc4ZWllelZkSVZSUHNvQzdKZDhrOUFZTVhQUUJ2d3htTk92T0VLMjJCY21QNWtMNklLX2lPa0t6ZlN4ZTYza0ZKVkU2cnR4VTRzS09ycXNKRWQ3OWw?oc=5",
+      "source": "In de media",
+      "gemeente": "drechterland",
+      "first_seen": "2027-01-02T11:16:05+00:00",
+      "updated": "2027-01-02T11:16:05+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "kind": "media",
+      "media_bron": "Alarmeringen.nl",
+      "media_match": "kop",
+      "last_seen": "2027-01-02",
+      "doc_date": "2027-01-02",
+      "doc_date_label": "publicatiedatum",
+      "published_at": "2027-01-02T11:41+01:00",
+      "published_at_source": "Google Nieuws",
+      "kw_sig": "4f53cda18c2b||Ongeval met letsel op Zuiderdijk in Venhuizen|"
+    },
     "9c5f12c2d940ee5cf13efcd8764c33020b0113ec2b1b366b6dedd1ab9be87307": {
       "title": "Storing openbare verlichting Woidzicht in Lutjebroek",
       "url": "https://www.stedebroec.nl/actueel/storing-openbare-verlichting-woidzicht-in-lutjebroek",
@@ -17162,7 +17228,7 @@
       "last_seen": "2027-01-02",
       "missing_count": 0,
       "text_hash": "3296c49dbf260120a36eaa8fd001459adf05d357f9148d16745c1fd3ecd6d659",
-      "content_checked": "2027-01-02T05:15:54+00:00",
+      "content_checked": "2027-01-02T11:16:13+00:00",
       "kw_sig": "4f53cda18c2b|3296c49dbf260120a36eaa8fd001459adf05d357f9148d16745c1fd3ecd6d659|Bankstoring heeft mogelijk gevolgen voor uitbetaling uitkeringen|BNG Bank heeft op dit moment een storing. Hierdoor kan WerkSaam Westfriesland, onze uitkeringsinstantie, tijdelijk geen betalingen uitvoeren. De betaling van de uitkeringen staat gepland voor – vandaag – woensdag 30 december. Houd de website van WerkSaam in de gaten voor meer informatie. Als de storing gevolgen heeft voor de uitbetaling,…",
       "changes": [
         {
@@ -17195,44 +17261,11 @@
       "last_seen": "2027-01-02",
       "missing_count": 0,
       "text_hash": "1fd284b47cb72a7c0fabf355db6619a1a65d35f6cd0dca02711a14ddaa5473a9",
-      "content_checked": "2027-01-02T05:03:48+00:00",
+      "content_checked": "2027-01-02T11:16:11+00:00",
       "kw_sig": "4f53cda18c2b|1fd284b47cb72a7c0fabf355db6619a1a65d35f6cd0dca02711a14ddaa5473a9|Bankstoring heeft mogelijk gevolgen voor uitbetaling uitkeringen|BNG Bank heeft op dit moment een storing. Hierdoor kan WerkSaam Westfriesland, onze uitkeringsinstantie, tijdelijk geen betalingen uitvoeren. De betaling van de uitkeringen staat gepland voor – vandaag – woensdag 30 december. Houd de website van WerkSaam in de gaten voor meer informatie. Als de storing gevolgen heeft voor de uitbetaling,…",
       "changes": [
         {
           "at": "2026-12-30T20:46:32+00:00",
-          "type": "Tekst gewijzigd",
-          "summary": "2 zin(nen) toegevoegd of aangepast, 0 verwijderd of vervangen",
-          "added": [
-            "Update 30-12, 16.00 uur: Er wordt druk gewerkt om de betaling van de uitkering te doen.",
-            "De verwachting is dat de betaling uiterlijk 31 december gedaan zal worden."
-          ],
-          "removed": []
-        }
-      ],
-      "change_type": "Tekst gewijzigd"
-    },
-    "79be68a6869485b93e71d00507a6726b3c28aa4e42904fad68783617244dac2e": {
-      "title": "Bankstoring heeft mogelijk gevolgen voor uitbetaling uitkeringen",
-      "url": "https://www.stedebroec.nl/actueel/uiterking",
-      "source": "Nieuws",
-      "gemeente": "stedebroec",
-      "first_seen": "2026-12-30T08:15:47+00:00",
-      "updated": "2026-12-30T20:46:31+00:00",
-      "last_change": "2026-12-30T20:46:31+00:00",
-      "hash": "",
-      "revisions": 2,
-      "excerpt": "BNG Bank heeft op dit moment een storing. Hierdoor kan WerkSaam Westfriesland, onze uitkeringsinstantie, tijdelijk geen betalingen uitvoeren. De betaling van de uitkeringen staat gepland voor – vandaag – woensdag 30 december. Houd de website van WerkSaam in de gaten voor meer informatie. Als de storing gevolgen heeft voor de uitbetaling,…",
-      "doc_date": "2026-12-30",
-      "doc_date_label": "publicatiedatum",
-      "published_at": "2026-12-30T09:06:17+00:00",
-      "last_seen": "2027-01-02",
-      "missing_count": 0,
-      "text_hash": "1f18a2061c642983fd7eb08320be289da4469a5076199215fe2bda93f88a13ab",
-      "content_checked": "2027-01-02T05:03:47+00:00",
-      "kw_sig": "4f53cda18c2b|1f18a2061c642983fd7eb08320be289da4469a5076199215fe2bda93f88a13ab|Bankstoring heeft mogelijk gevolgen voor uitbetaling uitkeringen|BNG Bank heeft op dit moment een storing. Hierdoor kan WerkSaam Westfriesland, onze uitkeringsinstantie, tijdelijk geen betalingen uitvoeren. De betaling van de uitkeringen staat gepland voor – vandaag – woensdag 30 december. Houd de website van WerkSaam in de gaten voor meer informatie. Als de storing gevolgen heeft voor de uitbetaling,…",
-      "changes": [
-        {
-          "at": "2026-12-30T20:46:31+00:00",
           "type": "Tekst gewijzigd",
           "summary": "2 zin(nen) toegevoegd of aangepast, 0 verwijderd of vervangen",
           "added": [
@@ -40541,7 +40574,7 @@
       "go_seen": true,
       "missing_count": 0,
       "text_hash": "f3aae15c6200e4c8d261c4ef48b91c3a901a49896edd50c8957d7087f8a5651c",
-      "content_checked": "2027-01-02T05:15:55+00:00",
+      "content_checked": "2027-01-02T11:16:14+00:00",
       "kw_sig": "4f53cda18c2b|f3aae15c6200e4c8d261c4ef48b91c3a901a49896edd50c8957d7087f8a5651c|Petitie huishoudelijke hulp behouden na 2029|Ingekomen stukken"
     },
     "0374bc1ba87fe38411b45ef9ed258300915ed663632142d18b15b45c321a26e7": {
@@ -41140,7 +41173,7 @@
       "go_seen": true,
       "missing_count": 0,
       "text_hash": "65b82385f48c9a741e38afad9f3edb8baa96b5220fb5a4c0bc0cd34bb33af7ec",
-      "content_checked": "2027-01-02T05:15:57+00:00",
+      "content_checked": "2027-01-02T11:16:16+00:00",
       "kw_sig": "4f53cda18c2b|65b82385f48c9a741e38afad9f3edb8baa96b5220fb5a4c0bc0cd34bb33af7ec|Schriftelijke vragen SP - voormalige parlan woningen toereppel|Schriftelijke vragen · portefeuillehouder H.P.F. Nederpelt · planning 2027-01-04",
       "afgedaan": false,
       "changes": [
@@ -41188,7 +41221,7 @@
       "go_seen": true,
       "missing_count": 0,
       "text_hash": "c6b3691ed875c6686ee6919e4675416728ac387c4e4fa101da29c6abc4f8de0d",
-      "content_checked": "2027-01-02T05:15:58+00:00",
+      "content_checked": "2027-01-02T11:16:17+00:00",
       "kw_sig": "4f53cda18c2b|c6b3691ed875c6686ee6919e4675416728ac387c4e4fa101da29c6abc4f8de0d|Schriftelijke vragen EV! - Aanvullende vragen woonwagenbewoners|Schriftelijke vragen · portefeuillehouder H.P.F. Nederpelt · planning 2027-01-04",
       "afgedaan": false,
       "changes": [
@@ -41227,7 +41260,7 @@
       "go_seen": true,
       "missing_count": 0,
       "text_hash": "2128a6edb31dd04135594841909cc8c4d55de6c709a0db563f1dfa3ddf404356",
-      "content_checked": "2027-01-02T05:15:58+00:00",
+      "content_checked": "2027-01-02T11:16:18+00:00",
       "kw_sig": "4f53cda18c2b|2128a6edb31dd04135594841909cc8c4d55de6c709a0db563f1dfa3ddf404356|2026-11-25 Schriftelijke vragen SP - Stalling scootmobielen|Schriftelijke vragen · portefeuillehouder M. van der Ven · planning 2027-01-04",
       "changes": [
         {
@@ -41279,7 +41312,7 @@
       "go_seen": true,
       "missing_count": 0,
       "text_hash": "1761c3bac38584a788d2cfdfeeb711c26633a358b16b5504e11991202fe25e47",
-      "content_checked": "2027-01-02T05:15:56+00:00",
+      "content_checked": "2027-01-02T11:16:15+00:00",
       "kw_sig": "4f53cda18c2b|1761c3bac38584a788d2cfdfeeb711c26633a358b16b5504e11991202fe25e47|Schriftelijke vragen SP - verplaatsing woonwagenkamp|Schriftelijke vragen · portefeuillehouder H.P.F. Nederpelt · planning 2027-01-04",
       "afgedaan": false,
       "changes": [
@@ -139412,14 +139445,14 @@
   "status": {
     "stedebroec": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2027-01-02T11:00:58+00:00",
+        "checked": "2027-01-02T11:15:38+00:00",
         "ok": true,
         "count": 42,
         "new": 0,
         "note": "Laatste 30 dagen: 42 van 42 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Nieuws": {
-        "checked": "2027-01-02T11:01:00+00:00",
+        "checked": "2027-01-02T11:15:40+00:00",
         "ok": true,
         "count": 59,
         "new": 0,
@@ -139427,21 +139460,21 @@
         "error": null
       },
       "In de media": {
-        "checked": "2027-01-02T11:01:00+00:00",
+        "checked": "2027-01-02T11:15:40+00:00",
         "ok": true,
         "note": "Google Nieuws even overgeslagen (te veel verzoeken); straks weer."
       }
     },
     "enkhuizen": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2027-01-02T11:01:01+00:00",
+        "checked": "2027-01-02T11:15:41+00:00",
         "ok": true,
         "count": 119,
         "new": 0,
         "note": "Laatste 30 dagen: 119 van 119 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Raadsstukken": {
-        "checked": "2027-01-02T11:01:32+00:00",
+        "checked": "2027-01-02T11:15:47+00:00",
         "ok": true,
         "count": 4,
         "new": 0,
@@ -139449,7 +139482,7 @@
         "note": "gemeenteraad.enkhuizen.nl (GO. vergaderen). 4 vergaderpagina's bijgewerkt, 14 vergaderingen tussen 2026-11-03 en 2027-02-16, 127 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
       },
       "Nieuws": {
-        "checked": "2027-01-02T11:01:41+00:00",
+        "checked": "2027-01-02T11:15:55+00:00",
         "ok": true,
         "count": 58,
         "new": 0,
@@ -139457,12 +139490,12 @@
         "error": null
       },
       "In de media": {
-        "checked": "2027-01-02T11:01:41+00:00",
+        "checked": "2027-01-02T11:15:55+00:00",
         "ok": true,
         "note": "Google Nieuws even overgeslagen (te veel verzoeken); straks weer."
       },
       "Raadsinstrumenten": {
-        "checked": "2027-01-02T11:01:39+00:00",
+        "checked": "2027-01-02T11:15:53+00:00",
         "ok": true,
         "count": 60,
         "new": 0,
@@ -139472,22 +139505,22 @@
     },
     "drechterland": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2027-01-02T11:01:42+00:00",
+        "checked": "2027-01-02T11:15:56+00:00",
         "ok": true,
         "count": 52,
         "new": 0,
         "note": "Laatste 30 dagen: 52 van 52 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Raadsstukken": {
-        "checked": "2027-01-02T11:02:11+00:00",
+        "checked": "2027-01-02T11:15:57+00:00",
         "ok": true,
-        "count": 2,
+        "count": 1,
         "new": 0,
         "error": null,
-        "note": "gemeenteraad.drechterland.nl (GO. vergaderen). 2 vergaderpagina's bijgewerkt, 12 vergaderingen tussen 2026-11-03 en 2027-02-16, 180 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
+        "note": "gemeenteraad.drechterland.nl (GO. vergaderen). 1 vergaderpagina's bijgewerkt, 12 vergaderingen tussen 2026-11-03 en 2027-02-16, 180 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
       },
       "Nieuws": {
-        "checked": "2027-01-02T11:02:19+00:00",
+        "checked": "2027-01-02T11:16:05+00:00",
         "ok": true,
         "count": 61,
         "new": 0,
@@ -139495,12 +139528,14 @@
         "error": null
       },
       "In de media": {
-        "checked": "2027-01-02T11:02:19+00:00",
+        "checked": "2027-01-02T11:16:08+00:00",
         "ok": true,
-        "note": "Google Nieuws even overgeslagen (te veel verzoeken); straks weer."
+        "count": 17,
+        "new": 1,
+        "note": "Google Nieuws, artikelen van de laatste 3 dagen over Drechterland, Hem, Hoogkarspel, Oosterblokker, Oosterleek, Schellinkhout, Venhuizen, Westwoud, Wijdenes. Telt mee als de plaats in de kop staat, of als een regionaal medium hem in de tekst noemt."
       },
       "Raadsinstrumenten": {
-        "checked": "2027-01-02T11:02:17+00:00",
+        "checked": "2027-01-02T11:16:03+00:00",
         "ok": true,
         "count": 58,
         "new": 0,
@@ -139518,25 +139553,25 @@
         "note": "open.overheid.nl (Woo-publicaties, laatste 45 dagen): alles wat de drie gemeenten openbaar maken, plus documenten van andere overheden met een van de plaatsen in titel of omschrijving. Eén keer per uur."
       },
       "Termijn raadsvragen": {
-        "checked": "2027-01-02T11:02:28+00:00",
+        "checked": "2027-01-02T11:16:08+00:00",
         "ok": true,
         "count": 0,
         "note": "0 raadsvragen staan langer open dan de termijn uit het reglement van orde (Medemblik en Opmeer: 30 dagen). Een uitstelbericht aan de vragensteller is in het portaal niet te zien."
       },
       "Documentcontrole": {
-        "checked": "2027-01-02T11:02:28+00:00",
+        "checked": "2027-01-02T11:16:18+00:00",
         "ok": true,
-        "count": 0,
+        "count": 8,
         "errors": 0,
-        "note": "0 documenten gecontroleerd (0 pdf), 877 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
+        "note": "8 documenten gecontroleerd (0 pdf), 877 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
       },
       "Trefwoorden": {
-        "checked": "2027-01-02T11:02:28+00:00",
+        "checked": "2027-01-02T11:16:18+00:00",
         "ok": true,
         "note": "Nog geen trefwoorden ingesteld (trefwoorden.txt). Deze run 0 stukken doorzocht, 0 nieuwe treffer(s). Gezocht wordt in titel, omschrijving en de volledige tekst van pdf’s, pagina’s en bijlagen."
       },
       "Meldingen": {
-        "checked": "2027-01-02T11:02:29+00:00",
+        "checked": "2027-01-02T11:16:18+00:00",
         "ok": true,
         "note": "Pushmeldingen niet ingesteld (geheim NTFY_TOPIC ontbreekt). Dagelijkse e-mail niet ingesteld (geheimen MAIL_USER en MAIL_APP_PASSWORD ontbreken).",
         "error": null
@@ -139728,7 +139763,7 @@
         ]
       },
       "/Vergaderingen/Commissie-Bestuur-Openbare-Orde-en-Veiligheid-Erfgoed-Grondgebied-BOEG/2026/30-november/20:00": {
-        "checked": "2027-01-02T05:15:39+00:00",
+        "checked": "2027-01-02T11:15:47+00:00",
         "gemeente": "enkhuizen",
         "type": "Commissie Bestuur Openbare Orde en Veiligheid Erfgoed Grondgebied BOEG",
         "date": "2026-11-30",
@@ -139799,7 +139834,7 @@
         "tijd": "20:00"
       },
       "/Vergaderingen/Commissie-Sociaal-Domein-Financien-Bedrijfsvoering-SFB/2026/01-december/20:00": {
-        "checked": "2027-01-02T05:01:38+00:00",
+        "checked": "2027-01-02T11:15:43+00:00",
         "gemeente": "enkhuizen",
         "type": "Commissie Sociaal Domein Financien Bedrijfsvoering SFB",
         "date": "2026-12-01",
@@ -139838,7 +139873,7 @@
         "tijd": "20:00"
       },
       "/Vergaderingen/Raadsvergadering/2026/24-november/20:00": {
-        "checked": "2027-01-02T05:01:39+00:00",
+        "checked": "2027-01-02T11:15:44+00:00",
         "gemeente": "enkhuizen",
         "type": "Raadsvergadering",
         "date": "2026-11-24",
@@ -140233,7 +140268,7 @@
         ]
       },
       "/Vergaderingen/Raadsvergadering/2027/25-januari/20:00": {
-        "checked": "2027-01-02T05:02:20+00:00",
+        "checked": "2027-01-02T11:15:57+00:00",
         "gemeente": "drechterland",
         "type": "Raadsvergadering",
         "date": "2027-01-25",
@@ -140260,7 +140295,7 @@
         ]
       },
       "/Vergaderingen/Commissie-Sociaal-Domein-Financien-Bedrijfsvoering-SFB/2026/09-december/20:00": {
-        "checked": "2027-01-02T05:15:38+00:00",
+        "checked": "2027-01-02T11:15:45+00:00",
         "gemeente": "enkhuizen",
         "type": "Commissie Sociaal Domein Financien Bedrijfsvoering SFB",
         "date": "2026-12-09",
